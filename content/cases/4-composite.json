@@ -1,0 +1,905 @@
+{
+  "id": "composite",
+  "title": "Composite, veneers and their repair",
+  "cases": [
+    {
+      "id": 26,
+      "title": "A composite corner that looks grey",
+      "covers": [
+        "Layering of composite",
+        "Opaque shades",
+        "Prediction of color"
+      ],
+      "case": "The corner of a vital central incisor is rebuilt with composite. The shade was taken before isolation, in neutral light, and the dentin shade matches the neighbor. The tooth has no dark stain. After polishing, the corner looks grey, and most of all where the outer enamel layer is thickest. The dentist wants to cut back the outer layer and place an opaque shade under a new one.",
+      "ask": "What do you advise?",
+      "options": [
+        {
+          "text": "Build a fuller dentin body and make the enamel layer thinner, without an opaque shade",
+          "why": "The thickness and translucency of the enamel shade influence the final value. There is nothing dark that needs to be masked."
+        },
+        {
+          "text": "Follow his plan, because an opaque shade blocks the grey color that shines through",
+          "why": "Opaque shades block dark discoloration below. This tooth has none, and too much opaque looks unnatural."
+        },
+        {
+          "text": "Choose a lighter dentin shade, because the tooth was still wet when the shade was taken",
+          "why": "The shade should be taken before the tooth dries, and the dentin shade already matches."
+        },
+        {
+          "text": "Add a second enamel layer on top, because enamel shades give a tooth its brightness",
+          "why": "The corner is greyest where the enamel layer is thickest. More of it makes the problem worse."
+        }
+      ],
+      "trap": "Grey composite is linked in every student's mind with \"use opaque\". First ask whether something dark lies below.",
+      "parts": [
+        {
+          "q": "What is the role of each shade in layering?",
+          "a": "Dentin: the main color. Enamel: modifies the color below. Translucent: incisal and proximal effects. Opaque: masks dark discoloration."
+        },
+        {
+          "q": "When would his plan have been right?",
+          "a": "If a dark tooth or a metallic stain were shining through the composite."
+        },
+        {
+          "q": "The label says \"extra white\". Can it replace an opaque shade?",
+          "a": "Not automatically. The term does not always mean a masking agent."
+        },
+        {
+          "q": "Why is it difficult to predict such results with a computer program?",
+          "a": "The color depends on the material, its thickness and its optical properties, and these relationships are complex."
+        }
+      ],
+      "memory": {
+        "hook": "Grey with a dark tooth: mask it. Grey with a normal tooth: too much glass.",
+        "also": [
+          [
+            "Grey, thick enamel layer, normal tooth",
+            "Less enamel, more dentin shade"
+          ],
+          [
+            "Grey over a dark tooth",
+            "Opaque first"
+          ],
+          [
+            "Too solid, unnatural",
+            "Too much opaque"
+          ],
+          [
+            "Shade selection",
+            "Before isolation, neutral light"
+          ]
+        ]
+      },
+      "related": [
+        21,
+        27
+      ],
+      "sources": [
+        {
+          "lecture": "esthetic",
+          "page": 21,
+          "lines": [
+            [
+              8,
+              9
+            ],
+            [
+              11,
+              26
+            ]
+          ]
+        },
+        {
+          "lecture": "ai",
+          "page": 8,
+          "lines": [
+            [
+              15,
+              23
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "title": "A thin brown line beside a composite",
+      "covers": [
+        "White line at the margin",
+        "Marginal discoloration",
+        "Refurbish, seal or replace"
+      ],
+      "case": "Three years ago a composite was placed on an upper incisor. A photo from the same week shows a thin white line along one margin. Today there is a thin brown line in exactly the same place. The explorer does not catch, the composite is firm, and the radiograph is clear. The line does not run under the filling. The dentist writes: \"Leakage. Replace.\"",
+      "ask": "What is the most likely origin of the line, and what is the right treatment?",
+      "options": [
+        {
+          "text": "Enamel cracks from the first finishing, now stained: finish the margin with discs or seal it",
+          "why": "The white line right after finishing was debris in thin enamel cracks. Such cracks break and turn brown over time."
+        },
+        {
+          "text": "Leakage after poor bonding: replace the filling, and use a rubber dam for the new one",
+          "why": "The line was visible from the first week, it does not run under the filling, and nothing catches."
+        },
+        {
+          "text": "Secondary caries that began as a white spot: remove the caries, and repair this margin with composite",
+          "why": "The line appeared within a week, the surface is firm, and the radiograph is clear."
+        },
+        {
+          "text": "Softening of the composite by hydrolysis: replace the filling with a more stable material",
+          "why": "The composite is firm, and the line lies in the enamel at the margin."
+        }
+      ],
+      "trap": "Brown margin means leakage in most notes. The old photo shows that the line was there before anything could leak.",
+      "parts": [
+        {
+          "q": "What produces such cracks?",
+          "a": "Heat during polishing, shrinkage stress of the composite or the adhesive, and very thin margins."
+        },
+        {
+          "q": "How could the first dentist have prevented the brown line?",
+          "a": "By proper finishing and polishing with discs, or by sealing the margin when the white line appeared."
+        },
+        {
+          "q": "Which finding would make you replace the filling?",
+          "a": "A deep, penetrating discoloration, or recurrent caries."
+        },
+        {
+          "q": "Name other causes of a brown margin on composite.",
+          "a": "Leakage from poor bonding or moisture, margins that are too thin, and softening by hydrolysis."
+        }
+      ],
+      "memory": {
+        "hook": "White on day one, brown in year three: the same crack.",
+        "also": [
+          [
+            "White line right after polishing",
+            "Cracks with debris"
+          ],
+          [
+            "Brown line in the same place later",
+            "The old cracks, stained"
+          ],
+          [
+            "Deep, penetrating stain",
+            "Replace"
+          ],
+          [
+            "Small non-carious gap",
+            "Resin sealant"
+          ]
+        ]
+      },
+      "related": [
+        28,
+        40
+      ],
+      "sources": [
+        {
+          "lecture": "failure-2",
+          "page": 6,
+          "lines": [
+            [
+              6,
+              12
+            ],
+            [
+              14,
+              23
+            ]
+          ]
+        },
+        {
+          "lecture": "repair-1",
+          "page": 6,
+          "lines": [
+            [
+              9,
+              11
+            ],
+            [
+              16,
+              17
+            ]
+          ]
+        },
+        {
+          "lecture": "repair-1",
+          "page": 3,
+          "lines": [
+            [
+              24,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "title": "One brown filling out of four",
+      "covers": [
+        "Surface discoloration",
+        "Bulk and marginal discoloration",
+        "Finishing and polishing"
+      ],
+      "case": "A smoker received four front composites in one long visit, all from the same syringe. Eight months later, three of them look good. The fourth was placed last. It is brown over its whole surface, and an explorer leaves a scratch on it. When you scrape a small area, the color below is normal. The margins are clean. The notes for the last tooth end with: \"17:58, patient in a hurry.\"",
+      "ask": "What is the best explanation and treatment?",
+      "options": [
+        {
+          "text": "A soft, rough surface layer: refinish and polish this filling, or resurface it",
+          "why": "A scratchable surface with normal color below points to soft spots from air-inhibited polymerization and poor finishing. Only the surface is treated."
+        },
+        {
+          "text": "Bulk discoloration of the resin: replace this filling, because polishing cannot reach it",
+          "why": "Below the surface, the color is normal. Bulk discoloration goes through the whole material."
+        },
+        {
+          "text": "Tobacco stain: ask him to stop smoking, and polish all four fillings at the next recall",
+          "why": "Smoking adds stain, but he smokes with all four fillings, and only one is brown and soft."
+        },
+        {
+          "text": "Marginal leakage: seal the margins of this filling, and check the bond at the next recall",
+          "why": "Leakage stains the margin. Here the margins are clean, and the stain covers the surface."
+        }
+      ],
+      "trap": "The word \"smoker\" gives a quick answer. It cannot explain why three fillings are clean.",
+      "parts": [
+        {
+          "q": "Which comparison is the key to this case?",
+          "a": "Four fillings with the same resin, patient and habits, but only one with a hurried finish."
+        },
+        {
+          "q": "Name the causes of surface discoloration.",
+          "a": "Surface roughness from porosity, moisture contamination, soft spots from air-inhibited polymerization, and biodegradation."
+        },
+        {
+          "q": "How does the treatment of surface, marginal and bulk discoloration differ?",
+          "a": "Surface: refinish, polish or resurface. Margin: refinish, seal or repair, and replace if it is deep. Bulk: replace."
+        },
+        {
+          "q": "What do you tell him about smoking?",
+          "a": "It stains teeth and harms oral health, so he should avoid it. But it does not explain this difference."
+        }
+      ],
+      "memory": {
+        "hook": "When one of four fails, look for what was different on that day.",
+        "also": [
+          [
+            "Stain on the surface, scratchable",
+            "Soft layer, refinish or resurface"
+          ],
+          [
+            "Stain through the whole thickness",
+            "Bulk, replace"
+          ],
+          [
+            "Stain only along the edge",
+            "Margin"
+          ],
+          [
+            "Same habits, one bad filling",
+            "The technique"
+          ]
+        ]
+      },
+      "related": [
+        27,
+        32
+      ],
+      "sources": [
+        {
+          "lecture": "failure-2",
+          "page": 6,
+          "lines": [
+            [
+              6,
+              12
+            ],
+            [
+              24,
+              30
+            ]
+          ]
+        },
+        {
+          "lecture": "failure-2",
+          "page": 7,
+          "lines": [
+            [
+              1,
+              4
+            ]
+          ]
+        },
+        {
+          "lecture": "repair-1",
+          "page": 6,
+          "lines": [
+            [
+              9,
+              13
+            ]
+          ]
+        },
+        {
+          "lecture": "esthetic",
+          "page": 12,
+          "lines": [
+            [
+              22,
+              23
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "title": "A veneer that fell off clean",
+      "covers": [
+        "Bonding of ceramic",
+        "Silane",
+        "Reading a bond failure",
+        "Bonding after bleaching"
+      ],
+      "case": "A ceramic veneer falls off in one piece after three weeks. All the resin cement has stayed on the tooth. The inner side of the veneer is clean and shiny. The patient had bleached her teeth one week before the bonding, and she grinds a little at night. The notes say: \"Enamel etched. Bonding agent. Veneer cleaned with alcohol. Cemented with resin.\"",
+      "ask": "What explains the loss best?",
+      "options": [
+        {
+          "text": "The ceramic was not prepared: no hydrofluoric acid, no air abrasion and no silane",
+          "why": "The cement still holds on the tooth and let go of the ceramic, so the weak side is the veneer."
+        },
+        {
+          "text": "The peroxide from the bleaching weakened the bond of the resin to the enamel",
+          "why": "Then the cement would have come off with the veneer, and the enamel would be clean."
+        },
+        {
+          "text": "The grinding tipped the veneer off, which is typical for parafunctional forces",
+          "why": "The load may help, but it does not explain a perfectly clean ceramic surface."
+        },
+        {
+          "text": "Saliva reached the enamel during the bonding, which is typical for an early loss",
+          "why": "Contaminated enamel would lose the cement. Here the enamel kept all of it."
+        }
+      ],
+      "trap": "The recent bleaching and the grinding are both real risks, so students stop reading there. The cement tells you which side failed.",
+      "parts": [
+        {
+          "q": "How do you prepare the ceramic before you bond it again?",
+          "a": "Roughen it or air abrade it, 10% hydrofluoric acid for 90 seconds, rinse for at least 60 seconds, dry, then silane."
+        },
+        {
+          "q": "What does silane do?",
+          "a": "It mediates the chemical bond between ceramic and resin."
+        },
+        {
+          "q": "Bonding one week after bleaching was not the cause. Was it still a mistake?",
+          "a": "Yes. About two weeks is preferred, for the bonding conditions and for the shade."
+        },
+        {
+          "q": "Would the same steps be right for a composite veneer?",
+          "a": "No. Ceramic and composite need different pretreatment. Hydrofluoric acid is described for ceramic."
+        }
+      ],
+      "memory": {
+        "hook": "Look where the glue stayed. The clean side is the guilty side.",
+        "also": [
+          [
+            "Cement on the tooth, clean veneer",
+            "Ceramic side was not prepared"
+          ],
+          [
+            "Cement on the veneer, clean enamel",
+            "Tooth side: moisture or peroxide"
+          ],
+          [
+            "Bridge between ceramic and resin",
+            "Silane"
+          ],
+          [
+            "Lost within weeks",
+            "A bonding error"
+          ]
+        ]
+      },
+      "related": [
+        30,
+        37
+      ],
+      "sources": [
+        {
+          "lecture": "repair-2",
+          "page": 4,
+          "lines": [
+            [
+              3,
+              11
+            ]
+          ]
+        },
+        {
+          "lecture": "esthetic",
+          "page": 25,
+          "lines": [
+            [
+              18,
+              23
+            ]
+          ]
+        },
+        {
+          "lecture": "esthetic",
+          "page": 13,
+          "lines": [
+            [
+              5,
+              7
+            ]
+          ]
+        },
+        {
+          "lecture": "failure-2",
+          "page": 3,
+          "lines": [
+            [
+              5,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "title": "The fourth repair of the same veneer",
+      "covers": [
+        "Repair of indirect restorations",
+        "Ceramic or composite",
+        "Etching agents"
+      ],
+      "case": "The chipped edge of a veneer has been repaired three times in one year. Each time the notes say: \"Air abrasion, hydrofluoric acid 90 seconds, rinse 60 seconds, dry, silane, bonding agent, cure, composite.\" Every repair came off without any load, and the bite is free. Then you find the old laboratory slip: \"Indirect resin composite veneer, shade A2.\"",
+      "ask": "What do you do for the fourth repair?",
+      "options": [
+        {
+          "text": "Roughen it, clean it with phosphoric acid for 30 seconds, then silane, bonding agent, cure and composite",
+          "why": "The veneer is resin composite. The lecture describes phosphoric acid for this material, and hydrofluoric acid for ceramic."
+        },
+        {
+          "text": "Roughen it, use hydrofluoric acid for two minutes, then silane, bonding agent, cure and composite",
+          "why": "A longer time does not make the wrong acid right."
+        },
+        {
+          "text": "Add the new composite directly after roughening, because resin bonds to resin without other steps",
+          "why": "Direct addition works only on composite that has just been placed, with its oxygen-inhibited layer still untouched."
+        },
+        {
+          "text": "Replace it with a ceramic veneer, because an indirect composite veneer cannot be repaired by bonding",
+          "why": "Indirect composite inlays, onlays and veneers can all be repaired. The three failures had another cause."
+        }
+      ],
+      "trap": "The notes describe a perfect protocol, for ceramic. Nobody asked what the veneer was made of.",
+      "parts": [
+        {
+          "q": "What is the role of silane in this repair?",
+          "a": "Its main role is the bond between ceramic and resin, but it may also improve resin to resin repairs."
+        },
+        {
+          "q": "Does an indirect composite veneer last longer than a direct one?",
+          "a": "The lecture finds no difference in longevity between direct and indirect resin composite restorations."
+        },
+        {
+          "q": "Which clue in the story excludes overload?",
+          "a": "The repairs came off without load, and the bite is free."
+        },
+        {
+          "q": "What do you write in the file today?",
+          "a": "The material of the veneer, because the pretreatment depends on it."
+        }
+      ],
+      "memory": {
+        "hook": "First the material, then the acid.",
+        "also": [
+          [
+            "Ceramic",
+            "Hydrofluoric acid 10%, 90 seconds"
+          ],
+          [
+            "Indirect composite",
+            "Phosphoric acid, 30 seconds"
+          ],
+          [
+            "Fresh composite, untouched",
+            "Add directly"
+          ],
+          [
+            "Good protocol, repeated failure",
+            "Wrong material or wrong cause"
+          ]
+        ]
+      },
+      "related": [
+        29,
+        31
+      ],
+      "sources": [
+        {
+          "lecture": "repair-2",
+          "page": 4,
+          "lines": [
+            [
+              1,
+              11
+            ]
+          ]
+        },
+        {
+          "lecture": "esthetic",
+          "page": 25,
+          "lines": [
+            [
+              16,
+              23
+            ]
+          ]
+        },
+        {
+          "lecture": "repair-2",
+          "page": 3,
+          "lines": [
+            [
+              3,
+              10
+            ]
+          ],
+          "column": "left",
+          "columnTop": 72
+        },
+        {
+          "lecture": "failure-2",
+          "page": 7,
+          "lines": [
+            [
+              6,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "title": "A veneer that chips again and again",
+      "covers": [
+        "Chipping of veneers",
+        "Occlusal load",
+        "Repair or change the plan"
+      ],
+      "case": "A direct composite veneer on a lateral incisor has chipped three times in eight months. Each time, the repair stayed in place, and a new piece broke beside it. The repairs were done by the book: air abrasion, etching, silane, bonding agent, composite in layers. When the patient slides his jaw to the side, this lateral incisor touches first and gets a heavy mark.",
+      "ask": "What is the right decision now?",
+      "options": [
+        {
+          "text": "Correct the heavy contact first, then repair; if the overload stays, choose another treatment",
+          "why": "The bond of the repairs holds. The restoration breaks because the load is still there."
+        },
+        {
+          "text": "Repair it again with the same protocol, because chipping is treated by repair whenever possible",
+          "why": "The rule is true, but three repairs in eight months show that the cause has not been treated."
+        },
+        {
+          "text": "Replace it with a ceramic veneer now, because ceramic is less likely to chip under this contact",
+          "why": "The lecture lists occlusal interference and heavy loading as risks for veneers in general."
+        },
+        {
+          "text": "Repair it again, but etch longer and use two layers of silane, to make the bond stronger",
+          "why": "The bond did not fail. New pieces broke beside the repairs."
+        }
+      ],
+      "trap": "\"Repair whenever possible\" is a rule from the lecture, so a fourth repair feels safe. The rule treats the chip, not the cause.",
+      "parts": [
+        {
+          "q": "How do you read the difference between \"the repair came off\" and \"a new piece broke\"?",
+          "a": "If the repair comes off, look at the bonding. If the material beside it breaks, look at the load."
+        },
+        {
+          "q": "Why does composite break under such a contact?",
+          "a": "Most restorative materials are brittle, with low tensile strength. A premature contact creates high flexure stress."
+        },
+        {
+          "q": "Is a Class III bite or grinding always a contraindication for veneers?",
+          "a": "No. They matter when the loading is unfavorable. The occlusion is evaluated and managed first."
+        },
+        {
+          "q": "What could strengthen composite in areas of high stress?",
+          "a": "Fiber reinforcement."
+        }
+      ],
+      "memory": {
+        "hook": "Repair falls off: blame the bond. Repair holds, new chip: blame the bite.",
+        "also": [
+          [
+            "Repair stays, new piece breaks",
+            "Overload"
+          ],
+          [
+            "Repair comes off without load",
+            "Bonding or wrong protocol"
+          ],
+          [
+            "Large composite veneers",
+            "Chipping is common"
+          ],
+          [
+            "Before any veneer",
+            "Check the loading"
+          ]
+        ]
+      },
+      "related": [
+        23,
+        30
+      ],
+      "sources": [
+        {
+          "lecture": "repair-1",
+          "page": 6,
+          "lines": [
+            [
+              24,
+              26
+            ]
+          ]
+        },
+        {
+          "lecture": "esthetic",
+          "page": 24,
+          "lines": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "lecture": "failure-1",
+          "page": 4,
+          "lines": [
+            [
+              10,
+              14
+            ]
+          ]
+        },
+        {
+          "lecture": "failure-2",
+          "page": 2,
+          "lines": [
+            [
+              19,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "title": "One of two fillings broke",
+      "covers": [
+        "Bulk fracture of composite",
+        "Light curing",
+        "Shade and curing time"
+      ],
+      "case": "In one visit, under one rubber dam, a dentist builds two similar molar composites for a man who grinds his teeth. The layers have the same thickness, and each one is cured for 20 seconds, \"as always\". The first filling is in a light shade. The second is in a dark, opaque shade, chosen to hide an old amalgam stain. After five months the second one breaks in bulk. Its inside is soft, without bubbles. The bite marks on the two molars are similar.",
+      "ask": "What is the main cause?",
+      "options": [
+        {
+          "text": "The dark, opaque material was not cured enough: its shade and thickness needed another exposure",
+          "why": "Poor light curing gives a low degree of conversion and low strength. There is no universal curing time for all materials."
+        },
+        {
+          "text": "The grinding overloaded the second filling: the same force broke the weaker of the two teeth",
+          "why": "The force is the same on both. The soft inside shows that the material itself is weak."
+        },
+        {
+          "text": "Moisture reached the second filling: saliva mixed with the layers and kept the composite soft",
+          "why": "Both fillings were made under the same rubber dam, and only one is soft."
+        },
+        {
+          "text": "The second filling had internal voids: trapped air lowered its strength until it broke in bulk",
+          "why": "Voids do weaken composite, but no bubbles were found inside."
+        }
+      ],
+      "trap": "The grinder is the obvious suspect. But he grinds on both fillings, and only the dark one is soft.",
+      "parts": [
+        {
+          "q": "Which factors lower the flexure strength of composite?",
+          "a": "Inadequate conversion from improper curing, moisture contamination, internal voids and low filler content."
+        },
+        {
+          "q": "What do you do before you replace the filling?",
+          "a": "Find and correct the cause. Then replace it, because the fracture is extensive."
+        },
+        {
+          "q": "Was it a good idea to use an opaque shade?",
+          "a": "Yes, to block a dark stain, but in a controlled, thin layer under other shades, and with the right curing."
+        },
+        {
+          "q": "Does his grinding still matter?",
+          "a": "Yes. Excessive functional forces increase the stress, so the occlusion must be managed as well."
+        }
+      ],
+      "memory": {
+        "hook": "Same teeth, same bite, same time: the shade was different. Dark needs its own light.",
+        "also": [
+          [
+            "Broken, soft inside",
+            "Poor curing"
+          ],
+          [
+            "Broken, hard inside, heavy contact",
+            "Overload"
+          ],
+          [
+            "Broken, bubbles inside",
+            "Voids"
+          ],
+          [
+            "Curing time",
+            "Depends on material, shade and thickness"
+          ]
+        ]
+      },
+      "related": [
+        28,
+        31
+      ],
+      "sources": [
+        {
+          "lecture": "failure-2",
+          "page": 2,
+          "lines": [
+            [
+              19,
+              25
+            ]
+          ]
+        },
+        {
+          "lecture": "esthetic",
+          "page": 23,
+          "lines": [
+            [
+              9,
+              11
+            ]
+          ]
+        },
+        {
+          "lecture": "esthetic",
+          "page": 21,
+          "lines": [
+            [
+              23,
+              26
+            ]
+          ]
+        },
+        {
+          "lecture": "repair-1",
+          "page": 5,
+          "lines": [
+            [
+              13,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "title": "Four new edges and one missing gap",
+      "covers": [
+        "Injection molding",
+        "Overhangs",
+        "Bioclear"
+      ],
+      "case": "Four upper incisors were built up in one visit. The dentist injected composite through a transparent silicone index that was made from a wax-up. The shape and the color are beautiful. Ten days later the gums bleed, floss cannot pass between two of the teeth, and a probe finds thin ledges near the gum. The bite is even. The dentist thinks that \"the wrong brand of silicone\" was used, and wants to repeat everything with Bioclear.",
+      "ask": "What is the real problem, and what do you do?",
+      "options": [
+        {
+          "text": "Excess composite was left: separate the teeth, smooth the thin ledges, and polish them now",
+          "why": "The technique needs removal of excess and access for proximal finishing. Thin overhangs are smoothed and polished, not replaced."
+        },
+        {
+          "text": "Excess composite was left: replace all four restorations, because every overhang needs it",
+          "why": "The cause is right, but only gross gingival overhangs need replacement."
+        },
+        {
+          "text": "The index was wrong: repeat all four with Bioclear, because its silicone fits more closely",
+          "why": "Bioclear is a system of prefabricated matrices, not a silicone. The shape from the index was correct."
+        },
+        {
+          "text": "The gum needs time: review in a month, because bleeding is normal after a long treatment",
+          "why": "Ledges and a closed space keep plaque in place. The gum cannot heal around them."
+        }
+      ],
+      "trap": "The result looks perfect, so the dentist looks for an exotic reason. The missing step is the most ordinary one.",
+      "parts": [
+        {
+          "q": "Describe the injection-molding technique in order.",
+          "a": "Wax-up, transparent index, isolation and bonding, injection of the composite, curing, removal of excess, finishing and polishing."
+        },
+        {
+          "q": "How are overhangs detected, and what can they cause?",
+          "a": "Visually, by touch and on radiographs. They can lead to periodontal problems and secondary caries."
+        },
+        {
+          "q": "Which other step of this technique can fail without being seen?",
+          "a": "Curing. Light must reach all areas. Poorly cured composite has a low strength and breaks."
+        },
+        {
+          "q": "What will these restorations need over the years?",
+          "a": "Maintenance. Composite can stain, chip or wear, and it is repaired or replaced in time."
+        }
+      ],
+      "memory": {
+        "hook": "What the index shapes, the strip must free.",
+        "also": [
+          [
+            "Floss does not pass, thin ledges",
+            "Excess composite"
+          ],
+          [
+            "Floss passes without resistance",
+            "Open contact"
+          ],
+          [
+            "Thin overhang",
+            "Smooth and polish"
+          ],
+          [
+            "Bioclear",
+            "Prefabricated matrices"
+          ]
+        ]
+      },
+      "related": [
+        25,
+        32
+      ],
+      "sources": [
+        {
+          "lecture": "esthetic",
+          "page": 25,
+          "lines": [
+            [
+              1,
+              14
+            ]
+          ]
+        },
+        {
+          "lecture": "repair-1",
+          "page": 6,
+          "lines": [
+            [
+              2,
+              5
+            ]
+          ]
+        },
+        {
+          "lecture": "failure-2",
+          "page": 2,
+          "lines": [
+            [
+              22,
+              23
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

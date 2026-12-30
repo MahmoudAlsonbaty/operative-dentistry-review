@@ -1,0 +1,46 @@
+{
+  "lectures": [
+    {
+      "id": "conservative",
+      "title": "Conservative Approach",
+      "pdf": "Chapter_1_Conservative_approach_opdent_501_conv_260923_195108.pdf",
+      "printedPageOffset": 0
+    },
+    {
+      "id": "failure-1",
+      "title": "Failure of Restorations, Part 1",
+      "pdf": "DOC-20261015-WA0090_261015_221111.pdf",
+      "printedPageOffset": -1
+    },
+    {
+      "id": "failure-2",
+      "title": "Failure of Restorations, Part 2",
+      "pdf": "Failure of restorationa(2)_261015_215700_261023_083615.pdf",
+      "printedPageOffset": -1
+    },
+    {
+      "id": "repair-1",
+      "title": "Repair versus Replacement, Part 1",
+      "pdf": "Repair_versus_Replacement part 1.pdf",
+      "printedPageOffset": 0
+    },
+    {
+      "id": "repair-2",
+      "title": "Repair versus Replacement, Part 2",
+      "pdf": "Repair_versus_Replacement - part 2_261103_070535.pdf",
+      "printedPageOffset": 0
+    },
+    {
+      "id": "esthetic",
+      "title": "Esthetic Considerations",
+      "pdf": "Esthetic_Considerations_Dr_Samah_Bahig.pdf",
+      "printedPageOffset": 0
+    },
+    {
+      "id": "ai",
+      "title": "Artificial Intelligence in Restorative Dentistry",
+      "pdf": "Artificial Intelligence handout(1).PDF",
+      "printedPageOffset": 0
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Operative Dentistry Exam Review
 
-69 clinical case studies (17 medium, 52 hard). The patients are invented. 64 cases are solved only with information from the 7 lecture files, and most of them combine two or more lectures. The last 5 are general dental knowledge, and their answers say so. Plain HTML, CSS and JavaScript, with no build step, no accounts and no tracking. Answers are saved only in the student's own browser.
+61 difficult clinical cases. The patients are invented. Every case mixes several topics and has a tempting wrong diagnosis. 56 cases are solved only with information from the 7 lecture files, and almost all of them need two or more lectures. The last 5 are general dental knowledge, and their answers say so. Plain HTML, CSS and JavaScript, with no build step, no accounts and no tracking. Answers are saved only in the student's own browser.
 
 To preview it, open `index.html` in any browser.
 
@@ -17,7 +17,8 @@ Do not upload the lecture PDFs. The site does not need them, and `.gitignore` al
 
 | Path | What it is |
 | --- | --- |
-| `content/*.json` | The cases, one file per lecture. **Edit these.** |
+| `content/cases/*.json` | The cases, one file per topic. **Edit these.** |
+| `content/lectures.json` | The 7 lectures: title, PDF file name, page offset. |
 | `assets/js/questions.js` | Generated from `content/`. Do not edit by hand. |
 | `assets/img/sources/` | Screenshots cut from the PDFs, one or more per case. |
 | `assets/js/app.js`, `assets/css/styles.css` | The website. |
@@ -25,15 +26,18 @@ Do not upload the lecture PDFs. The site does not need them, and `.gitignore` al
 
 ## Change or add cases
 
-Edit the lecture file in `content/`. Each case has:
+Edit the topic file in `content/cases/`. Each case has:
 
+- `title`: the complaint, without giving away the diagnosis
+- `covers`: the topics that the case mixes, shown after the answer
 - `case`: the patient story
 - `ask` and `options`: the multiple choice version. Write the correct option **first**; the build gives it a position from A to D
+- `trap`: why students get this case wrong
 - `parts`: the open questions with their model answers
 - `memory`: a short `hook`, and `also` rows that pair a clue with its answer
-- `sources`: the places in the PDFs that hold the answer. Add `"lecture": "failure-1"` if the page is in another lecture
+- `sources`: the places in the PDFs that hold the answer. Each one names its `lecture`, using the ids in `content/lectures.json`
 
-Use only facts that are in the lectures. The exception is `content/8-general-knowledge.json`: at most 5 cases, each with a `general` block (where the lectures mention the topic, plus an outside reference) instead of `sources`.
+Use only facts that are in the lectures. The exception is `content/cases/8-general.json`: at most 5 cases, each with a `general` block (where the lectures mention the topic, plus an outside reference) instead of `sources`.
 
 ```bash
 pip install pymupdf pillow
@@ -47,7 +51,7 @@ python tools/build.py --pdfs "path/to/the/lecture/PDFs"
 
 If case numbers change their meaning, also change `STORE_KEY` in `assets/js/app.js`, so that saved answers are not shown on the wrong case.
 
-The build stops with a clear message if something is missing, if a case has no memory note, or if the share of hard cases is not about 75%.
+The build stops with a clear message if something is missing, for example a memory note or the text that explains the trap.
 
 ## How pages and lines are counted
 

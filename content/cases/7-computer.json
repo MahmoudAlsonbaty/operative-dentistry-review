@@ -1,0 +1,518 @@
+{
+  "id": "computer",
+  "title": "Artificial intelligence",
+  "cases": [
+    {
+      "id": 53,
+      "title": "Twenty-one carious teeth on the screen",
+      "covers": [
+        "Amelogenesis imperfecta",
+        "Class imbalance in AI",
+        "Accuracy of AI"
+      ],
+      "case": "An AI program reads the bitewings of a 13-year-old boy and marks 21 teeth as carious. On every tooth, the enamel looks much less dense than normal. In the mouth, the newest teeth have enamel of almost normal thickness, but it is soft. It breaks away within months, even on smooth surfaces that are clean. He rarely eats sweets. The company answers that its program reached 96% accuracy in studies.",
+      "ask": "What is the best explanation?",
+      "options": [
+        {
+          "text": "Hypocalcified amelogenesis imperfecta, a condition that was probably rare among the training images",
+          "why": "Near-normal thickness, low radiodensity and soft enamel that is quickly lost fit this type. AI is less reliable for conditions that it has seldom seen."
+        },
+        {
+          "text": "Hypoplastic amelogenesis imperfecta, a condition that was probably rare among the training images",
+          "why": "The AI part is right, but hypoplastic enamel is thin from the start, and what remains is relatively hard."
+        },
+        {
+          "text": "Rampant caries, because 21 wrong results are very unlikely with an accuracy of 96%",
+          "why": "The accuracy belongs to the patients in the studies. This boy is different, and clean smooth surfaces are lost too."
+        },
+        {
+          "text": "Molar-incisor hypomineralization, a condition that was probably rare among the training images",
+          "why": "MIH affects first permanent molars and sometimes incisors, not every tooth."
+        }
+      ],
+      "trap": "Twenty-one marks and a high percentage feel like proof. The program answered the only question that it knows: caries or not.",
+      "parts": [
+        {
+          "q": "What is this limitation of AI called?",
+          "a": "Class imbalance: unequal representation of conditions in the training data. It lowers the reliability in less common clinical situations."
+        },
+        {
+          "q": "Why is this not overfitting?",
+          "a": "An overfitted program performs poorly on new cases in general. This one fails with a rare condition."
+        },
+        {
+          "q": "What would happen if the dentist simply followed the screen?",
+          "a": "Many teeth would be drilled for a disease that he does not have. The defect must first be classified as carious or non-carious."
+        },
+        {
+          "q": "Why are descriptive names used for amelogenesis imperfecta in your lecture?",
+          "a": "Because numerical classifications vary. These forms should also not be confused with the hypomaturation category."
+        }
+      ],
+      "memory": {
+        "hook": "An AI program can only find what it was shown.",
+        "also": [
+          [
+            "All teeth, low density, soft",
+            "Hypocalcified type"
+          ],
+          [
+            "AI fails with a rare condition",
+            "Class imbalance"
+          ],
+          [
+            "AI fails with all new cases",
+            "Overfitting"
+          ],
+          [
+            "High accuracy in a study",
+            "Ask: in which patients?"
+          ]
+        ]
+      },
+      "related": [
+        15,
+        54
+      ],
+      "sources": [
+        {
+          "lecture": "esthetic",
+          "page": 3,
+          "lines": [
+            [
+              4,
+              9
+            ],
+            [
+              11,
+              12
+            ]
+          ]
+        },
+        {
+          "lecture": "ai",
+          "page": 12,
+          "lines": [
+            [
+              25,
+              26
+            ]
+          ]
+        },
+        {
+          "lecture": "ai",
+          "page": 13,
+          "lines": [
+            [
+              1,
+              5
+            ]
+          ]
+        },
+        {
+          "lecture": "ai",
+          "page": 5,
+          "lines": [
+            [
+              4,
+              6
+            ]
+          ]
+        },
+        {
+          "lecture": "conservative",
+          "page": 13,
+          "lines": [
+            [
+              34,
+              37
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "title": "From 95% to 68%",
+      "covers": [
+        "Limited generalizability",
+        "Overfitting",
+        "Light for photos and shades"
+      ],
+      "case": "A caries program was trained with photos from three dental schools. It reached 97% on its training photos, and 95% on 5,000 new photos from the same schools. In your clinic it reaches only 68%, and it fails with every type of lesion. Most of your patients are older than 70 and have many restorations. Your assistant takes the photos with a phone, under yellow light.",
+      "ask": "Which limitation is this?",
+      "options": [
+        {
+          "text": "Limited generalizability: it works well only under conditions like those of its training",
+          "why": "It did well on new photos from the same schools, and failed when the patients and the setting changed."
+        },
+        {
+          "text": "Overfitting: it has learned its training photos by heart, and fails with photos that are new",
+          "why": "An overfitted program would also have failed with the 5,000 new photos from the schools."
+        },
+        {
+          "text": "Class imbalance: it has seen too few examples of one condition, and fails with that condition",
+          "why": "It fails with every type of lesion, not with one rare condition."
+        },
+        {
+          "text": "Limited data: 5,000 photos are too few to train a deep learning system for the detection of caries",
+          "why": "The 5,000 photos were used for testing, not for training, and the result there was good."
+        }
+      ],
+      "trap": "\"Good in training, bad in the clinic\" sounds like overfitting. The test with new photos from the same schools is the detail that decides.",
+      "parts": [
+        {
+          "q": "Which number in the text excludes overfitting?",
+          "a": "The 95% on new photos. An overfitted program performs poorly on unseen cases."
+        },
+        {
+          "q": "What can you change in your clinic today?",
+          "a": "Take the photos in good, neutral light with a suitable camera, and use the program only as a second opinion."
+        },
+        {
+          "q": "What else would the yellow light spoil?",
+          "a": "Shade selection. A wrong light source is a cause of a wrong shade."
+        },
+        {
+          "q": "On which fillings will the program probably be weakest in your older patients?",
+          "a": "On tooth-colored restorations. On photographs, about 60% are detected, against about 80% for metal."
+        }
+      ],
+      "memory": {
+        "hook": "New photos, same school, still good: not overfitted. New place, bad: not general.",
+        "also": [
+          [
+            "Fails on all unseen cases",
+            "Overfitting"
+          ],
+          [
+            "Fails in a new population or setting",
+            "Limited generalizability"
+          ],
+          [
+            "Fails on one rare condition",
+            "Class imbalance"
+          ],
+          [
+            "Answers copy the opinion of its teachers",
+            "Biased data"
+          ]
+        ]
+      },
+      "related": [
+        56,
+        53
+      ],
+      "sources": [
+        {
+          "lecture": "ai",
+          "page": 12,
+          "lines": [
+            [
+              21,
+              26
+            ]
+          ]
+        },
+        {
+          "lecture": "ai",
+          "page": 13,
+          "lines": [
+            [
+              1,
+              9
+            ]
+          ]
+        },
+        {
+          "lecture": "ai",
+          "page": 7,
+          "lines": [
+            [
+              13,
+              18
+            ]
+          ]
+        },
+        {
+          "lecture": "failure-2",
+          "page": 5,
+          "lines": [
+            [
+              29,
+              31
+            ]
+          ]
+        },
+        {
+          "lecture": "failure-2",
+          "page": 6,
+          "lines": [
+            [
+              3,
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "title": "Just grind it a little",
+      "covers": [
+        "AI design in worn teeth",
+        "Thickness of ceramic",
+        "Premature contact"
+      ],
+      "case": "A 59-year-old man has flat, worn teeth. An AI program designed a ceramic onlay for a molar, and you try it in before bonding. The margins fit well. Its cusps are high and steep, and it touches 0.4 mm before the other teeth. The ceramic is 2.1 mm thick over the cusps. The technician says: \"The design is within 150 micrometers of natural anatomy. Bond it and grind the rest in the mouth.\"",
+      "ask": "What do you do?",
+      "options": [
+        {
+          "text": "Do not bond it: have it redesigned for his worn bite, with at least 2 mm left over the cusps",
+          "why": "Grinding 0.4 mm would leave 1.7 mm of ceramic. The program built a young, healthy tooth into a worn mouth."
+        },
+        {
+          "text": "Bond it first, then grind 0.4 mm and polish it, because contacts are checked after the bonding",
+          "why": "Contacts are checked at the end, but this correction is planned from the start and leaves the ceramic too thin."
+        },
+        {
+          "text": "Grind 0.4 mm outside the mouth, polish it, and bond it, because the deviation is acceptable",
+          "why": "The place does not matter. The ceramic would still be thinner than 2 mm over the cusps."
+        },
+        {
+          "text": "Bond it as it is, because his flat opposing teeth will adapt to the new cusps within weeks",
+          "why": "A premature contact causes pain, stress and fractures. It is removed, not awaited."
+        }
+      ],
+      "trap": "Every single statement of the technician is correct in general. The two numbers that matter are 2.1 and 0.4.",
+      "parts": [
+        {
+          "q": "Is the technician's number wrong?",
+          "a": "No. A deviation of about 150 micrometers from natural anatomy is considered acceptable. But his patient does not have natural anatomy any more."
+        },
+        {
+          "q": "Why are AI designs less reliable here?",
+          "a": "Most systems were trained with data from young, healthy teeth. Their accuracy in worn dentition is uncertain."
+        },
+        {
+          "q": "What happens to ceramic that is thinner than 2 mm over a cusp?",
+          "a": "The risk of bulk fracture rises."
+        },
+        {
+          "q": "Which symptoms would a high contact cause after bonding?",
+          "a": "Pain on chewing or with cold, and in time fracture or loss of the restoration."
+        }
+      ],
+      "memory": {
+        "hook": "Subtract before you grind.",
+        "also": [
+          [
+            "2.1 mm minus 0.4 mm",
+            "1.7 mm, too thin"
+          ],
+          [
+            "AI design in worn teeth",
+            "Uncertain"
+          ],
+          [
+            "Small interference, enough thickness",
+            "Adjust and repolish"
+          ],
+          [
+            "Premature contact",
+            "Pain, stress, fracture"
+          ]
+        ]
+      },
+      "related": [
+        38,
+        54
+      ],
+      "sources": [
+        {
+          "lecture": "ai",
+          "page": 11,
+          "lines": [
+            [
+              5,
+              9
+            ],
+            [
+              15,
+              17
+            ]
+          ]
+        },
+        {
+          "lecture": "ai",
+          "page": 12,
+          "lines": [
+            [
+              1,
+              3
+            ]
+          ]
+        },
+        {
+          "lecture": "failure-2",
+          "page": 7,
+          "lines": [
+            [
+              24,
+              29
+            ]
+          ]
+        },
+        {
+          "lecture": "failure-2",
+          "page": 4,
+          "lines": [
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "lecture": "esthetic",
+          "page": 23,
+          "lines": [
+            [
+              12,
+              14
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "title": "A program that loves veneers",
+      "covers": [
+        "Biased data",
+        "Extrinsic stains",
+        "Indications for veneers"
+      ],
+      "case": "A clinic uses a program that suggests a treatment from photos of front teeth. For 40 patients with brown stains, it suggested veneers 38 times. You learn that its training answers came from one cosmetic clinic, where almost every patient had paid for veneers. A 28-year-old smoker shows you his result: \"Ten veneers.\" His enamel is smooth and intact, the stains lie on the surface, and there is no caries.",
+      "ask": "What is wrong with the program, and what do you do for him?",
+      "options": [
+        {
+          "text": "Its training data were biased: scale and polish his teeth first, then judge what remains",
+          "why": "It learned the habits of one clinic, not the best treatment. Extrinsic stains are removed by the least invasive method."
+        },
+        {
+          "text": "Its training data were biased: bleach his teeth first, because tobacco stains lie in the dentin",
+          "why": "The first part is right, but his stains lie on the surface. Scaling and polishing comes first."
+        },
+        {
+          "text": "It is overfitted to photos: scale and polish his teeth first, then judge what remains",
+          "why": "The treatment is right, but the program does what it was taught. The answers in its training were one-sided."
+        },
+        {
+          "text": "It cannot generalize to smokers: offer veneers only for the four teeth that show the most",
+          "why": "The number of veneers is not the problem. Healthy enamel with surface stains does not need any."
+        }
+      ],
+      "trap": "Thirty-eight of forty looks consistent, and consistent looks correct. A biased program is wrong in the same way every time.",
+      "parts": [
+        {
+          "q": "What does the lecture say about biased or incomplete data?",
+          "a": "They can lead to subjective or inaccurate results, and this reduces the clinical reliability."
+        },
+        {
+          "q": "What do scaling and polishing not correct?",
+          "a": "Intrinsic discoloration within enamel or dentin."
+        },
+        {
+          "q": "When would a veneer be justified for discoloration?",
+          "a": "For substantial intrinsic discoloration, when conservative methods cannot give the result."
+        },
+        {
+          "q": "Who carries the responsibility if you follow the program?",
+          "a": "Legal responsibility is still an open problem. AI assists the dentist and does not replace the clinical decision."
+        }
+      ],
+      "memory": {
+        "hook": "A program repeats its teacher, also the teacher's bad habits.",
+        "also": [
+          [
+            "Same answer for nearly everyone",
+            "Biased data"
+          ],
+          [
+            "Stain on the surface",
+            "Scale and polish"
+          ],
+          [
+            "Stain inside",
+            "Bleach, then consider a veneer"
+          ],
+          [
+            "Before any treatment",
+            "Find the cause of the color"
+          ]
+        ]
+      },
+      "related": [
+        54,
+        4
+      ],
+      "sources": [
+        {
+          "lecture": "ai",
+          "page": 13,
+          "lines": [
+            [
+              26,
+              28
+            ]
+          ]
+        },
+        {
+          "lecture": "ai",
+          "page": 14,
+          "lines": [
+            [
+              5,
+              7
+            ]
+          ]
+        },
+        {
+          "lecture": "esthetic",
+          "page": 4,
+          "lines": [
+            [
+              5,
+              6
+            ],
+            [
+              17,
+              19
+            ]
+          ]
+        },
+        {
+          "lecture": "esthetic",
+          "page": 2,
+          "lines": [
+            [
+              13,
+              17
+            ]
+          ]
+        },
+        {
+          "lecture": "esthetic",
+          "page": 23,
+          "lines": [
+            [
+              21,
+              23
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

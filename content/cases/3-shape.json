@@ -1,0 +1,637 @@
+{
+  "id": "shape",
+  "title": "Shape and smile design",
+  "cases": [
+    {
+      "id": 21,
+      "title": "A veneer that looks whiter and bigger",
+      "covers": [
+        "Illusion of width",
+        "Surface texture",
+        "Instrumental shade measurement"
+      ],
+      "case": "A composite veneer on the left central incisor looks \"whiter and bigger\" than the right one. An instrument measures almost the same L*, a* and b* values on both teeth, and the difference is below what the eye can see. The real widths are equal. The face of the veneer is flat and highly polished. The natural tooth has soft lobes, and its line angles are closer together. The dentist wants to resurface the veneer in a darker shade.",
+      "ask": "What do you advise?",
+      "options": [
+        {
+          "text": "Keep the shade: bring the line angles closer, add lobes and texture, then polish again",
+          "why": "The numbers show that the color is right. A flat face with line angles far apart reflects more light and looks wider."
+        },
+        {
+          "text": "Keep the shade: move the line angles farther apart, add fine horizontal lines, then polish again",
+          "why": "The shade should stay, but both of these changes make a tooth look even wider."
+        },
+        {
+          "text": "Keep the shade: cover the flat face with a translucent layer, then polish it to a high gloss",
+          "why": "The missing features are form and texture. Another flat, glossy layer keeps the problem."
+        },
+        {
+          "text": "Follow his plan: in the esthetic zone, the eye is more reliable than an instrument reading",
+          "why": "Visual matching is the subjective method. The eye sees a real difference here, but its cause is the shape."
+        }
+      ],
+      "trap": "\"Whiter\" is a complaint about color, so students change the shade. The numbers have already excluded it.",
+      "parts": [
+        {
+          "q": "Why can the real widths be equal while the veneer looks wider?",
+          "a": "The line angles border the visible reflective surface. If they are farther apart, the reflective area is larger."
+        },
+        {
+          "q": "What is the difference between secondary anatomy, macrotexture and microtexture?",
+          "a": "Secondary anatomy: grooves, ridges and lobes. Macrotexture: larger contours and developmental features. Microtexture: finer features that influence the reflected light."
+        },
+        {
+          "q": "How are the results of shade-matching systems judged?",
+          "a": "The color difference is calculated with standard formulas and compared with what the eye can perceive."
+        },
+        {
+          "q": "What would happen if he used a darker shade?",
+          "a": "The tooth would be flat, wide and too dark. A correct shade would be replaced by a wrong one."
+        }
+      ],
+      "memory": {
+        "hook": "Same numbers, different look: change the form, not the shade.",
+        "also": [
+          [
+            "Same color values, looks whiter",
+            "Too flat, too much reflection"
+          ],
+          [
+            "Looks wide, same real width",
+            "Line angles too far apart"
+          ],
+          [
+            "Lobes and ridges missing",
+            "Secondary anatomy"
+          ],
+          [
+            "Instrument against eye",
+            "Instrument is objective"
+          ]
+        ]
+      },
+      "related": [
+        22,
+        26
+      ],
+      "sources": [
+        {
+          "lecture": "ai",
+          "page": 8,
+          "lines": [
+            [
+              9,
+              14
+            ]
+          ]
+        },
+        {
+          "lecture": "ai",
+          "page": 9,
+          "lines": [
+            [
+              10,
+              17
+            ]
+          ]
+        },
+        {
+          "lecture": "esthetic",
+          "page": 17,
+          "lines": [
+            [
+              10,
+              14
+            ]
+          ]
+        },
+        {
+          "lecture": "esthetic",
+          "page": 22,
+          "lines": [
+            [
+              8,
+              17
+            ]
+          ]
+        },
+        {
+          "lecture": "esthetic",
+          "page": 20,
+          "lines": [
+            [
+              5,
+              11
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "title": "Two short incisors that cannot be lengthened",
+      "covers": [
+        "Illusion of length",
+        "Vertical and horizontal lines",
+        "Occlusion of veneers"
+      ],
+      "case": "Two upper central incisors will receive new veneers. The patient finds them short and wide. They cannot be made longer, because the lower incisors touch their edges in every forward movement. The gum level will not be changed. The technician asks how to give an impression of length.",
+      "ask": "Which instructions are right?",
+      "options": [
+        {
+          "text": "Slope each edge upwards, away from the corner where the two teeth meet, and use soft vertical ridges",
+          "why": "This emphasizes the central incisal region and suggests length. Vertical ridges accentuate height."
+        },
+        {
+          "text": "Slope each edge upwards, towards the contact between the two teeth, and use soft vertical ridges",
+          "why": "Edges that converge gingivally towards the shared contact make two teeth look shorter."
+        },
+        {
+          "text": "Slope each edge upwards, away from the corner where the two teeth meet, and use soft horizontal grooves",
+          "why": "The edges are right, but horizontal features accentuate width and reduce the impression of height."
+        },
+        {
+          "text": "Lengthen the contact between the two teeth, close the incisal embrasures and incline the ends lingually",
+          "why": "This is the recipe for making a long tooth look shorter."
+        }
+      ],
+      "trap": "The lecture describes long teeth, short teeth, one tooth and two teeth, one after the other. Under pressure they get mixed up.",
+      "parts": [
+        {
+          "q": "How could you also reduce the impression of width?",
+          "a": "Bring the proximal line angles closer together. The real width does not have to change."
+        },
+        {
+          "q": "Would a central notch between the edges help?",
+          "a": "No. It interrupts the incisal outline and gives an impression of reduced length."
+        },
+        {
+          "q": "Why is real lengthening a bad idea here?",
+          "a": "The edges would be overloaded. Very thin incisal edges can fracture under functional forces, and occlusal interference increases the risk of veneers."
+        },
+        {
+          "q": "What do you check at the end?",
+          "a": "The static and excursive contacts. Interferences are adjusted conservatively, and the adjusted surfaces are polished again."
+        }
+      ],
+      "memory": {
+        "hook": "The middle stays high in the smile: slope away from it for length, towards it for shortness.",
+        "also": [
+          [
+            "Two teeth, look longer",
+            "Edges slope away from the middle corner"
+          ],
+          [
+            "Two teeth, look shorter",
+            "Edges converge towards the contact"
+          ],
+          [
+            "One long tooth",
+            "Long contact, narrow embrasures, ends inclined lingually"
+          ],
+          [
+            "Vertical ridges",
+            "Height"
+          ]
+        ]
+      },
+      "related": [
+        21,
+        23
+      ],
+      "sources": [
+        {
+          "lecture": "esthetic",
+          "page": 18,
+          "lines": [
+            [
+              17,
+              26
+            ]
+          ]
+        },
+        {
+          "lecture": "esthetic",
+          "page": 17,
+          "lines": [
+            [
+              1,
+              4
+            ],
+            [
+              11,
+              14
+            ]
+          ]
+        },
+        {
+          "lecture": "esthetic",
+          "page": 19,
+          "lines": [
+            [
+              1,
+              6
+            ]
+          ]
+        },
+        {
+          "lecture": "esthetic",
+          "page": 23,
+          "lines": [
+            [
+              12,
+              14
+            ]
+          ]
+        },
+        {
+          "lecture": "failure-2",
+          "page": 3,
+          "lines": [
+            [
+              13,
+              14
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "title": "Make the two teeth equal",
+      "covers": [
+        "Attrition",
+        "Recontouring or adding",
+        "Occlusal interference"
+      ],
+      "case": "A 38-year-old man wants you to shorten his left central incisor, which is 1 mm longer than the right one. The left tooth has thick enamel and a natural edge. The right one has a flat, shiny edge. When he slides his jaw to the side, a lower incisor leaves a heavy mark exactly there. On photos from five years ago, both teeth were equal.",
+      "ask": "What is the best treatment?",
+      "options": [
+        {
+          "text": "Correct the contact that wears the right tooth, then rebuild its edge with composite",
+          "why": "The right tooth has become shorter. The cause is treated first, and an additive option is considered before a sound tooth is shortened."
+        },
+        {
+          "text": "Rebuild the edge of the right tooth with composite, then correct the contact if it breaks",
+          "why": "The addition is right, but the composite would meet the same force on its first day."
+        },
+        {
+          "text": "Shorten the left tooth within its thick enamel, because the reduction is small and safe",
+          "why": "It is possible, but it cuts the healthy tooth, and the right one would continue to wear."
+        },
+        {
+          "text": "Shorten the left tooth by half, and lengthen the right one by half, to share the change",
+          "why": "It still cuts a sound tooth, and the harmful contact stays."
+        }
+      ],
+      "trap": "The patient points to the long tooth. The sick tooth is the short one.",
+      "parts": [
+        {
+          "q": "Which finding shows which tooth is the abnormal one?",
+          "a": "The flat, shiny edge with the heavy mark, and the old photos."
+        },
+        {
+          "q": "When would you accept shortening the left tooth?",
+          "a": "If the right edge had only a minor fracture, and enamel thickness, occlusion and additive alternatives had been evaluated."
+        },
+        {
+          "q": "What do you do after you adjust the contact and place the composite?",
+          "a": "Check static and excursive contacts again, and repolish every adjusted surface."
+        },
+        {
+          "q": "Name conditions in which grinding of enamel is contraindicated.",
+          "a": "Occlusal disharmony, too little enamel, risk to the pulp or periodontium, lower resistance to wear or fracture, significant sensitivity, a large pulp chamber, and a positional problem."
+        }
+      ],
+      "memory": {
+        "hook": "Before you shorten the long tooth, ask who stole a millimeter from the other one.",
+        "also": [
+          [
+            "Flat, shiny edge with a heavy mark",
+            "Wear from a contact"
+          ],
+          [
+            "Unequal teeth, one worn",
+            "Add to the worn one"
+          ],
+          [
+            "Order",
+            "Cause first, then composite"
+          ],
+          [
+            "Minor shape mismatch, thick enamel, no wear",
+            "Recontouring is possible"
+          ]
+        ]
+      },
+      "related": [
+        31,
+        22
+      ],
+      "sources": [
+        {
+          "lecture": "esthetic",
+          "page": 18,
+          "lines": [
+            [
+              2,
+              3
+            ],
+            [
+              10,
+              12
+            ]
+          ]
+        },
+        {
+          "lecture": "esthetic",
+          "page": 20,
+          "lines": [
+            [
+              13,
+              22
+            ]
+          ]
+        },
+        {
+          "lecture": "esthetic",
+          "page": 23,
+          "lines": [
+            [
+              12,
+              14
+            ]
+          ]
+        },
+        {
+          "lecture": "failure-2",
+          "page": 2,
+          "lines": [
+            [
+              20,
+              21
+            ]
+          ]
+        },
+        {
+          "lecture": "failure-1",
+          "page": 4,
+          "lines": [
+            [
+              10,
+              14
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "title": "One more visit of filing",
+      "covers": [
+        "Canine substitution",
+        "Limits of selective grinding",
+        "Sensitivity after cutting"
+      ],
+      "case": "A canine stands in the place of a missing lateral incisor. A dentist has filed it in three visits to make it look like a lateral. The tip is now flat, but the tooth still looks too dark, and it is too bulky near the gum. After the last visit it became sensitive to cold. The patient asks for one more visit.",
+      "ask": "What do you advise?",
+      "options": [
+        {
+          "text": "Stop filing: assess the sensitivity, then plan the color, the contour and the gum level together",
+          "why": "Reshaping the tip is only one part of a canine substitution. Filing cannot change the color, and the new sensitivity is a warning."
+        },
+        {
+          "text": "One last visit: reduce the bulge near the gum, because contour is what this treatment changes",
+          "why": "The new sensitivity must be investigated first. More reduction may leave too little enamel."
+        },
+        {
+          "text": "Stop filing: bleach this tooth now, because the color is the only problem that is left",
+          "why": "The contour and the gum level also differ, and significant sensitivity is managed before bleaching."
+        },
+        {
+          "text": "Stop filing: cut fine vertical grooves in the enamel, so that the tooth looks narrower and lighter",
+          "why": "Grooves would remove more sound enamel, and vertical lines do not make a tooth lighter."
+        }
+      ],
+      "trap": "The first three visits followed a correct idea from the lecture. The mistake is to believe that it was the whole treatment.",
+      "parts": [
+        {
+          "q": "Why can the tooth have become sensitive?",
+          "a": "Less enamel is left. If dentin is reached, even 1 micrometer of removal exposes 30,000 to 70,000 tubules."
+        },
+        {
+          "q": "Which contraindications to selective grinding does this case now show?",
+          "a": "Insufficient enamel for further reduction, significant hypersensitivity, and a color that recontouring cannot correct."
+        },
+        {
+          "q": "What remains possible for the color and the shape?",
+          "a": "For example, a veneer, after the enamel, the space, the load and the patient's expectations are evaluated."
+        },
+        {
+          "q": "A missing tooth affects the smile in two ways. Which ones?",
+          "a": "It interrupts the continuity of the arch, and the neighbors may change their position."
+        }
+      ],
+      "memory": {
+        "hook": "A file changes shape. It never changes color, gum or patience.",
+        "also": [
+          [
+            "Canine in the lateral position",
+            "Tip, contour, color, gum"
+          ],
+          [
+            "New sensitivity after grinding",
+            "Stop and assess"
+          ],
+          [
+            "Color problem",
+            "Not solved by grinding"
+          ],
+          [
+            "1 micrometer of dentin",
+            "30,000 to 70,000 tubules"
+          ]
+        ]
+      },
+      "related": [
+        23,
+        9
+      ],
+      "sources": [
+        {
+          "lecture": "esthetic",
+          "page": 18,
+          "lines": [
+            [
+              13,
+              15
+            ]
+          ]
+        },
+        {
+          "lecture": "esthetic",
+          "page": 20,
+          "lines": [
+            [
+              13,
+              21
+            ]
+          ]
+        },
+        {
+          "lecture": "esthetic",
+          "page": 2,
+          "lines": [
+            [
+              11,
+              12
+            ]
+          ]
+        },
+        {
+          "lecture": "conservative",
+          "page": 5,
+          "lines": [
+            [
+              5,
+              8
+            ]
+          ]
+        },
+        {
+          "lecture": "esthetic",
+          "page": 24,
+          "lines": [
+            [
+              8,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "title": "Red gum after closing a gap",
+      "covers": [
+        "Emergence profile",
+        "Over-contour and overhang",
+        "Gum irritation"
+      ],
+      "case": "Six weeks ago a dentist closed a gap between two upper incisors with composite, without cutting the teeth. The color is good, and floss snaps through the contact. But the gum along both teeth is red and bleeds, although the patient cleans very well. A probe finds no ledge at the margins, and there is no pain with cold. Seen from the side, the composite bulges out just above the gum.",
+      "ask": "What is the cause, and what is the treatment?",
+      "options": [
+        {
+          "text": "Too much contour: reduce the bulk to a normal profile, then finish and polish it",
+          "why": "An over-contoured restoration irritates the gum. It is reduced, finished and polished, not replaced."
+        },
+        {
+          "text": "Too much contour: replace both restorations, because contour cannot be corrected later",
+          "why": "The cause is right, but only an under-contoured restoration needs replacement, and even then composite accepts addition."
+        },
+        {
+          "text": "Gingival overhang: replace both restorations, because a gross overhang cannot be polished",
+          "why": "An overhang is a ledge at the margin. The probe finds none here."
+        },
+        {
+          "text": "Reaction to free monomers: remove both restorations, because the tissue does not tolerate them",
+          "why": "The cytotoxic reaction in the lecture is a pulp reaction in very deep cavities. Here nothing was cut."
+        }
+      ],
+      "trap": "Red gum beside a new filling makes everyone search for a ledge. There is none. The problem is the belly, not the edge.",
+      "parts": [
+        {
+          "q": "What should direct composite reproduce near the gum?",
+          "a": "The emergence profile, line angles, contact and incisal form, without excessive bulk."
+        },
+        {
+          "q": "How would the treatment differ if the composite were under-contoured?",
+          "a": "Composite can accept addition: prepare the surface and add material. Other restorations are replaced."
+        },
+        {
+          "q": "The contact had been open instead. What would she report, and when do you repair it?",
+          "a": "Food accumulation and periodontal pain. It is repaired immediately."
+        },
+        {
+          "q": "Which other mistakes during a restoration irritate the gum?",
+          "a": "A wrong matrix band or wedge, overhangs, rough cervical margins, and margins that encroach on the biological width."
+        }
+      ],
+      "memory": {
+        "hook": "No ledge, no gap, red gum: look at the profile from the side.",
+        "also": [
+          [
+            "Bulge, no ledge",
+            "Over-contoured, reduce it"
+          ],
+          [
+            "Ledge at the margin, small",
+            "Smooth and polish"
+          ],
+          [
+            "Ledge at the margin, gross",
+            "Replace"
+          ],
+          [
+            "Open contact",
+            "Repair immediately"
+          ]
+        ]
+      },
+      "related": [
+        34,
+        21
+      ],
+      "sources": [
+        {
+          "lecture": "esthetic",
+          "page": 22,
+          "lines": [
+            [
+              5,
+              7
+            ]
+          ]
+        },
+        {
+          "lecture": "repair-1",
+          "page": 5,
+          "lines": [
+            [
+              20,
+              26
+            ]
+          ]
+        },
+        {
+          "lecture": "repair-1",
+          "page": 6,
+          "lines": [
+            [
+              2,
+              5
+            ]
+          ]
+        },
+        {
+          "lecture": "failure-2",
+          "page": 5,
+          "lines": [
+            [
+              3,
+              8
+            ],
+            [
+              13,
+              17
+            ],
+            [
+              18,
+              24
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

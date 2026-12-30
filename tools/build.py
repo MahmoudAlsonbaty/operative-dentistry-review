@@ -3,7 +3,7 @@
 Builds the website data from the files in content/.
 
 What it does
-  1. Reads every content/*.json file (one file per lecture).
+  1. Reads content/lectures.json and every content/cases/*.json file (one file per topic).
   2. Checks the content for missing fields, wrong ids and similar mistakes.
   3. Cuts one or more screenshots out of the lecture PDFs for each case, highlights
      the answer lines and numbers the lines in the left margin.
@@ -28,8 +28,6 @@ CONTENT = ROOT / "content"
 IMAGES = ROOT / "assets" / "img" / "sources"
 OUTPUT = ROOT / "assets" / "js" / "questions.js"
 
-LEVELS = ("medium", "hard")
-HARD_SHARE = 0.75       # three quarters of the cases are hard
 MAX_GENERAL = 5         # cases that are not from the lecture PDFs
 CONTEXT_LINES = 3      # lines shown above and below the answer
 ZOOM = 2.6             # render scale, 72 dpi * 2.6
@@ -39,26 +37,29 @@ MARKER = (255, 232, 92)
 
 # ---------------------------------------------------------------- content
 
-def load_lectures():
-    lectures = []
-    for path in sorted(CONTENT.glob("*.json")):
-        lectures.append(json.loads(path.read_text(encoding="utf-8")))
-    return lectures
+def load_content():
+    """Returns the lectures and the topics. Each topic holds its cases."""
+    lectures = json.loads((CONTENT / "lectures.json").read_text(encoding="utf-8"))["lectures"]
+    topics = [json.loads(path.read_text(encoding="utf-8")) for path in sorted((CONTENT / "cases").glob("*.json"))]
+    return lectures, topics
 
 
-def validate(lectures):
+def all_cases(topics):
+    return [case for topic in topics for case in topic["cases"]]
+
+
+def validate(lectures, topics):
     errors = []
-    questions = [q for lec in lectures for q in lec["questions"]]
-    ids = [q["id"] for q in questions]
+    cases = all_cases(topics)
+    ids = [q["id"] for q in cases]
+    lecture_ids = {lec["id"] for lec in lectures}
     if ids != list(range(1, len(ids) + 1)):
-        errors.append("Question ids must run 1, 2, 3... in file order with no gaps.")
-    for q in questions:
-        where = f"Question {q.get('id')}"
-        for field in ("topic", "level", "case", "ask", "options", "parts", "memory", "related"):
+        errors.append("Case ids must run 1, 2, 3... in file order with no gaps.")
+    for q in cases:
+        where = f"Case {q.get('id')}"
+        for field in ("title", "covers", "case", "ask", "options", "trap", "parts", "memory", "related"):
             if not q.get(field):
                 errors.append(f"{where}: missing '{field}'.")
-        if q["level"] not in LEVELS:
-            errors.append(f"{where}: level must be one of {LEVELS}.")
         if len(q["options"]) != 4:
             errors.append(f"{where}: needs exactly 4 options.")
         if any(not o.get("text") or not o.get("why") for o in q["options"]):
@@ -71,41 +72,30 @@ def validate(lectures):
             errors.append(f"{where}: needs either 'sources' (from the PDFs) or 'general' (not from the PDFs).")
         if "general" in q and not all(q["general"].get(k) for k in ("mention", "reference", "url")):
             errors.append(f"{where}: 'general' needs 'mention', 'reference' and 'url'.")
-        if any(s.get("lecture", lectures[0]["id"]) not in {l["id"] for l in lectures} for s in q.get("sources", [])):
-            errors.append(f"{where}: a source names a lecture that does not exist.")
+        if any(s.get("lecture") not in lecture_ids for s in q.get("sources", [])):
+            errors.append(f"{where}: every source needs a 'lecture' id from lectures.json.")
         if not q["memory"].get("hook") or len(q["memory"].get("also", [])) < 3:
             errors.append(f"{where}: memory needs a 'hook' and at least 3 'also' rows.")
         for r in q["related"]:
             if r not in ids or r == q["id"]:
-                errors.append(f"{where}: related question {r} is not valid.")
+                errors.append(f"{where}: related case {r} is not valid.")
         if "\u2014" in json.dumps(q, ensure_ascii=False):
             errors.append(f"{where}: contains an em dash.")
-    general = sum("general" in q for q in questions)
+    general = sum("general" in q for q in cases)
     if general > MAX_GENERAL:
         errors.append(f"{general} general knowledge cases, the maximum is {MAX_GENERAL}.")
-    hard = sum(q["level"] == "hard" for q in questions) / len(questions)
-    if abs(hard - HARD_SHARE) > 0.02:
-        errors.append(f"{hard:.0%} of the cases are hard, the target is {HARD_SHARE:.0%}.")
     return errors
 
 
-def arrange_options(lectures):
+def arrange_options(cases):
     """
     In the content files the correct option is written first. Here it gets a fixed,
     evenly spread position, so A, B, C and D are each correct about as often.
-    Questions with 'keepOrder' (numbers in rising order) stay as written.
     """
-    questions = [q for lec in lectures for q in lec["questions"]]
     rng = random.Random(2026)
     counts = [0, 0, 0, 0]
-    for q in questions:
-        if q.get("keepOrder"):
-            counts[q["answer"]] += 1
     previous = [None, None]
-    for q in questions:
-        if q.get("keepOrder"):
-            previous = [previous[1], q["answer"]]
-            continue
+    for q in cases:
         low = min(counts)
         slots = [i for i in range(4) if counts[i] <= low + 1 and previous != [i, i]]
         slot = rng.choice(slots or range(4))
@@ -239,20 +229,19 @@ def image_name(q, n):
     return f"q{q['id']:02d}.webp" if n == 0 else f"q{q['id']:02d}-{n + 1}.webp"
 
 
-def build_images(lectures, pdf_folder):
+def build_images(lectures, cases, pdf_folder):
     import pymupdf
     IMAGES.mkdir(parents=True, exist_ok=True)
-    pdfs = {lec["id"]: pymupdf.open(pdf_folder / lec["pdf"]) for lec in lectures if "pdf" in lec}
+    pdfs = {lec["id"]: pymupdf.open(pdf_folder / lec["pdf"]) for lec in lectures}
     kept = set()
-    for lec in lectures:
-        for q in lec["questions"]:
-            for n, src in enumerate(q.get("sources", [])):
-                page = pdfs[src.get("lecture", lec["id"])][src["page"] - 1]
-                image, quote = (cut_figure if "figure" in src else cut_text)(page, src)
-                name = image_name(q, n)
-                image.save(IMAGES / name, "WEBP", quality=80, method=6)
-                src["_image"] = {"width": image.width, "height": image.height, "quote": quote}
-                kept.add(name)
+    for q in cases:
+        for n, src in enumerate(q.get("sources", [])):
+            page = pdfs[src["lecture"]][src["page"] - 1]
+            image, quote = (cut_figure if "figure" in src else cut_text)(page, src)
+            name = image_name(q, n)
+            image.save(IMAGES / name, "WEBP", quality=80, method=6)
+            src["_image"] = {"width": image.width, "height": image.height, "quote": quote}
+            kept.add(name)
     for path in IMAGES.glob("*.webp"):
         if path.name not in kept:
             path.unlink()
@@ -301,27 +290,34 @@ def existing_images():
     return {q["id"]: q.get("sources", []) for q in data["questions"]}
 
 
-def write_output(lectures):
+def write_output(lectures, topics):
     old = existing_images()
     by_id = {lec["id"]: lec for lec in lectures}
-    out = {"lectures": [{"id": l["id"], "title": l["title"]} for l in lectures], "questions": []}
-    for lec in lectures:
-        for q in lec["questions"]:
+    out = {
+        "lectures": [{"id": l["id"], "title": l["title"]} for l in lectures],
+        "topics": [{"id": t["id"], "title": t["title"]} for t in topics],
+        "questions": [],
+    }
+    for topic in topics:
+        for q in topic["cases"]:
             sources = []
+            before = old.get(q["id"], [])
             for n, src in enumerate(q.get("sources", [])):
-                before = old.get(q["id"], [])
                 image = src.get("_image") or (before[n] if n < len(before) else None)
                 if not image:
-                    sys.exit(f"Question {q['id']} has no screenshot yet. Run again with --pdfs.")
-                origin = by_id[src.get("lecture", lec["id"])]
+                    sys.exit(f"Case {q['id']} has no screenshot yet. Run again with --pdfs.")
+                origin = by_id[src["lecture"]]
                 sources.append({
                     "image": f"assets/img/sources/{image_name(q, n)}",
                     "width": image["width"], "height": image["height"], "quote": image["quote"],
                     "lecture": origin["title"], "page": page_label(origin, src), "lines": line_label(src),
                 })
-            words = {k: typographic(q[k]) for k in ("topic", "case", "ask", "options", "parts", "memory")}
+            used = {src["lecture"] for src in q.get("sources", [])}
+            words = {k: typographic(q[k]) for k in
+                     ("title", "covers", "case", "ask", "options", "trap", "parts", "memory")}
             out["questions"].append({
-                "id": q["id"], "lecture": lec["id"], "level": q["level"], **words,
+                "id": q["id"], "topic": topic["id"],
+                "lectures": [lec["id"] for lec in lectures if lec["id"] in used], **words,
                 "answer": q["answer"], "related": q["related"], "sources": sources,
                 **({"general": typographic(q["general"])} if "general" in q else {}),
             })
@@ -340,16 +336,16 @@ def main():
     if not args.pdfs and not args.skip_images:
         parser.error("give --pdfs FOLDER, or --skip-images for text changes only")
 
-    lectures = load_lectures()
-    errors = validate(lectures)
+    lectures, topics = load_content()
+    errors = validate(lectures, topics)
     if errors:
         sys.exit("Content problems:\n  " + "\n  ".join(errors))
-    counts = arrange_options(lectures)
+    cases = all_cases(topics)
+    counts = arrange_options(cases)
     if not args.skip_images:
-        build_images(lectures, args.pdfs)
-    write_output(lectures)
-    total = sum(len(l["questions"]) for l in lectures)
-    print(f"Built {total} cases. Correct answers: " +
+        build_images(lectures, cases, args.pdfs)
+    write_output(lectures, topics)
+    print(f"Built {len(cases)} cases. Correct answers: " +
           ", ".join(f"{k} {v}" for k, v in zip("ABCD", counts)))
 
 

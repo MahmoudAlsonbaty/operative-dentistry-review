@@ -9,10 +9,9 @@
   "use strict";
 
   var EXAM = window.EXAM;
-  var STORE_KEY = "operative-dentistry-review-v3";   // new name when the case numbers change meaning
-  var HOME_NOTE_CASE = 46;       // the memory note shown on the home page
+  var STORE_KEY = "operative-dentistry-review-v4";   // new name when the case numbers change meaning
+  var HOME_NOTE_CASE = 1;        // the memory note shown on the home page
   var LETTERS = ["A", "B", "C", "D"];
-  var LEVEL_LABEL = { medium: "Medium", hard: "Hard" };
 
   var view = document.getElementById("view");
   var dialogs = {
@@ -25,19 +24,20 @@
   EXAM.questions.forEach(function (q) { byId[q.id] = q; });
   var lectureById = {};
   EXAM.lectures.forEach(function (l) { lectureById[l.id] = l; });
+  var topicById = {};
+  EXAM.topics.forEach(function (t) { topicById[t.id] = t; });
 
   /* ------------------------------------------------------------ state */
 
   var DEFAULTS = {
     mode: "choices",            // "choices" or "oral"
     showTopic: true,
-    mediumOnly: false,
     lecturesOnly: false,
     mix: false,
     seed: 1,
     largeText: false,
     dark: false,
-    set: { type: "all" },       // { type: "all" | "lecture" | "combined" | "missed", lecture, ids }
+    set: { type: "all" },       // { type: "all" | "topic" | "lecture" | "missed", id, ids }
     answers: {}                 // id: { choice: 0-3 or null, ok: true, false or null }
   };
   var state = load();
@@ -73,14 +73,11 @@
   function currentOrder() {
     var questions = EXAM.questions;
     if (state.set.type === "lecture") {
-      questions = questions.filter(function (q) { return q.lecture === state.set.lecture; });
-    } else if (state.set.type === "combined") {
-      questions = questions.filter(isCombined);
+      questions = questions.filter(function (q) { return q.lectures.indexOf(state.set.id) !== -1; });
+    } else if (state.set.type === "topic") {
+      questions = questions.filter(function (q) { return q.topic === state.set.id; });
     } else if (state.set.type === "missed") {
       questions = questions.filter(function (q) { return state.set.ids.indexOf(q.id) !== -1; });
-    }
-    if (state.mediumOnly && state.set.type !== "missed") {
-      questions = questions.filter(function (q) { return q.level === "medium"; });
     }
     if (state.lecturesOnly && state.set.type === "all") {
       questions = questions.filter(function (q) { return !q.general; });
@@ -88,15 +85,6 @@
     var ids = questions.map(function (q) { return q.id; });
     return state.mix ? shuffled(ids, state.seed) : ids;
   }
-
-  /** How many different lectures a case needs. General cases have no lecture sources. */
-  function lecturesUsed(q) {
-    var titles = {};
-    q.sources.forEach(function (s) { titles[s.lecture] = true; });
-    return Object.keys(titles).length;
-  }
-
-  function isCombined(q) { return lecturesUsed(q) > 1; }
 
   function isDone(id) { return Boolean(state.answers[id]); }
 
@@ -147,7 +135,8 @@
       status = "You have answered " + done + " of " + all.length + ". You will continue where you stopped.";
     }
 
-    function row(title, ids, action) {
+    function row(title, action, belongs) {
+      var ids = EXAM.questions.filter(belongs).map(function (q) { return q.id; });
       var d = ids.filter(isDone).length;
       return '<li><button type="button" class="lecture" ' + action + ">" +
         '<span class="lecture-title">' + esc(title) + "</span>" +
@@ -155,16 +144,16 @@
         '<span class="meter" aria-hidden="true"><i style="width:' + (100 * d / ids.length) + '%"></i></span>' +
         "</button></li>";
     }
-    var rows = row("Cases that combine several lectures", EXAM.questions.filter(isCombined).map(function (q) { return q.id; }),
-      'data-action="start-combined"') +
-      EXAM.lectures.map(function (l) {
-        return row(l.title, all.filter(function (id) { return byId[id].lecture === l.id; }),
-          'data-action="start-lecture" data-lecture="' + l.id + '"');
-      }).join("");
+    var topicRows = EXAM.topics.map(function (t) {
+      return row(t.title, 'data-action="start-topic" data-id="' + t.id + '"', function (q) { return q.topic === t.id; });
+    }).join("");
+    var lectureRows = EXAM.lectures.map(function (l) {
+      return row(l.title, 'data-action="start-lecture" data-id="' + l.id + '"', function (q) { return q.lectures.indexOf(l.id) !== -1; });
+    }).join("");
 
     return '<section class="hero"><div class="hero-inner">' +
       "<h1>Operative Dentistry Exam Review</h1>" +
-      "<p>" + (all.length - general) + " clinical cases solved from your 7 lecture files, and " + general + " from general dental knowledge. After each answer you get the reason, a memory note, and pictures of the lecture pages.</p>" +
+      "<p>" + (all.length - general) + " difficult cases that mix topics from your 7 lecture files, and " + general + " from general dental knowledge. After each answer you see why it is easy to get wrong, a memory note, and pictures of the lecture pages.</p>" +
       '<h2 class="hero-ask">How do you want to practice?</h2>' +
       '<div class="modes">' +
       modeButton("choices", "Choose from 4 answers", "Like an MCQ exam") +
@@ -174,7 +163,8 @@
       "</div></section>" +
 
       '<div class="page">' +
-      '<section><h2>Or choose a part</h2><ul class="lectures">' + rows + "</ul></section>" +
+      '<section><h2>Or choose a topic</h2><ul class="lectures">' + topicRows + "</ul></section>" +
+      '<section><h2>Or choose a lecture</h2><p>Most cases need more than one lecture, so the same case can be in several lists.</p><ul class="lectures">' + lectureRows + "</ul></section>" +
       '<section class="notes-invite"><p class="hook">' + esc(byId[HOME_NOTE_CASE].memory.hook) + "</p>" +
       "<p>Every case comes with a memory note like this one. Read them all on one page the night before the exam.</p>" +
       '<a class="btn btn-ink" href="#notes">Read the memory notes</a></section>' +
@@ -192,7 +182,6 @@
     var order = currentOrder();
     if (order.indexOf(q.id) === -1) {          // opened from a link outside the current set
       state.set = { type: "all" };
-      if (q.level === "hard") state.mediumOnly = false;
       if (q.general) state.lecturesOnly = false;
       save();
       order = currentOrder();
@@ -200,8 +189,8 @@
     var position = order.indexOf(q.id);
     var answer = state.answers[q.id];
     var oral = state.mode === "oral";
-    var setName = state.set.type === "lecture" ? lectureById[state.set.lecture].title
-      : state.set.type === "combined" ? "Cases that combine several lectures"
+    var setName = state.set.type === "lecture" ? lectureById[state.set.id].title
+      : state.set.type === "topic" ? topicById[state.set.id].title
       : state.set.type === "missed" ? "Cases you missed" : "All cases";
 
     return '<div class="band"><div class="band-inner">' +
@@ -212,8 +201,8 @@
       "</div></div>" +
 
       '<article class="sheet">' +
-      '<div class="sheet-head"><span class="number">Case ' + q.id + '</span><span class="level level-' + q.level + '">' + LEVEL_LABEL[q.level] +
-      (isCombined(q) ? ", uses " + lecturesUsed(q) + " lectures" : "") + "</span></div>" +
+      '<div class="sheet-head"><span class="number">Case ' + q.id + '</span>' +
+      (q.lectures.length > 1 ? '<span class="uses">Uses ' + q.lectures.length + " lectures</span>" : "") + "</div>" +
       topicLine(q) +
       '<div class="switch" role="group" aria-label="How to answer">' +
       switchButton("choices", "Choose from 4 answers") + switchButton("oral", "In your own words") + "</div>" +
@@ -233,7 +222,7 @@
     if (!state.showTopic) {
       return '<p class="topic"><button type="button" class="topic-toggle" data-action="toggle-topic">Show topic</button></p>';
     }
-    return '<p class="topic">Topic: <b>' + esc(q.topic) + "</b> " +
+    return '<p class="topic">Topic: <b>' + esc(topicById[q.topic].title) + "</b> " +
       '<button type="button" class="topic-toggle" data-action="toggle-topic">Hide</button></p>';
   }
 
@@ -282,6 +271,8 @@
         "<p>" + esc(right.why) + "</p></section>";
     }
 
+    html += '<section class="trap"><h2>Why this case is easy to get wrong</h2><p>' + esc(q.trap) + "</p>" +
+      '<p class="covers">Topics in this case</p><ul class="covers-list">' + q.covers.map(function (c) { return "<li>" + esc(c) + "</li>"; }).join("") + "</ul></section>";
     if (q.general) {
       html += '<p class="general-flag"><b>General dental knowledge</b> This case is not from your lecture PDFs.</p>';
     }
@@ -299,7 +290,7 @@
     html += q.general ? generalSource(q.general) : lectureSources(q);
 
     html += '<section class="related"><h2>Similar cases to try</h2><ul>' + q.related.map(function (id) {
-      return '<li><a href="#q-' + id + '"><b>Case ' + id + ": " + esc(byId[id].topic) + "</b><span>" + esc(byId[id].case) + "</span></a></li>";
+      return '<li><a href="#q-' + id + '"><b>Case ' + id + ": " + esc(byId[id].title) + "</b><span>" + esc(byId[id].case) + "</span></a></li>";
     }).join("") + "</ul></section>";
 
     html += '<button type="button" class="link" data-action="retry">Clear my answer and try this case again</button>';
@@ -343,16 +334,16 @@
   function notesView() {
     return '<div class="page notes"><h1>Memory notes</h1>' +
       "<p>Read the yellow line first and try to remember it. The list under it shows which clue in a case points to which answer.</p>" +
-      '<nav class="jump" aria-label="Lectures">' + EXAM.lectures.map(function (l) {
+      '<nav class="jump" aria-label="Topics">' + EXAM.topics.map(function (l) {
         return '<button type="button" data-action="jump" data-target="notes-' + l.id + '">' + esc(l.title) + "</button>";
       }).join("") + "</nav>" +
       '<button type="button" class="btn btn-quiet print-button" data-action="print">Print these notes</button>' +
-      EXAM.lectures.map(function (l) {
-        var cases = EXAM.questions.filter(function (q) { return q.lecture === l.id; });
+      EXAM.topics.map(function (l) {
+        var cases = EXAM.questions.filter(function (q) { return q.topic === l.id; });
         return '<section class="notes-lecture" id="notes-' + l.id + '"><h2>' + esc(l.title) + "</h2>" +
           (cases[0].general ? "<p>These cases are not from your lecture PDFs.</p>" : "") +
           cases.map(function (q) {
-            return '<article class="note"><h3>' + esc(q.topic) + "</h3>" +
+            return '<article class="note"><h3>' + esc(q.title) + "</h3>" +
               '<p class="hook">' + esc(q.memory.hook) + "</p>" +
               '<dl class="clues">' + q.memory.also.map(function (row) {
                 return "<div><dt>" + esc(row[0]) + "</dt><dd>" + esc(row[1]) + "</dd></div>";
@@ -374,8 +365,8 @@
         '<button type="button" class="btn btn-main" data-action="start-all" data-mode="' + state.mode + '">Start the cases</button></div>';
     }
 
-    var rows = EXAM.lectures.map(function (l) {
-      var ids = order.filter(function (id) { return byId[id].lecture === l.id; });
+    var rows = EXAM.topics.map(function (l) {
+      var ids = order.filter(function (id) { return byId[id].topic === l.id; });
       if (!ids.length) return "";
       var d = ids.filter(isDone).length;
       var r = ids.filter(function (id) { return state.answers[id] && state.answers[id].ok === true; }).length;
@@ -394,7 +385,7 @@
       (open ? '<button type="button" class="btn ' + (missed.length ? "btn-quiet" : "btn-main") + '" data-action="continue">Continue, ' + open + " left</button>" : "") +
       '<a class="btn btn-quiet" href="#notes">Read the memory notes</a>' +
       '<a class="btn btn-quiet" href="#home">Back to the start page</a>' +
-      "</div><h2>By lecture</h2><ul class=\"scores\">" + rows + "</ul></div>";
+      "</div><h2>By topic</h2><ul class=\"scores\">" + rows + "</ul></div>";
   }
 
   /* ------------------------------------------------------------ dialogs */
@@ -412,11 +403,9 @@
     return dialogHead("settings", "Settings") +
       '<fieldset class="setting-mode"><legend>How to answer</legend><div class="switch">' +
       switchButton("choices", "Choose from 4 answers") + switchButton("oral", "In your own words") + "</div></fieldset>" +
-      toggle("showTopic", "Show topic", "See what each case is about") +
-      toggle("mediumOnly", "Medium cases only", "A good first round. There are " +
-        EXAM.questions.filter(function (q) { return q.level === "medium"; }).length + " of them") +
+      toggle("showTopic", "Show topic", "The topic is shown above each case") +
       toggle("lecturesOnly", "Lecture cases only", "Leave out the general dental knowledge cases") +
-      toggle("mix", "Mix the order", "Cases from all lectures in random order") +
+      toggle("mix", "Mix the order", "All topics in random order") +
       toggle("largeText", "Larger text") +
       toggle("dark", "Dark screen", "Easier on the eyes at night") +
       '<div class="setting-reset"><button type="button" class="btn btn-quiet" data-action="ask-reset">Clear all my answers</button></div>';
@@ -426,9 +415,9 @@
     var current = /^#q-(\d+)$/.exec(location.hash);
     return dialogHead("list", "All cases") +
       '<p class="legend"><span class="chip is-right">1</span> Right <span class="chip is-wrong">2</span> To review <span class="chip">3</span> Not answered</p>' +
-      EXAM.lectures.map(function (l) {
+      EXAM.topics.map(function (l) {
         return "<h3>" + esc(l.title) + '</h3><div class="chips">' +
-          EXAM.questions.filter(function (q) { return q.lecture === l.id; }).map(function (q) {
+          EXAM.questions.filter(function (q) { return q.topic === l.id; }).map(function (q) {
             var a = state.answers[q.id];
             var status = !a ? "not answered" : a.ok === true ? "right" : a.ok === false ? "to review" : "seen";
             var cls = !a ? "" : a.ok === true ? " is-right" : a.ok === false ? " is-wrong" : " is-seen";
@@ -479,8 +468,8 @@
 
   var actions = {
     "start-all": function (el) { state.mode = el.dataset.mode; start({ type: "all" }); },
-    "start-lecture": function (el) { start({ type: "lecture", lecture: el.dataset.lecture }); },
-    "start-combined": function () { start({ type: "combined" }); },
+    "start-topic": function (el) { start({ type: "topic", id: el.dataset.id }); },
+    "start-lecture": function (el) { start({ type: "lecture", id: el.dataset.id }); },
     "continue": function () { start(state.set); },
     "all-results": function () { state.set = { type: "all" }; save(); go("results"); },
     "practice-missed": function () {

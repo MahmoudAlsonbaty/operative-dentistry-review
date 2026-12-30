@@ -1,0 +1,391 @@
+{
+  "id": "general",
+  "title": "General dental knowledge",
+  "cases": [
+    {
+      "id": 57,
+      "title": "Electric pain in an upper tooth",
+      "covers": [
+        "Trigeminal neuralgia",
+        "Tests before treatment"
+      ],
+      "case": "A 63-year-old woman has sudden attacks of electric pain in her upper right premolars. Each one lasts some seconds, and between the attacks she feels nothing. They start when she washes her face, brushes her teeth or talks. Cold on the teeth gives a normal, short answer. Tapping and biting on each cusp do not hurt, and the radiographs are normal. A root canal treatment of one premolar six weeks ago changed nothing. She now asks you to remove the tooth.",
+      "ask": "What do you do?",
+      "options": [
+        {
+          "text": "Leave the teeth alone, and refer her for suspected trigeminal neuralgia",
+          "why": "Short electric attacks, started by a light touch, with normal teeth, point to a nerve. More dental treatment does not help."
+        },
+        {
+          "text": "Repeat the root canal treatment, because a missed canal explains pain that stays",
+          "why": "A missed canal does not cause attacks of some seconds after a touch on the face."
+        },
+        {
+          "text": "Cover both premolars with onlays, because cracks cause sharp pain that comes and goes",
+          "why": "A crack hurts on biting. Here the bite test is negative, and washing the face starts the pain."
+        },
+        {
+          "text": "Remove the treated premolar, because the pain comes from a tooth that has failed twice",
+          "why": "The tooth has not been shown to be the source. The pain would very probably continue without it."
+        }
+      ],
+      "trap": "The patient, the pain and the last dentist all point to the tooth. All the tooth tests are normal.",
+      "parts": [
+        {
+          "q": "Which three features make a nerve more likely than a tooth?",
+          "a": "Attacks of seconds, an electric quality, and a light touch as the trigger."
+        },
+        {
+          "q": "Why do such patients often lose healthy teeth?",
+          "a": "The pain is felt in the teeth, so they visit a dentist first and ask for treatment of the tooth."
+        },
+        {
+          "q": "Which dental tests did you need before you referred her?",
+          "a": "Cold test, percussion, bite test on each cusp, periodontal examination and radiographs, with comparison to other teeth."
+        },
+        {
+          "q": "How would a cracked tooth have answered?",
+          "a": "With sharp pain on biting on one cusp, often on release, and usually with sensitivity to cold."
+        }
+      ],
+      "memory": {
+        "hook": "If a towel can start the pain, it is not the tooth.",
+        "also": [
+          [
+            "Seconds, electric, light touch",
+            "Trigeminal neuralgia"
+          ],
+          [
+            "Sharp on biting, one cusp",
+            "Cracked tooth"
+          ],
+          [
+            "Lingers after cold, spontaneous",
+            "Irreversible pulpitis"
+          ],
+          [
+            "Treatment did not help",
+            "Doubt the diagnosis"
+          ]
+        ]
+      },
+      "related": [
+        58,
+        3
+      ],
+      "general": {
+        "mention": "Your lectures describe sharp pain from cracks, leakage and high contacts, but not pain that comes from a nerve.",
+        "reference": "National Institute of Dental and Craniofacial Research, Trigeminal Neuralgia",
+        "url": "https://www.nidcr.nih.gov/health-info/trigeminal-neuralgia"
+      }
+    },
+    {
+      "id": 58,
+      "title": "Pain in several upper teeth",
+      "covers": [
+        "Maxillary sinusitis",
+        "Tenderness of several teeth"
+      ],
+      "case": "A 37-year-old man has had a dull, heavy pain on the upper left side for five days, since a bad cold. The second premolar and both molars hurt when he chews and when you tap them. The pain becomes stronger when he bends down to tie his shoes. All three teeth answer cold like the teeth on the other side. The first molar received a deep composite two months ago, without problems until now. He is sure that \"the new filling has gone bad\".",
+      "ask": "What is the most likely source of the pain?",
+      "options": [
+        {
+          "text": "The maxillary sinus: several teeth are tender, they are vital, and bending makes it worse",
+          "why": "A recent cold, a group of tender upper teeth with normal cold tests, and pain with lowering the head fit sinusitis."
+        },
+        {
+          "text": "The new composite: a deep filling can irritate the pulp, and the pain spreads to its neighbors",
+          "why": "An inflamed pulp would answer cold in an abnormal way. This molar answers normally."
+        },
+        {
+          "text": "A high contact on the new filling: it overloads the molar and the teeth beside it",
+          "why": "A high contact hurts from the first days on, mainly in one tooth, and bending does not change it."
+        },
+        {
+          "text": "An infection at the root of the first molar: it explains the pain on tapping and chewing",
+          "why": "A tooth with an apical infection usually does not answer cold, and the pain is mostly limited to one tooth."
+        }
+      ],
+      "trap": "There is a deep new filling on the same side, and the patient has already made the diagnosis. The other two teeth and the shoes do not fit.",
+      "parts": [
+        {
+          "q": "Why do sinus problems hurt in the teeth?",
+          "a": "The roots of the upper premolars and molars lie very close to the floor of the sinus."
+        },
+        {
+          "q": "Which two questions separate a sinus from a tooth?",
+          "a": "Does it get worse when you lower your head? Does more than one tooth hurt?"
+        },
+        {
+          "q": "What must you still exclude?",
+          "a": "A dental cause of the sinusitis. An infected upper tooth can start it, so test the teeth and take a radiograph."
+        },
+        {
+          "q": "What do you do with the composite?",
+          "a": "Nothing now. Check the bite and the margins, and review it when the sinusitis has been treated."
+        }
+      ],
+      "memory": {
+        "hook": "Three teeth and a bow: ask the nose.",
+        "also": [
+          [
+            "Several upper back teeth, worse on bending",
+            "Sinusitis"
+          ],
+          [
+            "One tooth, no answer to cold, tapping hurts",
+            "Apical infection"
+          ],
+          [
+            "One tooth, high mark on the paper",
+            "Premature contact"
+          ],
+          [
+            "Recent cold",
+            "Think of the sinus"
+          ]
+        ]
+      },
+      "related": [
+        57,
+        59
+      ],
+      "general": {
+        "mention": "Your lectures explain pain on biting and tapping by contacts, cracks and the gum, but they do not mention the maxillary sinus.",
+        "reference": "MSD Manual Professional Version, Some Causes of Toothache",
+        "url": "https://www.msdmanuals.com/professional/multimedia/table/some-causes-of-toothache"
+      }
+    },
+    {
+      "id": 59,
+      "title": "The patient points to the wrong place",
+      "covers": [
+        "Referred pain",
+        "Irreversible pulpitis"
+      ],
+      "case": "A 31-year-old man has had strong pain on the right side for two days. It comes by itself and wakes him at night. He points firmly to an upper molar with a large amalgam. This molar answers cold with a short, normal sensation. It is not tender, and its radiograph is normal. A lower second molar on the same side has a deep composite, and nobody has mentioned it. Cold on this tooth brings back exactly his pain, and it lasts for more than a minute.",
+      "ask": "What is the diagnosis, and which tooth do you treat?",
+      "options": [
+        {
+          "text": "Irreversible pulpitis of the lower molar, with referred pain: treat the lower molar",
+          "why": "Spontaneous and lingering pain comes from an inflamed pulp. The test that brings back his own pain shows the source."
+        },
+        {
+          "text": "Irreversible pulpitis of the upper molar: treat the tooth that he shows you so clearly",
+          "why": "Its tests are normal. A patient with pulpitis often cannot name the right tooth."
+        },
+        {
+          "text": "Reversible pulpitis of the lower molar: replace its filling and protect the pulp",
+          "why": "The tooth is right, but pain that comes by itself, wakes him and lingers is not reversible."
+        },
+        {
+          "text": "A crack in the upper molar under the large amalgam: cover its cusps with an onlay",
+          "why": "He has no pain on biting, and the cold test points clearly to another tooth."
+        }
+      ],
+      "trap": "A firm finger and a large old amalgam in the same place are very convincing. Only the test repeats his real pain.",
+      "parts": [
+        {
+          "q": "Why can a patient not localize pulpal pain?",
+          "a": "The pulp does not tell the brain its exact position. This becomes easier when the tissue around the root is also inflamed."
+        },
+        {
+          "q": "What are the limits of referred pain?",
+          "a": "It can go from one jaw to the other on the same side. It does not usually cross the midline."
+        },
+        {
+          "q": "How do you perform the cold test correctly?",
+          "a": "Test healthy control teeth first, then each suspected tooth in both jaws, and compare the strength and duration."
+        },
+        {
+          "q": "Would pulp capping be possible in the lower molar?",
+          "a": "No. Your lecture requires a pulp without clinical signs of pulpitis or degeneration."
+        }
+      ],
+      "memory": {
+        "hook": "Do not treat the finger. Treat the tooth that repeats the pain.",
+        "also": [
+          [
+            "Spontaneous, at night, lingers",
+            "Irreversible pulpitis"
+          ],
+          [
+            "Points to a tooth with normal tests",
+            "Look in the other jaw, same side"
+          ],
+          [
+            "Short pain, only with a stimulus",
+            "Reversible pulpitis"
+          ],
+          [
+            "Before treatment",
+            "Reproduce the patient's pain"
+          ]
+        ]
+      },
+      "related": [
+        58,
+        47
+      ],
+      "general": {
+        "mention": "Your lectures say that pulp capping needs a pulp without signs of pulpitis, but they do not explain referred pain.",
+        "reference": "Journal of the Canadian Dental Association, Pulpitis (Reversible/Irreversible)",
+        "url": "https://jcda.ca/node/13726"
+      }
+    },
+    {
+      "id": 60,
+      "title": "One deep pocket",
+      "covers": [
+        "Vertical root fracture",
+        "Pocket patterns"
+      ],
+      "case": "A 55-year-old woman has mild discomfort on chewing and a small swelling on the gum beside a lower premolar. The tooth has a post, a crown and a root filling that is eight years old. The crown margin is good. The probe goes in 9 mm at one single point on the cheek side, and 2 to 3 mm everywhere else in the mouth. The radiograph shows a dark halo along one side of the root and around its tip. Two deep cleanings of this pocket have not helped.",
+      "ask": "What is the most likely diagnosis?",
+      "options": [
+        {
+          "text": "Vertical root fracture: one narrow, deep pocket beside a root-filled tooth with a post",
+          "why": "A single deep point in a healthy mouth, together with a halo along the root, fits a fracture line."
+        },
+        {
+          "text": "Periodontitis at this tooth: the pocket is deep, and the bone has been lost along the root",
+          "why": "Periodontitis gives wider pockets, usually at several teeth. Every other site is healthy here."
+        },
+        {
+          "text": "A failed root canal treatment: the infection at the tip drains along the root to the gum",
+          "why": "It can look similar and must be considered, but a narrow pocket with a halo and a post makes a fracture more likely."
+        },
+        {
+          "text": "An overhang of the crown: it irritates the gum and has produced a pocket at this place",
+          "why": "The crown margin is good, and an overhang does not produce a dark halo around the root tip."
+        }
+      ],
+      "trap": "A deep pocket and bone loss are the definition of periodontitis, and she has already been treated for it twice. Count the pockets.",
+      "parts": [
+        {
+          "q": "Why is this diagnosis so difficult?",
+          "a": "No single sign is proof. A pocket, a sinus tract and a halo can also occur with a failed root filling or periodontal disease."
+        },
+        {
+          "q": "How can you confirm it?",
+          "a": "Look directly at the root with magnification, with a dye or strong light, if needed after a small flap is raised. A cone beam scan can help."
+        },
+        {
+          "q": "Which history makes a tooth prone to it?",
+          "a": "A root filling, a post, and heavy forces."
+        },
+        {
+          "q": "What is the usual outcome for a single-rooted tooth?",
+          "a": "Extraction. A new crown, a new root filling or more cleaning will not save it."
+        }
+      ],
+      "memory": {
+        "hook": "One pocket, one crack. Many pockets, gum disease.",
+        "also": [
+          [
+            "One narrow deep point, root-filled tooth",
+            "Vertical root fracture"
+          ],
+          [
+            "Wide pockets at many teeth",
+            "Periodontitis"
+          ],
+          [
+            "Sharp pain on biting, vital tooth",
+            "Cracked crown"
+          ],
+          [
+            "Bleeding at one filling",
+            "Overhang, open contact, or a moving fragment"
+          ]
+        ]
+      },
+      "related": [
+        35,
+        61
+      ],
+      "general": {
+        "mention": "Your lectures describe cracks of the crown and gum problems around restorations, but not a vertical fracture of the root.",
+        "reference": "Diagnosis Approaches and Clinical Management of Suspected Vertical Root Fractures: A Questionnaire-Based Study (2025)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12424595"
+      }
+    },
+    {
+      "id": 61,
+      "title": "Dark areas at the lower incisors",
+      "covers": [
+        "Cemento-osseous dysplasia",
+        "Vitality tests"
+      ],
+      "case": "A 42-year-old woman comes for whitening. A routine radiograph shows round, dark areas at the tips of three lower incisors. One of them has a small white spot in its center. The teeth have no caries, no fillings and no history of an accident, and their color is normal. All three answer cold like their neighbors. Tapping does not hurt, and there is no swelling. An AI program marks \"three apical infections\". Your colleague plans three root canal treatments before the whitening.",
+      "ask": "What is the best decision?",
+      "options": [
+        {
+          "text": "No root canal treatment: the teeth are vital, so suspect cemento-osseous dysplasia and follow it",
+          "why": "An apical infection needs a dead or badly damaged pulp. Healthy, vital lower incisors with such areas are typical for this benign bone lesion."
+        },
+        {
+          "text": "Three root canal treatments: dark areas at the root tips show that the pulps have died",
+          "why": "All three pulps answer cold normally. The picture alone does not make the diagnosis."
+        },
+        {
+          "text": "One root canal treatment as a trial: treat the largest area and watch the other two",
+          "why": "It would destroy a healthy pulp and would not change the bone lesion."
+        },
+        {
+          "text": "Extraction and a biopsy of the bone: a white spot inside a dark area suggests a tumor",
+          "why": "The white spot fits the maturing stage of this benign lesion. Surgery without a reason can cause infection."
+        }
+      ],
+      "trap": "Three dark circles at three root tips look like a textbook picture of infection. The textbook tooth is dead. These are alive.",
+      "parts": [
+        {
+          "q": "Which test prevents this mistake?",
+          "a": "The cold test, compared with healthy neighbors."
+        },
+        {
+          "q": "How does the picture change over the years?",
+          "a": "It begins dark, then becomes mixed with white areas, and finally mostly white with a thin dark border."
+        },
+        {
+          "q": "Is there a reason to postpone the whitening?",
+          "a": "Not because of these areas. The usual assessment is still needed: caries, gums, sensitivity, restorations and the initial shade."
+        },
+        {
+          "q": "What does the AI program lack here?",
+          "a": "The clinical tests. It reads an image, and this condition was probably rare in its training."
+        }
+      ],
+      "memory": {
+        "hook": "No dead pulp, no apical infection.",
+        "also": [
+          [
+            "Dark area, vital healthy teeth, lower incisors",
+            "Cemento-osseous dysplasia"
+          ],
+          [
+            "Dark area, no answer to cold",
+            "Apical infection"
+          ],
+          [
+            "AI marks a lesion",
+            "Test the tooth"
+          ],
+          [
+            "Benign and without symptoms",
+            "Follow it"
+          ]
+        ]
+      },
+      "related": [
+        60,
+        53
+      ],
+      "general": {
+        "mention": "Your lectures use radiographs to look for caries and overhangs, but they do not discuss dark areas in the bone around healthy teeth.",
+        "reference": "Huh and Shin, Misdiagnosis of florid cemento-osseous dysplasia leading to unnecessary root canal treatment, Restorative Dentistry and Endodontics (2013)",
+        "url": "https://doi.org/10.5395/rde.2013.38.3.160"
+      }
+    }
+  ]
+}
