@@ -1,0 +1,110 @@
+{
+  "id": "repair-2",
+  "title": "Repair versus Replacement, Part 2",
+  "pdf": "Repair_versus_Replacement - part 2_261103_070535.pdf",
+  "printedPageOffset": 0,
+  "questions": [
+    {
+      "id": 30,
+      "topic": "Repair of amalgam restorations",
+      "level": "medium",
+      "ask": "An old amalgam is repaired with a new mix of amalgam. What is the effect of the difference in composition between the two?",
+      "oral": "Describe how to repair an old amalgam restoration. What happens between the old and the new amalgam?",
+      "options": [
+        { "text": "It may induce corrosion, but this is insignificant", "why": "The two amalgams differ in composition, so some corrosion may occur, but the lecture calls the effect insignificant." },
+        { "text": "It causes severe corrosion, so repair is avoided", "why": "Corrosion may occur, but not enough to matter. Repairing old amalgam is an accepted procedure." },
+        { "text": "It prevents the new mix from being condensed", "why": "The new mix is condensed directly into the prepared defect, the same as during insertion." },
+        { "text": "It requires a silane layer between the two mixes", "why": "Silane is used for repairing ceramic and composite, never amalgam." }
+      ],
+      "say": "Leave the unaffected part and prepare the tooth, using the old restoration as one of the external walls. Add depth and retention, place a matrix if needed, and condense the new mix. The difference in composition may induce corrosion, but the effect is insignificant.",
+      "memory": {
+        "hook": "Old and new amalgam make a small spark, but no fire.",
+        "also": [
+          ["Repairing old amalgam", "The old filling acts as one of the cavity walls"],
+          ["Defect found during insertion", "Prepare it like a small restoration, condense a new mix"],
+          ["Small marginal defect in amalgam", "Glass ionomer or resin composite"],
+          ["Silane", "Ceramic and composite only"]
+        ]
+      },
+      "source": { "page": 2, "lines": [[6, 8]], "column": "right", "columnTop": 105 },
+      "related": [31, 32]
+    },
+    {
+      "id": 31,
+      "topic": "Repair of direct composite restorations",
+      "level": "easy",
+      "ask": "A defect is noticed immediately after inserting a composite, before contouring. Why can more composite be added directly to it?",
+      "oral": "Why can fresh composite be added directly to a just-placed restoration? What changes if the restoration is old?",
+      "options": [
+        { "text": "The oxygen-inhibited layer allows it to bond", "why": "The surface of freshly cured composite still has an oxygen-inhibited layer that permits composite additions." },
+        { "text": "The silane coupling agent allows it to bond", "why": "Silane is used when repairing an old restoration, after roughening and etching." },
+        { "text": "The retention grooves hold it in place", "why": "Mechanical retention is used in amalgam repair. Fresh composite does not need it." },
+        { "text": "The acid-etched surface holds it in place", "why": "Etching is only needed if the layer was contoured or contaminated, or if the restoration is old." }
+      ],
+      "say": "Fresh composite has an oxygen-inhibited surface layer that permits additions. If it was contoured or contaminated, re-etch and place adhesive first. An old restoration must be roughened, etched for 15 to 30 seconds, silanated and bonded before adding composite.",
+      "memory": {
+        "hook": "Fresh composite is still sticky, so just add more.",
+        "also": [
+          ["Fresh and untouched", "Add directly"],
+          ["Contoured or contaminated", "Re-etch, then adhesive"],
+          ["Old composite", "Roughen, etch, silane, bond, then add"],
+          ["Best way to roughen", "Intraoral sandblasting (air abrasion)"]
+        ]
+      },
+      "source": { "page": 3, "lines": [[5, 7]], "column": "left", "columnTop": 72 },
+      "related": [32, 30]
+    },
+    {
+      "id": 32,
+      "topic": "Repair of indirect tooth-colored restorations",
+      "level": "medium",
+      "ask": "A chipped ceramic veneer will be repaired in the mouth. After roughening, how is the ceramic surface treated before bonding?",
+      "oral": "List the steps for repairing a chipped ceramic restoration in the mouth, including the acid, its concentration and time.",
+      "options": [
+        { "text": "10% hydrofluoric acid for 90 seconds, then silane", "why": "Hydrofluoric acid etches ceramic. It is rinsed for at least 60 seconds and dried, then silane gives a chemical bond between ceramic and resin." },
+        { "text": "Phosphoric acid for 30 seconds, then silane", "why": "Phosphoric acid for 30 seconds is used to clean a roughened resin composite, not to etch ceramic." },
+        { "text": "15% hydrochloric acid for 2 minutes, then silane", "why": "This is the etchant for resin infiltration (Icon) of white spots on enamel." },
+        { "text": "10% hydrofluoric acid for 90 seconds, without silane", "why": "The acid is right, but silane is still needed to mediate the chemical bond between ceramic and resin." }
+      ],
+      "say": "1. Roughen with a diamond stone or air abrasion. 2. Apply 10% hydrofluoric acid gel for 90 seconds, rinse for at least 60 seconds and dry. 3. Silane. 4. Bonding agent, light cure. 5. Composite of the right shade: cure, contour, finish and polish.",
+      "memory": {
+        "hook": "Match the letter. hydroFluoric for Fired ceramic, hydroChloric for iCon, Phosphoric for Plastic resin.",
+        "also": [
+          ["Ceramic", "10% hydrofluoric, 90 seconds, rinse at least 60"],
+          ["Resin composite", "Phosphoric, 30 seconds"],
+          ["White spots (Icon)", "15% hydrochloric, 2 minutes"],
+          ["Silane", "The chemical bridge between ceramic and resin"],
+          ["No hydrofluoric acid in the mouth?", "Air abrade the ceramic only"]
+        ]
+      },
+      "source": { "page": 4, "lines": [[4, 5], [9, 10]] },
+      "related": [31, 41]
+    },
+    {
+      "id": 33,
+      "topic": "Repair or replace: decision tree",
+      "level": "medium",
+      "ask": "According to the decision tree, which patient-centered finding favors replacement rather than repair?",
+      "oral": "According to the decision tree, which patients are better treated by repair or refurbishment, and which by replacement?",
+      "options": [
+        { "text": "An irregular attender", "why": "Repaired restorations need follow-up. A patient who does not come regularly is better served by replacement." },
+        { "text": "A complex medical history", "why": "This favors repair or refurbishment, which is a simpler and shorter treatment." },
+        { "text": "A regular attender", "why": "This favors repair or refurbishment, because the restoration can be checked at each visit." },
+        { "text": "An elderly patient with advanced work", "why": "Advanced restorative treatment in elderly patients is listed under repair or refurbishment." }
+      ],
+      "say": "Replace for the irregular attender. Repair or refurbish for the regular attender, patients with complex medical histories, and elderly patients with advanced restorative treatment. In general, monitoring, refurbishment and repair come first, and replacement is the final option.",
+      "memory": {
+        "hook": "If you may never see them again, replace it. Repair needs follow-up.",
+        "also": [
+          ["Irregular attender", "Replace"],
+          ["Regular, medically complex, or elderly with advanced work", "Repair or refurbish"],
+          ["Secondary caries in the tree", "Treat as a separate lesion"],
+          ["Weak link of cast metal inlays and onlays", "The cement seal"],
+          ["Final option overall", "Replacement"]
+        ]
+      },
+      "source": { "page": 6, "figure": "Figure 7", "crop": [48, 44, 440, 175], "mark": [80, 86, 166, 132] },
+      "related": [28, 27]
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "id": "failure-2",
+  "title": "Failure of Restorations, Part 2",
+  "pdf": "Failure of restorationa(2)_261015_215700_261023_083615.pdf",
+  "printedPageOffset": -1,
+  "questions": [
+    {
+      "id": 21,
+      "topic": "Failure of direct resin composite",
+      "level": "easy",
+      "ask": "What are the main reasons for the clinical failure of direct resin composite restorations over time?",
+      "oral": "What are the main reasons direct composite restorations fail over time? What makes a composite dislodge early instead?",
+      "options": [
+        { "text": "Secondary caries and restoration fracture", "why": "Clinical evidence names these two as the main reasons for failure of direct composite over time." },
+        { "text": "Loss of retention and cusp fracture", "why": "Both can happen, but they are not the main reasons. Early dislodgement usually points to moisture or a bonding error." },
+        { "text": "Marginal staining and shade mismatch", "why": "Esthetic failures are not often reported in posterior teeth. They matter more in anterior teeth." },
+        { "text": "Post-operative pain and surface wear", "why": "These are possible complaints, but clinical evidence does not list them as the main reasons for failure." }
+      ],
+      "say": "Secondary caries and restoration fracture. Early dislodgement, within a short time, is usually due to procedural errors in bonding: moisture contamination, or improper adhesive application or curing.",
+      "memory": {
+        "hook": "CF: Composite Fails by Caries and Fracture.",
+        "also": [
+          ["Direct composite, over time", "Secondary caries and fracture"],
+          ["Composite falls out early", "Moisture or a bonding error"],
+          ["Low degree of conversion, voids, low filler", "Bulk fracture of composite"],
+          ["Bevel in a stress area, thin flash", "Marginal chipping, repair it"]
+        ]
+      },
+      "source": { "page": 2, "lines": [[10, 11]] },
+      "related": [23, 25]
+    },
+    {
+      "id": 22,
+      "topic": "Post-operative hypersensitivity with composite",
+      "level": "medium",
+      "ask": "All of the following can cause post-operative hypersensitivity after a posterior composite restoration EXCEPT:",
+      "oral": "What causes post-operative hypersensitivity after a posterior composite? Does the type of adhesive strategy matter?",
+      "options": [
+        { "text": "Choosing self-etch over etch-and-rinse", "why": "This is the exception. The adhesive strategy does not influence hypersensitivity if each type is applied accurately." },
+        { "text": "Cusp deflection from shrinkage stress", "why": "This is a real cause, especially in MOD cavities in upper premolars." },
+        { "text": "Premature occlusal contact", "why": "This is a real cause. Treatment includes removing any occlusal interference." },
+        { "text": "Heat from the light-curing device", "why": "This is a real cause, especially in deep cavities." }
+      ],
+      "say": "Marginal leakage from improper bonding, polymerization shrinkage and stress (especially in deep cavities), cusp deflection (MOD in upper premolars), premature contacts, and heat from light curing. Etch-and-rinse or self-etch makes no difference if applied accurately.",
+      "memory": {
+        "hook": "Blame the hands, not the bottle. Technique matters, adhesive type does not.",
+        "also": [
+          ["MOD cavity in an upper premolar", "Cusp deflection"],
+          ["Etch-and-rinse or self-etch", "No difference if applied accurately"],
+          ["Deep cavity", "Thin dentin, larger shrinkage stress, curing heat"],
+          ["Free monomers (Bis-GMA, HEMA)", "Cytotoxic pulp reaction, remove and replace"]
+        ]
+      },
+      "source": { "page": 4, "lines": [[4, 6]] },
+      "related": [21, 19]
+    },
+    {
+      "id": 23,
+      "topic": "Recurrent caries with composite",
+      "level": "medium",
+      "ask": "Which property of resin composite makes it more susceptible to recurrent caries than amalgam?",
+      "oral": "Why is resin composite more susceptible to recurrent caries than amalgam? How can this be controlled?",
+      "options": [
+        { "text": "Lack of antibacterial and acid-buffering effects", "why": "Composite cannot fight bacteria or neutralize acid. It also shrinks, holds more plaque, and releases compounds that help bacteria grow." },
+        { "text": "Less plaque accumulation on its surface", "why": "This is reversed. Composite collects more plaque than amalgam, not less." },
+        { "text": "Formation of corrosion products at the margin", "why": "This belongs to amalgam, and it helps by sealing the gap." },
+        { "text": "Conduction of heat to the underlying dentin", "why": "Thermal conduction is a feature of metallic restorations and causes sensitivity, not caries." }
+      ],
+      "say": "Four material reasons: polymerization shrinkage with microleakage, higher plaque accumulation, release of compounds that stimulate bacterial growth, and lack of antibacterial and acid-buffering effects. Control: patient education, isolation with rubber dam, good bonding, bioactive materials and regular follow-up.",
+      "memory": {
+        "hook": "Composite has no bodyguard. It shrinks, collects plaque, feeds bacteria and cannot fight back.",
+        "also": [
+          ["Amalgam or composite, more recurrent caries?", "Composite"],
+          ["Amalgam's gap", "Closes with time (corrosion products)"],
+          ["Composite's gap", "Opens with shrinkage"],
+          ["Bioactive composite contains", "Calcium, phosphate, chlorhexidine or silver nanoparticles"]
+        ]
+      },
+      "source": { "page": 4, "lines": [[12, 18]] },
+      "related": [19, 15]
+    },
+    {
+      "id": 24,
+      "topic": "Failure of indirect esthetic restorations",
+      "level": "medium",
+      "ask": "What is the predominant cause of failure of partial indirect ceramic restorations?",
+      "oral": "How do partial indirect ceramic restorations usually fail, compared with indirect resin composite ones?",
+      "options": [
+        { "text": "Loss of retention", "why": "Partial indirect ceramic restorations showed a predominant risk of loss of retention, more than fracture." },
+        { "text": "Fracture of the ceramic", "why": "Fracture does occur, mostly at cuspal coverage and the isthmus, but the lecture puts loss of retention first for ceramic." },
+        { "text": "Secondary caries", "why": "This is the pattern of indirect resin composite, which fails by secondary caries and by fracture." },
+        { "text": "Fracture of the non-covered cusps", "why": "This is reported for indirect resin composite restorations, not ceramic." }
+      ],
+      "say": "Ceramic fails mainly by loss of retention. Indirect resin composite fails mainly by secondary caries and fracture of the material and the non-covered cusps. To avoid bulk fracture, round the line angles and give at least 2 mm of material thickness.",
+      "memory": {
+        "hook": "Ceramic lets go. Composite decays or breaks.",
+        "also": [
+          ["Partial indirect ceramic", "Loss of retention"],
+          ["Partial indirect composite", "Secondary caries and fracture"],
+          ["Direct or indirect composite, which lasts longer?", "No difference"],
+          ["Minimum thickness", "2 mm"],
+          ["Margins", "Butt joint, never beveled"]
+        ]
+      },
+      "source": { "page": 7, "lines": [[10, 11]] },
+      "related": [21, 32]
+    },
+    {
+      "id": 25,
+      "topic": "Discoloration of composite restorations",
+      "level": "medium",
+      "ask": "Right after finishing a composite restoration, a white line appears along its margin. What causes it?",
+      "oral": "What causes the white line around a composite margin? How does it differ from marginal, surface and bulk discoloration?",
+      "options": [
+        { "text": "Thin enamel cracks that trap polishing debris", "why": "The cracks come from polishing heat, shrinkage stress or very thin margins. They later break and turn brown." },
+        { "text": "Marginal leakage from a poorly applied bond", "why": "Leakage gives a brown or deep orange marginal discoloration, not a white line right after finishing." },
+        { "text": "Soft spots from air-inhibited polymerization", "why": "This causes surface discoloration, treated by finishing and polishing or resurfacing." },
+        { "text": "A chemical shift in the resin from UV light", "why": "This causes bulk discoloration of the whole restoration, treated by replacement." }
+      ],
+      "say": "Thin enamel cracks at the margin that trap polishing debris. They result from excessive polishing heat, polymerization shrinkage stress or very thin margins. Prevent it first, or seal the margin. With time the cracks break and turn brown.",
+      "memory": {
+        "hook": "White line is a crack. Brown line is a leak.",
+        "also": [
+          ["White, right after finishing", "Enamel cracks with debris, prevent or seal"],
+          ["Brown or orange along the margin", "Marginal leakage, seal or replace"],
+          ["Surface only", "Roughness or soft spots, polish or resurface"],
+          ["Whole restoration", "Bulk discoloration, replace"]
+        ]
+      },
+      "source": { "page": 6, "lines": [[14, 17]] },
+      "related": [20, 21]
+    },
+    {
+      "id": 26,
+      "topic": "Failure of glass ionomer restorations",
+      "level": "easy",
+      "ask": "Why is glass ionomer better considered a temporary restoration in Class II cavities?",
+      "oral": "Why is glass ionomer considered temporary in Class II cavities? Where can it serve as a permanent restoration?",
+      "options": [
+        { "text": "It is brittle with low flexural strength", "why": "It is prone to fracture and chipping, especially in Class II. Bulk and marginal fractures are its main reason for failure in posterior teeth." },
+        { "text": "It is not suitable for high caries risk patients", "why": "This is reversed. High-viscosity glass ionomer is especially useful for patients with high caries risk." },
+        { "text": "It is not affected by moisture while setting", "why": "This is false. It is highly sensitive to moisture changes during the initial setting phase." },
+        { "text": "It has an opaque color that is hard to match", "why": "Some products are opaque, but this is an esthetic limitation and not the reason for Class II failure." }
+      ],
+      "say": "It is relatively brittle with low flexural strength, so it fractures and chips, particularly in Class II. High-viscosity glass ionomer can be permanent in Class I, III and V, especially for patients with high caries risk.",
+      "memory": {
+        "hook": "It is called GLASS ionomer, and glass breaks.",
+        "also": [
+          ["Class II", "Temporary"],
+          ["Class I, III and V, high viscosity", "Can be permanent"],
+          ["High caries risk patient", "Good choice"],
+          ["Early setting phase", "Very sensitive to moisture"]
+        ]
+      },
+      "source": { "page": 8, "lines": [[4, 8]] },
+      "related": [21, 24]
+    }
+  ]
+}

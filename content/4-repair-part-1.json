@@ -1,0 +1,85 @@
+{
+  "id": "repair-1",
+  "title": "Repair versus Replacement, Part 1",
+  "pdf": "Repair_versus_Replacement part 1.pdf",
+  "printedPageOffset": 0,
+  "questions": [
+    {
+      "id": 27,
+      "topic": "Treatment options for failed restorations",
+      "level": "easy",
+      "ask": "A patient with low caries risk has a 0.25 mm marginal defect in a posterior amalgam restoration, with no symptoms. What is the most appropriate management?",
+      "oral": "List the five treatment options for a failed restoration, from least to most invasive, with an example of each.",
+      "options": [
+        { "text": "Monitoring", "why": "A very minor flaw in a low caries risk patient only needs scheduled assessment, with no immediate intervention. This is the lecture's own example." },
+        { "text": "Refurbishment", "why": "This means polishing or recontouring a minor surface defect, such as rough edges or lost shine." },
+        { "text": "Repair", "why": "This means replacing only the defective or fractured part with new material. The defect here is too small to need it." },
+        { "text": "Replacement", "why": "This is the complete removal of the restoration. It is the last option and costs more tooth structure." }
+      ],
+      "say": "Monitoring: watch a very minor flaw. Refurbishment: polish or recontour. Sealing: resin sealant in a small non-carious gap. Repair: replace only the defective part. Replacement: remove the whole restoration.",
+      "memory": {
+        "hook": "\"My Restoration Should Really Remain\": Monitor, Refurbish, Seal, Repair, Replace. From gentlest to last resort.",
+        "also": [
+          ["0.25 mm defect, low caries risk", "Monitor"],
+          ["Polish, smooth, recontour", "Refurbish"],
+          ["Resin in a small non-carious gap", "Seal"],
+          ["New material in the defective part only", "Repair"],
+          ["Take everything out", "Replace"]
+        ]
+      },
+      "source": { "page": 3, "lines": [[18, 20]] },
+      "related": [28, 33]
+    },
+    {
+      "id": 28,
+      "topic": "Indications of repair and replacement",
+      "level": "easy",
+      "ask": "Which of the following is an indication for replacement of a restoration rather than repair?",
+      "oral": "Give the general indications for repair and for replacement of a restoration.",
+      "options": [
+        { "text": "A symptomatic tooth", "why": "Symptoms are first on the list of indications for replacement, along with lack of retention, bad esthetics, recurrent caries and large unrepairable defects." },
+        { "text": "An isolated, localized chipping", "why": "This is the first indication for repair." },
+        { "text": "A minor, localized cusp fracture", "why": "This can be repaired if the rest of the restoration is clinically sound." },
+        { "text": "Accessible caries, not deeply undermining", "why": "When secondary caries is easy to reach and shallow, it can be cleaned and repaired." }
+      ],
+      "say": "Repair: localized defects or chipping, minor cusp fracture, the rest of the restoration is sound, accessible secondary caries without deep undermining, and a patient with good hygiene, low to moderate risk and regular visits. Replace: symptoms, lost retention, bad esthetics, recurrent caries, large defects, poor contour, significant wear, or patient desire.",
+      "memory": {
+        "hook": "Local, repair. Hurting, loose or ugly, replace.",
+        "also": [
+          ["\"Isolated\", \"localized\", \"accessible\", \"minor\"", "Repair"],
+          ["\"Symptomatic\", \"lack of retention\", \"unrepairable\"", "Replace"],
+          ["Most common reason for replacement", "Secondary caries"],
+          ["Best patient for repair", "Good hygiene, low to moderate risk, attends regularly"]
+        ]
+      },
+      "source": { "page": 4, "lines": [[22, 27]] },
+      "related": [27, 33]
+    },
+    {
+      "id": 29,
+      "topic": "Management of specific defects",
+      "level": "medium",
+      "ask": "A patient complains of food accumulation and periodontal pain. You find an open contact beside a Class II restoration. How should it be managed?",
+      "oral": "How do you manage an open contact in a Class II restoration? How do you manage marginal overhangs and submargins of different sizes?",
+      "options": [
+        { "text": "Repair it immediately, using a matrix and wedge", "why": "An open contact is an immediate cause of failure. A cavity is made within the restoration, with mechanical retention, matrix and wedge, then restored with the same type of material." },
+        { "text": "Refurbish it by finishing and polishing", "why": "Polishing removes material, so it cannot close a gap. It suits over-contoured restorations and minimal overhangs." },
+        { "text": "Monitor it and check again at the next visit", "why": "Food impaction and pain mean it has already failed. Monitoring is only for very minor flaws." },
+        { "text": "Seal the gap with a pit and fissure sealant", "why": "Sealants fill small non-carious marginal gaps. They cannot rebuild a proximal contact." }
+      ],
+      "say": "Repair it immediately: cut a cavity within the restoration with mechanical retention, place a matrix and wedge, and restore with the same type of material. Overhangs: minimal, smooth and polish; gross, replace. Submargins: small, polish; moderate, repair; large, replace.",
+      "memory": {
+        "hook": "Think clothes sizes. Small, polish it. Medium, patch it. Large, replace it.",
+        "also": [
+          ["Open contact", "The exception: never wait, repair now"],
+          ["Overhang: minimal or gross", "Polish or replace"],
+          ["Submargin: small, moderate, large", "Polish, repair, replace"],
+          ["Over-contoured", "Reduce and polish"],
+          ["Under-contoured", "Replace (composite can be added to)"]
+        ]
+      },
+      "source": { "page": 5, "lines": [[21, 24]] },
+      "related": [28, 16]
+    }
+  ]
+}

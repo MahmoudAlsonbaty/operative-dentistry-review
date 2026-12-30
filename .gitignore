@@ -1,0 +1,6 @@
+# The lecture PDFs stay on your computer. Only the small pictures are published.
+*.pdf
+*.PDF
+__pycache__/
+.DS_Store
+Thumbs.db

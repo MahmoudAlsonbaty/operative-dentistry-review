@@ -1,0 +1,137 @@
+{
+  "id": "ai",
+  "title": "Artificial Intelligence in Restorative Dentistry",
+  "pdf": "Artificial Intelligence handout(1).PDF",
+  "printedPageOffset": 0,
+  "questions": [
+    {
+      "id": 46,
+      "topic": "Generations of artificial intelligence",
+      "level": "easy",
+      "ask": "Which generation of AI uses artificial neural networks trained on very large datasets?",
+      "oral": "Name the three generations of artificial intelligence, with the period and meaning of each.",
+      "options": [
+        { "text": "Deep learning (2010s)", "why": "Deep learning is advanced machine learning that uses artificial neural networks trained on very large datasets." },
+        { "text": "Machine learning (1980s)", "why": "These systems learn from data without being directly programmed. Neural networks on very large datasets came later." },
+        { "text": "Artificial intelligence (1950s)", "why": "This is the first and widest idea: machines designed to think and reason like humans." },
+        { "text": "Computer-aided color matching", "why": "This is a method borrowed from painting and textiles to predict color. It is not a generation of AI." }
+      ],
+      "say": "Artificial intelligence, 1950s: machines designed to think and reason like humans. Machine learning, 1980s: systems that learn from data without direct programming. Deep learning, 2010s: neural networks trained on very large datasets. AI assists dentists and does not replace them.",
+      "memory": {
+        "hook": "Three circles inside each other. AI thinks, machine learning learns, deep learning goes deep with neural networks.",
+        "also": [
+          ["1950s, think like humans", "Artificial intelligence"],
+          ["1980s, learn from data", "Machine learning"],
+          ["2010s, neural networks, very large datasets", "Deep learning"],
+          ["Does AI replace dentists?", "No, it assists them"]
+        ]
+      },
+      "source": { "page": 2, "lines": [[16, 18]], "extendTo": 742 },
+      "related": [47, 50]
+    },
+    {
+      "id": 47,
+      "topic": "AI in caries detection",
+      "level": "easy",
+      "ask": "How do AI caries detection systems learn to recognize carious lesions?",
+      "oral": "How is an AI system trained to detect caries, and which radiograph works better with it?",
+      "options": [
+        { "text": "From images labeled by experienced dentists", "why": "Neural networks are trained on large sets of dental images annotated by experienced dentists. They then detect caries in new images." },
+        { "text": "From the fluorescence of bacterial products", "why": "This is how the DIAGNOdent works. It is a laser device, not an AI system." },
+        { "text": "From the electrical resistance of the tooth", "why": "This is how the electrical caries monitor (ECM) works." },
+        { "text": "From fixed rules written for each lesion", "why": "Deep learning finds the patterns by itself during training. It does not follow fixed written rules." }
+      ],
+      "say": "It is trained on large sets of images labeled by experienced dentists, and learns the patterns of caries. Bitewing radiographs are more effective than panoramic ones for this. Reported accuracy ranges from 83.6% to 97.1%.",
+      "memory": {
+        "hook": "AI is the student, the dentist is the teacher.",
+        "also": [
+          ["Who labels the training images", "Experienced dentists"],
+          ["Bitewing or panoramic for caries", "Bitewing"],
+          ["Accuracy in caries detection", "83.6% to 97.1%"],
+          ["Why early detection matters", "Fluoride, infiltration or sealant instead of drilling"]
+        ]
+      },
+      "source": { "page": 4, "lines": [[23, 25]] },
+      "related": [46, 5]
+    },
+    {
+      "id": 48,
+      "topic": "AI in restoration detection",
+      "level": "hard",
+      "ask": "Using panoramic radiographs, AI systems classified up to eleven types of restorations. What was the overall accuracy?",
+      "oral": "What accuracy has AI shown in detecting metallic and tooth-colored restorations on photographs, and restorations on panoramic radiographs?",
+      "options": [
+        { "text": "About 60%", "why": "This is the accuracy for tooth-colored restorations on intraoral photographs, the hardest type to detect." },
+        { "text": "About 80%", "why": "This is the accuracy for metallic restorations on intraoral photographs." },
+        { "text": "Up to 90%", "why": "This is the accuracy reported for computer-aided tooth shade matching." },
+        { "text": "93.6%", "why": "With panoramic radiographs, up to eleven types of restorations were classified with an overall accuracy of 93.6%." }
+      ],
+      "keepOrder": true,
+      "answer": 3,
+      "say": "On intraoral photographs, about 80% for metallic restorations and about 60% for tooth-colored ones. On panoramic radiographs, up to eleven types were classified with an overall accuracy of 93.6%.",
+      "memory": {
+        "hook": "Tooth-colored hides (60), metal shines (80), the X-ray sees almost all (93.6).",
+        "also": [
+          ["Tooth-colored on a photo", "About 60%"],
+          ["Metallic on a photo", "About 80%"],
+          ["Eleven types on a panoramic", "93.6%"],
+          ["Shade matching", "Up to 90%"],
+          ["Gray-level thresholding", "Separates restoration from tooth on the image"]
+        ]
+      },
+      "source": { "page": 7, "lines": [[14, 18]] },
+      "related": [47, 49]
+    },
+    {
+      "id": 49,
+      "topic": "AI in shade determination",
+      "level": "medium",
+      "ask": "In AI-based shade matching, the Vita Classical shades are converted into which objective values?",
+      "oral": "How does AI turn tooth shade into something it can measure and match?",
+      "options": [
+        { "text": "CIELab color values (L*, a*, b*)", "why": "Converting the Vita shades into CIELab values gives numbers that allow accurate classification and prediction." },
+        { "text": "Gray-level threshold values", "why": "Gray-level thresholding is used on radiographs to separate restorations from tooth structure." },
+        { "text": "Laser fluorescence readings", "why": "These come from the DIAGNOdent and relate to caries, not to color." },
+        { "text": "Biogeneric landmark distances", "why": "Landmarks and their measurements are used in AI restoration design, not in shade matching." }
+      ],
+      "say": "Shades from the Vita Classical guide are converted into objective CIELab values (L*, a*, b*). Neural networks then keep adjusting until the difference between the predicted and desired shade is acceptable. Reported accuracy is up to 90%.",
+      "memory": {
+        "hook": "To measure a shade, send it to the LAB: CIELab.",
+        "also": [
+          ["Vita shade turned into numbers", "CIELab (L*, a*, b*)"],
+          ["Computer-aided color matching came from", "Painting and textiles"],
+          ["Problem with visual shade matching", "Subjective and prone to error"],
+          ["Accuracy", "Up to 90%"]
+        ]
+      },
+      "source": { "page": 9, "lines": [[10, 12]] },
+      "related": [44, 48]
+    },
+    {
+      "id": 50,
+      "topic": "AI in restoration design and its limitations",
+      "level": "medium",
+      "ask": "An AI design system was trained on young, healthy teeth, so its results on worn teeth are uncertain. Which limitation of AI does this show?",
+      "oral": "Why is AI restoration design uncertain for worn teeth? Name the limitation, then list other limitations of AI in dentistry.",
+      "options": [
+        { "text": "Limited generalizability", "why": "Many AI models perform well only in conditions similar to their training data. Worn or heavily restored teeth are different from the young teeth used in training." },
+        { "text": "High computational requirements", "why": "This is about needing powerful hardware such as high RAM and GPUs, not about the type of teeth." },
+        { "text": "Risk of overdependence on technology", "why": "This is about dentists losing critical thinking and clinical skills by relying on AI." },
+        { "text": "Lack of emotional intelligence", "why": "This is about AI not being able to empathize with patients or manage their fear and anxiety." }
+      ],
+      "say": "Limited generalizability: the model performs well only in conditions similar to its training data. Other limitations include overfitting, class imbalance, need for large datasets, high cost, powerful hardware, no emotional intelligence, privacy and legal concerns, and overdependence.",
+      "memory": {
+        "hook": "Trained on the young, lost with the old.",
+        "also": [
+          ["Works only on cases like its training data", "Limited generalizability"],
+          ["Model too complex, fits its training data too closely", "Overfitting"],
+          ["Rare conditions under-represented in the data", "Class imbalance"],
+          ["Needs high RAM and GPUs", "High computational requirements"],
+          ["AI design compared with the natural tooth", "About 150 µm deviation, clinically acceptable"]
+        ]
+      },
+      "source": { "page": 12, "lines": [[21, 24]] },
+      "related": [46, 48]
+    }
+  ]
+}
