@@ -11,23 +11,24 @@
         "Adding to old composite",
         "Gum pain or pulp pain"
       ],
-      "case": "Since a molar received a large Class II composite two months ago, meat fibers pack between it and the next tooth. The patient has a dull, itching ache there, and the gum bleeds. Floss snaps firmly through the contact. The bitewing shows smooth margins without a ledge or caries. The tooth answers cold like its neighbors. When you dry the teeth, you see that the marginal ridge of the filling is clearly lower than the ridge of the next tooth. The rest of the filling is sound.",
+      "case": "Two months ago a molar received a large Class II composite. Since then food packs between it and the next tooth, and the gum there has a dull, itching ache and bleeds. Floss snaps firmly through the contact. The bitewing shows smooth margins without caries, and the tooth answers cold normally. The marginal ridge of the filling is clearly lower than the ridge of the next tooth. The rest of the filling is sound.",
       "ask": "What is the cause, and what is the treatment?",
+      "hint": "Floss snaps, so the contact is closed. What else can let food pack?",
       "options": [
         {
-          "text": "The ridges do not match: prepare the surface, and add composite to build up the low ridge",
+          "text": "The ridge is too low: add composite to build it up",
           "why": "Food impaction can also come from marginal ridges in disharmony. The filling is under-contoured, and composite accepts addition."
         },
         {
-          "text": "The ridges do not match: replace the filling, because an under-contoured filling cannot be corrected",
-          "why": "The cause is right, but composite is the exception to this rule. The rest of the filling is sound."
+          "text": "The ridge is too low: replace the whole filling",
+          "why": "The cause is right, but composite is the material that accepts addition, and the rest of the filling is sound."
         },
         {
-          "text": "The contact is open: cut a box in the filling, and rebuild the contact with a sectional matrix",
+          "text": "The contact is open: rebuild it with a sectional matrix",
           "why": "Floss snaps firmly, so the contact is closed. This would open a place that works."
         },
         {
-          "text": "The pulp is irritated by free monomers: remove the filling, protect the pulp, and restore again",
+          "text": "The pulp is irritated: remove the filling, and protect the pulp",
           "why": "The tooth answers cold normally, and the dull, itching ache with bleeding comes from the gum."
         }
       ],
@@ -129,23 +130,24 @@
         "Gum bleeding",
         "Repair or replace"
       ],
-      "case": "The gum between two molars bleeds whenever the patient eats. Two professional cleanings helped for one week each. The contact is tight. The bitewing shows a smooth margin, without an overhang or caries. The tooth has an old Class II amalgam. Under 10X magnification you see a dark line across its narrow middle part, and the proximal part moves slightly when you press it. The pointed cusp of the opposing tooth bites exactly there.",
+      "case": "The gum between two molars bleeds whenever the patient eats. Two professional cleanings helped for only one week each. The contact is tight, and the bitewing shows no overhang and no caries. The tooth has an old Class II amalgam. Under magnification you see a dark line across its narrow middle part, and the proximal part moves when you press it. The pointed cusp of the opposing tooth bites exactly there.",
       "ask": "What is the best treatment?",
+      "hint": "What moves when you press it, and what hits it?",
       "options": [
         {
-          "text": "Reduce the pointed cusp, round and widen the narrow part of the cavity, and place a new amalgam",
+          "text": "Reduce the cusp, widen the narrow part, and place a new amalgam",
           "why": "The proximal fragment of an isthmus fracture rocks and irritates the gum. The causes, a plunger cusp and a thin isthmus, are corrected before replacement."
         },
         {
-          "text": "Leave the stable part as a wall, prepare the loose part like a small cavity, and add new amalgam",
+          "text": "Repair only the loose part with new amalgam",
           "why": "This is the way to repair a small defect. Here the whole proximal part is loose, and the causes would remain."
         },
         {
-          "text": "Place a new amalgam in the same cavity, with stronger condensation and a correct mercury ratio",
+          "text": "Place a new amalgam in the same cavity, with stronger condensation",
           "why": "Better handling helps, but the narrow part and the pointed cusp would break the next filling too."
         },
         {
-          "text": "Clean the area a third time, and refer the patient to a periodontist if the bleeding comes back",
+          "text": "Clean the area again, and refer to a periodontist",
           "why": "The bleeding is caused by the moving fragment. No cleaning can stop it."
         }
       ],
@@ -256,23 +258,24 @@
         "Excess mercury",
         "Moisture control"
       ],
-      "case": "A zinc-containing amalgam breaks after four months. It stands slightly above the tooth, there is a V-shaped gap along the margins, and the broken surface is full of small bubbles. The notes are detailed: \"Factory capsule, ratio correct. Mixing time as instructed. Small portions, strong condensation. Light burnishing. Margins 90 degrees. Cotton rolls, some bleeding from the gum.\"",
-      "ask": "Which single mistake explains all the findings?",
+      "case": "A zinc-containing amalgam breaks after four months. It stands slightly above the tooth, there is a V-shaped gap along the margins, and the broken surface is full of small bubbles. The notes say: \"Factory capsule, ratio correct. Mixing time as instructed. Strong condensation. Light burnishing. Cotton rolls, some bleeding from the gum.\"",
+      "ask": "Which cause explains all the findings?",
+      "hint": "Read the notes line by line. Which step was not under control?",
       "options": [
         {
-          "text": "Moisture in the amalgam: it explains the expansion and the bubbles at the same time",
+          "text": "Moisture reached the amalgam",
           "why": "Moisture during setting causes excessive expansion, and in zinc-containing amalgam it causes voids. The bleeding gum was not controlled."
         },
         {
-          "text": "Excess mercury: it explains the expansion, the weakness and the broken margins together",
-          "why": "It could, but the ratio, the mixing, the condensation and the burnishing were all correct."
+          "text": "There was too much mercury in the mix",
+          "why": "It also causes expansion and weakness, but the ratio, the mixing, the condensation and the burnishing were all correct."
         },
         {
-          "text": "Weak condensation: it explains the bubbles and also leaves too much mercury in the mix",
-          "why": "It could, but the notes describe small portions and strong condensation."
+          "text": "The condensation was too weak",
+          "why": "It can leave bubbles, but the notes describe strong condensation."
         },
         {
-          "text": "Creep and corrosion: they explain the raised surface and the broken margins together",
+          "text": "The amalgam aged by creep and corrosion",
           "why": "These are changes with age. This filling is only four months old."
         }
       ],
@@ -386,23 +389,24 @@
         "Adhesive systems",
         "Glass ionomer"
       ],
-      "case": "A man who grinds his teeth lost the same Class V composite twice. The first one stayed for four days, the second one for three days. The dentist blames the grinding and plans to change the adhesive. He isolates with cotton rolls and a saliva ejector. Two years ago, another dentist used the same composite in the next tooth, under a rubber dam. That tooth has the same lesion and the same wear, and its filling is still perfect.",
+      "case": "A man who grinds his teeth lost the same Class V composite twice, each time within four days. The dentist blames the grinding and plans to change the adhesive. He isolates with cotton rolls and a saliva ejector. Two years ago, another dentist placed the same composite in the next tooth, under a rubber dam. That tooth has the same lesion and the same wear, and its filling is still perfect.",
       "ask": "What should be changed for the third filling?",
+      "hint": "Compare the two teeth. What is the only difference?",
       "options": [
         {
-          "text": "Only the isolation: keep the material and the adhesive, and bond under a rubber dam",
+          "text": "The isolation: bond under a rubber dam",
           "why": "A loss within days points to an error during bonding. The neighbor has the same load and the same material, but had a dry field."
         },
         {
-          "text": "Only the adhesive: a self-etch system tolerates heavy grinding better than etch-and-rinse",
+          "text": "The adhesive: use a self-etch system",
           "why": "Nothing in the lecture supports this. The neighbor proves that the materials can work in this mouth."
         },
         {
-          "text": "Only the occlusion: forces from grinding tip a filling out of the cavity within some days",
+          "text": "The occlusion: reduce the forces from grinding",
           "why": "Forces can dislodge a filling, but the neighbor has carried the same forces for two years."
         },
         {
-          "text": "Only the material: glass ionomer is reliable in Class V and does not need a dry field",
+          "text": "The material: use glass ionomer",
           "why": "It performs well in Class V, but it is highly sensitive to moisture during the initial setting."
         }
       ],
@@ -502,23 +506,24 @@
         "Cementation",
         "Longevity of indirect restorations"
       ],
-      "case": "The same ceramic onlay has come off a molar twice, each time in one piece. It is 2.4 mm thick over the cusps and has no crack. The old cement layer is thick and has washed out at the edges. The margins of the preparation are beveled. The dentist wants a new onlay with a thickness of 3 mm, \"because ceramic fails by breaking\".",
+      "case": "The same ceramic onlay has come off a molar twice, each time in one piece. It is 2.4 mm thick over the cusps and has no crack. The old cement layer is thick and has washed out at the edges, and the margins of the preparation are beveled. The dentist wants a thicker onlay, \"because ceramic fails by breaking\".",
       "ask": "What is the right correction?",
+      "hint": "Did the onlay break, or did it come loose?",
       "options": [
         {
-          "text": "Keep the thickness, and work on the margins: butt joints, a closer fit and careful cementation",
+          "text": "Keep the thickness: make butt joints, and improve the fit",
           "why": "Loss of retention is the predominant risk of partial ceramic restorations. Poor fit, bevels and worn cement explain this case."
         },
         {
-          "text": "Keep the thickness, and deepen the bevels, because a longer bevel hides and protects the cement",
+          "text": "Keep the thickness: make the bevels longer",
           "why": "Beveling is listed as a cause of marginal breakdown. A butt joint is needed at all margins."
         },
         {
-          "text": "Follow his plan, because a thicker onlay is heavier, more stable and less likely to come loose",
+          "text": "Follow his plan: make the onlay 3 mm thick",
           "why": "The onlay is already thicker than 2 mm and never broke. More thickness costs tooth and does not improve the seal."
         },
         {
-          "text": "Change to indirect composite, because it is known to last longer than ceramic or direct composite",
+          "text": "Change to indirect composite, because it lasts longer than ceramic",
           "why": "The lecture finds no advantage in longevity for indirect over direct composite, and it fails by caries and fracture."
         }
       ],
@@ -611,23 +616,24 @@
         "Repair or replace",
         "Limits of bitewings"
       ],
-      "case": "A patient with good hygiene comes every six months. An upper premolar has an eight-year-old Class II composite. At the occlusal margin there is a small, soft, brown spot that is easy to reach. The dentist plans a repair and explains: \"Localized occlusal caries, low risk, sound filling, regular patient.\" You look at the bitewing, which he has not mentioned. There is a dark area under the gingival margin of the same filling.",
+      "case": "A patient with good hygiene comes every six months. An upper premolar has an eight-year-old Class II composite. At its occlusal margin there is a small, soft, brown spot that is easy to reach. The dentist plans a repair, because the caries is localized and the patient has a low risk. Then you look at the bitewing. There is also a dark area under the gingival margin of the same filling.",
       "ask": "What is the right treatment?",
+      "hint": "Can you reach the gingival caries of a premolar through a small repair?",
       "options": [
         {
-          "text": "Replace the whole composite, because the gingival caries is difficult to reach through a repair",
+          "text": "Replace the whole composite, because of the gingival caries",
           "why": "Cervical caries in premolars and molars is an indication for replacement. The occlusal spot is only the visible part of the problem."
         },
         {
-          "text": "Repair the occlusal margin now, and compare the gingival area on the next bitewing in a year",
+          "text": "Repair the occlusal margin, and check the gingival area in a year",
           "why": "The gingival area is probably larger than it looks on the bitewing. Caries is not a defect to be monitored."
         },
         {
-          "text": "Repair both areas, and reach the gingival caries from the cheek side, as in a front tooth",
+          "text": "Repair both areas, and reach the gingival one from the cheek side",
           "why": "Buccal or palatal access to a proximal area is described for anterior teeth. In a premolar the access is difficult."
         },
         {
-          "text": "Repair the occlusal margin, and seal the gingival margin with a resin sealant from the side",
+          "text": "Repair the occlusal margin, and seal the gingival margin with resin",
           "why": "Sealing is only for small gaps without caries."
         }
       ],
@@ -726,23 +732,24 @@
         "DIFOTI",
         "Repair protocol for composite"
       ],
-      "case": "A composite in a lower molar has a very narrow gap along one occlusal margin. It looks clean, and the explorer does not sink in. The plan is to seal the gap with resin. But the patient feels sweet drinks at this place, and DIFOTI shows a dark zone in the tooth beside the gap. The bitewing is normal. The rest of the filling is sound.",
+      "case": "A composite in a lower molar has a very narrow gap along one occlusal margin. It looks clean, and the explorer does not sink in. The bitewing is normal, so the plan is to seal the gap with resin. But the patient feels sweet drinks at this place, and DIFOTI shows a dark zone in the tooth beside the gap. The rest of the filling is sound.",
       "ask": "What do you do?",
+      "hint": "Sealing is for a gap without caries. What do the sweet drinks and the DIFOTI picture suggest?",
       "options": [
         {
-          "text": "Open this margin, remove the caries completely, and repair that part of the filling",
+          "text": "Open the margin, remove the caries, and repair that part",
           "why": "The symptoms and the dark zone point to hidden caries at the margin. It is localized, occlusal and easy to reach."
         },
         {
-          "text": "Seal the gap as planned, because a normal bitewing excludes caries under this margin",
+          "text": "Seal the gap as planned, because the bitewing is normal",
           "why": "Radiographs have little value for early occlusal lesions, so a normal bitewing proves nothing here."
         },
         {
-          "text": "Seal the gap and add fluoride varnish, because early caries can heal under a tight seal",
+          "text": "Seal the gap, and add fluoride varnish",
           "why": "Sealing in the lecture is for non-carious gaps. The caries is removed before the repair."
         },
         {
-          "text": "Replace the whole filling, because recurrent caries beside composite cannot be repaired",
+          "text": "Replace the whole filling, because caries beside composite cannot be repaired",
           "why": "Localized occlusal caries with easy access is repaired after complete caries removal."
         }
       ],
@@ -853,23 +860,24 @@
         "Conditions for a repair",
         "Infected and affected dentin"
       ],
-      "case": "An upper central incisor has a large proximal composite with a good color. At its palatal margin there is a soft spot. You plan a repair from the palatal side, because the access is good and the patient is a regular attender. When you open the area, soft caries runs under more than half of the filling, towards the facial surface. The remaining filling moves when you press it. The pulp answers normally.",
+      "case": "An upper central incisor has a large proximal composite with a good color. At its palatal margin there is a soft spot. You plan a repair, because the access is good. When you open the area, soft caries runs under more than half of the filling, and the remaining filling moves when you press it. The pulp answers normally.",
       "ask": "What do you do now?",
+      "hint": "A repair needs a sound rest. What do you know about the rest of this filling now?",
       "options": [
         {
-          "text": "Change the plan: remove the whole filling, clean the cavity, and make a new layered composite",
+          "text": "Remove the whole filling and the caries, and place a new composite",
           "why": "The caries is extensive, and the rest of the filling is no longer sound. Both conditions for a repair have gone."
         },
         {
-          "text": "Keep the plan: the access from the palatal side is good, so clean what you can reach and repair it",
+          "text": "Repair it as planned, because the access is good",
           "why": "Good access is not enough. The caries undermines the filling, and the remaining part is loose."
         },
         {
-          "text": "Change the plan: remove the whole filling and prepare a full crown, because the caries has spread",
+          "text": "Remove the filling, and prepare a full crown, because the caries has spread",
           "why": "The filling must go, but a crown needs a clinical reason. The remaining tooth structure has not even been assessed."
         },
         {
-          "text": "Keep the plan: leave the soft dentin under the facial part, and seal it with the new composite",
+          "text": "Repair it, and leave the soft dentin under the facial part",
           "why": "Infected dentin must be removed. A repair is done after complete removal of the caries."
         }
       ],
@@ -979,23 +987,24 @@
         "Tarnish",
         "Composite and glass ionomer in risk patients"
       ],
-      "case": "A 44-year-old man has a dry mouth, poor plaque control and several new cavities. He wants all eight of his old amalgams replaced by white composite, \"because they look old\". They are dull and dark, but their margins are tight, and none has caries. Two of them are in upper premolars that show when he smiles, but the enamel around them has a normal color. He says: \"It is my wish, so it is an indication.\"",
+      "case": "A 44-year-old man has a dry mouth, poor plaque control and several new cavities. He wants all eight of his old amalgams replaced by white composite, \"because they look old\". They are dull and dark, but their margins are tight, and none has caries. Two of them are in upper premolars that show when he smiles. He says that his wish is reason enough.",
       "ask": "What is the best plan?",
+      "hint": "What is active in this mouth: the old amalgams or the caries?",
       "options": [
         {
-          "text": "Treat the disease first, polish the amalgams, and discuss the two visible premolars afterwards",
+          "text": "Treat the caries risk first, polish the amalgams, and discuss the premolars later",
           "why": "His caries risk threatens every new margin, above all in composite. Tight amalgams that are only tarnished can wait."
         },
         {
-          "text": "Replace all eight with composite now, because the patient's wish is a listed indication",
+          "text": "Replace all eight with composite now, because the patient's wish is an indication",
           "why": "It is listed, but in this mouth composite is more prone to recurrent caries. The disease has to be controlled first."
         },
         {
-          "text": "Replace all eight with high-viscosity glass ionomer now, because it suits a high caries risk",
+          "text": "Replace all eight with glass ionomer now, because his caries risk is high",
           "why": "It suits high risk in Class I, III and V. In Class II it is only temporary, and sound fillings would still be lost."
         },
         {
-          "text": "Refuse every replacement for good, because amalgam is the better material for this patient",
+          "text": "Refuse every replacement for good, because amalgam is the better material",
           "why": "The two visible teeth may be discussed when the disease is under control. A final refusal ignores his wish."
         }
       ],
@@ -1124,23 +1133,24 @@
         "Cusp coverage",
         "Tooth fracture"
       ],
-      "case": "A molar has a large failing composite that takes up three quarters of the distance between the cusps. The two lingual cusps are thin. The pulp is healthy, and there is no caries. The patient chews hard. He wants to pay for an indirect composite onlay, because he was told that \"it lasts longer than a direct one\". His brother, also a dentist, tells him: \"There is no difference, so take a direct filling of the same size.\"",
+      "case": "A molar has a large failing composite that takes up three quarters of the distance between the cusps. The two lingual cusps are thin. The pulp is healthy, and the patient chews hard. He wants to pay for an indirect composite onlay, because \"it lasts longer than a direct one\". His brother, also a dentist, tells him: \"There is no difference, so take a direct filling of the same size.\"",
       "ask": "Who is right?",
+      "hint": "What can an onlay do for the thin cusps that a direct filling of the same size cannot?",
       "options": [
         {
-          "text": "Neither: an onlay is a good choice because it covers the thin cusps, not because it lasts longer",
+          "text": "Neither: the onlay is right, but because it covers the thin cusps",
           "why": "Longevity is similar for direct and indirect composite. The reason for the onlay is protection of weak cusps."
         },
         {
-          "text": "The patient: an indirect composite is made outside the mouth, so it lasts longer than a direct one",
+          "text": "The patient: the onlay is right, because indirect composite lasts longer",
           "why": "The lecture finds no difference in longevity, whatever the material or the tooth."
         },
         {
-          "text": "The brother: longevity is the same, so a direct composite of the same size is the better choice",
+          "text": "The brother: both last equally long, so a direct filling is better",
           "why": "The first half is right. But a filling of this size, without cover, leaves the thin cusps at risk of fracture."
         },
         {
-          "text": "The brother: bonded composite holds thin cusps together, so covering them is not necessary",
+          "text": "The brother: bonding holds the thin cusps, so they need no cover",
           "why": "Weak cusps without cover are a listed cause of tooth fracture with composite as well."
         }
       ],
@@ -1251,23 +1261,24 @@
         "Caries risk over time",
         "Bioactive composite"
       ],
-      "case": "Eighteen months ago, a man with a dry mouth and many cavities received a high-viscosity glass ionomer in a Class II cavity, \"until his risk is under control\". Since then his saliva and his plaque control have improved, and he has had no new lesion for a year. The marginal ridge of the filling has broken twice, and each time it was refilled with the same material. There is no caries. The dentist wants to refill it again, \"because glass ionomer is best for a high-risk patient\".",
+      "case": "Eighteen months ago, a man with a dry mouth and many cavities received a high-viscosity glass ionomer in a Class II cavity, \"until his risk is under control\". Since then his saliva and plaque control have improved, and he has had no new lesion for a year. The marginal ridge of the filling has broken twice and was refilled each time. The dentist wants to refill it again, \"because he is a high-risk patient\".",
       "ask": "What do you advise?",
+      "hint": "Why was this filling meant to be temporary? Is that reason still there?",
       "options": [
         {
-          "text": "Place the definitive restoration now, because the reason for the temporary one has gone",
+          "text": "Place the definitive restoration now, because his risk is under control",
           "why": "The material was a good choice for the first phase. In Class II it is considered temporary, and its breaks show why."
         },
         {
-          "text": "Refill it with the same material, because a patient with his history always stays at high risk",
+          "text": "Refill it with glass ionomer, because he always stays at high risk",
           "why": "The risk is assessed again, and it has changed. The filling does not fail because of caries, but because it is brittle."
         },
         {
-          "text": "Refill it with the same material, but in a deeper cavity, so that the thicker ridge can hold",
+          "text": "Refill it with glass ionomer in a deeper cavity, so that the ridge can hold",
           "why": "This removes sound tooth and does not change the low flexural strength of the material."
         },
         {
-          "text": "Leave the broken ridge and monitor it, because there is no caries and he cleans well now",
+          "text": "Leave the broken ridge and monitor it, because there is no caries",
           "why": "A broken marginal ridge means an open contact or food impaction. It is not a very minor flaw."
         }
       ],
@@ -1366,23 +1377,24 @@
         "Galvanic pain",
         "Amalgam tattoo"
       ],
-      "case": "Ten days ago a 39-year-old man received an amalgam in a lower molar. Cold hurts for one second, a little less each day. An old metal onlay stands opposite, but there is no shock when the teeth meet, and the bite marks are even. He has also found a flat, blue-grey spot on the gum beside another old amalgam. A photo from six years ago shows the same spot with the same size. He asks you to \"take out everything that is poisoning me\".",
+      "case": "Ten days ago a 39-year-old man received an amalgam in a lower molar. Cold hurts for one second, a little less each day. The bite is even. An old metal onlay stands opposite, but he feels no shock when the teeth meet. He has also found a flat, blue-grey spot on the gum beside another old amalgam. A photo from six years ago shows the same spot with the same size.",
       "ask": "Which finding needs treatment today?",
+      "hint": "Ask the same question for each finding: is it getting worse, or is it fading or stable?",
       "options": [
         {
-          "text": "None: the cold pain is fading, the metals cause no symptoms, and the spot is an amalgam tattoo",
-          "why": "Short cold pain after a recent amalgam usually fades. The spot is stable pigment beside a restored tooth. Explain and review."
+          "text": "None of them: explain the findings, and review him",
+          "why": "Short cold pain after a recent amalgam usually fades. The two metals cause no symptoms, and the stable spot beside a restored tooth is an amalgam tattoo."
         },
         {
-          "text": "The new amalgam: replace it over a base, because cold pain shows that the dentin is not protected",
+          "text": "The new amalgam: replace it over a base",
           "why": "A procedural error is suspected when the pain lingers or does not fade. His pain is short and becomes weaker."
         },
         {
-          "text": "The metal contact: change one of the two, because dissimilar metals always produce galvanic pain",
+          "text": "The metal contact: change one of the two metals",
           "why": "Galvanic pain is a shock at the moment of contact. He does not feel any."
         },
         {
-          "text": "The spot on the gum: replace the old amalgam, because the spot shows that it is corroding now",
+          "text": "The spot on the gum: replace the amalgam beside it",
           "why": "A tattoo is foreign pigment in the mucosa. Corrosion shows pits and broken margins on the filling."
         }
       ],

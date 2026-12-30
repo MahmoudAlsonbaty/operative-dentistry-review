@@ -10,23 +10,24 @@
         "Fluorosis and amelogenesis imperfecta",
         "Overtreatment"
       ],
-      "case": "A 10-year-old boy has sharply bordered, yellow-brown patches on two upper central incisors. The surfaces are hard and intact. His four first permanent molars are perfect, and so are all the other teeth. The water in his town is normal. A dentist diagnosed molar-incisor hypomineralization. He told the parents that \"the molars will crumble next\", and planned crowns for the four molars and veneers for the incisors.",
+      "case": "A 10-year-old boy has sharply bordered, yellow-brown patches on his two upper central incisors. They are hard and intact. All his other teeth are perfect, also his four first permanent molars. The water in his town is normal. A dentist diagnosed molar-incisor hypomineralization (MIH) and told the parents that \"the molars will crumble next\". He planned crowns for the molars and veneers for the incisors.",
       "ask": "What is the correct opinion?",
+      "hint": "Which tooth must be affected before you can call it MIH?",
       "options": [
         {
-          "text": "This is not MIH: leave the sound molars alone, and assess the cause and depth of the patches",
+          "text": "Not MIH: leave the molars alone, and assess the patches",
           "why": "At least one first permanent molar must be affected. These molars erupted years ago and are sound."
         },
         {
-          "text": "This is early MIH: protect the molars with sealants or crowns before they start to break down",
+          "text": "Early MIH: protect the molars before they break down",
           "why": "The defect forms before the teeth erupt. Molars that erupted with normal enamel do not develop it later."
         },
         {
-          "text": "This is dental fluorosis: leave the molars alone, and treat the patches with microabrasion",
+          "text": "Dental fluorosis: treat the patches with microabrasion",
           "why": "The water is normal, and fluoride during development would affect more than two teeth."
         },
         {
-          "text": "This is hypocalcified amelogenesis imperfecta: plan crowns for all teeth as they erupt",
+          "text": "Hypocalcified amelogenesis imperfecta: crown all the teeth",
           "why": "All other teeth are perfect, and the patches are hard. The hypocalcified type has soft enamel that is quickly lost."
         }
       ],
@@ -139,23 +140,24 @@
         "Additive treatment",
         "Limits of enamel removal"
       ],
-      "case": "A 17-year-old boy has small teeth with spaces between them. On every tooth the enamel is very thin, with many pits that hold a brown stain. An instrument does not scratch it. His father has the same teeth. He has no sensitivity. Polishing removes the brown color, but it comes back within weeks. He asks for \"the treatment that removes the least\".",
+      "case": "A 17-year-old boy has small teeth with spaces between them. On every tooth the enamel is hard but very thin, with many pits that hold a brown stain. His father has the same teeth. Polishing removes the brown color, but it comes back within weeks. He asks for \"the treatment that removes the least\".",
       "ask": "What is the best plan?",
+      "hint": "How much enamel does he have? Can he afford to lose any?",
       "options": [
         {
-          "text": "Hypoplastic type: add composite to fill the pits and shape the teeth, without removing enamel",
+          "text": "Hypoplastic type: add composite, without removing enamel",
           "why": "Thin, pitted but hard enamel is the hypoplastic form. There is too little enamel, so the treatment adds and does not remove."
         },
         {
-          "text": "Hypoplastic type: use microabrasion on the pits, because it removes only a superficial layer",
+          "text": "Hypoplastic type: microabrasion, because it removes only a thin layer",
           "why": "The diagnosis is right, but even a small loss is a poor choice when all the enamel is thin."
         },
         {
-          "text": "Hypocalcified type: plan full crowns early, because the soft enamel will soon be lost",
-          "why": "The enamel resists an instrument, so it is not soft. Crowns also cost the most tooth structure."
+          "text": "Hypocalcified type: full crowns, before the soft enamel is lost",
+          "why": "The enamel is hard, not soft. Crowns also cost the most tooth structure."
         },
         {
-          "text": "Dental fluorosis: begin with microabrasion, and use a fine diamond on the deeper pits",
+          "text": "Dental fluorosis: microabrasion, then a fine diamond for the pits",
           "why": "The same teeth in his father and thin enamel on every tooth point to an inherited defect of quantity."
         }
       ],
@@ -274,23 +276,24 @@
         "What bleaching and infiltration can do",
         "Veneers and crowns"
       ],
-      "case": "A 23-year-old woman has grey-brown teeth with a milky, opalescent look. Pieces break away easily, and the teeth wear down fast. Her mother and brother have the same teeth. A first dentist tried home bleaching for six weeks. A second one tried resin infiltration. Both treatments were carried out correctly, and nothing changed.",
+      "case": "A 23-year-old woman has grey-brown teeth with a milky, opalescent look. Pieces break away easily, and the teeth wear down fast. Her mother and brother have the same teeth. One dentist tried home bleaching for six weeks, and another tried resin infiltration. Both treatments were done correctly, and nothing changed.",
       "ask": "Why did both treatments fail, and what comes next?",
+      "hint": "Both treatments failed in the enamel. What lies below it, and what can run in a family?",
       "options": [
         {
-          "text": "The defect is in the dentin: assess the restorability and the load, then consider covering the teeth",
+          "text": "The defect is in the dentin: assess the teeth, then consider coverage",
           "why": "This fits dentinogenesis imperfecta, an inherited dentin disorder. When conservative methods fail, coverage may be needed after a careful assessment."
         },
         {
-          "text": "The defect is in the enamel: repeat the infiltration with a second etching, then consider coverage",
+          "text": "The defect is in the enamel: repeat the infiltration",
           "why": "Infiltration fills porous enamel. It cannot change the color or the strength of the dentin below."
         },
         {
-          "text": "The defect is a tetracycline stain: continue the bleaching for months, then consider coverage",
+          "text": "It is a tetracycline stain: continue the bleaching for months",
           "why": "A drug stain does not explain structural weakness, breaking pieces and the same teeth in a mother and brother."
         },
         {
-          "text": "The defect is in the enamel: remove the outer layer with a fine diamond, then bleach once more",
+          "text": "The defect is in the enamel: remove the outer layer with a fine diamond",
           "why": "Macroabrasion is for localized superficial defects. Here it would weaken teeth that already break."
         }
       ],
@@ -419,23 +422,24 @@
         "Wetting preview",
         "Developmental opacities"
       ],
-      "case": "Two upper incisors have had cream-white patches with sharp borders since they erupted. The surface is intact. A dentist treated them with Icon. His notes: \"Rubber dam. Hydrochloric acid 15%, 2 minutes. Rinse 30 seconds. Icon Dry 30 seconds, dried, patches still visible. Infiltrant 3 minutes, cure 40 seconds. Infiltrant 1 minute, cure 40 seconds. Polish.\" The patches look the same as before.",
+      "case": "Two upper incisors have had cream-white patches with sharp borders since they erupted. A dentist treated them with Icon. His notes: \"Rubber dam. Hydrochloric acid, 2 minutes. Rinse. Icon Dry, 30 seconds, patches still visible. Infiltrant, 3 minutes, light cure. Infiltrant, 1 minute, light cure. Polish.\" The patches look the same as before.",
       "ask": "What is the best explanation?",
+      "hint": "Compare the times with the protocol. If they are right, which words in the notes are a warning?",
       "options": [
         {
-          "text": "The times are right, but the preview with Icon Dry already showed that the patches would stay visible",
+          "text": "Icon Dry already showed that the patches would stay visible",
           "why": "The preview tests the optical effect before the resin. Not every developmental opacity is completely masked, and he went on without a decision."
         },
         {
-          "text": "The acid time is too short, because developmental patches need a longer first etching than white spots",
+          "text": "The acid time was too short for developmental patches",
           "why": "The protocol gives two minutes. Etching may be repeated after the preview, but only within the permitted limits."
         },
         {
-          "text": "The first infiltration is too short, because the resin needs more than three minutes in deep patches",
+          "text": "The first infiltration was too short for deep patches",
           "why": "Three minutes is the time of the first infiltration, followed by one minute for the second."
         },
         {
-          "text": "The second infiltration is the mistake, because another layer of resin makes the enamel look white again",
+          "text": "The second infiltration made the enamel look white and opaque again",
           "why": "The second infiltration is a standard part of the protocol, not an optional coat."
         }
       ],
@@ -534,23 +538,24 @@
         "Limits of each diagnostic test",
         "Caries risk"
       ],
-      "case": "At a routine visit, an AI program reads a photo of a lower premolar as \"sound, confidence 95%\". The explorer finds nothing, and the DIAGNOdent value on its occlusal surface is low. A bitewing shows a dark area on the distal surface, which ends in the outer third of dentin. After you separate the teeth, the distal surface is intact. The patient snacks all day, and his plaque control is poor.",
+      "case": "An AI program reads a photo of a lower premolar as \"sound, confidence 95%\". The explorer finds nothing, and the DIAGNOdent value on the occlusal surface is low. But a bitewing shows a dark area on the distal surface, which ends in the outer third of dentin. You separate the teeth and see that this surface is intact. The patient snacks all day, and his plaque control is poor.",
       "ask": "What is the best treatment?",
+      "hint": "Is there a hole in the surface? And how deep does the dark area go?",
       "options": [
         {
-          "text": "Infiltrate the lesion with a proximal protocol, and treat his caries risk at the same time",
+          "text": "Infiltrate the lesion, and treat his caries risk",
           "why": "A selected non-cavitated proximal lesion in the outer third of dentin may qualify. Infiltration does not remove the need for risk control."
         },
         {
-          "text": "Cut a simple box and place composite, because caries that has reached dentin must be removed",
+          "text": "Cut a simple box, and place composite",
           "why": "Depth alone does not decide. The surface is intact, and the lesion is still in the outer third."
         },
         {
-          "text": "Apply fluoride varnish and review, because three of the four tests found no caries",
+          "text": "Apply only fluoride varnish, because three tests found no caries",
           "why": "The other three tests did not look at the distal surface. Only the bitewing did."
         },
         {
-          "text": "Prepare a tunnel from the fossa, because it removes the caries and keeps the marginal ridge",
+          "text": "Prepare a tunnel from the fossa",
           "why": "It is conservative, but it still cuts a tooth whose surface is intact. The design is also controversial."
         }
       ],
@@ -685,21 +690,22 @@
       ],
       "case": "A 19-year-old woman asks for Icon after reading about it. A bitewing shows a proximal lesion in an upper premolar that seems to stop within the enamel. The contact is narrow, the occlusal surface is sound, and there is no old filling. You separate the teeth to look at the surface. There is a small hole, and the dentin at its base is soft.",
       "ask": "What is the best treatment?",
+      "hint": "Resin infiltration has a condition about the surface. Is it met here?",
       "options": [
         {
-          "text": "Restore it with a simple box and bonded composite, without touching the occlusal surface",
+          "text": "Restore it with a simple box and bonded composite",
           "why": "A cavitated lesion needs other management than resin infiltration. A small lesion, a narrow contact and a sound occlusal surface fit the simple box."
         },
         {
-          "text": "Infiltrate it with the proximal protocol, because the lesion is limited to enamel on the bitewing",
+          "text": "Infiltrate it, because the bitewing shows caries only in enamel",
           "why": "The bitewing underestimates the lesion. The surface is broken, and there is soft dentin."
         },
         {
-          "text": "Infiltrate it with the proximal protocol, then close the small hole with flowable composite",
+          "text": "Infiltrate it, then close the hole with flowable composite",
           "why": "Soft dentin would stay under the resin. Cavitated lesions are not for infiltration, however small the hole is."
         },
         {
-          "text": "Restore it with a Class II through the central fissure, because composite needs that retention",
+          "text": "Restore it with a Class II through the central fissure",
           "why": "Bonding gives the retention. The sound occlusal surface should not be cut."
         }
       ],
@@ -798,23 +804,24 @@
         "Medical model",
         "Infiltration and bleaching: the order"
       ],
-      "case": "A 34-year-old lawyer never misses a check-up and brushes three times a day. She sips fruit juice at her desk from morning to evening. Her resting saliva flow is 0.35 ml/min, but it buffers acid poorly. In the last year, three chalky white spots have appeared near the gum. There is no cavity. She wants Icon this week, and whitening before a conference next week.",
+      "case": "A 34-year-old lawyer never misses a check-up and brushes three times a day. She sips fruit juice at her desk all day. Her saliva flow is normal, 0.35 ml/min at rest, but it buffers acid poorly. In the last year, three new chalky white spots have appeared near the gum, without a cavity. She wants Icon this week, and whitening next week.",
       "ask": "Which plan is right?",
+      "hint": "What do three new lesions in one year say about her risk?",
       "options": [
         {
-          "text": "At risk: change the diet and support the saliva first, then infiltrate suitable spots and whiten later",
+          "text": "At risk: change the diet first, then infiltrate, and whiten later",
           "why": "New lesions, constant acid and poor buffering put her at risk. The disease is treated before the color, and active caries comes before bleaching."
         },
         {
-          "text": "At risk: infiltrate the spots this week to stop them, whiten next week, and then work on the diet",
+          "text": "At risk: infiltrate now, whiten next week, and then change the diet",
           "why": "The category is right, but infiltration does not replace risk control, and whitening should not come before the caries is managed."
         },
         {
-          "text": "Low risk: she is educated, regular and has a normal flow, so Icon and whitening can start now",
+          "text": "Low risk: start with Icon and whitening now",
           "why": "Education and check-ups lower the risk in general. Her new lesions show that the balance has already changed."
         },
         {
-          "text": "Needs operative care: restore the three spots now, then whiten, and correct the shade of the fillings",
+          "text": "Operative care: restore the three spots, then whiten",
           "why": "The spots are not cavitated, so there is nothing to cut. The composites would also not whiten."
         }
       ],

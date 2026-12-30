@@ -11,23 +11,24 @@
         "Replacement in the esthetic zone",
         "Bonding after bleaching"
       ],
-      "case": "A 41-year-old woman finished home bleaching yesterday. Her teeth are two shades lighter, except one upper premolar, which still looks grey-blue from the cheek side. It has a metal filling that another dentist polished last month. The margins are tight, the bitewing is clear, and the tooth answers cold normally. The tray covered this tooth every night, like the others.",
+      "case": "A 41-year-old woman finished home bleaching yesterday. All her teeth are two shades lighter, except one upper premolar. It still looks grey-blue from the cheek side, exactly as before. It has an old metal filling that another dentist polished last month. The margins are tight, the bitewing is clear, and the tooth answers cold normally. The tray covered it every night.",
       "ask": "What is the best plan for this premolar?",
+      "hint": "What lies behind the enamel of this one tooth?",
       "options": [
         {
-          "text": "Replace the filling in about two weeks with layered composite, starting with an opaque layer",
+          "text": "Replace the filling with layered composite in about two weeks",
           "why": "The metal shows through the enamel, and peroxide does not change metal. In the smile, this is a reason to replace even a sound amalgam, once the new shade has settled."
         },
         {
-          "text": "Bleach this tooth alone for two more weeks, because its stain lies deeper than in the others",
+          "text": "Bleach this tooth alone for two more weeks",
           "why": "It had the same gel as its neighbors and did not change at all. This is not an organic pigment that peroxide can oxidize."
         },
         {
-          "text": "Keep the filling and monitor it, because the margins are sound and replacement comes last",
+          "text": "Keep the filling and monitor it, because its margins are sound",
           "why": "That is the rule for a sound filling. The lecture makes an exception for amalgam blues in an esthetic area, such as premolars."
         },
         {
-          "text": "Replace the filling today with layered composite in the new shade, starting with an opaque layer",
+          "text": "Replace the filling with layered composite today",
           "why": "The treatment is right, but bonding is delayed and the shade is reassessed about two weeks after bleaching."
         }
       ],
@@ -131,23 +132,24 @@
         "Magnification",
         "Shade mismatch"
       ],
-      "case": "A 35-year-old man bleached his upper teeth for two weeks. All of them became lighter except the right central incisor, which now looks yellow beside its neighbors. It answers cold like the other teeth. He does not remember any treatment on it. An AI program read his photos and reported \"no restorations\". Under 16X magnification you see a very fine line that runs around the edge of the facial surface.",
+      "case": "A 35-year-old man bleached his upper teeth for two weeks. All of them became lighter, except the right central incisor. It has the same color as before and now looks yellow beside its neighbors. It answers cold normally, and he does not remember any treatment on it. An AI program read his photos and reported \"no restorations\". Under 16X magnification you see a very fine line around the edge of the facial surface.",
       "ask": "What is the most likely explanation, and what is the right plan?",
+      "hint": "Which things in the mouth never change color with a bleaching gel?",
       "options": [
         {
-          "text": "An old tooth-colored veneer: reassess the shade in about two weeks, then change the veneer",
+          "text": "An old tooth-colored veneer: change it when the new shade has settled",
           "why": "Veneers do not bleach. The fine line is its margin, and the tooth looks yellow only because its neighbors changed."
         },
         {
-          "text": "Loss of vitality: check the tooth on a radiograph, then bleach it from the inside",
+          "text": "A dead pulp: check the radiograph, then bleach the tooth from the inside",
           "why": "The tooth answers cold like the others, and internal bleaching is only for root-filled teeth."
         },
         {
-          "text": "A deep intrinsic stain: continue the tray on this tooth alone for several weeks",
+          "text": "A deep stain: continue the tray on this tooth alone",
           "why": "A natural tooth would have changed at least a little. A restoration does not change at all."
         },
         {
-          "text": "A crack around the crown: stop the bleaching and cover the tooth with a full crown",
+          "text": "A crack around the crown: cover the tooth with a full crown",
           "why": "The line follows the edge of the facial surface, and there is no pain on biting. A crown is far too invasive for a guess."
         }
       ],
@@ -257,23 +259,24 @@
         "DIFOTI",
         "Weak cusps beside amalgam"
       ],
-      "case": "A 47-year-old man wears 10% carbamide peroxide at night, as prescribed. On the fourth day he has sharp pain in one lower molar when he chews bread, and cold water hurts in the same place. No other tooth is sensitive. The molar has an old amalgam that takes up three quarters of the distance between the cusps. Its margins are closed, the bitewing shows no caries, and the bite marks are even.",
+      "case": "A 47-year-old man wears 10% carbamide peroxide at night, as prescribed. On the fourth day one lower molar hurts sharply when he chews bread, and cold water hurts in the same tooth. No other tooth is sensitive. This molar has an old amalgam that takes up three quarters of the distance between its cusps. The margins are closed, the bitewing shows no caries, and the bite is even.",
       "ask": "What should you do?",
+      "hint": "How many teeth does ordinary bleaching sensitivity affect, and does chewing matter?",
       "options": [
         {
-          "text": "Stop the bleaching, examine this molar for a crack, and treat it before any more gel",
+          "text": "Stop the gel, and examine this molar for a crack",
           "why": "Bleaching sensitivity is not a chewing pain in one tooth. A wide amalgam without cusp cover is a typical setting for a cracked tooth."
         },
         {
-          "text": "Stop for two days, give potassium nitrate gel, then continue with shorter wear times",
+          "text": "Pause for two days, give potassium nitrate, then continue",
           "why": "This is right for ordinary sensitivity. It would hide the symptoms of a structural problem."
         },
         {
-          "text": "Stop the bleaching, and replace the amalgam with a bonded composite of the same size",
+          "text": "Stop the gel, and replace the amalgam with a composite of the same size",
           "why": "The crack has not been looked for, and a filling of the same size still leaves the weak cusps uncovered."
         },
         {
-          "text": "Continue the bleaching, but cut the tray so that the gel no longer reaches this molar",
+          "text": "Continue, but cut the tray away from this molar",
           "why": "A symptomatic cracked tooth is assessed and managed before elective bleaching continues."
         }
       ],
@@ -386,23 +389,24 @@
         "Shade mismatch",
         "Types of composite discoloration"
       ],
-      "case": "A 29-year-old woman says that her three front composites \"turned yellow in two months\". She wants all of them replaced. They are firm, smooth and evenly colored, with clean margins. On a photo from last year, taken beside a shade tab, the teeth and the fillings both match A3. Today the fillings still match A3, and the teeth match A1. When you ask what is new, she mentions only some strips from the pharmacy, finished three days ago.",
+      "case": "A 29-year-old woman says that her three front composites \"turned yellow in two months\", and wants all of them replaced. They are firm and smooth, with clean margins. On a photo from last year, the teeth and the fillings both match shade A3. Today the fillings still match A3, but the teeth match A1. Three days ago she finished a pack of whitening strips from the pharmacy.",
       "ask": "What happened, and what is the most conservative correct plan?",
+      "hint": "Compare the old photo with today. Which shade has changed, the teeth or the fillings?",
       "options": [
         {
-          "text": "The teeth became lighter: wait about two weeks, then resurface the fillings in the new shade",
+          "text": "The teeth became lighter: wait about two weeks, then resurface the fillings",
           "why": "The fillings have not changed. Strips whiten teeth, not composite. A sound filling in the wrong shade can be resurfaced."
         },
         {
-          "text": "The teeth became lighter: wait about two weeks, then remove the fillings and place new ones",
+          "text": "The teeth became lighter: wait about two weeks, then place new fillings instead",
           "why": "The explanation and the waiting time are right, but sound fillings do not need complete removal for a shade mismatch."
         },
         {
-          "text": "The composite changed inside: replace the fillings, because the color goes through the material",
+          "text": "The composite changed inside: replace the fillings",
           "why": "Bulk discoloration would change the shade of the filling. It still matches the same tab as last year."
         },
         {
-          "text": "The composite surface is stained: refinish and polish the fillings until they match the teeth",
+          "text": "The composite surface is stained: polish the fillings",
           "why": "The surface is smooth and evenly colored, and polishing cannot turn A3 into A1."
         }
       ],
@@ -516,23 +520,24 @@
         "Cervical barrier",
         "Bonding after bleaching"
       ],
-      "case": "A 24-year-old man hit an upper central incisor four years ago. It has slowly become dark. It does not hurt and does not answer cold, while its neighbors do. The radiograph shows no root filling and no other change. The gum is healthy, and the incisal edge has a small chip. He travels in seven weeks and asks for \"bleaching from the inside\" and a repair of the chip.",
+      "case": "A 24-year-old man hit an upper central incisor four years ago. It has slowly become dark. It does not hurt, and it does not answer cold. The radiograph shows no root filling and no other change. The incisal edge has a small chip. He asks for \"bleaching from the inside\" and a repair of the chip.",
       "ask": "Which order is correct?",
+      "hint": "Internal bleaching is only for one kind of tooth. Is this tooth ready for it?",
       "options": [
         {
-          "text": "Root canal treatment, cervical barrier, internal bleaching, then composite about two weeks later",
+          "text": "Root canal treatment, cervical barrier, internal bleaching, composite two weeks later",
           "why": "Internal bleaching is for root-filled teeth. The barrier protects the root filling, and the composite waits until the shade and the bonding conditions have settled."
         },
         {
-          "text": "Cervical barrier, internal bleaching, root canal treatment, then composite about two weeks later",
+          "text": "Cervical barrier, internal bleaching, root canal treatment, composite two weeks later",
           "why": "A dead pulp is not a filled root. The quality of the root canal treatment must be assessed before the bleaching starts."
         },
         {
-          "text": "Root canal treatment, internal bleaching, then composite at the visit when the gel is removed",
+          "text": "Root canal treatment, internal bleaching, composite on the same day",
           "why": "The barrier is missing, and residual peroxide can interfere with the bonding on that day."
         },
         {
-          "text": "Composite on the chip, root canal treatment, cervical barrier, then internal bleaching",
+          "text": "Composite, root canal treatment, cervical barrier, internal bleaching",
           "why": "The composite would keep the old dark shade, because composite does not bleach."
         }
       ],
@@ -646,23 +651,24 @@
         "Sodium perborate",
         "Recurrent caries"
       ],
-      "case": "A root-filled incisor was bleached from the inside two years ago. The notes say: \"Root filling checked. Sodium perborate mixed with water, placed on the root filling. Access sealed. Changed every week, three times. Final composite two weeks after the last change.\" Today there is a painless defect at the neck of the tooth. It starts on the outer surface of the root. The access filling is tight, and there is no caries around it.",
-      "ask": "Which explanation fits best?",
+      "case": "A root-filled incisor was bleached from the inside two years ago. The notes say: \"Root filling checked. Sodium perborate mixed with water, placed directly on the root filling. Access sealed. Changed every week, three times. Final composite two weeks later.\" Today there is a painless defect at the neck of the tooth, on the outer surface of the root. The access filling is tight, and there is no caries.",
+      "ask": "Which diagnosis and which mistake fit best?",
+      "hint": "Go through the steps of internal bleaching in order. Is one of them missing?",
       "options": [
         {
-          "text": "External cervical resorption; the step missing from the notes is a cervical barrier",
+          "text": "External cervical resorption: there was no cervical barrier",
           "why": "This is the key complication of internal bleaching. The perborate was placed directly on the root filling, without a barrier."
         },
         {
-          "text": "External cervical resorption; the mistake is perborate in place of a peroxide gel",
+          "text": "External cervical resorption: perborate is the wrong material",
           "why": "The diagnosis is right, but sodium perborate mixed with water is an established option."
         },
         {
-          "text": "External cervical resorption; the mistake is a week in place of 1 to 5 days",
+          "text": "External cervical resorption: a week between the changes is too long",
           "why": "The diagnosis is right, but the 1 to 5 day interval belongs only to Opalescence Endo."
         },
         {
-          "text": "Recurrent caries at the neck; the mistake is a temporary filling that leaked",
+          "text": "Recurrent caries: the temporary filling leaked",
           "why": "Recurrent caries begins at a defective margin and extends under the filling. Here the filling is tight, and the defect starts on the outer root."
         }
       ],
@@ -745,23 +751,24 @@
         "Contaminated access",
         "Caries detection dye"
       ],
-      "case": "A dentist bleached a root-filled incisor with gel inside the crown and in a tray, and left the access open between the visits. After ten days the color was good. Then the patient moved to another city. He comes back after five months with the access still open. The tooth is darker again, food is packed inside, and the dentin walls are soft and brown. He asks for \"ten more days of the same gel\".",
+      "case": "A dentist bleached a root-filled incisor from the inside and in a tray, and left the access open between the visits. After ten days the color was good. The patient then moved away, and comes back after five months with the access still open. The tooth is darker again. Food is packed inside, and the dentin walls are soft and brown. He asks for \"ten more days of the same gel\".",
       "ask": "What do you do first?",
+      "hint": "Bleached dentin should still be hard. What do soft and brown walls mean?",
       "options": [
         {
-          "text": "Clean the access, remove the diseased dentin, check the root filling, then plan the closure",
+          "text": "Remove the diseased dentin, and check the root filling",
           "why": "An open access can become contaminated. Soft, brown walls are not a color relapse, so disease is treated before color."
         },
         {
-          "text": "Repeat the same technique for ten days and then close it, because some color relapse is normal",
+          "text": "Repeat the same bleaching for ten days, then close the tooth",
           "why": "The new color comes with soft walls and packed food. More gel would work on diseased dentin."
         },
         {
-          "text": "Place fresh gel and seal the access this time, because the walking bleach avoids contamination",
+          "text": "Place fresh gel, and seal it inside this time",
           "why": "The technique is a good idea for later, but contamination would now be sealed inside."
         },
         {
-          "text": "Close the access with composite today, and cover the dark color with a veneer afterwards",
+          "text": "Close the access with composite today, and plan a veneer",
           "why": "The caries and the doubtful root filling would stay under the new restorations."
         }
       ],
@@ -861,23 +868,24 @@
         "Layering",
         "Early loss of composite"
       ],
-      "case": "Three days after in-office bleaching, a 26-year-old woman falls and breaks the corner of an upper incisor. Dentin is exposed, and cold air hurts. The pulp answers normally, and the piece is lost. She has a job interview tomorrow. She has read that \"nothing can be bonded for two weeks\", and asks you only to smooth the edge.",
+      "case": "Three days after in-office bleaching, a 26-year-old woman falls and breaks the corner of an upper incisor. Dentin is exposed, and cold air hurts. The pulp answers normally, and the broken piece is lost. She has a job interview tomorrow. She has read that \"nothing can be bonded for two weeks\" after bleaching.",
       "ask": "What is the best treatment today?",
+      "hint": "Is the two-week wait a preference or an absolute rule?",
       "options": [
         {
-          "text": "Restore it now, consider an antioxidant step first, and plan to check the shade later",
+          "text": "Restore it today, and consider an antioxidant before bonding",
           "why": "Delay is preferred, not absolute. When bonding cannot wait, a sodium ascorbate protocol may be considered, although it does not equal waiting."
         },
         {
-          "text": "Restore it now with the usual protocol, and double the curing time of every layer",
+          "text": "Restore it today as usual, and double the curing time of each layer",
           "why": "Treating today is right, but longer curing does not remove residual peroxide."
         },
         {
-          "text": "Smooth the edge, leave the dentin open, and restore it after about two weeks",
+          "text": "Smooth the edge, and restore it after two weeks",
           "why": "The bond would be better, but painful, exposed dentin would stay unprotected for two weeks."
         },
         {
-          "text": "Restore it now with a ceramic veneer, because luting resin is not affected by peroxide",
+          "text": "Cement a ceramic veneer today",
           "why": "Luting resin also has to polymerize and bond to the same enamel, and a veneer is not an emergency repair."
         }
       ],
@@ -980,23 +988,24 @@
         "Exposed dentin and bleaching",
         "Risk factors for veneers"
       ],
-      "case": "A 61-year-old man wants whiter teeth. They look yellow-brown mostly at the edges, where the enamel has gone and dentin shows. The lower incisors have flat, shiny edges that fit exactly against the upper ones. Cold air hurts. He has no caries, and the gums are healthy. A friend had a good result with 35% gel, and he wants the same.",
+      "case": "A 61-year-old man wants whiter teeth. The edges look yellow-brown, because the enamel has gone and dentin shows. His lower incisors have flat, shiny edges that fit exactly against the upper ones, and cold air hurts. He has no caries, and his gums are healthy. He asks for the 35% gel that worked well for his friend.",
       "ask": "What is the right decision?",
+      "hint": "Why can you see dentin in these teeth? Would a gel change that?",
       "options": [
         {
-          "text": "Postpone the bleaching: assess the wear, the load and the exposed dentin before any plan",
+          "text": "Postpone the bleaching: assess the wear and the exposed dentin first",
           "why": "The color comes from exposed dentin after wear. Exposed dentin and sensitivity need management first, and the wear will continue if the load is ignored."
         },
         {
-          "text": "Start with 10% gel at night in place of 35%, because a low concentration suits exposed dentin",
+          "text": "Start with 10% gel at night, because it is gentler than 35%",
           "why": "A lower concentration does not solve the exposed dentin or the sensitivity. Both must be managed before bleaching."
         },
         {
-          "text": "Start with 35% gel for 30 to 60 minutes a day, together with a potassium nitrate product",
+          "text": "Start with 35% gel for 30 to 60 minutes a day, with potassium nitrate",
           "why": "The time matches the lecture's example, but this patient is not ready for any gel."
         },
         {
-          "text": "Make veneers now, because they solve the color, the sensitivity and the wear in one treatment",
+          "text": "Make veneers now, to solve the color and the wear together",
           "why": "Bruxism and excessive incisal wear increase the risk of complications. The load is evaluated first."
         }
       ],
@@ -1106,23 +1115,24 @@
         "Limits of microabrasion",
         "Veneers"
       ],
-      "case": "A 20-year-old woman has had brown-grey bands on all her front teeth since they erupted. She has always lived in a town with normal water. A dentist diagnosed fluorosis and did microabrasion, with the correct paste, time and pressure. After three sessions the bands look the same, and the teeth are now sensitive to cold. He plans a fourth session.",
+      "case": "A 20-year-old woman has had brown-grey bands on all her front teeth since they erupted. She has always lived in a town with normal water. A dentist diagnosed fluorosis and did microabrasion three times, with the correct technique. The bands look exactly the same, and the teeth are now sensitive to cold. He plans a fourth session.",
       "ask": "What is the best advice?",
+      "hint": "Microabrasion works only near the surface. What do three sessions without any change tell you?",
       "options": [
         {
-          "text": "Stop: the stain is deep. Manage the sensitivity, try bleaching, and veneers only if it fails",
+          "text": "Stop: the stain is deep, so manage the sensitivity and then try bleaching",
           "why": "Three correct sessions without any change show that the color is not superficial. Neither form of abrasion is for deep discoloration."
         },
         {
-          "text": "Continue: desensitize first, then do the fourth session, because each one removes a thin layer",
+          "text": "Continue: desensitize first, because each session removes a little more",
           "why": "The amount removed varies with the product and the technique. The stain lies deeper than this treatment can reach."
         },
         {
-          "text": "Change to macroabrasion with a fine diamond, because it reaches deeper than the paste",
+          "text": "Change to a fine diamond, because it reaches deeper",
           "why": "Macroabrasion is for localized superficial defects. It is not for a deep stain on all front teeth."
         },
         {
-          "text": "Change to resin infiltration, because the resin masks what the abrasion could not remove",
+          "text": "Change to resin infiltration, to mask the bands",
           "why": "Infiltration masks selected porous white spots. It does not hide deep brown-grey bands."
         }
       ],
@@ -1236,23 +1246,24 @@
         "PAP",
         "Isolation"
       ],
-      "case": "Two days after in-office bleaching, a woman has a sore white patch on the gum beside one canine. She remembers stinging there during the session. The assistant \"put vitamin E on it and went on\". She has no rash, no swelling and no other sore area. She is sure that she is allergic to peroxide, and wants to finish at home with PAP strips, \"because they contain no peroxide\".",
+      "case": "Two days after in-office bleaching, a woman has one sore white patch on the gum beside a canine. It stung exactly there during the session. The assistant \"put vitamin E on it and went on\". She has no rash, no swelling and no other sore area. She thinks that she is allergic to peroxide, and wants to finish at home with PAP strips, \"because they contain no peroxide\".",
       "ask": "What is the most likely explanation, and what do you advise?",
+      "hint": "How many places are sore, and where did it sting?",
       "options": [
         {
-          "text": "A chemical burn under a leaking barrier: let it heal, then plan again with better isolation",
+          "text": "A chemical burn: let it heal, and improve the isolation next time",
           "why": "One patch, exactly where it stung, points to gel on the tissue. It is an injury from contact, not an allergy."
         },
         {
-          "text": "A chemical burn under a leaking barrier: use vitamin E again, and finish the last session today",
+          "text": "A chemical burn: apply vitamin E again, and finish the session today",
           "why": "The cause is right, but vitamin E does not replace removal of the gel, rinsing and assessment, and the tissue must heal first."
         },
         {
-          "text": "An allergy to peroxide: finish with the PAP strips, because their chemistry is different",
+          "text": "An allergy to peroxide: finish with the PAP strips",
           "why": "The findings do not fit an allergy. PAP is an organic peroxyacid, so it is not strictly peroxide-free either."
         },
         {
-          "text": "An allergy to peroxide: avoid every whitening product from now on, and record it in her file",
+          "text": "An allergy to peroxide: avoid every whitening product from now on",
           "why": "A single local patch does not prove an allergy. The record would be wrong and would limit her for life."
         }
       ],
@@ -1345,23 +1356,24 @@
         "Chemically activated gel",
         "Pain during bleaching"
       ],
-      "case": "A clinic compares two systems of the same company. Ten patients receive a chemically activated gel, and ten receive a gel with its matching lamp. After one week, the teeth of the lamp group are lighter. After six weeks, both groups have the same shade. During one session with the lamp a patient felt pain, and the assistant went on. The owner now wants to advertise: \"Lamp bleaching, whiter and harmless.\" He is also thinking about a laser and an ozone unit.",
+      "case": "A clinic compares two systems of the same company: a chemically activated gel, and a gel with its matching lamp. After one week, the teeth in the lamp group are lighter. After six weeks, both groups have the same shade. During one session with the lamp a patient felt pain, and the assistant went on. The owner wants to advertise: \"Lamp bleaching, whiter and harmless.\" He also asks about a laser and ozone.",
       "ask": "What is the correct conclusion?",
+      "hint": "When do you judge a bleaching result: after the first week, or at the end?",
       "options": [
         {
-          "text": "The lamp may speed up the start, but it does not give a better final result, and it is not harmless",
+          "text": "The lamp may speed up the start, but the final result is not better",
           "why": "Light can accelerate the reactions in the gel. The final whitening is not automatically better, and pain is a reason to pause."
         },
         {
-          "text": "The lamp gives a better result, because the difference in the first week shows a stronger effect",
+          "text": "The lamp gives a better result, as the first week shows",
           "why": "The final shade is what counts, and after six weeks there was no difference."
         },
         {
-          "text": "The lamp is necessary, because a peroxide gel without light or heat can only clean the surface",
+          "text": "The lamp is necessary, because a gel does not work without light or heat",
           "why": "Chemically activated gels work without external light or heat, as the first group shows."
         },
         {
-          "text": "The lamp should be replaced by ozone, because ozone whitens without peroxide and is harmless",
+          "text": "Ozone should replace the lamp, because it is harmless",
           "why": "Its superiority is not established. Inhalation must be prevented, and ozone must not be described as harmless."
         }
       ],
@@ -1466,27 +1478,28 @@
         "Criteria of a bleaching tray",
         "Veneers do not bleach"
       ],
-      "case": "A 31-year-old woman bleached her teeth at home a year ago with 10% gel. She wants \"one more round\" before a family party and has brought her old tray. Since then she has received veneers on two upper incisors, which matched her teeth at that time. The tray now rocks, and gel runs out at the front. Her teeth and gums are healthy. She is in the sixth month of pregnancy, and says that the gel \"was never a problem\".",
+      "case": "A 31-year-old woman bleached her teeth at home a year ago with 10% gel. She wants \"one more round\" before a party, and has brought her old tray. Since then she has received two veneers on her upper incisors, in the same shade as her teeth. The tray now rocks, and gel runs out at the front. She is six months pregnant. Her teeth and gums are healthy.",
       "ask": "What do you advise?",
+      "hint": "Look at the patient before you look at the tray.",
       "options": [
         {
-          "text": "Postpone it until after the pregnancy, then plan a new tray and discuss the two veneers",
+          "text": "Postpone it until after the pregnancy, then make a new tray",
           "why": "Elective bleaching is generally deferred in pregnancy. Later, the tray must fit the new shapes, and the veneers will not whiten."
         },
         {
-          "text": "Make a new tray now, because 10% is a low concentration and she has tolerated it before",
+          "text": "Make a new tray now, because 10% is a low and safe concentration",
           "why": "A new tray is needed, but the reason to wait is missing safety evidence, not the concentration."
         },
         {
-          "text": "Use the old tray with half the gel for a few nights, because it is only a short treatment",
+          "text": "Use the old tray with less gel for a few nights",
           "why": "A rocking tray leaks and may come loose. It does not solve the other two problems either."
         },
         {
-          "text": "Make a new tray now that leaves out the veneers, so that the natural teeth can catch up with them",
-          "why": "The veneers matched last year. Lighter teeth around them would create a mismatch, and she is pregnant."
+          "text": "Make a new tray now that leaves out the veneers",
+          "why": "The veneers match her teeth now. Lighter teeth around them would create a mismatch, and she is pregnant."
         }
       ],
-      "trap": "The rocking tray is a problem that a dentist can solve today, so it attracts all the attention. The most important word stands at the end of the story.",
+      "trap": "The rocking tray is a problem that a dentist can solve today, so it attracts all the attention. The pregnancy decides.",
       "parts": [
         {
           "q": "Is peroxide known to harm the baby?",

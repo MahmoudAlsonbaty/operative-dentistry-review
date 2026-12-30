@@ -80,23 +80,24 @@ window.EXAM = {
     "Replacement in the esthetic zone",
     "Bonding after bleaching"
    ],
-   "case": "A 41-year-old woman finished home bleaching yesterday. Her teeth are two shades lighter, except one upper premolar, which still looks grey-blue from the cheek side. It has a metal filling that another dentist polished last month. The margins are tight, the bitewing is clear, and the tooth answers cold normally. The tray covered this tooth every night, like the others.",
+   "case": "A 41-year-old woman finished home bleaching yesterday. All her teeth are two shades lighter, except one upper premolar. It still looks grey-blue from the cheek side, exactly as before. It has an old metal filling that another dentist polished last month. The margins are tight, the bitewing is clear, and the tooth answers cold normally. The tray covered it every night.",
    "ask": "What is the best plan for this premolar?",
+   "hint": "What lies behind the enamel of this one tooth?",
    "options": [
     {
-     "text": "Replace the filling in about two weeks with layered composite, starting with an opaque layer",
+     "text": "Replace the filling with layered composite in about two weeks",
      "why": "The metal shows through the enamel, and peroxide does not change metal. In the smile, this is a reason to replace even a sound amalgam, once the new shade has settled."
     },
     {
-     "text": "Replace the filling today with layered composite in the new shade, starting with an opaque layer",
+     "text": "Replace the filling with layered composite today",
      "why": "The treatment is right, but bonding is delayed and the shade is reassessed about two weeks after bleaching."
     },
     {
-     "text": "Bleach this tooth alone for two more weeks, because its stain lies deeper than in the others",
+     "text": "Bleach this tooth alone for two more weeks",
      "why": "It had the same gel as its neighbors and did not change at all. This is not an organic pigment that peroxide can oxidize."
     },
     {
-     "text": "Keep the filling and monitor it, because the margins are sound and replacement comes last",
+     "text": "Keep the filling and monitor it, because its margins are sound",
      "why": "That is the rule for a sound filling. The lecture makes an exception for amalgam blues in an esthetic area, such as premolars."
     }
    ],
@@ -200,23 +201,24 @@ window.EXAM = {
     "Magnification",
     "Shade mismatch"
    ],
-   "case": "A 35-year-old man bleached his upper teeth for two weeks. All of them became lighter except the right central incisor, which now looks yellow beside its neighbors. It answers cold like the other teeth. He does not remember any treatment on it. An AI program read his photos and reported “no restorations”. Under 16X magnification you see a very fine line that runs around the edge of the facial surface.",
+   "case": "A 35-year-old man bleached his upper teeth for two weeks. All of them became lighter, except the right central incisor. It has the same color as before and now looks yellow beside its neighbors. It answers cold normally, and he does not remember any treatment on it. An AI program read his photos and reported “no restorations”. Under 16X magnification you see a very fine line around the edge of the facial surface.",
    "ask": "What is the most likely explanation, and what is the right plan?",
+   "hint": "Which things in the mouth never change color with a bleaching gel?",
    "options": [
     {
-     "text": "Loss of vitality: check the tooth on a radiograph, then bleach it from the inside",
+     "text": "A dead pulp: check the radiograph, then bleach the tooth from the inside",
      "why": "The tooth answers cold like the others, and internal bleaching is only for root-filled teeth."
     },
     {
-     "text": "An old tooth-colored veneer: reassess the shade in about two weeks, then change the veneer",
+     "text": "An old tooth-colored veneer: change it when the new shade has settled",
      "why": "Veneers do not bleach. The fine line is its margin, and the tooth looks yellow only because its neighbors changed."
     },
     {
-     "text": "A deep intrinsic stain: continue the tray on this tooth alone for several weeks",
+     "text": "A deep stain: continue the tray on this tooth alone",
      "why": "A natural tooth would have changed at least a little. A restoration does not change at all."
     },
     {
-     "text": "A crack around the crown: stop the bleaching and cover the tooth with a full crown",
+     "text": "A crack around the crown: cover the tooth with a full crown",
      "why": "The line follows the edge of the facial surface, and there is no pain on biting. A crown is far too invasive for a guess."
     }
    ],
@@ -329,23 +331,24 @@ window.EXAM = {
     "DIFOTI",
     "Weak cusps beside amalgam"
    ],
-   "case": "A 47-year-old man wears 10% carbamide peroxide at night, as prescribed. On the fourth day he has sharp pain in one lower molar when he chews bread, and cold water hurts in the same place. No other tooth is sensitive. The molar has an old amalgam that takes up three quarters of the distance between the cusps. Its margins are closed, the bitewing shows no caries, and the bite marks are even.",
+   "case": "A 47-year-old man wears 10% carbamide peroxide at night, as prescribed. On the fourth day one lower molar hurts sharply when he chews bread, and cold water hurts in the same tooth. No other tooth is sensitive. This molar has an old amalgam that takes up three quarters of the distance between its cusps. The margins are closed, the bitewing shows no caries, and the bite is even.",
    "ask": "What should you do?",
+   "hint": "How many teeth does ordinary bleaching sensitivity affect, and does chewing matter?",
    "options": [
     {
-     "text": "Stop for two days, give potassium nitrate gel, then continue with shorter wear times",
+     "text": "Pause for two days, give potassium nitrate, then continue",
      "why": "This is right for ordinary sensitivity. It would hide the symptoms of a structural problem."
     },
     {
-     "text": "Stop the bleaching, and replace the amalgam with a bonded composite of the same size",
+     "text": "Stop the gel, and replace the amalgam with a composite of the same size",
      "why": "The crack has not been looked for, and a filling of the same size still leaves the weak cusps uncovered."
     },
     {
-     "text": "Continue the bleaching, but cut the tray so that the gel no longer reaches this molar",
+     "text": "Continue, but cut the tray away from this molar",
      "why": "A symptomatic cracked tooth is assessed and managed before elective bleaching continues."
     },
     {
-     "text": "Stop the bleaching, examine this molar for a crack, and treat it before any more gel",
+     "text": "Stop the gel, and examine this molar for a crack",
      "why": "Bleaching sensitivity is not a chewing pain in one tooth. A wide amalgam without cusp cover is a typical setting for a cracked tooth."
     }
    ],
@@ -456,23 +459,24 @@ window.EXAM = {
     "Shade mismatch",
     "Types of composite discoloration"
    ],
-   "case": "A 29-year-old woman says that her three front composites “turned yellow in two months”. She wants all of them replaced. They are firm, smooth and evenly colored, with clean margins. On a photo from last year, taken beside a shade tab, the teeth and the fillings both match A3. Today the fillings still match A3, and the teeth match A1. When you ask what is new, she mentions only some strips from the pharmacy, finished three days ago.",
+   "case": "A 29-year-old woman says that her three front composites “turned yellow in two months”, and wants all of them replaced. They are firm and smooth, with clean margins. On a photo from last year, the teeth and the fillings both match shade A3. Today the fillings still match A3, but the teeth match A1. Three days ago she finished a pack of whitening strips from the pharmacy.",
    "ask": "What happened, and what is the most conservative correct plan?",
+   "hint": "Compare the old photo with today. Which shade has changed, the teeth or the fillings?",
    "options": [
     {
-     "text": "The composite changed inside: replace the fillings, because the color goes through the material",
+     "text": "The composite changed inside: replace the fillings",
      "why": "Bulk discoloration would change the shade of the filling. It still matches the same tab as last year."
     },
     {
-     "text": "The teeth became lighter: wait about two weeks, then resurface the fillings in the new shade",
+     "text": "The teeth became lighter: wait about two weeks, then resurface the fillings",
      "why": "The fillings have not changed. Strips whiten teeth, not composite. A sound filling in the wrong shade can be resurfaced."
     },
     {
-     "text": "The composite surface is stained: refinish and polish the fillings until they match the teeth",
+     "text": "The composite surface is stained: polish the fillings",
      "why": "The surface is smooth and evenly colored, and polishing cannot turn A3 into A1."
     },
     {
-     "text": "The teeth became lighter: wait about two weeks, then remove the fillings and place new ones",
+     "text": "The teeth became lighter: wait about two weeks, then place new fillings instead",
      "why": "The explanation and the waiting time are right, but sound fillings do not need complete removal for a shade mismatch."
     }
    ],
@@ -583,23 +587,24 @@ window.EXAM = {
     "Cervical barrier",
     "Bonding after bleaching"
    ],
-   "case": "A 24-year-old man hit an upper central incisor four years ago. It has slowly become dark. It does not hurt and does not answer cold, while its neighbors do. The radiograph shows no root filling and no other change. The gum is healthy, and the incisal edge has a small chip. He travels in seven weeks and asks for “bleaching from the inside” and a repair of the chip.",
+   "case": "A 24-year-old man hit an upper central incisor four years ago. It has slowly become dark. It does not hurt, and it does not answer cold. The radiograph shows no root filling and no other change. The incisal edge has a small chip. He asks for “bleaching from the inside” and a repair of the chip.",
    "ask": "Which order is correct?",
+   "hint": "Internal bleaching is only for one kind of tooth. Is this tooth ready for it?",
    "options": [
     {
-     "text": "Root canal treatment, cervical barrier, internal bleaching, then composite about two weeks later",
+     "text": "Root canal treatment, cervical barrier, internal bleaching, composite two weeks later",
      "why": "Internal bleaching is for root-filled teeth. The barrier protects the root filling, and the composite waits until the shade and the bonding conditions have settled."
     },
     {
-     "text": "Composite on the chip, root canal treatment, cervical barrier, then internal bleaching",
+     "text": "Composite, root canal treatment, cervical barrier, internal bleaching",
      "why": "The composite would keep the old dark shade, because composite does not bleach."
     },
     {
-     "text": "Cervical barrier, internal bleaching, root canal treatment, then composite about two weeks later",
+     "text": "Cervical barrier, internal bleaching, root canal treatment, composite two weeks later",
      "why": "A dead pulp is not a filled root. The quality of the root canal treatment must be assessed before the bleaching starts."
     },
     {
-     "text": "Root canal treatment, internal bleaching, then composite at the visit when the gel is removed",
+     "text": "Root canal treatment, internal bleaching, composite on the same day",
      "why": "The barrier is missing, and residual peroxide can interfere with the bonding on that day."
     }
    ],
@@ -710,23 +715,24 @@ window.EXAM = {
     "Sodium perborate",
     "Recurrent caries"
    ],
-   "case": "A root-filled incisor was bleached from the inside two years ago. The notes say: “Root filling checked. Sodium perborate mixed with water, placed on the root filling. Access sealed. Changed every week, three times. Final composite two weeks after the last change.” Today there is a painless defect at the neck of the tooth. It starts on the outer surface of the root. The access filling is tight, and there is no caries around it.",
-   "ask": "Which explanation fits best?",
+   "case": "A root-filled incisor was bleached from the inside two years ago. The notes say: “Root filling checked. Sodium perborate mixed with water, placed directly on the root filling. Access sealed. Changed every week, three times. Final composite two weeks later.” Today there is a painless defect at the neck of the tooth, on the outer surface of the root. The access filling is tight, and there is no caries.",
+   "ask": "Which diagnosis and which mistake fit best?",
+   "hint": "Go through the steps of internal bleaching in order. Is one of them missing?",
    "options": [
     {
-     "text": "Recurrent caries at the neck; the mistake is a temporary filling that leaked",
+     "text": "Recurrent caries: the temporary filling leaked",
      "why": "Recurrent caries begins at a defective margin and extends under the filling. Here the filling is tight, and the defect starts on the outer root."
     },
     {
-     "text": "External cervical resorption; the mistake is a week in place of 1 to 5 days",
+     "text": "External cervical resorption: a week between the changes is too long",
      "why": "The diagnosis is right, but the 1 to 5 day interval belongs only to Opalescence Endo."
     },
     {
-     "text": "External cervical resorption; the mistake is perborate in place of a peroxide gel",
+     "text": "External cervical resorption: perborate is the wrong material",
      "why": "The diagnosis is right, but sodium perborate mixed with water is an established option."
     },
     {
-     "text": "External cervical resorption; the step missing from the notes is a cervical barrier",
+     "text": "External cervical resorption: there was no cervical barrier",
      "why": "This is the key complication of internal bleaching. The perborate was placed directly on the root filling, without a barrier."
     }
    ],
@@ -809,23 +815,24 @@ window.EXAM = {
     "Contaminated access",
     "Caries detection dye"
    ],
-   "case": "A dentist bleached a root-filled incisor with gel inside the crown and in a tray, and left the access open between the visits. After ten days the color was good. Then the patient moved to another city. He comes back after five months with the access still open. The tooth is darker again, food is packed inside, and the dentin walls are soft and brown. He asks for “ten more days of the same gel”.",
+   "case": "A dentist bleached a root-filled incisor from the inside and in a tray, and left the access open between the visits. After ten days the color was good. The patient then moved away, and comes back after five months with the access still open. The tooth is darker again. Food is packed inside, and the dentin walls are soft and brown. He asks for “ten more days of the same gel”.",
    "ask": "What do you do first?",
+   "hint": "Bleached dentin should still be hard. What do soft and brown walls mean?",
    "options": [
     {
-     "text": "Close the access with composite today, and cover the dark color with a veneer afterwards",
+     "text": "Close the access with composite today, and plan a veneer",
      "why": "The caries and the doubtful root filling would stay under the new restorations."
     },
     {
-     "text": "Place fresh gel and seal the access this time, because the walking bleach avoids contamination",
+     "text": "Place fresh gel, and seal it inside this time",
      "why": "The technique is a good idea for later, but contamination would now be sealed inside."
     },
     {
-     "text": "Clean the access, remove the diseased dentin, check the root filling, then plan the closure",
+     "text": "Remove the diseased dentin, and check the root filling",
      "why": "An open access can become contaminated. Soft, brown walls are not a color relapse, so disease is treated before color."
     },
     {
-     "text": "Repeat the same technique for ten days and then close it, because some color relapse is normal",
+     "text": "Repeat the same bleaching for ten days, then close the tooth",
      "why": "The new color comes with soft walls and packed food. More gel would work on diseased dentin."
     }
    ],
@@ -928,23 +935,24 @@ window.EXAM = {
     "Layering",
     "Early loss of composite"
    ],
-   "case": "Three days after in-office bleaching, a 26-year-old woman falls and breaks the corner of an upper incisor. Dentin is exposed, and cold air hurts. The pulp answers normally, and the piece is lost. She has a job interview tomorrow. She has read that “nothing can be bonded for two weeks”, and asks you only to smooth the edge.",
+   "case": "Three days after in-office bleaching, a 26-year-old woman falls and breaks the corner of an upper incisor. Dentin is exposed, and cold air hurts. The pulp answers normally, and the broken piece is lost. She has a job interview tomorrow. She has read that “nothing can be bonded for two weeks” after bleaching.",
    "ask": "What is the best treatment today?",
+   "hint": "Is the two-week wait a preference or an absolute rule?",
    "options": [
     {
-     "text": "Restore it now with the usual protocol, and double the curing time of every layer",
+     "text": "Restore it today as usual, and double the curing time of each layer",
      "why": "Treating today is right, but longer curing does not remove residual peroxide."
     },
     {
-     "text": "Restore it now with a ceramic veneer, because luting resin is not affected by peroxide",
+     "text": "Cement a ceramic veneer today",
      "why": "Luting resin also has to polymerize and bond to the same enamel, and a veneer is not an emergency repair."
     },
     {
-     "text": "Restore it now, consider an antioxidant step first, and plan to check the shade later",
+     "text": "Restore it today, and consider an antioxidant before bonding",
      "why": "Delay is preferred, not absolute. When bonding cannot wait, a sodium ascorbate protocol may be considered, although it does not equal waiting."
     },
     {
-     "text": "Smooth the edge, leave the dentin open, and restore it after about two weeks",
+     "text": "Smooth the edge, and restore it after two weeks",
      "why": "The bond would be better, but painful, exposed dentin would stay unprotected for two weeks."
     }
    ],
@@ -1045,23 +1053,24 @@ window.EXAM = {
     "Exposed dentin and bleaching",
     "Risk factors for veneers"
    ],
-   "case": "A 61-year-old man wants whiter teeth. They look yellow-brown mostly at the edges, where the enamel has gone and dentin shows. The lower incisors have flat, shiny edges that fit exactly against the upper ones. Cold air hurts. He has no caries, and the gums are healthy. A friend had a good result with 35% gel, and he wants the same.",
+   "case": "A 61-year-old man wants whiter teeth. The edges look yellow-brown, because the enamel has gone and dentin shows. His lower incisors have flat, shiny edges that fit exactly against the upper ones, and cold air hurts. He has no caries, and his gums are healthy. He asks for the 35% gel that worked well for his friend.",
    "ask": "What is the right decision?",
+   "hint": "Why can you see dentin in these teeth? Would a gel change that?",
    "options": [
     {
-     "text": "Start with 35% gel for 30 to 60 minutes a day, together with a potassium nitrate product",
+     "text": "Start with 35% gel for 30 to 60 minutes a day, with potassium nitrate",
      "why": "The time matches the lecture’s example, but this patient is not ready for any gel."
     },
     {
-     "text": "Postpone the bleaching: assess the wear, the load and the exposed dentin before any plan",
+     "text": "Postpone the bleaching: assess the wear and the exposed dentin first",
      "why": "The color comes from exposed dentin after wear. Exposed dentin and sensitivity need management first, and the wear will continue if the load is ignored."
     },
     {
-     "text": "Start with 10% gel at night in place of 35%, because a low concentration suits exposed dentin",
+     "text": "Start with 10% gel at night, because it is gentler than 35%",
      "why": "A lower concentration does not solve the exposed dentin or the sensitivity. Both must be managed before bleaching."
     },
     {
-     "text": "Make veneers now, because they solve the color, the sensitivity and the wear in one treatment",
+     "text": "Make veneers now, to solve the color and the wear together",
      "why": "Bruxism and excessive incisal wear increase the risk of complications. The load is evaluated first."
     }
    ],
@@ -1172,23 +1181,24 @@ window.EXAM = {
     "Limits of microabrasion",
     "Veneers"
    ],
-   "case": "A 20-year-old woman has had brown-grey bands on all her front teeth since they erupted. She has always lived in a town with normal water. A dentist diagnosed fluorosis and did microabrasion, with the correct paste, time and pressure. After three sessions the bands look the same, and the teeth are now sensitive to cold. He plans a fourth session.",
+   "case": "A 20-year-old woman has had brown-grey bands on all her front teeth since they erupted. She has always lived in a town with normal water. A dentist diagnosed fluorosis and did microabrasion three times, with the correct technique. The bands look exactly the same, and the teeth are now sensitive to cold. He plans a fourth session.",
    "ask": "What is the best advice?",
+   "hint": "Microabrasion works only near the surface. What do three sessions without any change tell you?",
    "options": [
     {
-     "text": "Change to resin infiltration, because the resin masks what the abrasion could not remove",
+     "text": "Change to resin infiltration, to mask the bands",
      "why": "Infiltration masks selected porous white spots. It does not hide deep brown-grey bands."
     },
     {
-     "text": "Change to macroabrasion with a fine diamond, because it reaches deeper than the paste",
+     "text": "Change to a fine diamond, because it reaches deeper",
      "why": "Macroabrasion is for localized superficial defects. It is not for a deep stain on all front teeth."
     },
     {
-     "text": "Stop: the stain is deep. Manage the sensitivity, try bleaching, and veneers only if it fails",
+     "text": "Stop: the stain is deep, so manage the sensitivity and then try bleaching",
      "why": "Three correct sessions without any change show that the color is not superficial. Neither form of abrasion is for deep discoloration."
     },
     {
-     "text": "Continue: desensitize first, then do the fourth session, because each one removes a thin layer",
+     "text": "Continue: desensitize first, because each session removes a little more",
      "why": "The amount removed varies with the product and the technique. The stain lies deeper than this treatment can reach."
     }
    ],
@@ -1298,23 +1308,24 @@ window.EXAM = {
     "PAP",
     "Isolation"
    ],
-   "case": "Two days after in-office bleaching, a woman has a sore white patch on the gum beside one canine. She remembers stinging there during the session. The assistant “put vitamin E on it and went on”. She has no rash, no swelling and no other sore area. She is sure that she is allergic to peroxide, and wants to finish at home with PAP strips, “because they contain no peroxide”.",
+   "case": "Two days after in-office bleaching, a woman has one sore white patch on the gum beside a canine. It stung exactly there during the session. The assistant “put vitamin E on it and went on”. She has no rash, no swelling and no other sore area. She thinks that she is allergic to peroxide, and wants to finish at home with PAP strips, “because they contain no peroxide”.",
    "ask": "What is the most likely explanation, and what do you advise?",
+   "hint": "How many places are sore, and where did it sting?",
    "options": [
     {
-     "text": "An allergy to peroxide: avoid every whitening product from now on, and record it in her file",
+     "text": "An allergy to peroxide: avoid every whitening product from now on",
      "why": "A single local patch does not prove an allergy. The record would be wrong and would limit her for life."
     },
     {
-     "text": "A chemical burn under a leaking barrier: use vitamin E again, and finish the last session today",
+     "text": "A chemical burn: apply vitamin E again, and finish the session today",
      "why": "The cause is right, but vitamin E does not replace removal of the gel, rinsing and assessment, and the tissue must heal first."
     },
     {
-     "text": "A chemical burn under a leaking barrier: let it heal, then plan again with better isolation",
+     "text": "A chemical burn: let it heal, and improve the isolation next time",
      "why": "One patch, exactly where it stung, points to gel on the tissue. It is an injury from contact, not an allergy."
     },
     {
-     "text": "An allergy to peroxide: finish with the PAP strips, because their chemistry is different",
+     "text": "An allergy to peroxide: finish with the PAP strips",
      "why": "The findings do not fit an allergy. PAP is an organic peroxyacid, so it is not strictly peroxide-free either."
     }
    ],
@@ -1406,23 +1417,24 @@ window.EXAM = {
     "Chemically activated gel",
     "Pain during bleaching"
    ],
-   "case": "A clinic compares two systems of the same company. Ten patients receive a chemically activated gel, and ten receive a gel with its matching lamp. After one week, the teeth of the lamp group are lighter. After six weeks, both groups have the same shade. During one session with the lamp a patient felt pain, and the assistant went on. The owner now wants to advertise: “Lamp bleaching, whiter and harmless.” He is also thinking about a laser and an ozone unit.",
+   "case": "A clinic compares two systems of the same company: a chemically activated gel, and a gel with its matching lamp. After one week, the teeth in the lamp group are lighter. After six weeks, both groups have the same shade. During one session with the lamp a patient felt pain, and the assistant went on. The owner wants to advertise: “Lamp bleaching, whiter and harmless.” He also asks about a laser and ozone.",
    "ask": "What is the correct conclusion?",
+   "hint": "When do you judge a bleaching result: after the first week, or at the end?",
    "options": [
     {
-     "text": "The lamp gives a better result, because the difference in the first week shows a stronger effect",
+     "text": "The lamp gives a better result, as the first week shows",
      "why": "The final shade is what counts, and after six weeks there was no difference."
     },
     {
-     "text": "The lamp is necessary, because a peroxide gel without light or heat can only clean the surface",
+     "text": "The lamp is necessary, because a gel does not work without light or heat",
      "why": "Chemically activated gels work without external light or heat, as the first group shows."
     },
     {
-     "text": "The lamp should be replaced by ozone, because ozone whitens without peroxide and is harmless",
+     "text": "Ozone should replace the lamp, because it is harmless",
      "why": "Its superiority is not established. Inhalation must be prevented, and ozone must not be described as harmless."
     },
     {
-     "text": "The lamp may speed up the start, but it does not give a better final result, and it is not harmless",
+     "text": "The lamp may speed up the start, but the final result is not better",
      "why": "Light can accelerate the reactions in the gel. The final whitening is not automatically better, and pain is a reason to pause."
     }
    ],
@@ -1514,27 +1526,28 @@ window.EXAM = {
     "Criteria of a bleaching tray",
     "Veneers do not bleach"
    ],
-   "case": "A 31-year-old woman bleached her teeth at home a year ago with 10% gel. She wants “one more round” before a family party and has brought her old tray. Since then she has received veneers on two upper incisors, which matched her teeth at that time. The tray now rocks, and gel runs out at the front. Her teeth and gums are healthy. She is in the sixth month of pregnancy, and says that the gel “was never a problem”.",
+   "case": "A 31-year-old woman bleached her teeth at home a year ago with 10% gel. She wants “one more round” before a party, and has brought her old tray. Since then she has received two veneers on her upper incisors, in the same shade as her teeth. The tray now rocks, and gel runs out at the front. She is six months pregnant. Her teeth and gums are healthy.",
    "ask": "What do you advise?",
+   "hint": "Look at the patient before you look at the tray.",
    "options": [
     {
-     "text": "Postpone it until after the pregnancy, then plan a new tray and discuss the two veneers",
+     "text": "Postpone it until after the pregnancy, then make a new tray",
      "why": "Elective bleaching is generally deferred in pregnancy. Later, the tray must fit the new shapes, and the veneers will not whiten."
     },
     {
-     "text": "Make a new tray now, because 10% is a low concentration and she has tolerated it before",
+     "text": "Make a new tray now, because 10% is a low and safe concentration",
      "why": "A new tray is needed, but the reason to wait is missing safety evidence, not the concentration."
     },
     {
-     "text": "Use the old tray with half the gel for a few nights, because it is only a short treatment",
+     "text": "Use the old tray with less gel for a few nights",
      "why": "A rocking tray leaks and may come loose. It does not solve the other two problems either."
     },
     {
-     "text": "Make a new tray now that leaves out the veneers, so that the natural teeth can catch up with them",
-     "why": "The veneers matched last year. Lighter teeth around them would create a mismatch, and she is pregnant."
+     "text": "Make a new tray now that leaves out the veneers",
+     "why": "The veneers match her teeth now. Lighter teeth around them would create a mismatch, and she is pregnant."
     }
    ],
-   "trap": "The rocking tray is a problem that a dentist can solve today, so it attracts all the attention. The most important word stands at the end of the story.",
+   "trap": "The rocking tray is a problem that a dentist can solve today, so it attracts all the attention. The pregnancy decides.",
    "parts": [
     {
      "q": "Is peroxide known to harm the baby?",
@@ -1640,23 +1653,24 @@ window.EXAM = {
     "Fluorosis and amelogenesis imperfecta",
     "Overtreatment"
    ],
-   "case": "A 10-year-old boy has sharply bordered, yellow-brown patches on two upper central incisors. The surfaces are hard and intact. His four first permanent molars are perfect, and so are all the other teeth. The water in his town is normal. A dentist diagnosed molar-incisor hypomineralization. He told the parents that “the molars will crumble next”, and planned crowns for the four molars and veneers for the incisors.",
+   "case": "A 10-year-old boy has sharply bordered, yellow-brown patches on his two upper central incisors. They are hard and intact. All his other teeth are perfect, also his four first permanent molars. The water in his town is normal. A dentist diagnosed molar-incisor hypomineralization (MIH) and told the parents that “the molars will crumble next”. He planned crowns for the molars and veneers for the incisors.",
    "ask": "What is the correct opinion?",
+   "hint": "Which tooth must be affected before you can call it MIH?",
    "options": [
     {
-     "text": "This is early MIH: protect the molars with sealants or crowns before they start to break down",
+     "text": "Early MIH: protect the molars before they break down",
      "why": "The defect forms before the teeth erupt. Molars that erupted with normal enamel do not develop it later."
     },
     {
-     "text": "This is hypocalcified amelogenesis imperfecta: plan crowns for all teeth as they erupt",
+     "text": "Hypocalcified amelogenesis imperfecta: crown all the teeth",
      "why": "All other teeth are perfect, and the patches are hard. The hypocalcified type has soft enamel that is quickly lost."
     },
     {
-     "text": "This is not MIH: leave the sound molars alone, and assess the cause and depth of the patches",
+     "text": "Not MIH: leave the molars alone, and assess the patches",
      "why": "At least one first permanent molar must be affected. These molars erupted years ago and are sound."
     },
     {
-     "text": "This is dental fluorosis: leave the molars alone, and treat the patches with microabrasion",
+     "text": "Dental fluorosis: treat the patches with microabrasion",
      "why": "The water is normal, and fluoride during development would affect more than two teeth."
     }
    ],
@@ -1766,24 +1780,25 @@ window.EXAM = {
     "Additive treatment",
     "Limits of enamel removal"
    ],
-   "case": "A 17-year-old boy has small teeth with spaces between them. On every tooth the enamel is very thin, with many pits that hold a brown stain. An instrument does not scratch it. His father has the same teeth. He has no sensitivity. Polishing removes the brown color, but it comes back within weeks. He asks for “the treatment that removes the least”.",
+   "case": "A 17-year-old boy has small teeth with spaces between them. On every tooth the enamel is hard but very thin, with many pits that hold a brown stain. His father has the same teeth. Polishing removes the brown color, but it comes back within weeks. He asks for “the treatment that removes the least”.",
    "ask": "What is the best plan?",
+   "hint": "How much enamel does he have? Can he afford to lose any?",
    "options": [
     {
-     "text": "Hypoplastic type: add composite to fill the pits and shape the teeth, without removing enamel",
+     "text": "Hypoplastic type: add composite, without removing enamel",
      "why": "Thin, pitted but hard enamel is the hypoplastic form. There is too little enamel, so the treatment adds and does not remove."
     },
     {
-     "text": "Hypoplastic type: use microabrasion on the pits, because it removes only a superficial layer",
+     "text": "Hypoplastic type: microabrasion, because it removes only a thin layer",
      "why": "The diagnosis is right, but even a small loss is a poor choice when all the enamel is thin."
     },
     {
-     "text": "Dental fluorosis: begin with microabrasion, and use a fine diamond on the deeper pits",
+     "text": "Dental fluorosis: microabrasion, then a fine diamond for the pits",
      "why": "The same teeth in his father and thin enamel on every tooth point to an inherited defect of quantity."
     },
     {
-     "text": "Hypocalcified type: plan full crowns early, because the soft enamel will soon be lost",
-     "why": "The enamel resists an instrument, so it is not soft. Crowns also cost the most tooth structure."
+     "text": "Hypocalcified type: full crowns, before the soft enamel is lost",
+     "why": "The enamel is hard, not soft. Crowns also cost the most tooth structure."
     }
    ],
    "trap": "Brown pits plus “remove the least” sounds like microabrasion. The least invasive treatment here removes nothing at all.",
@@ -1901,23 +1916,24 @@ window.EXAM = {
     "What bleaching and infiltration can do",
     "Veneers and crowns"
    ],
-   "case": "A 23-year-old woman has grey-brown teeth with a milky, opalescent look. Pieces break away easily, and the teeth wear down fast. Her mother and brother have the same teeth. A first dentist tried home bleaching for six weeks. A second one tried resin infiltration. Both treatments were carried out correctly, and nothing changed.",
+   "case": "A 23-year-old woman has grey-brown teeth with a milky, opalescent look. Pieces break away easily, and the teeth wear down fast. Her mother and brother have the same teeth. One dentist tried home bleaching for six weeks, and another tried resin infiltration. Both treatments were done correctly, and nothing changed.",
    "ask": "Why did both treatments fail, and what comes next?",
+   "hint": "Both treatments failed in the enamel. What lies below it, and what can run in a family?",
    "options": [
     {
-     "text": "The defect is in the dentin: assess the restorability and the load, then consider covering the teeth",
+     "text": "The defect is in the dentin: assess the teeth, then consider coverage",
      "why": "This fits dentinogenesis imperfecta, an inherited dentin disorder. When conservative methods fail, coverage may be needed after a careful assessment."
     },
     {
-     "text": "The defect is in the enamel: repeat the infiltration with a second etching, then consider coverage",
+     "text": "The defect is in the enamel: repeat the infiltration",
      "why": "Infiltration fills porous enamel. It cannot change the color or the strength of the dentin below."
     },
     {
-     "text": "The defect is in the enamel: remove the outer layer with a fine diamond, then bleach once more",
+     "text": "The defect is in the enamel: remove the outer layer with a fine diamond",
      "why": "Macroabrasion is for localized superficial defects. Here it would weaken teeth that already break."
     },
     {
-     "text": "The defect is a tetracycline stain: continue the bleaching for months, then consider coverage",
+     "text": "It is a tetracycline stain: continue the bleaching for months",
      "why": "A drug stain does not explain structural weakness, breaking pieces and the same teeth in a mother and brother."
     }
    ],
@@ -2045,23 +2061,24 @@ window.EXAM = {
     "Wetting preview",
     "Developmental opacities"
    ],
-   "case": "Two upper incisors have had cream-white patches with sharp borders since they erupted. The surface is intact. A dentist treated them with Icon. His notes: “Rubber dam. Hydrochloric acid 15%, 2 minutes. Rinse 30 seconds. Icon Dry 30 seconds, dried, patches still visible. Infiltrant 3 minutes, cure 40 seconds. Infiltrant 1 minute, cure 40 seconds. Polish.” The patches look the same as before.",
+   "case": "Two upper incisors have had cream-white patches with sharp borders since they erupted. A dentist treated them with Icon. His notes: “Rubber dam. Hydrochloric acid, 2 minutes. Rinse. Icon Dry, 30 seconds, patches still visible. Infiltrant, 3 minutes, light cure. Infiltrant, 1 minute, light cure. Polish.” The patches look the same as before.",
    "ask": "What is the best explanation?",
+   "hint": "Compare the times with the protocol. If they are right, which words in the notes are a warning?",
    "options": [
     {
-     "text": "The acid time is too short, because developmental patches need a longer first etching than white spots",
+     "text": "The acid time was too short for developmental patches",
      "why": "The protocol gives two minutes. Etching may be repeated after the preview, but only within the permitted limits."
     },
     {
-     "text": "The first infiltration is too short, because the resin needs more than three minutes in deep patches",
+     "text": "The first infiltration was too short for deep patches",
      "why": "Three minutes is the time of the first infiltration, followed by one minute for the second."
     },
     {
-     "text": "The second infiltration is the mistake, because another layer of resin makes the enamel look white again",
+     "text": "The second infiltration made the enamel look white and opaque again",
      "why": "The second infiltration is a standard part of the protocol, not an optional coat."
     },
     {
-     "text": "The times are right, but the preview with Icon Dry already showed that the patches would stay visible",
+     "text": "Icon Dry already showed that the patches would stay visible",
      "why": "The preview tests the optical effect before the resin. Not every developmental opacity is completely masked, and he went on without a decision."
     }
    ],
@@ -2163,23 +2180,24 @@ window.EXAM = {
     "Limits of each diagnostic test",
     "Caries risk"
    ],
-   "case": "At a routine visit, an AI program reads a photo of a lower premolar as “sound, confidence 95%”. The explorer finds nothing, and the DIAGNOdent value on its occlusal surface is low. A bitewing shows a dark area on the distal surface, which ends in the outer third of dentin. After you separate the teeth, the distal surface is intact. The patient snacks all day, and his plaque control is poor.",
+   "case": "An AI program reads a photo of a lower premolar as “sound, confidence 95%”. The explorer finds nothing, and the DIAGNOdent value on the occlusal surface is low. But a bitewing shows a dark area on the distal surface, which ends in the outer third of dentin. You separate the teeth and see that this surface is intact. The patient snacks all day, and his plaque control is poor.",
    "ask": "What is the best treatment?",
+   "hint": "Is there a hole in the surface? And how deep does the dark area go?",
    "options": [
     {
-     "text": "Cut a simple box and place composite, because caries that has reached dentin must be removed",
+     "text": "Cut a simple box, and place composite",
      "why": "Depth alone does not decide. The surface is intact, and the lesion is still in the outer third."
     },
     {
-     "text": "Apply fluoride varnish and review, because three of the four tests found no caries",
+     "text": "Apply only fluoride varnish, because three tests found no caries",
      "why": "The other three tests did not look at the distal surface. Only the bitewing did."
     },
     {
-     "text": "Prepare a tunnel from the fossa, because it removes the caries and keeps the marginal ridge",
+     "text": "Prepare a tunnel from the fossa",
      "why": "It is conservative, but it still cuts a tooth whose surface is intact. The design is also controversial."
     },
     {
-     "text": "Infiltrate the lesion with a proximal protocol, and treat his caries risk at the same time",
+     "text": "Infiltrate the lesion, and treat his caries risk",
      "why": "A selected non-cavitated proximal lesion in the outer third of dentin may qualify. Infiltration does not remove the need for risk control."
     }
    ],
@@ -2309,21 +2327,22 @@ window.EXAM = {
    ],
    "case": "A 19-year-old woman asks for Icon after reading about it. A bitewing shows a proximal lesion in an upper premolar that seems to stop within the enamel. The contact is narrow, the occlusal surface is sound, and there is no old filling. You separate the teeth to look at the surface. There is a small hole, and the dentin at its base is soft.",
    "ask": "What is the best treatment?",
+   "hint": "Resin infiltration has a condition about the surface. Is it met here?",
    "options": [
     {
-     "text": "Infiltrate it with the proximal protocol, then close the small hole with flowable composite",
+     "text": "Infiltrate it, then close the hole with flowable composite",
      "why": "Soft dentin would stay under the resin. Cavitated lesions are not for infiltration, however small the hole is."
     },
     {
-     "text": "Restore it with a simple box and bonded composite, without touching the occlusal surface",
+     "text": "Restore it with a simple box and bonded composite",
      "why": "A cavitated lesion needs other management than resin infiltration. A small lesion, a narrow contact and a sound occlusal surface fit the simple box."
     },
     {
-     "text": "Infiltrate it with the proximal protocol, because the lesion is limited to enamel on the bitewing",
+     "text": "Infiltrate it, because the bitewing shows caries only in enamel",
      "why": "The bitewing underestimates the lesion. The surface is broken, and there is soft dentin."
     },
     {
-     "text": "Restore it with a Class II through the central fissure, because composite needs that retention",
+     "text": "Restore it with a Class II through the central fissure",
      "why": "Bonding gives the retention. The sound occlusal surface should not be cut."
     }
    ],
@@ -2424,23 +2443,24 @@ window.EXAM = {
     "Medical model",
     "Infiltration and bleaching: the order"
    ],
-   "case": "A 34-year-old lawyer never misses a check-up and brushes three times a day. She sips fruit juice at her desk from morning to evening. Her resting saliva flow is 0.35 ml/min, but it buffers acid poorly. In the last year, three chalky white spots have appeared near the gum. There is no cavity. She wants Icon this week, and whitening before a conference next week.",
+   "case": "A 34-year-old lawyer never misses a check-up and brushes three times a day. She sips fruit juice at her desk all day. Her saliva flow is normal, 0.35 ml/min at rest, but it buffers acid poorly. In the last year, three new chalky white spots have appeared near the gum, without a cavity. She wants Icon this week, and whitening next week.",
    "ask": "Which plan is right?",
+   "hint": "What do three new lesions in one year say about her risk?",
    "options": [
     {
-     "text": "Low risk: she is educated, regular and has a normal flow, so Icon and whitening can start now",
+     "text": "Low risk: start with Icon and whitening now",
      "why": "Education and check-ups lower the risk in general. Her new lesions show that the balance has already changed."
     },
     {
-     "text": "At risk: change the diet and support the saliva first, then infiltrate suitable spots and whiten later",
+     "text": "At risk: change the diet first, then infiltrate, and whiten later",
      "why": "New lesions, constant acid and poor buffering put her at risk. The disease is treated before the color, and active caries comes before bleaching."
     },
     {
-     "text": "Needs operative care: restore the three spots now, then whiten, and correct the shade of the fillings",
+     "text": "Operative care: restore the three spots, then whiten",
      "why": "The spots are not cavitated, so there is nothing to cut. The composites would also not whiten."
     },
     {
-     "text": "At risk: infiltrate the spots this week to stop them, whiten next week, and then work on the diet",
+     "text": "At risk: infiltrate now, whiten next week, and then change the diet",
      "why": "The category is right, but infiltration does not replace risk control, and whitening should not come before the caries is managed."
     }
    ],
@@ -2559,23 +2579,24 @@ window.EXAM = {
     "Surface texture",
     "Instrumental shade measurement"
    ],
-   "case": "A composite veneer on the left central incisor looks “whiter and bigger” than the right one. An instrument measures almost the same L*, a* and b* values on both teeth, and the difference is below what the eye can see. The real widths are equal. The face of the veneer is flat and highly polished. The natural tooth has soft lobes, and its line angles are closer together. The dentist wants to resurface the veneer in a darker shade.",
+   "case": "A composite veneer on the left central incisor looks “whiter and bigger” than the right incisor. An instrument measures the same color on both teeth, and their real widths are equal. The face of the veneer is flat and highly polished, and its line angles are far apart. The natural tooth has soft lobes, and its line angles are closer together. The dentist wants to resurface the veneer in a darker shade.",
    "ask": "What do you advise?",
+   "hint": "The color is the same. What else can make a tooth look bigger and brighter?",
    "options": [
     {
-     "text": "Keep the shade: move the line angles farther apart, add fine horizontal lines, then polish again",
+     "text": "Keep the shade: move the line angles apart, and add horizontal lines",
      "why": "The shade should stay, but both of these changes make a tooth look even wider."
     },
     {
-     "text": "Keep the shade: cover the flat face with a translucent layer, then polish it to a high gloss",
+     "text": "Keep the shade: add a translucent layer, and polish it to a high gloss",
      "why": "The missing features are form and texture. Another flat, glossy layer keeps the problem."
     },
     {
-     "text": "Follow his plan: in the esthetic zone, the eye is more reliable than an instrument reading",
+     "text": "Use a darker shade, because the eye is more reliable than an instrument",
      "why": "Visual matching is the subjective method. The eye sees a real difference here, but its cause is the shape."
     },
     {
-     "text": "Keep the shade: bring the line angles closer, add lobes and texture, then polish again",
+     "text": "Keep the shade: bring the line angles closer, and add lobes and texture",
      "why": "The numbers show that the color is right. A flat face with line angles far apart reflects more light and looks wider."
     }
    ],
@@ -2687,21 +2708,22 @@ window.EXAM = {
    ],
    "case": "Two upper central incisors will receive new veneers. The patient finds them short and wide. They cannot be made longer, because the lower incisors touch their edges in every forward movement. The gum level will not be changed. The technician asks how to give an impression of length.",
    "ask": "Which instructions are right?",
+   "hint": "Start with the lines: which ones suggest height, vertical or horizontal?",
    "options": [
     {
-     "text": "Lengthen the contact between the two teeth, close the incisal embrasures and incline the ends lingually",
+     "text": "Lengthen the contact between the two teeth, and close the incisal embrasures",
      "why": "This is the recipe for making a long tooth look shorter."
     },
     {
-     "text": "Slope each edge upwards, away from the corner where the two teeth meet, and use soft horizontal grooves",
+     "text": "Slope the edges upwards away from the midline, and add horizontal grooves",
      "why": "The edges are right, but horizontal features accentuate width and reduce the impression of height."
     },
     {
-     "text": "Slope each edge upwards, towards the contact between the two teeth, and use soft vertical ridges",
+     "text": "Slope the edges upwards towards the midline, and add soft vertical ridges",
      "why": "Edges that converge gingivally towards the shared contact make two teeth look shorter."
     },
     {
-     "text": "Slope each edge upwards, away from the corner where the two teeth meet, and use soft vertical ridges",
+     "text": "Slope the edges upwards away from the midline, and add soft vertical ridges",
      "why": "This emphasizes the central incisal region and suggests length. Vertical ridges accentuate height."
     }
    ],
@@ -2812,23 +2834,24 @@ window.EXAM = {
     "Recontouring or adding",
     "Occlusal interference"
    ],
-   "case": "A 38-year-old man wants you to shorten his left central incisor, which is 1 mm longer than the right one. The left tooth has thick enamel and a natural edge. The right one has a flat, shiny edge. When he slides his jaw to the side, a lower incisor leaves a heavy mark exactly there. On photos from five years ago, both teeth were equal.",
+   "case": "A 38-year-old man wants you to shorten his left central incisor, because it is 1 mm longer than the right one. On photos from five years ago, both teeth were equal. Today the left tooth has a natural edge. The right one has a flat, shiny edge, and a lower incisor leaves a heavy mark exactly there when he slides his jaw to the side.",
    "ask": "What is the best treatment?",
+   "hint": "Which of the two teeth has changed since the old photos, and why?",
    "options": [
     {
-     "text": "Correct the contact that wears the right tooth, then rebuild its edge with composite",
+     "text": "Correct the heavy contact, then rebuild the right edge with composite",
      "why": "The right tooth has become shorter. The cause is treated first, and an additive option is considered before a sound tooth is shortened."
     },
     {
-     "text": "Shorten the left tooth by half, and lengthen the right one by half, to share the change",
+     "text": "Shorten the left tooth by half, and lengthen the right one by half",
      "why": "It still cuts a sound tooth, and the harmful contact stays."
     },
     {
-     "text": "Shorten the left tooth within its thick enamel, because the reduction is small and safe",
+     "text": "Shorten the left tooth, because the reduction is small and safe",
      "why": "It is possible, but it cuts the healthy tooth, and the right one would continue to wear."
     },
     {
-     "text": "Rebuild the edge of the right tooth with composite, then correct the contact if it breaks",
+     "text": "Rebuild the right edge with composite, and correct the contact if it breaks",
      "why": "The addition is right, but the composite would meet the same force on its first day."
     }
    ],
@@ -2938,23 +2961,24 @@ window.EXAM = {
     "Limits of selective grinding",
     "Sensitivity after cutting"
    ],
-   "case": "A canine stands in the place of a missing lateral incisor. A dentist has filed it in three visits to make it look like a lateral. The tip is now flat, but the tooth still looks too dark, and it is too bulky near the gum. After the last visit it became sensitive to cold. The patient asks for one more visit.",
+   "case": "A canine stands in the place of a missing lateral incisor. A dentist has filed it in three visits to make it look like a lateral. The tip is now flat, but the tooth is still too dark, and too bulky near the gum. After the last visit it became sensitive to cold. The patient asks for one more visit of filing.",
    "ask": "What do you advise?",
+   "hint": "Can a file change the color of a tooth? And what does the new sensitivity warn you about?",
    "options": [
     {
-     "text": "One last visit: reduce the bulge near the gum, because contour is what this treatment changes",
+     "text": "File once more, only to reduce the bulge near the gum",
      "why": "The new sensitivity must be investigated first. More reduction may leave too little enamel."
     },
     {
-     "text": "Stop filing: cut fine vertical grooves in the enamel, so that the tooth looks narrower and lighter",
+     "text": "Stop filing: cut fine vertical grooves to make the tooth look lighter",
      "why": "Grooves would remove more sound enamel, and vertical lines do not make a tooth lighter."
     },
     {
-     "text": "Stop filing: assess the sensitivity, then plan the color, the contour and the gum level together",
+     "text": "Stop filing: assess the sensitivity, and make a complete new plan",
      "why": "Reshaping the tip is only one part of a canine substitution. Filing cannot change the color, and the new sensitivity is a warning."
     },
     {
-     "text": "Stop filing: bleach this tooth now, because the color is the only problem that is left",
+     "text": "Stop filing: bleach the tooth now, because only the color is left",
      "why": "The contour and the gum level also differ, and significant sensitivity is managed before bleaching."
     }
    ],
@@ -3065,23 +3089,24 @@ window.EXAM = {
     "Over-contour and overhang",
     "Gum irritation"
    ],
-   "case": "Six weeks ago a dentist closed a gap between two upper incisors with composite, without cutting the teeth. The color is good, and floss snaps through the contact. But the gum along both teeth is red and bleeds, although the patient cleans very well. A probe finds no ledge at the margins, and there is no pain with cold. Seen from the side, the composite bulges out just above the gum.",
+   "case": "Six weeks ago a dentist closed a gap between two upper incisors with composite, without cutting the teeth. The color is good, and floss snaps through the contact. But the gum along both teeth is red and bleeds, although the patient cleans very well. A probe finds no ledge at the margins. Seen from the side, the composite bulges out next to the gum.",
    "ask": "What is the cause, and what is the treatment?",
+   "hint": "There is no ledge and no gap. What is left, and can you simply remove some of it?",
    "options": [
     {
-     "text": "Too much contour: replace both restorations, because contour cannot be corrected later",
+     "text": "Too much contour: replace both restorations",
      "why": "The cause is right, but only an under-contoured restoration needs replacement, and even then composite accepts addition."
     },
     {
-     "text": "Reaction to free monomers: remove both restorations, because the tissue does not tolerate them",
+     "text": "Reaction to free monomers: remove both restorations",
      "why": "The cytotoxic reaction in the lecture is a pulp reaction in very deep cavities. Here nothing was cut."
     },
     {
-     "text": "Too much contour: reduce the bulk to a normal profile, then finish and polish it",
+     "text": "Too much contour: reduce the bulk, then polish it",
      "why": "An over-contoured restoration irritates the gum. It is reduced, finished and polished, not replaced."
     },
     {
-     "text": "Gingival overhang: replace both restorations, because a gross overhang cannot be polished",
+     "text": "Gingival overhang: replace both restorations",
      "why": "An overhang is a ledge at the margin. The probe finds none here."
     }
    ],
@@ -3182,24 +3207,25 @@ window.EXAM = {
     "Opaque shades",
     "Prediction of color"
    ],
-   "case": "The corner of a vital central incisor is rebuilt with composite. The shade was taken before isolation, in neutral light, and the dentin shade matches the neighbor. The tooth has no dark stain. After polishing, the corner looks grey, and most of all where the outer enamel layer is thickest. The dentist wants to cut back the outer layer and place an opaque shade under a new one.",
+   "case": "The corner of a vital central incisor is rebuilt with composite. The tooth itself is not dark or stained, and the dentin shade matches the neighbor. After polishing, the corner looks grey. It is greyest where the outer enamel layer is thickest. The dentist wants to cut back the outer layer and place an opaque shade under a new one.",
    "ask": "What do you advise?",
+   "hint": "Is there anything dark under the composite that must be hidden?",
    "options": [
     {
-     "text": "Follow his plan, because an opaque shade blocks the grey color that shines through",
+     "text": "Follow his plan, because an opaque shade blocks the grey color",
      "why": "Opaque shades block dark discoloration below. This tooth has none, and too much opaque looks unnatural."
     },
     {
-     "text": "Build a fuller dentin body and make the enamel layer thinner, without an opaque shade",
+     "text": "Make the enamel layer thinner, over a fuller dentin body",
      "why": "The thickness and translucency of the enamel shade influence the final value. There is nothing dark that needs to be masked."
     },
     {
-     "text": "Add a second enamel layer on top, because enamel shades give a tooth its brightness",
+     "text": "Add a second enamel layer on top, to make it brighter",
      "why": "The corner is greyest where the enamel layer is thickest. More of it makes the problem worse."
     },
     {
-     "text": "Choose a lighter dentin shade, because the tooth was still wet when the shade was taken",
-     "why": "The shade should be taken before the tooth dries, and the dentin shade already matches."
+     "text": "Choose a lighter dentin shade under the enamel layer",
+     "why": "The dentin shade already matches the neighbor. The thick, translucent layer over it makes the corner look grey."
     }
    ],
    "trap": "Grey composite is linked in every student’s mind with “use opaque”. First ask whether something dark lies below.",
@@ -3281,23 +3307,24 @@ window.EXAM = {
     "Marginal discoloration",
     "Refurbish, seal or replace"
    ],
-   "case": "Three years ago a composite was placed on an upper incisor. A photo from the same week shows a thin white line along one margin. Today there is a thin brown line in exactly the same place. The explorer does not catch, the composite is firm, and the radiograph is clear. The line does not run under the filling. The dentist writes: “Leakage. Replace.”",
-   "ask": "What is the most likely origin of the line, and what is the right treatment?",
+   "case": "Three years ago a composite was placed on an upper incisor. A photo from the same week shows a thin white line along one margin. Today there is a thin brown line in exactly the same place. The explorer does not catch, the composite is firm, the radiograph is clear, and the line does not run under the filling. The dentist writes: “Leakage. Replace.”",
+   "ask": "What is the most likely cause, and what is the right treatment?",
+   "hint": "The line was already there in the first week. What can happen to thin enamel during finishing?",
    "options": [
     {
-     "text": "Leakage after poor bonding: replace the filling, and use a rubber dam for the new one",
+     "text": "Leakage: replace the filling, under a rubber dam",
      "why": "The line was visible from the first week, it does not run under the filling, and nothing catches."
     },
     {
-     "text": "Enamel cracks from the first finishing, now stained: finish the margin with discs or seal it",
+     "text": "Old enamel cracks, now stained: finish the margin or seal it",
      "why": "The white line right after finishing was debris in thin enamel cracks. Such cracks break and turn brown over time."
     },
     {
-     "text": "Softening of the composite by hydrolysis: replace the filling with a more stable material",
+     "text": "Softening of the composite: replace it with a more stable material",
      "why": "The composite is firm, and the line lies in the enamel at the margin."
     },
     {
-     "text": "Secondary caries that began as a white spot: remove the caries, and repair this margin with composite",
+     "text": "Secondary caries: remove it, and repair the margin",
      "why": "The line appeared within a week, the surface is firm, and the radiograph is clear."
     }
    ],
@@ -3390,23 +3417,24 @@ window.EXAM = {
     "Bulk and marginal discoloration",
     "Finishing and polishing"
    ],
-   "case": "A smoker received four front composites in one long visit, all from the same syringe. Eight months later, three of them look good. The fourth was placed last. It is brown over its whole surface, and an explorer leaves a scratch on it. When you scrape a small area, the color below is normal. The margins are clean. The notes for the last tooth end with: “17:58, patient in a hurry.”",
+   "case": "A smoker received four front composites in one long visit, all from the same syringe. Eight months later, three of them look good. The fourth was placed last. It is brown over its whole surface, and an explorer leaves a scratch on it. Below the surface, the color is normal. The margins are clean. The notes for this tooth end with: “Patient in a hurry.”",
    "ask": "What is the best explanation and treatment?",
+   "hint": "He smokes with all four fillings. What was different for the last one?",
    "options": [
     {
-     "text": "A soft, rough surface layer: refinish and polish this filling, or resurface it",
+     "text": "A soft, rough surface layer: polish or resurface this filling",
      "why": "A scratchable surface with normal color below points to soft spots from air-inhibited polymerization and poor finishing. Only the surface is treated."
     },
     {
-     "text": "Tobacco stain: ask him to stop smoking, and polish all four fillings at the next recall",
+     "text": "Tobacco stain: ask him to stop smoking, and polish all four fillings",
      "why": "Smoking adds stain, but he smokes with all four fillings, and only one is brown and soft."
     },
     {
-     "text": "Marginal leakage: seal the margins of this filling, and check the bond at the next recall",
+     "text": "Marginal leakage: seal the margins of this filling",
      "why": "Leakage stains the margin. Here the margins are clean, and the stain covers the surface."
     },
     {
-     "text": "Bulk discoloration of the resin: replace this filling, because polishing cannot reach it",
+     "text": "Bulk discoloration: replace this filling",
      "why": "Below the surface, the color is normal. Bulk discoloration goes through the whole material."
     }
    ],
@@ -3511,21 +3539,22 @@ window.EXAM = {
    ],
    "case": "A ceramic veneer falls off in one piece after three weeks. All the resin cement has stayed on the tooth. The inner side of the veneer is clean and shiny. The patient had bleached her teeth one week before the bonding, and she grinds a little at night. The notes say: “Enamel etched. Bonding agent. Veneer cleaned with alcohol. Cemented with resin.”",
    "ask": "What explains the loss best?",
+   "hint": "The cement stayed on the tooth. Which side of the bond let go?",
    "options": [
     {
-     "text": "The peroxide from the bleaching weakened the bond of the resin to the enamel",
+     "text": "Peroxide from the bleaching weakened the bond to the enamel",
      "why": "Then the cement would have come off with the veneer, and the enamel would be clean."
     },
     {
-     "text": "The grinding tipped the veneer off, which is typical for parafunctional forces",
+     "text": "Grinding tipped the veneer off the tooth",
      "why": "The load may help, but it does not explain a perfectly clean ceramic surface."
     },
     {
-     "text": "Saliva reached the enamel during the bonding, which is typical for an early loss",
+     "text": "Saliva reached the enamel during the bonding",
      "why": "Contaminated enamel would lose the cement. Here the enamel kept all of it."
     },
     {
-     "text": "The ceramic was not prepared: no hydrofluoric acid, no air abrasion and no silane",
+     "text": "The ceramic was not prepared with acid and silane",
      "why": "The cement still holds on the tooth and let go of the ceramic, so the weak side is the veneer."
     }
    ],
@@ -3627,23 +3656,24 @@ window.EXAM = {
     "Ceramic or composite",
     "Etching agents"
    ],
-   "case": "The chipped edge of a veneer has been repaired three times in one year. Each time the notes say: “Air abrasion, hydrofluoric acid 90 seconds, rinse 60 seconds, dry, silane, bonding agent, cure, composite.” Every repair came off without any load, and the bite is free. Then you find the old laboratory slip: “Indirect resin composite veneer, shade A2.”",
-   "ask": "What do you do for the fourth repair?",
+   "case": "The chipped edge of a veneer has been repaired three times in one year. Each time the notes say: “Air abrasion, hydrofluoric acid, rinse, dry, silane, bonding agent, composite.” Every repair came off without any load, and the bite is free. Then you find the old laboratory slip: “Indirect resin composite veneer, shade A2.”",
+   "ask": "What do you change for the fourth repair?",
+   "hint": "What is this veneer made of, and which material is hydrofluoric acid for?",
    "options": [
     {
-     "text": "Replace it with a ceramic veneer, because an indirect composite veneer cannot be repaired by bonding",
+     "text": "Replace the veneer with ceramic, because composite veneers cannot be repaired",
      "why": "Indirect composite inlays, onlays and veneers can all be repaired. The three failures had another cause."
     },
     {
-     "text": "Add the new composite directly after roughening, because resin bonds to resin without other steps",
+     "text": "Add composite without any acid or silane, because resin bonds to resin",
      "why": "Direct addition works only on composite that has just been placed, with its oxygen-inhibited layer still untouched."
     },
     {
-     "text": "Roughen it, clean it with phosphoric acid for 30 seconds, then silane, bonding agent, cure and composite",
+     "text": "Use phosphoric acid in place of the hydrofluoric acid",
      "why": "The veneer is resin composite. The lecture describes phosphoric acid for this material, and hydrofluoric acid for ceramic."
     },
     {
-     "text": "Roughen it, use hydrofluoric acid for two minutes, then silane, bonding agent, cure and composite",
+     "text": "Use the same steps, but with a longer hydrofluoric acid time",
      "why": "A longer time does not make the wrong acid right."
     }
    ],
@@ -3746,23 +3776,24 @@ window.EXAM = {
     "Occlusal load",
     "Repair or change the plan"
    ],
-   "case": "A direct composite veneer on a lateral incisor has chipped three times in eight months. Each time, the repair stayed in place, and a new piece broke beside it. The repairs were done by the book: air abrasion, etching, silane, bonding agent, composite in layers. When the patient slides his jaw to the side, this lateral incisor touches first and gets a heavy mark.",
+   "case": "A direct composite veneer on a lateral incisor has chipped three times in eight months. Each time the repair stayed in place, and a new piece broke beside it. The repairs were done correctly, with air abrasion, etching, silane and bonding agent. When the patient slides his jaw to the side, this incisor touches first and gets a heavy mark.",
    "ask": "What is the right decision now?",
+   "hint": "The repairs hold. So is the problem the bond or the load?",
    "options": [
     {
-     "text": "Repair it again with the same protocol, because chipping is treated by repair whenever possible",
+     "text": "Repair it again in the same way, because repair is preferred",
      "why": "The rule is true, but three repairs in eight months show that the cause has not been treated."
     },
     {
-     "text": "Repair it again, but etch longer and use two layers of silane, to make the bond stronger",
+     "text": "Repair it again, with longer etching and two layers of silane",
      "why": "The bond did not fail. New pieces broke beside the repairs."
     },
     {
-     "text": "Replace it with a ceramic veneer now, because ceramic is less likely to chip under this contact",
+     "text": "Replace it with a ceramic veneer now",
      "why": "The lecture lists occlusal interference and heavy loading as risks for veneers in general."
     },
     {
-     "text": "Correct the heavy contact first, then repair; if the overload stays, choose another treatment",
+     "text": "Correct the heavy contact first, then repair the veneer",
      "why": "The bond of the repairs holds. The restoration breaks because the load is still there."
     }
    ],
@@ -3864,23 +3895,24 @@ window.EXAM = {
     "Light curing",
     "Shade and curing time"
    ],
-   "case": "In one visit, under one rubber dam, a dentist builds two similar molar composites for a man who grinds his teeth. The layers have the same thickness, and each one is cured for 20 seconds, “as always”. The first filling is in a light shade. The second is in a dark, opaque shade, chosen to hide an old amalgam stain. After five months the second one breaks in bulk. Its inside is soft, without bubbles. The bite marks on the two molars are similar.",
+   "case": "In one visit, under one rubber dam, a dentist places two similar molar composites in a man who grinds his teeth. He cures every layer for 20 seconds, “as always”. The first filling is in a light shade. The second is in a dark, opaque shade, to hide an old amalgam stain. After five months the second one breaks. Its inside is soft, without bubbles. The bite marks on both molars are similar.",
    "ask": "What is the main cause?",
+   "hint": "The bite, the rubber dam and the curing time were the same. What was different?",
    "options": [
     {
-     "text": "Moisture reached the second filling: saliva mixed with the layers and kept the composite soft",
+     "text": "Saliva reached the second filling",
      "why": "Both fillings were made under the same rubber dam, and only one is soft."
     },
     {
-     "text": "The dark, opaque material was not cured enough: its shade and thickness needed another exposure",
+     "text": "The dark, opaque composite was not cured enough",
      "why": "Poor light curing gives a low degree of conversion and low strength. There is no universal curing time for all materials."
     },
     {
-     "text": "The grinding overloaded the second filling: the same force broke the weaker of the two teeth",
+     "text": "The grinding overloaded the second filling until it broke",
      "why": "The force is the same on both. The soft inside shows that the material itself is weak."
     },
     {
-     "text": "The second filling had internal voids: trapped air lowered its strength until it broke in bulk",
+     "text": "Air bubbles weakened the second filling",
      "why": "Voids do weaken composite, but no bubbles were found inside."
     }
    ],
@@ -3982,23 +4014,24 @@ window.EXAM = {
     "Overhangs",
     "Bioclear"
    ],
-   "case": "Four upper incisors were built up in one visit. The dentist injected composite through a transparent silicone index that was made from a wax-up. The shape and the color are beautiful. Ten days later the gums bleed, floss cannot pass between two of the teeth, and a probe finds thin ledges near the gum. The bite is even. The dentist thinks that “the wrong brand of silicone” was used, and wants to repeat everything with Bioclear.",
+   "case": "Four upper incisors were built up in one visit. The dentist injected composite through a transparent silicone index that was made from a wax-up. The shape and the color are beautiful. Ten days later the gums bleed, floss cannot pass between two of the teeth, and a probe finds thin ledges near the gum. The dentist blames the index, and wants to repeat everything with Bioclear.",
    "ask": "What is the real problem, and what do you do?",
+   "hint": "In this technique, which step comes between curing and polishing?",
    "options": [
     {
-     "text": "Excess composite was left: replace all four restorations, because every overhang needs it",
+     "text": "Excess composite was left: replace all four restorations with new ones",
      "why": "The cause is right, but only gross gingival overhangs need replacement."
     },
     {
-     "text": "Excess composite was left: separate the teeth, smooth the thin ledges, and polish them now",
+     "text": "Excess composite was left: separate the teeth, then smooth and polish",
      "why": "The technique needs removal of excess and access for proximal finishing. Thin overhangs are smoothed and polished, not replaced."
     },
     {
-     "text": "The gum needs time: review in a month, because bleeding is normal after a long treatment",
+     "text": "The gums need time: review the patient in a month",
      "why": "Ledges and a closed space keep plaque in place. The gum cannot heal around them."
     },
     {
-     "text": "The index was wrong: repeat all four with Bioclear, because its silicone fits more closely",
+     "text": "The index was wrong: repeat all four restorations with Bioclear",
      "why": "Bioclear is a system of prefabricated matrices, not a silicone. The shape from the index was correct."
     }
    ],
@@ -4093,23 +4126,24 @@ window.EXAM = {
     "Adding to old composite",
     "Gum pain or pulp pain"
    ],
-   "case": "Since a molar received a large Class II composite two months ago, meat fibers pack between it and the next tooth. The patient has a dull, itching ache there, and the gum bleeds. Floss snaps firmly through the contact. The bitewing shows smooth margins without a ledge or caries. The tooth answers cold like its neighbors. When you dry the teeth, you see that the marginal ridge of the filling is clearly lower than the ridge of the next tooth. The rest of the filling is sound.",
+   "case": "Two months ago a molar received a large Class II composite. Since then food packs between it and the next tooth, and the gum there has a dull, itching ache and bleeds. Floss snaps firmly through the contact. The bitewing shows smooth margins without caries, and the tooth answers cold normally. The marginal ridge of the filling is clearly lower than the ridge of the next tooth. The rest of the filling is sound.",
    "ask": "What is the cause, and what is the treatment?",
+   "hint": "Floss snaps, so the contact is closed. What else can let food pack?",
    "options": [
     {
-     "text": "The ridges do not match: prepare the surface, and add composite to build up the low ridge",
+     "text": "The ridge is too low: add composite to build it up",
      "why": "Food impaction can also come from marginal ridges in disharmony. The filling is under-contoured, and composite accepts addition."
     },
     {
-     "text": "The ridges do not match: replace the filling, because an under-contoured filling cannot be corrected",
-     "why": "The cause is right, but composite is the exception to this rule. The rest of the filling is sound."
+     "text": "The ridge is too low: replace the whole filling",
+     "why": "The cause is right, but composite is the material that accepts addition, and the rest of the filling is sound."
     },
     {
-     "text": "The pulp is irritated by free monomers: remove the filling, protect the pulp, and restore again",
+     "text": "The pulp is irritated: remove the filling, and protect the pulp",
      "why": "The tooth answers cold normally, and the dull, itching ache with bleeding comes from the gum."
     },
     {
-     "text": "The contact is open: cut a box in the filling, and rebuild the contact with a sectional matrix",
+     "text": "The contact is open: rebuild it with a sectional matrix",
      "why": "Floss snaps firmly, so the contact is closed. This would open a place that works."
     }
    ],
@@ -4212,23 +4246,24 @@ window.EXAM = {
     "Gum bleeding",
     "Repair or replace"
    ],
-   "case": "The gum between two molars bleeds whenever the patient eats. Two professional cleanings helped for one week each. The contact is tight. The bitewing shows a smooth margin, without an overhang or caries. The tooth has an old Class II amalgam. Under 10X magnification you see a dark line across its narrow middle part, and the proximal part moves slightly when you press it. The pointed cusp of the opposing tooth bites exactly there.",
+   "case": "The gum between two molars bleeds whenever the patient eats. Two professional cleanings helped for only one week each. The contact is tight, and the bitewing shows no overhang and no caries. The tooth has an old Class II amalgam. Under magnification you see a dark line across its narrow middle part, and the proximal part moves when you press it. The pointed cusp of the opposing tooth bites exactly there.",
    "ask": "What is the best treatment?",
+   "hint": "What moves when you press it, and what hits it?",
    "options": [
     {
-     "text": "Clean the area a third time, and refer the patient to a periodontist if the bleeding comes back",
+     "text": "Clean the area again, and refer to a periodontist",
      "why": "The bleeding is caused by the moving fragment. No cleaning can stop it."
     },
     {
-     "text": "Place a new amalgam in the same cavity, with stronger condensation and a correct mercury ratio",
+     "text": "Place a new amalgam in the same cavity, with stronger condensation",
      "why": "Better handling helps, but the narrow part and the pointed cusp would break the next filling too."
     },
     {
-     "text": "Leave the stable part as a wall, prepare the loose part like a small cavity, and add new amalgam",
+     "text": "Repair only the loose part with new amalgam",
      "why": "This is the way to repair a small defect. Here the whole proximal part is loose, and the causes would remain."
     },
     {
-     "text": "Reduce the pointed cusp, round and widen the narrow part of the cavity, and place a new amalgam",
+     "text": "Reduce the cusp, widen the narrow part, and place a new amalgam",
      "why": "The proximal fragment of an isthmus fracture rocks and irritates the gum. The causes, a plunger cusp and a thin isthmus, are corrected before replacement."
     }
    ],
@@ -4329,24 +4364,25 @@ window.EXAM = {
     "Excess mercury",
     "Moisture control"
    ],
-   "case": "A zinc-containing amalgam breaks after four months. It stands slightly above the tooth, there is a V-shaped gap along the margins, and the broken surface is full of small bubbles. The notes are detailed: “Factory capsule, ratio correct. Mixing time as instructed. Small portions, strong condensation. Light burnishing. Margins 90 degrees. Cotton rolls, some bleeding from the gum.”",
-   "ask": "Which single mistake explains all the findings?",
+   "case": "A zinc-containing amalgam breaks after four months. It stands slightly above the tooth, there is a V-shaped gap along the margins, and the broken surface is full of small bubbles. The notes say: “Factory capsule, ratio correct. Mixing time as instructed. Strong condensation. Light burnishing. Cotton rolls, some bleeding from the gum.”",
+   "ask": "Which cause explains all the findings?",
+   "hint": "Read the notes line by line. Which step was not under control?",
    "options": [
     {
-     "text": "Creep and corrosion: they explain the raised surface and the broken margins together",
+     "text": "The amalgam aged by creep and corrosion",
      "why": "These are changes with age. This filling is only four months old."
     },
     {
-     "text": "Excess mercury: it explains the expansion, the weakness and the broken margins together",
-     "why": "It could, but the ratio, the mixing, the condensation and the burnishing were all correct."
+     "text": "There was too much mercury in the mix",
+     "why": "It also causes expansion and weakness, but the ratio, the mixing, the condensation and the burnishing were all correct."
     },
     {
-     "text": "Moisture in the amalgam: it explains the expansion and the bubbles at the same time",
+     "text": "Moisture reached the amalgam",
      "why": "Moisture during setting causes excessive expansion, and in zinc-containing amalgam it causes voids. The bleeding gum was not controlled."
     },
     {
-     "text": "Weak condensation: it explains the bubbles and also leaves too much mercury in the mix",
-     "why": "It could, but the notes describe small portions and strong condensation."
+     "text": "The condensation was too weak",
+     "why": "It can leave bubbles, but the notes describe strong condensation."
     }
    ],
    "trap": "Excess mercury is the famous answer for expansion. The notes exclude it line by line, and then mention the blood almost casually.",
@@ -4456,23 +4492,24 @@ window.EXAM = {
     "Adhesive systems",
     "Glass ionomer"
    ],
-   "case": "A man who grinds his teeth lost the same Class V composite twice. The first one stayed for four days, the second one for three days. The dentist blames the grinding and plans to change the adhesive. He isolates with cotton rolls and a saliva ejector. Two years ago, another dentist used the same composite in the next tooth, under a rubber dam. That tooth has the same lesion and the same wear, and its filling is still perfect.",
+   "case": "A man who grinds his teeth lost the same Class V composite twice, each time within four days. The dentist blames the grinding and plans to change the adhesive. He isolates with cotton rolls and a saliva ejector. Two years ago, another dentist placed the same composite in the next tooth, under a rubber dam. That tooth has the same lesion and the same wear, and its filling is still perfect.",
    "ask": "What should be changed for the third filling?",
+   "hint": "Compare the two teeth. What is the only difference?",
    "options": [
     {
-     "text": "Only the adhesive: a self-etch system tolerates heavy grinding better than etch-and-rinse",
+     "text": "The adhesive: use a self-etch system",
      "why": "Nothing in the lecture supports this. The neighbor proves that the materials can work in this mouth."
     },
     {
-     "text": "Only the material: glass ionomer is reliable in Class V and does not need a dry field",
+     "text": "The material: use glass ionomer",
      "why": "It performs well in Class V, but it is highly sensitive to moisture during the initial setting."
     },
     {
-     "text": "Only the isolation: keep the material and the adhesive, and bond under a rubber dam",
+     "text": "The isolation: bond under a rubber dam",
      "why": "A loss within days points to an error during bonding. The neighbor has the same load and the same material, but had a dry field."
     },
     {
-     "text": "Only the occlusion: forces from grinding tip a filling out of the cavity within some days",
+     "text": "The occlusion: reduce the forces from grinding",
      "why": "Forces can dislodge a filling, but the neighbor has carried the same forces for two years."
     }
    ],
@@ -4574,23 +4611,24 @@ window.EXAM = {
     "Cementation",
     "Longevity of indirect restorations"
    ],
-   "case": "The same ceramic onlay has come off a molar twice, each time in one piece. It is 2.4 mm thick over the cusps and has no crack. The old cement layer is thick and has washed out at the edges. The margins of the preparation are beveled. The dentist wants a new onlay with a thickness of 3 mm, “because ceramic fails by breaking”.",
+   "case": "The same ceramic onlay has come off a molar twice, each time in one piece. It is 2.4 mm thick over the cusps and has no crack. The old cement layer is thick and has washed out at the edges, and the margins of the preparation are beveled. The dentist wants a thicker onlay, “because ceramic fails by breaking”.",
    "ask": "What is the right correction?",
+   "hint": "Did the onlay break, or did it come loose?",
    "options": [
     {
-     "text": "Follow his plan, because a thicker onlay is heavier, more stable and less likely to come loose",
+     "text": "Follow his plan: make the onlay 3 mm thick",
      "why": "The onlay is already thicker than 2 mm and never broke. More thickness costs tooth and does not improve the seal."
     },
     {
-     "text": "Keep the thickness, and work on the margins: butt joints, a closer fit and careful cementation",
+     "text": "Keep the thickness: make butt joints, and improve the fit",
      "why": "Loss of retention is the predominant risk of partial ceramic restorations. Poor fit, bevels and worn cement explain this case."
     },
     {
-     "text": "Change to indirect composite, because it is known to last longer than ceramic or direct composite",
+     "text": "Change to indirect composite, because it lasts longer than ceramic",
      "why": "The lecture finds no advantage in longevity for indirect over direct composite, and it fails by caries and fracture."
     },
     {
-     "text": "Keep the thickness, and deepen the bevels, because a longer bevel hides and protects the cement",
+     "text": "Keep the thickness: make the bevels longer",
      "why": "Beveling is listed as a cause of marginal breakdown. A butt joint is needed at all margins."
     }
    ],
@@ -4682,23 +4720,24 @@ window.EXAM = {
     "Repair or replace",
     "Limits of bitewings"
    ],
-   "case": "A patient with good hygiene comes every six months. An upper premolar has an eight-year-old Class II composite. At the occlusal margin there is a small, soft, brown spot that is easy to reach. The dentist plans a repair and explains: “Localized occlusal caries, low risk, sound filling, regular patient.” You look at the bitewing, which he has not mentioned. There is a dark area under the gingival margin of the same filling.",
+   "case": "A patient with good hygiene comes every six months. An upper premolar has an eight-year-old Class II composite. At its occlusal margin there is a small, soft, brown spot that is easy to reach. The dentist plans a repair, because the caries is localized and the patient has a low risk. Then you look at the bitewing. There is also a dark area under the gingival margin of the same filling.",
    "ask": "What is the right treatment?",
+   "hint": "Can you reach the gingival caries of a premolar through a small repair?",
    "options": [
     {
-     "text": "Replace the whole composite, because the gingival caries is difficult to reach through a repair",
+     "text": "Replace the whole composite, because of the gingival caries",
      "why": "Cervical caries in premolars and molars is an indication for replacement. The occlusal spot is only the visible part of the problem."
     },
     {
-     "text": "Repair the occlusal margin, and seal the gingival margin with a resin sealant from the side",
+     "text": "Repair the occlusal margin, and seal the gingival margin with resin",
      "why": "Sealing is only for small gaps without caries."
     },
     {
-     "text": "Repair both areas, and reach the gingival caries from the cheek side, as in a front tooth",
+     "text": "Repair both areas, and reach the gingival one from the cheek side",
      "why": "Buccal or palatal access to a proximal area is described for anterior teeth. In a premolar the access is difficult."
     },
     {
-     "text": "Repair the occlusal margin now, and compare the gingival area on the next bitewing in a year",
+     "text": "Repair the occlusal margin, and check the gingival area in a year",
      "why": "The gingival area is probably larger than it looks on the bitewing. Caries is not a defect to be monitored."
     }
    ],
@@ -4800,23 +4839,24 @@ window.EXAM = {
     "DIFOTI",
     "Repair protocol for composite"
    ],
-   "case": "A composite in a lower molar has a very narrow gap along one occlusal margin. It looks clean, and the explorer does not sink in. The plan is to seal the gap with resin. But the patient feels sweet drinks at this place, and DIFOTI shows a dark zone in the tooth beside the gap. The bitewing is normal. The rest of the filling is sound.",
+   "case": "A composite in a lower molar has a very narrow gap along one occlusal margin. It looks clean, and the explorer does not sink in. The bitewing is normal, so the plan is to seal the gap with resin. But the patient feels sweet drinks at this place, and DIFOTI shows a dark zone in the tooth beside the gap. The rest of the filling is sound.",
    "ask": "What do you do?",
+   "hint": "Sealing is for a gap without caries. What do the sweet drinks and the DIFOTI picture suggest?",
    "options": [
     {
-     "text": "Open this margin, remove the caries completely, and repair that part of the filling",
+     "text": "Open the margin, remove the caries, and repair that part",
      "why": "The symptoms and the dark zone point to hidden caries at the margin. It is localized, occlusal and easy to reach."
     },
     {
-     "text": "Seal the gap and add fluoride varnish, because early caries can heal under a tight seal",
+     "text": "Seal the gap, and add fluoride varnish",
      "why": "Sealing in the lecture is for non-carious gaps. The caries is removed before the repair."
     },
     {
-     "text": "Replace the whole filling, because recurrent caries beside composite cannot be repaired",
+     "text": "Replace the whole filling, because caries beside composite cannot be repaired",
      "why": "Localized occlusal caries with easy access is repaired after complete caries removal."
     },
     {
-     "text": "Seal the gap as planned, because a normal bitewing excludes caries under this margin",
+     "text": "Seal the gap as planned, because the bitewing is normal",
      "why": "Radiographs have little value for early occlusal lesions, so a normal bitewing proves nothing here."
     }
    ],
@@ -4928,23 +4968,24 @@ window.EXAM = {
     "Conditions for a repair",
     "Infected and affected dentin"
    ],
-   "case": "An upper central incisor has a large proximal composite with a good color. At its palatal margin there is a soft spot. You plan a repair from the palatal side, because the access is good and the patient is a regular attender. When you open the area, soft caries runs under more than half of the filling, towards the facial surface. The remaining filling moves when you press it. The pulp answers normally.",
+   "case": "An upper central incisor has a large proximal composite with a good color. At its palatal margin there is a soft spot. You plan a repair, because the access is good. When you open the area, soft caries runs under more than half of the filling, and the remaining filling moves when you press it. The pulp answers normally.",
    "ask": "What do you do now?",
+   "hint": "A repair needs a sound rest. What do you know about the rest of this filling now?",
    "options": [
     {
-     "text": "Change the plan: remove the whole filling and prepare a full crown, because the caries has spread",
+     "text": "Remove the filling, and prepare a full crown, because the caries has spread",
      "why": "The filling must go, but a crown needs a clinical reason. The remaining tooth structure has not even been assessed."
     },
     {
-     "text": "Keep the plan: the access from the palatal side is good, so clean what you can reach and repair it",
+     "text": "Repair it as planned, because the access is good",
      "why": "Good access is not enough. The caries undermines the filling, and the remaining part is loose."
     },
     {
-     "text": "Change the plan: remove the whole filling, clean the cavity, and make a new layered composite",
+     "text": "Remove the whole filling and the caries, and place a new composite",
      "why": "The caries is extensive, and the rest of the filling is no longer sound. Both conditions for a repair have gone."
     },
     {
-     "text": "Keep the plan: leave the soft dentin under the facial part, and seal it with the new composite",
+     "text": "Repair it, and leave the soft dentin under the facial part",
      "why": "Infected dentin must be removed. A repair is done after complete removal of the caries."
     }
    ],
@@ -5057,23 +5098,24 @@ window.EXAM = {
     "Tarnish",
     "Composite and glass ionomer in risk patients"
    ],
-   "case": "A 44-year-old man has a dry mouth, poor plaque control and several new cavities. He wants all eight of his old amalgams replaced by white composite, “because they look old”. They are dull and dark, but their margins are tight, and none has caries. Two of them are in upper premolars that show when he smiles, but the enamel around them has a normal color. He says: “It is my wish, so it is an indication.”",
+   "case": "A 44-year-old man has a dry mouth, poor plaque control and several new cavities. He wants all eight of his old amalgams replaced by white composite, “because they look old”. They are dull and dark, but their margins are tight, and none has caries. Two of them are in upper premolars that show when he smiles. He says that his wish is reason enough.",
    "ask": "What is the best plan?",
+   "hint": "What is active in this mouth: the old amalgams or the caries?",
    "options": [
     {
-     "text": "Replace all eight with high-viscosity glass ionomer now, because it suits a high caries risk",
+     "text": "Replace all eight with glass ionomer now, because his caries risk is high",
      "why": "It suits high risk in Class I, III and V. In Class II it is only temporary, and sound fillings would still be lost."
     },
     {
-     "text": "Treat the disease first, polish the amalgams, and discuss the two visible premolars afterwards",
+     "text": "Treat the caries risk first, polish the amalgams, and discuss the premolars later",
      "why": "His caries risk threatens every new margin, above all in composite. Tight amalgams that are only tarnished can wait."
     },
     {
-     "text": "Refuse every replacement for good, because amalgam is the better material for this patient",
+     "text": "Refuse every replacement for good, because amalgam is the better material",
      "why": "The two visible teeth may be discussed when the disease is under control. A final refusal ignores his wish."
     },
     {
-     "text": "Replace all eight with composite now, because the patient’s wish is a listed indication",
+     "text": "Replace all eight with composite now, because the patient’s wish is an indication",
      "why": "It is listed, but in this mouth composite is more prone to recurrent caries. The disease has to be controlled first."
     }
    ],
@@ -5202,23 +5244,24 @@ window.EXAM = {
     "Cusp coverage",
     "Tooth fracture"
    ],
-   "case": "A molar has a large failing composite that takes up three quarters of the distance between the cusps. The two lingual cusps are thin. The pulp is healthy, and there is no caries. The patient chews hard. He wants to pay for an indirect composite onlay, because he was told that “it lasts longer than a direct one”. His brother, also a dentist, tells him: “There is no difference, so take a direct filling of the same size.”",
+   "case": "A molar has a large failing composite that takes up three quarters of the distance between the cusps. The two lingual cusps are thin. The pulp is healthy, and the patient chews hard. He wants to pay for an indirect composite onlay, because “it lasts longer than a direct one”. His brother, also a dentist, tells him: “There is no difference, so take a direct filling of the same size.”",
    "ask": "Who is right?",
+   "hint": "What can an onlay do for the thin cusps that a direct filling of the same size cannot?",
    "options": [
     {
-     "text": "Neither: an onlay is a good choice because it covers the thin cusps, not because it lasts longer",
+     "text": "Neither: the onlay is right, but because it covers the thin cusps",
      "why": "Longevity is similar for direct and indirect composite. The reason for the onlay is protection of weak cusps."
     },
     {
-     "text": "The patient: an indirect composite is made outside the mouth, so it lasts longer than a direct one",
+     "text": "The patient: the onlay is right, because indirect composite lasts longer",
      "why": "The lecture finds no difference in longevity, whatever the material or the tooth."
     },
     {
-     "text": "The brother: longevity is the same, so a direct composite of the same size is the better choice",
+     "text": "The brother: both last equally long, so a direct filling is better",
      "why": "The first half is right. But a filling of this size, without cover, leaves the thin cusps at risk of fracture."
     },
     {
-     "text": "The brother: bonded composite holds thin cusps together, so covering them is not necessary",
+     "text": "The brother: bonding holds the thin cusps, so they need no cover",
      "why": "Weak cusps without cover are a listed cause of tooth fracture with composite as well."
     }
    ],
@@ -5320,23 +5363,24 @@ window.EXAM = {
     "Caries risk over time",
     "Bioactive composite"
    ],
-   "case": "Eighteen months ago, a man with a dry mouth and many cavities received a high-viscosity glass ionomer in a Class II cavity, “until his risk is under control”. Since then his saliva and his plaque control have improved, and he has had no new lesion for a year. The marginal ridge of the filling has broken twice, and each time it was refilled with the same material. There is no caries. The dentist wants to refill it again, “because glass ionomer is best for a high-risk patient”.",
+   "case": "Eighteen months ago, a man with a dry mouth and many cavities received a high-viscosity glass ionomer in a Class II cavity, “until his risk is under control”. Since then his saliva and plaque control have improved, and he has had no new lesion for a year. The marginal ridge of the filling has broken twice and was refilled each time. The dentist wants to refill it again, “because he is a high-risk patient”.",
    "ask": "What do you advise?",
+   "hint": "Why was this filling meant to be temporary? Is that reason still there?",
    "options": [
     {
-     "text": "Refill it with the same material, but in a deeper cavity, so that the thicker ridge can hold",
+     "text": "Refill it with glass ionomer in a deeper cavity, so that the ridge can hold",
      "why": "This removes sound tooth and does not change the low flexural strength of the material."
     },
     {
-     "text": "Leave the broken ridge and monitor it, because there is no caries and he cleans well now",
+     "text": "Leave the broken ridge and monitor it, because there is no caries",
      "why": "A broken marginal ridge means an open contact or food impaction. It is not a very minor flaw."
     },
     {
-     "text": "Place the definitive restoration now, because the reason for the temporary one has gone",
+     "text": "Place the definitive restoration now, because his risk is under control",
      "why": "The material was a good choice for the first phase. In Class II it is considered temporary, and its breaks show why."
     },
     {
-     "text": "Refill it with the same material, because a patient with his history always stays at high risk",
+     "text": "Refill it with glass ionomer, because he always stays at high risk",
      "why": "The risk is assessed again, and it has changed. The filling does not fail because of caries, but because it is brittle."
     }
    ],
@@ -5437,23 +5481,24 @@ window.EXAM = {
     "Galvanic pain",
     "Amalgam tattoo"
    ],
-   "case": "Ten days ago a 39-year-old man received an amalgam in a lower molar. Cold hurts for one second, a little less each day. An old metal onlay stands opposite, but there is no shock when the teeth meet, and the bite marks are even. He has also found a flat, blue-grey spot on the gum beside another old amalgam. A photo from six years ago shows the same spot with the same size. He asks you to “take out everything that is poisoning me”.",
+   "case": "Ten days ago a 39-year-old man received an amalgam in a lower molar. Cold hurts for one second, a little less each day. The bite is even. An old metal onlay stands opposite, but he feels no shock when the teeth meet. He has also found a flat, blue-grey spot on the gum beside another old amalgam. A photo from six years ago shows the same spot with the same size.",
    "ask": "Which finding needs treatment today?",
+   "hint": "Ask the same question for each finding: is it getting worse, or is it fading or stable?",
    "options": [
     {
-     "text": "The new amalgam: replace it over a base, because cold pain shows that the dentin is not protected",
+     "text": "The new amalgam: replace it over a base",
      "why": "A procedural error is suspected when the pain lingers or does not fade. His pain is short and becomes weaker."
     },
     {
-     "text": "None: the cold pain is fading, the metals cause no symptoms, and the spot is an amalgam tattoo",
-     "why": "Short cold pain after a recent amalgam usually fades. The spot is stable pigment beside a restored tooth. Explain and review."
+     "text": "None of them: explain the findings, and review him",
+     "why": "Short cold pain after a recent amalgam usually fades. The two metals cause no symptoms, and the stable spot beside a restored tooth is an amalgam tattoo."
     },
     {
-     "text": "The metal contact: change one of the two, because dissimilar metals always produce galvanic pain",
+     "text": "The metal contact: change one of the two metals",
      "why": "Galvanic pain is a shock at the moment of contact. He does not feel any."
     },
     {
-     "text": "The spot on the gum: replace the old amalgam, because the spot shows that it is corroding now",
+     "text": "The spot on the gum: replace the amalgam beside it",
      "why": "A tattoo is foreign pigment in the mucosa. Corrosion shows pits and broken margins on the filling."
     }
    ],
@@ -5556,23 +5601,24 @@ window.EXAM = {
     "Fissure sealing",
     "Preventive resin restoration"
    ],
-   "case": "A 45-year-old woman with a low caries risk has a deep fissure in a molar. The surface is intact, but the explorer sticks. On a bitewing there is a faint shadow under the fissure, and an AI program marks it as caries, with a confidence of 71%. The DIAGNOdent values over the last eighteen months were 12, 13 and 12. A colleague plans a preventive resin restoration.",
+   "case": "A 45-year-old woman with a low caries risk has a deep fissure in a molar. The surface is intact, but the explorer sticks. A bitewing shows a faint shadow under the fissure, and an AI program marks it as caries, with a confidence of 71%. The DIAGNOdent values over the last eighteen months were 12, 13 and 12. A colleague plans a preventive resin restoration.",
    "ask": "What do you recommend?",
+   "hint": "What do the three DIAGNOdent values tell you about activity?",
    "options": [
     {
-     "text": "Seal the fissure without cutting, and continue to follow the DIAGNOdent values",
+     "text": "Seal the fissure without cutting, and follow the DIAGNOdent values",
      "why": "The values are stable, so there is no sign of activity. A pit that catches without signs of caries is sealed."
     },
     {
-     "text": "Leave the fissure as it is, because a patient with a low caries risk needs no treatment",
+     "text": "Leave the fissure as it is, because her caries risk is low",
      "why": "A low risk is good news, but a deep fissure that catches is still a susceptible site and can be sealed."
     },
     {
-     "text": "Make the preventive resin restoration, because three separate signs point to caries",
+     "text": "Make the preventive resin restoration, because three signs point to caries",
      "why": "This design removes fissure caries. The three signs are weak here and may all be false."
     },
     {
-     "text": "Infiltrate the fissure with low-viscosity resin, because its surface is not cavitated",
+     "text": "Infiltrate the fissure with low-viscosity resin",
      "why": "Resin infiltration is described for smooth and proximal surfaces, not for a deep fissure without caries."
     }
    ],
@@ -5701,23 +5747,24 @@ window.EXAM = {
     "Pulp protection",
     "Free monomers"
    ],
-   "case": "A dentist works in deep caries in a lower molar. The pulp is healthy. He paints the red dye on the floor and answers a phone call for five minutes. Then he rinses for two seconds. The whole floor is pink, also where the dentin is firm. The deepest part is very close to the pulp. He picks up the bur again, to remove “everything that is red”.",
+   "case": "A dentist works in deep caries in a lower molar. The pulp is healthy. He leaves the red dye on the floor for five minutes, and then rinses for only two seconds. The whole floor is pink, also where the dentin is firm. The deepest part is very close to the pulp. He picks up the bur again, to remove “everything that is red”.",
    "ask": "What should he do?",
+   "hint": "How long should the dye stay, and how well must it be rinsed?",
    "options": [
     {
-     "text": "Remove what is red until he reaches the pulp, then start root canal treatment in this visit",
+     "text": "Remove everything that is red down to the pulp, then start root canal treatment",
      "why": "Black’s approach accepted this. The conservative approach protects a pulp without signs of pulpitis or degeneration."
     },
     {
-     "text": "Remove everything that is red now, because any color after rinsing shows infected dentin",
+     "text": "Remove everything that is red now, because red means infected",
      "why": "This is true after one minute and an adequate rinse. Here it would remove sound dentin and may expose the pulp."
     },
     {
-     "text": "Stop here, keep the whole floor, and place composite directly on it, because the pulp is healthy",
+     "text": "Stop here, and place composite directly on the pink floor",
      "why": "Infected dentin may still be present, and free monomers can irritate the pulp in a very deep cavity."
     },
     {
-     "text": "Rinse it well and repeat the test with one minute of contact, then remove only what stays red",
+     "text": "Rinse well, repeat the test for one minute, and remove what stays red",
      "why": "The dye was left too long and hardly rinsed, so the color means nothing. The test is only valid if it is done correctly."
     }
    ],
@@ -5828,23 +5875,24 @@ window.EXAM = {
     "Sealing sound pits",
     "Black and today"
    ],
-   "case": "A lower molar has a small proximal lesion with a cavity. The contact is narrow, and there is no old filling. A student plans a simple box with bonded composite, “to save the occlusal surface”. You dry the tooth. The distal part of the central fissure is brown and soft, and the softness runs towards the lesion. The mesial pit is deep and catches the explorer, but it is hard and clean.",
+   "case": "A lower molar has a small proximal lesion with a cavity. The contact is narrow, and there is no old filling. A student plans a simple box with bonded composite. Then you dry the tooth. The distal part of the central fissure is brown and soft, and the softness runs towards the lesion. The mesial pit is deep and catches the explorer, but it is hard and clean.",
    "ask": "Which preparation is right?",
+   "hint": "Which part of the occlusal surface is carious, and which part is only deep?",
    "options": [
     {
-     "text": "A tunnel from the fossa to the lesion, and a sealant over the soft fissure and the mesial pit",
+     "text": "A tunnel to the lesion, and a sealant over the soft fissure and the deep pit",
      "why": "Soft caries would stay in the fissure, and it runs towards the area that the tunnel wants to keep."
     },
     {
-     "text": "The simple box for the lesion, and a sealant over the soft fissure and the deep mesial pit",
+     "text": "A simple box, and a sealant over the soft fissure and the deep pit",
      "why": "The soft fissure is carious. A sealant is for pits that catch without signs of caries."
     },
     {
-     "text": "One Class II that joins the soft fissure and the lesion, and a sealant in the mesial pit",
+     "text": "A Class II that includes the soft fissure, and a sealant in the mesial pit",
      "why": "A simple box needs a sound occlusal fissure. The outline follows the caries, and the sound pit is sealed."
     },
     {
-     "text": "One conservative Class II that includes the soft fissure, the lesion and the deep mesial pit",
+     "text": "A Class II that includes the soft fissure and the mesial pit",
      "why": "The mesial pit has no caries. Including it would be extension for prevention."
     }
    ],
@@ -5954,23 +6002,24 @@ window.EXAM = {
     "Box and tunnel",
     "Lost teeth and drifting"
    ],
-   "case": "A 26-year-old man lost a lower first molar last month. The premolar in front of the gap has a small cavity on its distal surface, which now lies open to view. The marginal ridge and the occlusal surface are sound, and the gums are healthy. A bridge is planned for next year. A student wants to wait, and then restore the premolar through the occlusal surface when the bridge is made.",
+   "case": "A 26-year-old man lost a lower first molar last month. The premolar in front of the gap has a small cavity on its distal surface, which now lies open to view. The marginal ridge and the occlusal surface are sound. A bridge is planned for next year. A student wants to wait, and restore the premolar when the bridge is made.",
    "ask": "What is the best treatment?",
+   "hint": "From which direction can you reach the cavity without cutting sound tooth?",
    "options": [
     {
-     "text": "Restore it now with a tunnel from the fossa, because it also keeps the marginal ridge",
+     "text": "Restore it now with a tunnel from the fossa",
      "why": "It keeps the ridge, but it cuts sound occlusal enamel and is controversial. The lesion is already open from the side."
     },
     {
-     "text": "Wait as he suggests, because the lesion is small and the bridge will need the same access",
+     "text": "Wait, and restore it when the bridge is made",
      "why": "A cavity progresses. The lecture also warns that neighbors may change their position after a tooth is lost."
     },
     {
-     "text": "Restore it now with a simple box from the top, because he is young and the lesion is small",
+     "text": "Restore it now with a simple box from the top",
      "why": "The box is meant for a narrow contact. Here there is no contact, and the marginal ridge would be cut for nothing."
     },
     {
-     "text": "Restore it now with a slot from the side, because the lesion can be reached directly",
+     "text": "Restore it now with a slot from the side",
      "why": "Easy access from the side is an indication for the slot at any age. The ridge and the occlusal surface stay untouched."
     }
    ],
@@ -6072,23 +6121,24 @@ window.EXAM = {
     "Undermined ridge",
     "Glass ionomer"
    ],
-   "case": "You plan a tunnel in an upper premolar, to save its marginal ridge. The proximal enamel has a small cavity. When you open the fossa, you see that caries has hollowed out the ridge, so that only a thin shell of enamel is left. DIFOTI shows a dark fracture line across it. The patient chews hard. A student says: “Go on, a conservative dentist never removes a ridge.”",
+   "case": "You plan a tunnel in an upper premolar, to save its marginal ridge. The proximal enamel has a small cavity. When you open the fossa, you see that caries has hollowed out the ridge, so that only a thin shell of enamel is left. DIFOTI shows a fracture line across it, and the patient chews hard. A student says: “Go on, a conservative dentist never removes a ridge.”",
    "ask": "What do you do?",
+   "hint": "A tunnel is meant to save a strong ridge. Is this one still strong?",
    "options": [
     {
-     "text": "Finish the tunnel, and fill it with highly viscous glass ionomer, which will support the ridge",
+     "text": "Finish the tunnel, and support the ridge with glass ionomer",
      "why": "This is the suggested material for tunnels, but it is brittle and cannot replace the dentin under a cracked ridge."
     },
     {
-     "text": "Finish the tunnel as a partial tunnel, and leave the proximal enamel to hold the ridge in place",
+     "text": "Finish it as a partial tunnel, and keep the proximal enamel",
      "why": "The proximal enamel is cavitated. It can stay only if it is not carious and is supported by sound dentin."
     },
     {
-     "text": "Remove the weak ridge, and restore the tooth with a conservative Class II in bonded composite",
+     "text": "Remove the weak ridge, and make a conservative Class II",
      "why": "A tunnel makes sense only if the ridge is not undermined. A cracked shell without dentin is weak tooth structure."
     },
     {
-     "text": "Close the fossa with a sealant, and reach the lesion with a slot from the cheek side instead",
+     "text": "Seal the fossa, and make a slot from the cheek side",
      "why": "The slot also depends on a sound ridge, and caries under the ridge would stay."
     }
    ],
@@ -6199,23 +6249,24 @@ window.EXAM = {
     "Root caries",
     "Glass ionomer"
    ],
-   "case": "A 73-year-old man refused drilling. Three and a half months ago, a soft root lesion was treated with ozone for 10 seconds, and he has used the home care kit every day. Today the lesion is hard and smooth, but dark brown and slightly hollow, so that food stays in it. Dentist A wants to cut out “all the brown dentin”. Dentist B wants to repeat the ozone until the normal color comes back. The patient has a high caries risk.",
+   "case": "A 73-year-old man refused drilling. Three and a half months ago, a soft root lesion was treated with ozone, and he has used the home care kit every day. Today the lesion is hard and smooth, but dark brown and slightly hollow, so that food stays in it. One dentist wants to cut out the brown dentin. Another wants to repeat the ozone until the normal color comes back. The caries risk is high.",
    "ask": "What is the right next step?",
+   "hint": "What decides whether dentin must go: its color or its hardness?",
    "options": [
     {
-     "text": "Repeat the ozone and the home care for three more months, because the color shows activity",
+     "text": "Repeat the ozone and the home care for three more months",
      "why": "The lesion is hard and smooth. A normal color is not the goal of the treatment, and food still collects in the hollow."
     },
     {
-     "text": "Keep the hard, dark dentin, and restore the lost shape now with high-viscosity glass ionomer",
+     "text": "Keep the hard dentin, and restore the hollow with glass ionomer",
      "why": "The tissue has had its time to remineralize and is now hard. The hollow can be restored, and this material suits a high caries risk in Class V."
     },
     {
-     "text": "Leave the lesion without any restoration, because hard tissue needs no treatment or review",
+     "text": "Leave the lesion without a restoration or a review",
      "why": "The hollow collects food in a patient at high risk, and close follow-up is always part of the plan."
     },
     {
-     "text": "Cut out the brown dentin first, then restore the lost shape with high-viscosity glass ionomer",
+     "text": "Cut out the brown dentin, then restore the hollow with glass ionomer",
      "why": "The material is right, but color is not the criterion. Hard, remineralized dentin is kept."
     }
    ],
@@ -6315,23 +6366,24 @@ window.EXAM = {
     "Air abrasion, laser and ultrasonic cutting",
     "Electrical caries monitor"
    ],
-   "case": "A patient does not want the drill. A molar has a small cavity: soft, brown enamel surrounds the entrance, and there is soft dentin below. A student uses the enzyme pronase for the whole lesion. After the correct time, the dentin is clean and firm. The brown ring of soft enamel at the entrance has not changed at all. The student says: “The enzyme only dissolves diseased tissue, so the ring must be sound.”",
+   "case": "A patient does not want the drill. A molar has a small cavity: soft, brown enamel surrounds the entrance, and there is soft dentin below. A student uses the enzyme pronase for the whole lesion. Afterwards the dentin is clean and firm, but the brown ring of soft enamel has not changed at all. The student says: “The enzyme dissolves only diseased tissue, so the ring must be sound.”",
    "ask": "What do you answer?",
+   "hint": "Which tissue can pronase digest, and which one can it not?",
    "options": [
     {
-     "text": "The ring is still carious: use a laser, because it removes large amounts of enamel fast",
+     "text": "The ring is carious: use a laser, because it cuts a lot of enamel fast",
      "why": "Lasers are inefficient at removing large amounts of enamel and dentin, and they generate a lot of heat."
     },
     {
-     "text": "The ring is still carious: pronase cannot remove enamel, so take it away with air abrasion",
+     "text": "The ring is carious: remove it with air abrasion",
      "why": "The enzyme digests carious dentin only. It has no effect on enamel, sound or carious."
     },
     {
-     "text": "The ring is sound: keep it, and restore the tooth, because the enzyme is selective",
+     "text": "The ring is sound: keep it, and restore the tooth",
      "why": "The enzyme is selective for dentin. Soft, brown enamel is a clinical sign that it cannot judge."
     },
     {
-     "text": "The ring is still carious: apply the enzyme again and leave it for a longer time",
+     "text": "The ring is carious: apply the enzyme again for longer",
      "why": "The first part is right, but no amount of time gives the enzyme an effect on enamel."
     }
    ],
@@ -6433,23 +6485,24 @@ window.EXAM = {
     "Class imbalance in AI",
     "Accuracy of AI"
    ],
-   "case": "An AI program reads the bitewings of a 13-year-old boy and marks 21 teeth as carious. On every tooth, the enamel looks much less dense than normal. In the mouth, the newest teeth have enamel of almost normal thickness, but it is soft. It breaks away within months, even on smooth surfaces that are clean. He rarely eats sweets. The company answers that its program reached 96% accuracy in studies.",
+   "case": "An AI program reads the bitewings of a 13-year-old boy and marks 21 teeth as carious. On every tooth, the enamel looks much less dense than normal. In the mouth, the newest teeth have enamel of almost normal thickness, but it is soft and breaks away within months, even on clean, smooth surfaces. He rarely eats sweets. The company says that its program reached 96% accuracy in studies.",
    "ask": "What is the best explanation?",
+   "hint": "The enamel is thick enough, but soft. Is this a problem of quantity or of quality?",
    "options": [
     {
-     "text": "Rampant caries, because 21 wrong results are very unlikely with an accuracy of 96%",
+     "text": "Rampant caries, because the program is 96% accurate",
      "why": "The accuracy belongs to the patients in the studies. This boy is different, and clean smooth surfaces are lost too."
     },
     {
-     "text": "Molar-incisor hypomineralization, a condition that was probably rare among the training images",
+     "text": "Molar-incisor hypomineralization (MIH), which the program has rarely seen",
      "why": "MIH affects first permanent molars and sometimes incisors, not every tooth."
     },
     {
-     "text": "Hypoplastic amelogenesis imperfecta, a condition that was probably rare among the training images",
+     "text": "Hypoplastic amelogenesis imperfecta, which the program has rarely seen",
      "why": "The AI part is right, but hypoplastic enamel is thin from the start, and what remains is relatively hard."
     },
     {
-     "text": "Hypocalcified amelogenesis imperfecta, a condition that was probably rare among the training images",
+     "text": "Hypocalcified amelogenesis imperfecta, which the program has rarely seen",
      "why": "Near-normal thickness, low radiodensity and soft enamel that is quickly lost fit this type. AI is less reliable for conditions that it has seldom seen."
     }
    ],
@@ -6559,23 +6612,24 @@ window.EXAM = {
     "Overfitting",
     "Light for photos and shades"
    ],
-   "case": "A caries program was trained with photos from three dental schools. It reached 97% on its training photos, and 95% on 5,000 new photos from the same schools. In your clinic it reaches only 68%, and it fails with every type of lesion. Most of your patients are older than 70 and have many restorations. Your assistant takes the photos with a phone, under yellow light.",
+   "case": "A caries program was trained with photos from three dental schools. It reached 97% on its training photos, and 95% on 5,000 new photos from the same schools. In your clinic it reaches only 68%, with every type of lesion. Most of your patients are older than 70, with many restorations, and your assistant takes the photos with a phone, under yellow light.",
    "ask": "Which limitation is this?",
+   "hint": "It did well on new photos from the same schools. What is different in your clinic?",
    "options": [
     {
-     "text": "Overfitting: it has learned its training photos by heart, and fails with photos that are new",
+     "text": "Overfitting: it has learned its training photos by heart and fails with new ones",
      "why": "An overfitted program would also have failed with the 5,000 new photos from the schools."
     },
     {
-     "text": "Class imbalance: it has seen too few examples of one condition, and fails with that condition",
+     "text": "Class imbalance: it has seen one condition too rarely",
      "why": "It fails with every type of lesion, not with one rare condition."
     },
     {
-     "text": "Limited data: 5,000 photos are too few to train a deep learning system for the detection of caries",
+     "text": "Limited data: 5,000 photos are too few for training",
      "why": "The 5,000 photos were used for testing, not for training, and the result there was good."
     },
     {
-     "text": "Limited generalizability: it works well only under conditions like those of its training",
+     "text": "Limited generalizability: it works only in conditions like its training",
      "why": "It did well on new photos from the same schools, and failed when the patients and the setting changed."
     }
    ],
@@ -6686,23 +6740,24 @@ window.EXAM = {
     "Thickness of ceramic",
     "Premature contact"
    ],
-   "case": "A 59-year-old man has flat, worn teeth. An AI program designed a ceramic onlay for a molar, and you try it in before bonding. The margins fit well. Its cusps are high and steep, and it touches 0.4 mm before the other teeth. The ceramic is 2.1 mm thick over the cusps. The technician says: “The design is within 150 micrometers of natural anatomy. Bond it and grind the rest in the mouth.”",
+   "case": "A 59-year-old man has flat, worn teeth. An AI program designed a ceramic onlay for a molar, and you try it in before bonding. The margins fit well. But its cusps are high, and it touches 0.4 mm before the other teeth. The ceramic is 2.1 mm thick over the cusps. The technician says: “The design is within 150 micrometers of natural anatomy. Bond it, and grind the rest in the mouth.”",
    "ask": "What do you do?",
+   "hint": "How thick would the ceramic be after grinding, and what is the minimum over a cusp?",
    "options": [
     {
-     "text": "Do not bond it: have it redesigned for his worn bite, with at least 2 mm left over the cusps",
+     "text": "Do not bond it: have it redesigned for his worn bite",
      "why": "Grinding 0.4 mm would leave 1.7 mm of ceramic. The program built a young, healthy tooth into a worn mouth."
     },
     {
-     "text": "Bond it as it is, because his flat opposing teeth will adapt to the new cusps within weeks",
+     "text": "Bond it as it is, because his teeth will adapt",
      "why": "A premature contact causes pain, stress and fractures. It is removed, not awaited."
     },
     {
-     "text": "Grind 0.4 mm outside the mouth, polish it, and bond it, because the deviation is acceptable",
+     "text": "Grind 0.4 mm outside the mouth, polish it, then bond it",
      "why": "The place does not matter. The ceramic would still be thinner than 2 mm over the cusps."
     },
     {
-     "text": "Bond it first, then grind 0.4 mm and polish it, because contacts are checked after the bonding",
+     "text": "Bond it, then grind 0.4 mm in the mouth and polish it",
      "why": "Contacts are checked at the end, but this correction is planned from the start and leaves the ceramic too thin."
     }
    ],
@@ -6812,23 +6867,24 @@ window.EXAM = {
     "Extrinsic stains",
     "Indications for veneers"
    ],
-   "case": "A clinic uses a program that suggests a treatment from photos of front teeth. For 40 patients with brown stains, it suggested veneers 38 times. You learn that its training answers came from one cosmetic clinic, where almost every patient had paid for veneers. A 28-year-old smoker shows you his result: “Ten veneers.” His enamel is smooth and intact, the stains lie on the surface, and there is no caries.",
+   "case": "A program suggests a treatment from photos of front teeth. For 40 patients with brown stains, it suggested veneers 38 times. Its training answers came from one cosmetic clinic, where almost every patient had paid for veneers. A 28-year-old smoker shows you his result: “Ten veneers.” His enamel is intact, the stains lie on the surface, and there is no caries.",
    "ask": "What is wrong with the program, and what do you do for him?",
+   "hint": "Who taught the program? And where do his stains lie?",
    "options": [
     {
-     "text": "Its training data were biased: bleach his teeth first, because tobacco stains lie in the dentin",
+     "text": "Biased training data: bleach his teeth first",
      "why": "The first part is right, but his stains lie on the surface. Scaling and polishing comes first."
     },
     {
-     "text": "It is overfitted to photos: scale and polish his teeth first, then judge what remains",
+     "text": "Overfitting: scale and polish his teeth first",
      "why": "The treatment is right, but the program does what it was taught. The answers in its training were one-sided."
     },
     {
-     "text": "Its training data were biased: scale and polish his teeth first, then judge what remains",
+     "text": "Biased training data: scale and polish his teeth first",
      "why": "It learned the habits of one clinic, not the best treatment. Extrinsic stains are removed by the least invasive method."
     },
     {
-     "text": "It cannot generalize to smokers: offer veneers only for the four teeth that show the most",
+     "text": "Poor generalizability: make veneers only for four teeth",
      "why": "The number of veneers is not the problem. Healthy enamel with surface stains does not need any."
     }
    ],
@@ -6934,11 +6990,12 @@ window.EXAM = {
     "Trigeminal neuralgia",
     "Tests before treatment"
    ],
-   "case": "A 63-year-old woman has sudden attacks of electric pain in her upper right premolars. Each one lasts some seconds, and between the attacks she feels nothing. They start when she washes her face, brushes her teeth or talks. Cold on the teeth gives a normal, short answer. Tapping and biting on each cusp do not hurt, and the radiographs are normal. A root canal treatment of one premolar six weeks ago changed nothing. She now asks you to remove the tooth.",
+   "case": "A 63-year-old woman has sudden attacks of electric pain in her upper right premolars. Each one lasts some seconds, and between the attacks she feels nothing. They start when she washes her face or brushes her teeth. The cold test, the bite test, tapping and the radiographs are all normal. A root canal treatment of one premolar six weeks ago changed nothing. She now asks you to remove the tooth.",
    "ask": "What do you do?",
+   "hint": "Can washing the face start a toothache?",
    "options": [
     {
-     "text": "Remove the treated premolar, because the pain comes from a tooth that has failed twice",
+     "text": "Remove the treated premolar, because the treatment has failed",
      "why": "The tooth has not been shown to be the source. The pain would very probably continue without it."
     },
     {
@@ -6946,11 +7003,11 @@ window.EXAM = {
      "why": "Short electric attacks, started by a light touch, with normal teeth, point to a nerve. More dental treatment does not help."
     },
     {
-     "text": "Repeat the root canal treatment, because a missed canal explains pain that stays",
+     "text": "Repeat the root canal treatment, because a missed canal still causes pain",
      "why": "A missed canal does not cause attacks of some seconds after a touch on the face."
     },
     {
-     "text": "Cover both premolars with onlays, because cracks cause sharp pain that comes and goes",
+     "text": "Cover both premolars with onlays, because they are cracked",
      "why": "A crack hurts on biting. Here the bite test is negative, and washing the face starts the pain."
     }
    ],
@@ -7015,27 +7072,28 @@ window.EXAM = {
     "Maxillary sinusitis",
     "Tenderness of several teeth"
    ],
-   "case": "A 37-year-old man has had a dull, heavy pain on the upper left side for five days, since a bad cold. The second premolar and both molars hurt when he chews and when you tap them. The pain becomes stronger when he bends down to tie his shoes. All three teeth answer cold like the teeth on the other side. The first molar received a deep composite two months ago, without problems until now. He is sure that “the new filling has gone bad”.",
+   "case": "A 37-year-old man has had a dull, heavy pain on the upper left side for five days, since a bad cold. The second premolar and both molars hurt when you tap them. The pain becomes stronger when he bends down. All three teeth answer cold normally. The first molar received a deep composite two months ago, without problems until now. He is sure that “the new filling has gone bad”.",
    "ask": "What is the most likely source of the pain?",
+   "hint": "Three teeth hurt, and all three are vital. What do they have in common?",
    "options": [
     {
-     "text": "An infection at the root of the first molar: it explains the pain on tapping and chewing",
+     "text": "An infection at the root of the first molar",
      "why": "A tooth with an apical infection usually does not answer cold, and the pain is mostly limited to one tooth."
     },
     {
-     "text": "The new composite: a deep filling can irritate the pulp, and the pain spreads to its neighbors",
+     "text": "The pulp under the new, deep composite",
      "why": "An inflamed pulp would answer cold in an abnormal way. This molar answers normally."
     },
     {
-     "text": "A high contact on the new filling: it overloads the molar and the teeth beside it",
+     "text": "A high contact on the new composite",
      "why": "A high contact hurts from the first days on, mainly in one tooth, and bending does not change it."
     },
     {
-     "text": "The maxillary sinus: several teeth are tender, they are vital, and bending makes it worse",
+     "text": "The maxillary sinus above these teeth",
      "why": "A recent cold, a group of tender upper teeth with normal cold tests, and pain with lowering the head fit sinusitis."
     }
    ],
-   "trap": "There is a deep new filling on the same side, and the patient has already made the diagnosis. The other two teeth and the shoes do not fit.",
+   "trap": "There is a deep new filling on the same side, and the patient has already made the diagnosis. The other two teeth and the pain on bending do not fit.",
    "parts": [
     {
      "q": "Why do sinus problems hurt in the teeth?",
@@ -7096,23 +7154,24 @@ window.EXAM = {
     "Referred pain",
     "Irreversible pulpitis"
    ],
-   "case": "A 31-year-old man has had strong pain on the right side for two days. It comes by itself and wakes him at night. He points firmly to an upper molar with a large amalgam. This molar answers cold with a short, normal sensation. It is not tender, and its radiograph is normal. A lower second molar on the same side has a deep composite, and nobody has mentioned it. Cold on this tooth brings back exactly his pain, and it lasts for more than a minute.",
+   "case": "A 31-year-old man has had strong pain on the right side for two days. It comes by itself and wakes him at night. He points firmly to an upper molar with a large amalgam. This molar answers cold normally, is not tender, and has a normal radiograph. A lower molar on the same side has a deep composite. Cold on this tooth brings back exactly his pain, and it lasts for more than a minute.",
    "ask": "What is the diagnosis, and which tooth do you treat?",
+   "hint": "Which tooth gave him back his own pain in the test, and for how long?",
    "options": [
     {
-     "text": "Irreversible pulpitis of the lower molar, with referred pain: treat the lower molar",
+     "text": "Irreversible pulpitis of the lower molar: treat the lower molar",
      "why": "Spontaneous and lingering pain comes from an inflamed pulp. The test that brings back his own pain shows the source."
     },
     {
-     "text": "Reversible pulpitis of the lower molar: replace its filling and protect the pulp",
+     "text": "Reversible pulpitis of the lower molar: replace its filling",
      "why": "The tooth is right, but pain that comes by itself, wakes him and lingers is not reversible."
     },
     {
-     "text": "Irreversible pulpitis of the upper molar: treat the tooth that he shows you so clearly",
+     "text": "Irreversible pulpitis of the upper molar: treat the upper molar",
      "why": "Its tests are normal. A patient with pulpitis often cannot name the right tooth."
     },
     {
-     "text": "A crack in the upper molar under the large amalgam: cover its cusps with an onlay",
+     "text": "A crack in the upper molar: cover its cusps with an onlay",
      "why": "He has no pain on biting, and the cold test points clearly to another tooth."
     }
    ],
@@ -7177,23 +7236,24 @@ window.EXAM = {
     "Vertical root fracture",
     "Pocket patterns"
    ],
-   "case": "A 55-year-old woman has mild discomfort on chewing and a small swelling on the gum beside a lower premolar. The tooth has a post, a crown and a root filling that is eight years old. The crown margin is good. The probe goes in 9 mm at one single point on the cheek side, and 2 to 3 mm everywhere else in the mouth. The radiograph shows a dark halo along one side of the root and around its tip. Two deep cleanings of this pocket have not helped.",
+   "case": "A 55-year-old woman has mild discomfort on chewing and a small swelling on the gum beside a lower premolar. The tooth has a post, a crown with a good margin, and an old root filling. The probe goes in 9 mm at one single point, and only 2 to 3 mm everywhere else in the mouth. The radiograph shows a dark halo along one side of the root and around its tip. Two deep cleanings have not helped.",
    "ask": "What is the most likely diagnosis?",
+   "hint": "How many deep points are there in this mouth? And what can a post do to a root?",
    "options": [
     {
-     "text": "Periodontitis at this tooth: the pocket is deep, and the bone has been lost along the root",
+     "text": "Periodontitis at this tooth",
      "why": "Periodontitis gives wider pockets, usually at several teeth. Every other site is healthy here."
     },
     {
-     "text": "A failed root canal treatment: the infection at the tip drains along the root to the gum",
+     "text": "A failed root canal treatment",
      "why": "It can look similar and must be considered, but a narrow pocket with a halo and a post makes a fracture more likely."
     },
     {
-     "text": "An overhang of the crown: it irritates the gum and has produced a pocket at this place",
+     "text": "An overhang of the crown",
      "why": "The crown margin is good, and an overhang does not produce a dark halo around the root tip."
     },
     {
-     "text": "Vertical root fracture: one narrow, deep pocket beside a root-filled tooth with a post",
+     "text": "Vertical root fracture",
      "why": "A single deep point in a healthy mouth, together with a halo along the root, fits a fracture line."
     }
    ],
@@ -7258,23 +7318,24 @@ window.EXAM = {
     "Cemento-osseous dysplasia",
     "Vitality tests"
    ],
-   "case": "A 42-year-old woman comes for whitening. A routine radiograph shows round, dark areas at the tips of three lower incisors. One of them has a small white spot in its center. The teeth have no caries, no fillings and no history of an accident, and their color is normal. All three answer cold like their neighbors. Tapping does not hurt, and there is no swelling. An AI program marks “three apical infections”. Your colleague plans three root canal treatments before the whitening.",
+   "case": "A 42-year-old woman comes for whitening. A routine radiograph shows round, dark areas at the tips of three lower incisors, one with a small white spot in its center. The teeth have no caries, no fillings and no history of an accident. All three answer cold normally, tapping does not hurt, and there is no swelling. An AI program marks “three apical infections”, and your colleague plans three root canal treatments.",
    "ask": "What is the best decision?",
+   "hint": "What does the cold test say about these three pulps?",
    "options": [
     {
-     "text": "One root canal treatment as a trial: treat the largest area and watch the other two",
+     "text": "One root canal treatment as a trial, at the largest area",
      "why": "It would destroy a healthy pulp and would not change the bone lesion."
     },
     {
-     "text": "No root canal treatment: the teeth are vital, so suspect cemento-osseous dysplasia and follow it",
-     "why": "An apical infection needs a dead or badly damaged pulp. Healthy, vital lower incisors with such areas are typical for this benign bone lesion."
+     "text": "No root canal treatment: the teeth are vital, so follow the areas",
+     "why": "An apical infection needs a dead or badly damaged pulp. Healthy, vital lower incisors with such areas are typical for cemento-osseous dysplasia, a benign bone lesion."
     },
     {
-     "text": "Three root canal treatments: dark areas at the root tips show that the pulps have died",
+     "text": "Three root canal treatments, because dark areas show that the pulps have died",
      "why": "All three pulps answer cold normally. The picture alone does not make the diagnosis."
     },
     {
-     "text": "Extraction and a biopsy of the bone: a white spot inside a dark area suggests a tumor",
+     "text": "Extraction and a biopsy, because the white spot suggests a tumor",
      "why": "The white spot fits the maturing stage of this benign lesion. Surgery without a reason can cause infection."
     }
    ],

@@ -31,6 +31,7 @@ Edit the topic file in `content/cases/`. Each case has:
 - `title`: the complaint, without giving away the diagnosis
 - `covers`: the topics that the case mixes, shown after the answer
 - `case`: the patient story
+- `hint`: one or two short questions that point to the key finding, without giving the answer
 - `ask` and `options`: the multiple choice version. Write the correct option **first**; the build gives it a position from A to D
 - `trap`: why students get this case wrong
 - `parts`: the open questions with their model answers

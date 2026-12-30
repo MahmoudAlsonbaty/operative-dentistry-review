@@ -277,6 +277,10 @@ main:focus, .verdict:focus { outline: none; }
 .oral { margin-top: 1.5rem; padding: 1.5rem; border-radius: 12px; background: var(--field); }
 .oral .btn { margin-top: 1rem; }
 
+.nudge-button { margin-top: 1rem; }
+.nudge { margin-top: 1rem; padding: 0.85rem 1.1rem; border-radius: 10px; background: var(--field); scroll-margin-bottom: 6rem; }
+.nudge b { display: block; }
+
 /* ------------------------------------------------------------ feedback */
 .feedback { margin-top: 1.75rem; }
 .feedback h2 { font-size: 1.25rem; }

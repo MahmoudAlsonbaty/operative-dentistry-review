@@ -41,6 +41,7 @@
     answers: {}                 // id: { choice: 0-3 or null, ok: true, false or null }
   };
   var state = load();
+  var hintFor = null;           // the case whose hint is open, not saved
 
   function load() {
     var saved = {};
@@ -241,7 +242,15 @@
       return '<li><button type="button" class="' + cls + '" data-action="choose" data-index="' + i + '"' + (answer ? " disabled" : "") + ">" +
         '<span class="letter">' + LETTERS[i] + "</span><span>" + esc(o.text) + "</span>" + mark + "</button></li>";
     }).join("");
-    return '<ol class="options">' + items + "</ol>";
+    return '<ol class="options">' + items + "</ol>" + (answer ? "" : hintBlock(q));
+  }
+
+  /** One question that points to the most important finding, without giving the answer. */
+  function hintBlock(q) {
+    if (hintFor !== q.id) {
+      return '<button type="button" class="btn btn-quiet nudge-button" data-action="show-hint">Show a hint</button>';
+    }
+    return '<p class="nudge" id="nudge" tabindex="-1"><b>Hint</b> ' + esc(q.hint) + "</p>";
   }
 
   /** The case with its open questions. After "Show the answers", each question is followed by its answer. */
@@ -481,6 +490,13 @@
       var q = currentQuestion(), i = Number(el.dataset.index);
       record(q, { choice: i, ok: i === q.answer });
     },
+    "show-hint": function () {
+      hintFor = currentQuestion().id;
+      render({ keepScroll: true });
+      var nudge = document.getElementById("nudge");
+      nudge.focus({ preventScroll: true });
+      nudge.scrollIntoView({ block: "nearest", behavior: reducedMotion() ? "auto" : "smooth" });
+    },
     "reveal": function () { record(currentQuestion(), { choice: null, ok: null }); },
     "self": function (el) {
       state.answers[currentQuestion().id].ok = el.dataset.ok === "true";
@@ -488,6 +504,7 @@
       render({ keepScroll: true });
     },
     "retry": function () {
+      hintFor = null;
       delete state.answers[currentQuestion().id];
       save();
       render();
@@ -590,6 +607,6 @@
     window.scrollTo(0, keepScroll ? scroll : 0);
   }
 
-  window.addEventListener("hashchange", function () { closeDialogs(); render(); view.focus({ preventScroll: true }); });
+  window.addEventListener("hashchange", function () { hintFor = null; closeDialogs(); render(); view.focus({ preventScroll: true }); });
   render();
 })();

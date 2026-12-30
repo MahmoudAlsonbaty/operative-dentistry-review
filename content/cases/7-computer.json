@@ -10,23 +10,24 @@
         "Class imbalance in AI",
         "Accuracy of AI"
       ],
-      "case": "An AI program reads the bitewings of a 13-year-old boy and marks 21 teeth as carious. On every tooth, the enamel looks much less dense than normal. In the mouth, the newest teeth have enamel of almost normal thickness, but it is soft. It breaks away within months, even on smooth surfaces that are clean. He rarely eats sweets. The company answers that its program reached 96% accuracy in studies.",
+      "case": "An AI program reads the bitewings of a 13-year-old boy and marks 21 teeth as carious. On every tooth, the enamel looks much less dense than normal. In the mouth, the newest teeth have enamel of almost normal thickness, but it is soft and breaks away within months, even on clean, smooth surfaces. He rarely eats sweets. The company says that its program reached 96% accuracy in studies.",
       "ask": "What is the best explanation?",
+      "hint": "The enamel is thick enough, but soft. Is this a problem of quantity or of quality?",
       "options": [
         {
-          "text": "Hypocalcified amelogenesis imperfecta, a condition that was probably rare among the training images",
+          "text": "Hypocalcified amelogenesis imperfecta, which the program has rarely seen",
           "why": "Near-normal thickness, low radiodensity and soft enamel that is quickly lost fit this type. AI is less reliable for conditions that it has seldom seen."
         },
         {
-          "text": "Hypoplastic amelogenesis imperfecta, a condition that was probably rare among the training images",
+          "text": "Hypoplastic amelogenesis imperfecta, which the program has rarely seen",
           "why": "The AI part is right, but hypoplastic enamel is thin from the start, and what remains is relatively hard."
         },
         {
-          "text": "Rampant caries, because 21 wrong results are very unlikely with an accuracy of 96%",
+          "text": "Rampant caries, because the program is 96% accurate",
           "why": "The accuracy belongs to the patients in the studies. This boy is different, and clean smooth surfaces are lost too."
         },
         {
-          "text": "Molar-incisor hypomineralization, a condition that was probably rare among the training images",
+          "text": "Molar-incisor hypomineralization (MIH), which the program has rarely seen",
           "why": "MIH affects first permanent molars and sometimes incisors, not every tooth."
         }
       ],
@@ -139,23 +140,24 @@
         "Overfitting",
         "Light for photos and shades"
       ],
-      "case": "A caries program was trained with photos from three dental schools. It reached 97% on its training photos, and 95% on 5,000 new photos from the same schools. In your clinic it reaches only 68%, and it fails with every type of lesion. Most of your patients are older than 70 and have many restorations. Your assistant takes the photos with a phone, under yellow light.",
+      "case": "A caries program was trained with photos from three dental schools. It reached 97% on its training photos, and 95% on 5,000 new photos from the same schools. In your clinic it reaches only 68%, with every type of lesion. Most of your patients are older than 70, with many restorations, and your assistant takes the photos with a phone, under yellow light.",
       "ask": "Which limitation is this?",
+      "hint": "It did well on new photos from the same schools. What is different in your clinic?",
       "options": [
         {
-          "text": "Limited generalizability: it works well only under conditions like those of its training",
+          "text": "Limited generalizability: it works only in conditions like its training",
           "why": "It did well on new photos from the same schools, and failed when the patients and the setting changed."
         },
         {
-          "text": "Overfitting: it has learned its training photos by heart, and fails with photos that are new",
+          "text": "Overfitting: it has learned its training photos by heart and fails with new ones",
           "why": "An overfitted program would also have failed with the 5,000 new photos from the schools."
         },
         {
-          "text": "Class imbalance: it has seen too few examples of one condition, and fails with that condition",
+          "text": "Class imbalance: it has seen one condition too rarely",
           "why": "It fails with every type of lesion, not with one rare condition."
         },
         {
-          "text": "Limited data: 5,000 photos are too few to train a deep learning system for the detection of caries",
+          "text": "Limited data: 5,000 photos are too few for training",
           "why": "The 5,000 photos were used for testing, not for training, and the result there was good."
         }
       ],
@@ -264,23 +266,24 @@
         "Thickness of ceramic",
         "Premature contact"
       ],
-      "case": "A 59-year-old man has flat, worn teeth. An AI program designed a ceramic onlay for a molar, and you try it in before bonding. The margins fit well. Its cusps are high and steep, and it touches 0.4 mm before the other teeth. The ceramic is 2.1 mm thick over the cusps. The technician says: \"The design is within 150 micrometers of natural anatomy. Bond it and grind the rest in the mouth.\"",
+      "case": "A 59-year-old man has flat, worn teeth. An AI program designed a ceramic onlay for a molar, and you try it in before bonding. The margins fit well. But its cusps are high, and it touches 0.4 mm before the other teeth. The ceramic is 2.1 mm thick over the cusps. The technician says: \"The design is within 150 micrometers of natural anatomy. Bond it, and grind the rest in the mouth.\"",
       "ask": "What do you do?",
+      "hint": "How thick would the ceramic be after grinding, and what is the minimum over a cusp?",
       "options": [
         {
-          "text": "Do not bond it: have it redesigned for his worn bite, with at least 2 mm left over the cusps",
+          "text": "Do not bond it: have it redesigned for his worn bite",
           "why": "Grinding 0.4 mm would leave 1.7 mm of ceramic. The program built a young, healthy tooth into a worn mouth."
         },
         {
-          "text": "Bond it first, then grind 0.4 mm and polish it, because contacts are checked after the bonding",
+          "text": "Bond it, then grind 0.4 mm in the mouth and polish it",
           "why": "Contacts are checked at the end, but this correction is planned from the start and leaves the ceramic too thin."
         },
         {
-          "text": "Grind 0.4 mm outside the mouth, polish it, and bond it, because the deviation is acceptable",
+          "text": "Grind 0.4 mm outside the mouth, polish it, then bond it",
           "why": "The place does not matter. The ceramic would still be thinner than 2 mm over the cusps."
         },
         {
-          "text": "Bond it as it is, because his flat opposing teeth will adapt to the new cusps within weeks",
+          "text": "Bond it as it is, because his teeth will adapt",
           "why": "A premature contact causes pain, stress and fractures. It is removed, not awaited."
         }
       ],
@@ -393,23 +396,24 @@
         "Extrinsic stains",
         "Indications for veneers"
       ],
-      "case": "A clinic uses a program that suggests a treatment from photos of front teeth. For 40 patients with brown stains, it suggested veneers 38 times. You learn that its training answers came from one cosmetic clinic, where almost every patient had paid for veneers. A 28-year-old smoker shows you his result: \"Ten veneers.\" His enamel is smooth and intact, the stains lie on the surface, and there is no caries.",
+      "case": "A program suggests a treatment from photos of front teeth. For 40 patients with brown stains, it suggested veneers 38 times. Its training answers came from one cosmetic clinic, where almost every patient had paid for veneers. A 28-year-old smoker shows you his result: \"Ten veneers.\" His enamel is intact, the stains lie on the surface, and there is no caries.",
       "ask": "What is wrong with the program, and what do you do for him?",
+      "hint": "Who taught the program? And where do his stains lie?",
       "options": [
         {
-          "text": "Its training data were biased: scale and polish his teeth first, then judge what remains",
+          "text": "Biased training data: scale and polish his teeth first",
           "why": "It learned the habits of one clinic, not the best treatment. Extrinsic stains are removed by the least invasive method."
         },
         {
-          "text": "Its training data were biased: bleach his teeth first, because tobacco stains lie in the dentin",
+          "text": "Biased training data: bleach his teeth first",
           "why": "The first part is right, but his stains lie on the surface. Scaling and polishing comes first."
         },
         {
-          "text": "It is overfitted to photos: scale and polish his teeth first, then judge what remains",
+          "text": "Overfitting: scale and polish his teeth first",
           "why": "The treatment is right, but the program does what it was taught. The answers in its training were one-sided."
         },
         {
-          "text": "It cannot generalize to smokers: offer veneers only for the four teeth that show the most",
+          "text": "Poor generalizability: make veneers only for four teeth",
           "why": "The number of veneers is not the problem. Healthy enamel with surface stains does not need any."
         }
       ],

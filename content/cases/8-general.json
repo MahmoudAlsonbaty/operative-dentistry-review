@@ -9,23 +9,24 @@
         "Trigeminal neuralgia",
         "Tests before treatment"
       ],
-      "case": "A 63-year-old woman has sudden attacks of electric pain in her upper right premolars. Each one lasts some seconds, and between the attacks she feels nothing. They start when she washes her face, brushes her teeth or talks. Cold on the teeth gives a normal, short answer. Tapping and biting on each cusp do not hurt, and the radiographs are normal. A root canal treatment of one premolar six weeks ago changed nothing. She now asks you to remove the tooth.",
+      "case": "A 63-year-old woman has sudden attacks of electric pain in her upper right premolars. Each one lasts some seconds, and between the attacks she feels nothing. They start when she washes her face or brushes her teeth. The cold test, the bite test, tapping and the radiographs are all normal. A root canal treatment of one premolar six weeks ago changed nothing. She now asks you to remove the tooth.",
       "ask": "What do you do?",
+      "hint": "Can washing the face start a toothache?",
       "options": [
         {
           "text": "Leave the teeth alone, and refer her for suspected trigeminal neuralgia",
           "why": "Short electric attacks, started by a light touch, with normal teeth, point to a nerve. More dental treatment does not help."
         },
         {
-          "text": "Repeat the root canal treatment, because a missed canal explains pain that stays",
+          "text": "Repeat the root canal treatment, because a missed canal still causes pain",
           "why": "A missed canal does not cause attacks of some seconds after a touch on the face."
         },
         {
-          "text": "Cover both premolars with onlays, because cracks cause sharp pain that comes and goes",
+          "text": "Cover both premolars with onlays, because they are cracked",
           "why": "A crack hurts on biting. Here the bite test is negative, and washing the face starts the pain."
         },
         {
-          "text": "Remove the treated premolar, because the pain comes from a tooth that has failed twice",
+          "text": "Remove the treated premolar, because the treatment has failed",
           "why": "The tooth has not been shown to be the source. The pain would very probably continue without it."
         }
       ],
@@ -86,27 +87,28 @@
         "Maxillary sinusitis",
         "Tenderness of several teeth"
       ],
-      "case": "A 37-year-old man has had a dull, heavy pain on the upper left side for five days, since a bad cold. The second premolar and both molars hurt when he chews and when you tap them. The pain becomes stronger when he bends down to tie his shoes. All three teeth answer cold like the teeth on the other side. The first molar received a deep composite two months ago, without problems until now. He is sure that \"the new filling has gone bad\".",
+      "case": "A 37-year-old man has had a dull, heavy pain on the upper left side for five days, since a bad cold. The second premolar and both molars hurt when you tap them. The pain becomes stronger when he bends down. All three teeth answer cold normally. The first molar received a deep composite two months ago, without problems until now. He is sure that \"the new filling has gone bad\".",
       "ask": "What is the most likely source of the pain?",
+      "hint": "Three teeth hurt, and all three are vital. What do they have in common?",
       "options": [
         {
-          "text": "The maxillary sinus: several teeth are tender, they are vital, and bending makes it worse",
+          "text": "The maxillary sinus above these teeth",
           "why": "A recent cold, a group of tender upper teeth with normal cold tests, and pain with lowering the head fit sinusitis."
         },
         {
-          "text": "The new composite: a deep filling can irritate the pulp, and the pain spreads to its neighbors",
+          "text": "The pulp under the new, deep composite",
           "why": "An inflamed pulp would answer cold in an abnormal way. This molar answers normally."
         },
         {
-          "text": "A high contact on the new filling: it overloads the molar and the teeth beside it",
+          "text": "A high contact on the new composite",
           "why": "A high contact hurts from the first days on, mainly in one tooth, and bending does not change it."
         },
         {
-          "text": "An infection at the root of the first molar: it explains the pain on tapping and chewing",
+          "text": "An infection at the root of the first molar",
           "why": "A tooth with an apical infection usually does not answer cold, and the pain is mostly limited to one tooth."
         }
       ],
-      "trap": "There is a deep new filling on the same side, and the patient has already made the diagnosis. The other two teeth and the shoes do not fit.",
+      "trap": "There is a deep new filling on the same side, and the patient has already made the diagnosis. The other two teeth and the pain on bending do not fit.",
       "parts": [
         {
           "q": "Why do sinus problems hurt in the teeth?",
@@ -163,23 +165,24 @@
         "Referred pain",
         "Irreversible pulpitis"
       ],
-      "case": "A 31-year-old man has had strong pain on the right side for two days. It comes by itself and wakes him at night. He points firmly to an upper molar with a large amalgam. This molar answers cold with a short, normal sensation. It is not tender, and its radiograph is normal. A lower second molar on the same side has a deep composite, and nobody has mentioned it. Cold on this tooth brings back exactly his pain, and it lasts for more than a minute.",
+      "case": "A 31-year-old man has had strong pain on the right side for two days. It comes by itself and wakes him at night. He points firmly to an upper molar with a large amalgam. This molar answers cold normally, is not tender, and has a normal radiograph. A lower molar on the same side has a deep composite. Cold on this tooth brings back exactly his pain, and it lasts for more than a minute.",
       "ask": "What is the diagnosis, and which tooth do you treat?",
+      "hint": "Which tooth gave him back his own pain in the test, and for how long?",
       "options": [
         {
-          "text": "Irreversible pulpitis of the lower molar, with referred pain: treat the lower molar",
+          "text": "Irreversible pulpitis of the lower molar: treat the lower molar",
           "why": "Spontaneous and lingering pain comes from an inflamed pulp. The test that brings back his own pain shows the source."
         },
         {
-          "text": "Irreversible pulpitis of the upper molar: treat the tooth that he shows you so clearly",
+          "text": "Irreversible pulpitis of the upper molar: treat the upper molar",
           "why": "Its tests are normal. A patient with pulpitis often cannot name the right tooth."
         },
         {
-          "text": "Reversible pulpitis of the lower molar: replace its filling and protect the pulp",
+          "text": "Reversible pulpitis of the lower molar: replace its filling",
           "why": "The tooth is right, but pain that comes by itself, wakes him and lingers is not reversible."
         },
         {
-          "text": "A crack in the upper molar under the large amalgam: cover its cusps with an onlay",
+          "text": "A crack in the upper molar: cover its cusps with an onlay",
           "why": "He has no pain on biting, and the cold test points clearly to another tooth."
         }
       ],
@@ -240,23 +243,24 @@
         "Vertical root fracture",
         "Pocket patterns"
       ],
-      "case": "A 55-year-old woman has mild discomfort on chewing and a small swelling on the gum beside a lower premolar. The tooth has a post, a crown and a root filling that is eight years old. The crown margin is good. The probe goes in 9 mm at one single point on the cheek side, and 2 to 3 mm everywhere else in the mouth. The radiograph shows a dark halo along one side of the root and around its tip. Two deep cleanings of this pocket have not helped.",
+      "case": "A 55-year-old woman has mild discomfort on chewing and a small swelling on the gum beside a lower premolar. The tooth has a post, a crown with a good margin, and an old root filling. The probe goes in 9 mm at one single point, and only 2 to 3 mm everywhere else in the mouth. The radiograph shows a dark halo along one side of the root and around its tip. Two deep cleanings have not helped.",
       "ask": "What is the most likely diagnosis?",
+      "hint": "How many deep points are there in this mouth? And what can a post do to a root?",
       "options": [
         {
-          "text": "Vertical root fracture: one narrow, deep pocket beside a root-filled tooth with a post",
+          "text": "Vertical root fracture",
           "why": "A single deep point in a healthy mouth, together with a halo along the root, fits a fracture line."
         },
         {
-          "text": "Periodontitis at this tooth: the pocket is deep, and the bone has been lost along the root",
+          "text": "Periodontitis at this tooth",
           "why": "Periodontitis gives wider pockets, usually at several teeth. Every other site is healthy here."
         },
         {
-          "text": "A failed root canal treatment: the infection at the tip drains along the root to the gum",
+          "text": "A failed root canal treatment",
           "why": "It can look similar and must be considered, but a narrow pocket with a halo and a post makes a fracture more likely."
         },
         {
-          "text": "An overhang of the crown: it irritates the gum and has produced a pocket at this place",
+          "text": "An overhang of the crown",
           "why": "The crown margin is good, and an overhang does not produce a dark halo around the root tip."
         }
       ],
@@ -317,23 +321,24 @@
         "Cemento-osseous dysplasia",
         "Vitality tests"
       ],
-      "case": "A 42-year-old woman comes for whitening. A routine radiograph shows round, dark areas at the tips of three lower incisors. One of them has a small white spot in its center. The teeth have no caries, no fillings and no history of an accident, and their color is normal. All three answer cold like their neighbors. Tapping does not hurt, and there is no swelling. An AI program marks \"three apical infections\". Your colleague plans three root canal treatments before the whitening.",
+      "case": "A 42-year-old woman comes for whitening. A routine radiograph shows round, dark areas at the tips of three lower incisors, one with a small white spot in its center. The teeth have no caries, no fillings and no history of an accident. All three answer cold normally, tapping does not hurt, and there is no swelling. An AI program marks \"three apical infections\", and your colleague plans three root canal treatments.",
       "ask": "What is the best decision?",
+      "hint": "What does the cold test say about these three pulps?",
       "options": [
         {
-          "text": "No root canal treatment: the teeth are vital, so suspect cemento-osseous dysplasia and follow it",
-          "why": "An apical infection needs a dead or badly damaged pulp. Healthy, vital lower incisors with such areas are typical for this benign bone lesion."
+          "text": "No root canal treatment: the teeth are vital, so follow the areas",
+          "why": "An apical infection needs a dead or badly damaged pulp. Healthy, vital lower incisors with such areas are typical for cemento-osseous dysplasia, a benign bone lesion."
         },
         {
-          "text": "Three root canal treatments: dark areas at the root tips show that the pulps have died",
+          "text": "Three root canal treatments, because dark areas show that the pulps have died",
           "why": "All three pulps answer cold normally. The picture alone does not make the diagnosis."
         },
         {
-          "text": "One root canal treatment as a trial: treat the largest area and watch the other two",
+          "text": "One root canal treatment as a trial, at the largest area",
           "why": "It would destroy a healthy pulp and would not change the bone lesion."
         },
         {
-          "text": "Extraction and a biopsy of the bone: a white spot inside a dark area suggests a tumor",
+          "text": "Extraction and a biopsy, because the white spot suggests a tumor",
           "why": "The white spot fits the maturing stage of this benign lesion. Surgery without a reason can cause infection."
         }
       ],

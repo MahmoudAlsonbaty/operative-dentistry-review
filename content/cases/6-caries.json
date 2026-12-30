@@ -11,23 +11,24 @@
         "Fissure sealing",
         "Preventive resin restoration"
       ],
-      "case": "A 45-year-old woman with a low caries risk has a deep fissure in a molar. The surface is intact, but the explorer sticks. On a bitewing there is a faint shadow under the fissure, and an AI program marks it as caries, with a confidence of 71%. The DIAGNOdent values over the last eighteen months were 12, 13 and 12. A colleague plans a preventive resin restoration.",
+      "case": "A 45-year-old woman with a low caries risk has a deep fissure in a molar. The surface is intact, but the explorer sticks. A bitewing shows a faint shadow under the fissure, and an AI program marks it as caries, with a confidence of 71%. The DIAGNOdent values over the last eighteen months were 12, 13 and 12. A colleague plans a preventive resin restoration.",
       "ask": "What do you recommend?",
+      "hint": "What do the three DIAGNOdent values tell you about activity?",
       "options": [
         {
-          "text": "Seal the fissure without cutting, and continue to follow the DIAGNOdent values",
+          "text": "Seal the fissure without cutting, and follow the DIAGNOdent values",
           "why": "The values are stable, so there is no sign of activity. A pit that catches without signs of caries is sealed."
         },
         {
-          "text": "Make the preventive resin restoration, because three separate signs point to caries",
+          "text": "Make the preventive resin restoration, because three signs point to caries",
           "why": "This design removes fissure caries. The three signs are weak here and may all be false."
         },
         {
-          "text": "Leave the fissure as it is, because a patient with a low caries risk needs no treatment",
+          "text": "Leave the fissure as it is, because her caries risk is low",
           "why": "A low risk is good news, but a deep fissure that catches is still a susceptible site and can be sealed."
         },
         {
-          "text": "Infiltrate the fissure with low-viscosity resin, because its surface is not cavitated",
+          "text": "Infiltrate the fissure with low-viscosity resin",
           "why": "Resin infiltration is described for smooth and proximal surfaces, not for a deep fissure without caries."
         }
       ],
@@ -161,23 +162,24 @@
         "Pulp protection",
         "Free monomers"
       ],
-      "case": "A dentist works in deep caries in a lower molar. The pulp is healthy. He paints the red dye on the floor and answers a phone call for five minutes. Then he rinses for two seconds. The whole floor is pink, also where the dentin is firm. The deepest part is very close to the pulp. He picks up the bur again, to remove \"everything that is red\".",
+      "case": "A dentist works in deep caries in a lower molar. The pulp is healthy. He leaves the red dye on the floor for five minutes, and then rinses for only two seconds. The whole floor is pink, also where the dentin is firm. The deepest part is very close to the pulp. He picks up the bur again, to remove \"everything that is red\".",
       "ask": "What should he do?",
+      "hint": "How long should the dye stay, and how well must it be rinsed?",
       "options": [
         {
-          "text": "Rinse it well and repeat the test with one minute of contact, then remove only what stays red",
+          "text": "Rinse well, repeat the test for one minute, and remove what stays red",
           "why": "The dye was left too long and hardly rinsed, so the color means nothing. The test is only valid if it is done correctly."
         },
         {
-          "text": "Remove everything that is red now, because any color after rinsing shows infected dentin",
+          "text": "Remove everything that is red now, because red means infected",
           "why": "This is true after one minute and an adequate rinse. Here it would remove sound dentin and may expose the pulp."
         },
         {
-          "text": "Remove what is red until he reaches the pulp, then start root canal treatment in this visit",
+          "text": "Remove everything that is red down to the pulp, then start root canal treatment",
           "why": "Black's approach accepted this. The conservative approach protects a pulp without signs of pulpitis or degeneration."
         },
         {
-          "text": "Stop here, keep the whole floor, and place composite directly on it, because the pulp is healthy",
+          "text": "Stop here, and place composite directly on the pink floor",
           "why": "Infected dentin may still be present, and free monomers can irritate the pulp in a very deep cavity."
         }
       ],
@@ -287,23 +289,24 @@
         "Sealing sound pits",
         "Black and today"
       ],
-      "case": "A lower molar has a small proximal lesion with a cavity. The contact is narrow, and there is no old filling. A student plans a simple box with bonded composite, \"to save the occlusal surface\". You dry the tooth. The distal part of the central fissure is brown and soft, and the softness runs towards the lesion. The mesial pit is deep and catches the explorer, but it is hard and clean.",
+      "case": "A lower molar has a small proximal lesion with a cavity. The contact is narrow, and there is no old filling. A student plans a simple box with bonded composite. Then you dry the tooth. The distal part of the central fissure is brown and soft, and the softness runs towards the lesion. The mesial pit is deep and catches the explorer, but it is hard and clean.",
       "ask": "Which preparation is right?",
+      "hint": "Which part of the occlusal surface is carious, and which part is only deep?",
       "options": [
         {
-          "text": "One Class II that joins the soft fissure and the lesion, and a sealant in the mesial pit",
+          "text": "A Class II that includes the soft fissure, and a sealant in the mesial pit",
           "why": "A simple box needs a sound occlusal fissure. The outline follows the caries, and the sound pit is sealed."
         },
         {
-          "text": "One conservative Class II that includes the soft fissure, the lesion and the deep mesial pit",
+          "text": "A Class II that includes the soft fissure and the mesial pit",
           "why": "The mesial pit has no caries. Including it would be extension for prevention."
         },
         {
-          "text": "The simple box for the lesion, and a sealant over the soft fissure and the deep mesial pit",
+          "text": "A simple box, and a sealant over the soft fissure and the deep pit",
           "why": "The soft fissure is carious. A sealant is for pits that catch without signs of caries."
         },
         {
-          "text": "A tunnel from the fossa to the lesion, and a sealant over the soft fissure and the mesial pit",
+          "text": "A tunnel to the lesion, and a sealant over the soft fissure and the deep pit",
           "why": "Soft caries would stay in the fissure, and it runs towards the area that the tunnel wants to keep."
         }
       ],
@@ -420,23 +423,24 @@
         "Box and tunnel",
         "Lost teeth and drifting"
       ],
-      "case": "A 26-year-old man lost a lower first molar last month. The premolar in front of the gap has a small cavity on its distal surface, which now lies open to view. The marginal ridge and the occlusal surface are sound, and the gums are healthy. A bridge is planned for next year. A student wants to wait, and then restore the premolar through the occlusal surface when the bridge is made.",
+      "case": "A 26-year-old man lost a lower first molar last month. The premolar in front of the gap has a small cavity on its distal surface, which now lies open to view. The marginal ridge and the occlusal surface are sound. A bridge is planned for next year. A student wants to wait, and restore the premolar when the bridge is made.",
       "ask": "What is the best treatment?",
+      "hint": "From which direction can you reach the cavity without cutting sound tooth?",
       "options": [
         {
-          "text": "Restore it now with a slot from the side, because the lesion can be reached directly",
+          "text": "Restore it now with a slot from the side",
           "why": "Easy access from the side is an indication for the slot at any age. The ridge and the occlusal surface stay untouched."
         },
         {
-          "text": "Restore it now with a simple box from the top, because he is young and the lesion is small",
+          "text": "Restore it now with a simple box from the top",
           "why": "The box is meant for a narrow contact. Here there is no contact, and the marginal ridge would be cut for nothing."
         },
         {
-          "text": "Restore it now with a tunnel from the fossa, because it also keeps the marginal ridge",
+          "text": "Restore it now with a tunnel from the fossa",
           "why": "It keeps the ridge, but it cuts sound occlusal enamel and is controversial. The lesion is already open from the side."
         },
         {
-          "text": "Wait as he suggests, because the lesion is small and the bridge will need the same access",
+          "text": "Wait, and restore it when the bridge is made",
           "why": "A cavity progresses. The lecture also warns that neighbors may change their position after a tooth is lost."
         }
       ],
@@ -539,23 +543,24 @@
         "Undermined ridge",
         "Glass ionomer"
       ],
-      "case": "You plan a tunnel in an upper premolar, to save its marginal ridge. The proximal enamel has a small cavity. When you open the fossa, you see that caries has hollowed out the ridge, so that only a thin shell of enamel is left. DIFOTI shows a dark fracture line across it. The patient chews hard. A student says: \"Go on, a conservative dentist never removes a ridge.\"",
+      "case": "You plan a tunnel in an upper premolar, to save its marginal ridge. The proximal enamel has a small cavity. When you open the fossa, you see that caries has hollowed out the ridge, so that only a thin shell of enamel is left. DIFOTI shows a fracture line across it, and the patient chews hard. A student says: \"Go on, a conservative dentist never removes a ridge.\"",
       "ask": "What do you do?",
+      "hint": "A tunnel is meant to save a strong ridge. Is this one still strong?",
       "options": [
         {
-          "text": "Remove the weak ridge, and restore the tooth with a conservative Class II in bonded composite",
+          "text": "Remove the weak ridge, and make a conservative Class II",
           "why": "A tunnel makes sense only if the ridge is not undermined. A cracked shell without dentin is weak tooth structure."
         },
         {
-          "text": "Finish the tunnel, and fill it with highly viscous glass ionomer, which will support the ridge",
+          "text": "Finish the tunnel, and support the ridge with glass ionomer",
           "why": "This is the suggested material for tunnels, but it is brittle and cannot replace the dentin under a cracked ridge."
         },
         {
-          "text": "Finish the tunnel as a partial tunnel, and leave the proximal enamel to hold the ridge in place",
+          "text": "Finish it as a partial tunnel, and keep the proximal enamel",
           "why": "The proximal enamel is cavitated. It can stay only if it is not carious and is supported by sound dentin."
         },
         {
-          "text": "Close the fossa with a sealant, and reach the lesion with a slot from the cheek side instead",
+          "text": "Seal the fossa, and make a slot from the cheek side",
           "why": "The slot also depends on a sound ridge, and caries under the ridge would stay."
         }
       ],
@@ -669,23 +674,24 @@
         "Root caries",
         "Glass ionomer"
       ],
-      "case": "A 73-year-old man refused drilling. Three and a half months ago, a soft root lesion was treated with ozone for 10 seconds, and he has used the home care kit every day. Today the lesion is hard and smooth, but dark brown and slightly hollow, so that food stays in it. Dentist A wants to cut out \"all the brown dentin\". Dentist B wants to repeat the ozone until the normal color comes back. The patient has a high caries risk.",
+      "case": "A 73-year-old man refused drilling. Three and a half months ago, a soft root lesion was treated with ozone, and he has used the home care kit every day. Today the lesion is hard and smooth, but dark brown and slightly hollow, so that food stays in it. One dentist wants to cut out the brown dentin. Another wants to repeat the ozone until the normal color comes back. The caries risk is high.",
       "ask": "What is the right next step?",
+      "hint": "What decides whether dentin must go: its color or its hardness?",
       "options": [
         {
-          "text": "Keep the hard, dark dentin, and restore the lost shape now with high-viscosity glass ionomer",
+          "text": "Keep the hard dentin, and restore the hollow with glass ionomer",
           "why": "The tissue has had its time to remineralize and is now hard. The hollow can be restored, and this material suits a high caries risk in Class V."
         },
         {
-          "text": "Cut out the brown dentin first, then restore the lost shape with high-viscosity glass ionomer",
+          "text": "Cut out the brown dentin, then restore the hollow with glass ionomer",
           "why": "The material is right, but color is not the criterion. Hard, remineralized dentin is kept."
         },
         {
-          "text": "Repeat the ozone and the home care for three more months, because the color shows activity",
+          "text": "Repeat the ozone and the home care for three more months",
           "why": "The lesion is hard and smooth. A normal color is not the goal of the treatment, and food still collects in the hollow."
         },
         {
-          "text": "Leave the lesion without any restoration, because hard tissue needs no treatment or review",
+          "text": "Leave the lesion without a restoration or a review",
           "why": "The hollow collects food in a patient at high risk, and close follow-up is always part of the plan."
         }
       ],
@@ -784,23 +790,24 @@
         "Air abrasion, laser and ultrasonic cutting",
         "Electrical caries monitor"
       ],
-      "case": "A patient does not want the drill. A molar has a small cavity: soft, brown enamel surrounds the entrance, and there is soft dentin below. A student uses the enzyme pronase for the whole lesion. After the correct time, the dentin is clean and firm. The brown ring of soft enamel at the entrance has not changed at all. The student says: \"The enzyme only dissolves diseased tissue, so the ring must be sound.\"",
+      "case": "A patient does not want the drill. A molar has a small cavity: soft, brown enamel surrounds the entrance, and there is soft dentin below. A student uses the enzyme pronase for the whole lesion. Afterwards the dentin is clean and firm, but the brown ring of soft enamel has not changed at all. The student says: \"The enzyme dissolves only diseased tissue, so the ring must be sound.\"",
       "ask": "What do you answer?",
+      "hint": "Which tissue can pronase digest, and which one can it not?",
       "options": [
         {
-          "text": "The ring is still carious: pronase cannot remove enamel, so take it away with air abrasion",
+          "text": "The ring is carious: remove it with air abrasion",
           "why": "The enzyme digests carious dentin only. It has no effect on enamel, sound or carious."
         },
         {
-          "text": "The ring is still carious: apply the enzyme again and leave it for a longer time",
+          "text": "The ring is carious: apply the enzyme again for longer",
           "why": "The first part is right, but no amount of time gives the enzyme an effect on enamel."
         },
         {
-          "text": "The ring is still carious: use a laser, because it removes large amounts of enamel fast",
+          "text": "The ring is carious: use a laser, because it cuts a lot of enamel fast",
           "why": "Lasers are inefficient at removing large amounts of enamel and dentin, and they generate a lot of heat."
         },
         {
-          "text": "The ring is sound: keep it, and restore the tooth, because the enzyme is selective",
+          "text": "The ring is sound: keep it, and restore the tooth",
           "why": "The enzyme is selective for dentin. Soft, brown enamel is a clinical sign that it cannot judge."
         }
       ],

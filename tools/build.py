@@ -57,7 +57,7 @@ def validate(lectures, topics):
         errors.append("Case ids must run 1, 2, 3... in file order with no gaps.")
     for q in cases:
         where = f"Case {q.get('id')}"
-        for field in ("title", "covers", "case", "ask", "options", "trap", "parts", "memory", "related"):
+        for field in ("title", "covers", "case", "ask", "hint", "options", "trap", "parts", "memory", "related"):
             if not q.get(field):
                 errors.append(f"{where}: missing '{field}'.")
         if len(q["options"]) != 4:
@@ -314,7 +314,7 @@ def write_output(lectures, topics):
                 })
             used = {src["lecture"] for src in q.get("sources", [])}
             words = {k: typographic(q[k]) for k in
-                     ("title", "covers", "case", "ask", "options", "trap", "parts", "memory")}
+                     ("title", "covers", "case", "ask", "hint", "options", "trap", "parts", "memory")}
             out["questions"].append({
                 "id": q["id"], "topic": topic["id"],
                 "lectures": [lec["id"] for lec in lectures if lec["id"] in used], **words,
