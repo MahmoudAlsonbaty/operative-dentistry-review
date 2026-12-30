@@ -6,332 +6,323 @@
   "questions": [
     {
       "id": 1,
-      "topic": "Black's principle of extension for prevention",
-      "level": "easy",
-      "ask": "According to G.V. Black's principle of extension for prevention, where should the cavity margins be placed?",
-      "oral": "Explain G.V. Black's principle of extension for prevention. Where did he place the cavity margins, and why?",
+      "topic": "Caries risk assessment",
+      "level": "medium",
+      "case": "A 19-year-old student drinks soda and snacks on sweets several times a day. He has white spot lesions on the buccal surfaces of his upper molars. The surfaces are intact, and the bitewing radiographs show no cavities. He is worried and asks you to \"drill and fill\" them.",
+      "ask": "How should he be classified, and how should the lesions be managed?",
       "options": [
-        { "text": "In self-cleansing or caries-immune areas", "why": "Black cut through sound enamel and dentin so the margins would sit where caries was thought unlikely to come back. The aim was to prevent caries recurrence." },
-        { "text": "Exactly at the borders of the carious lesion", "why": "This is the modern conservative idea. The cavity follows the lesion and does not go beyond the defective area." },
-        { "text": "Inside enamel only, away from the dentin", "why": "Black's cavities went about 0.5 mm below the DEJ, so they always entered dentin." },
-        { "text": "In the deepest part of the occlusal fissures", "why": "This is the opposite of his idea. He extended through the fissures so the margins would end on non-retentive areas." }
+        { "text": "Preventive care advised: medical model, without cutting", "why": "He is at risk and has initial lesions that can still be reversed. These patients are treated by the medical model, and the tooth is not cut." },
+        { "text": "Operative care advised: small composite restorations", "why": "Operative care is for irreversible lesions. Intact white spots can still remineralize." },
+        { "text": "No care advised: check again at the next routine visit", "why": "This is for patients with a low caries risk. His diet and his lesions put him at risk." },
+        { "text": "Operative care advised: open the lesions, then seal them", "why": "There is nothing to open. The surfaces are intact and the lesions are reversible." }
       ],
-      "say": "Black sacrificed sound enamel and dentin to place the cavity margins in self-cleansing or caries-immune areas, so that caries would not recur. Today this is replaced by \"prevention rather than extension\": risk assessment, prevention and remineralization.",
+      "parts": [
+        { "q": "Which caries risk category does he belong to, and why?", "a": "Preventive care advised (PCA). He is at risk because of his frequent sugar intake, and he already has initial lesions." },
+        { "q": "How would you treat him?", "a": "With the medical (non-surgical) model: diet and habit modification, plaque control, antimicrobials such as chlorhexidine if needed, remineralization with fluoride, and close follow-up." },
+        { "q": "Why should these lesions not be drilled?", "a": "The surface is intact, so the tooth can still gain minerals. Operative care is only for irreversible lesions." }
+      ],
       "memory": {
-        "hook": "Black goes big. He cuts healthy tooth to reach a \"safe\" margin.",
+        "hook": "No hole, no drill. Intact surface means heal it.",
         "also": [
-          ["\"Extension for prevention\"", "Black, margins in self-cleansing areas"],
-          ["\"Prevention rather than extension\"", "The modern approach: risk assessment and remineralization"],
-          ["Self-cleansing areas \"virtually non-existent\"", "Elderton, 1984, the argument against Black"]
+          ["White spots, intact surface, patient at risk", "PCA, medical model"],
+          ["Low risk, dentally fit", "NCA, no care advised"],
+          ["Irreversible lesion", "OCA, operative care"],
+          ["How to remember NCA, PCA, OCA", "Nothing, Prevent, Operate"]
         ]
       },
-      "source": { "page": 4, "lines": [[22, 24]] },
-      "related": [2, 11]
+      "sources": [ { "page": 13, "lines": [[24, 32]] } ],
+      "related": [2, 40]
     },
     {
       "id": 2,
-      "topic": "Consequences of Black's principle",
-      "level": "medium",
-      "ask": "Extending the cavity walls below the gingiva irritates the gingival tissue. What happens to the normal gingival secretion as a result?",
-      "oral": "How does extending the cavity walls subgingivally affect the gingiva and its normal secretion?",
+      "topic": "Medical versus surgical model",
+      "level": "hard",
+      "case": "A 34-year-old woman had six carious teeth restored one year ago. The restorations were well made. Today she has new caries on four other surfaces and at the margins of two restorations. Nobody asked about her diet. Tests show a high count of mutans streptococci and a resting salivary flow of 0.15 ml/min.",
+      "ask": "What is the best explanation, and what is the right first step?",
       "options": [
-        { "text": "It turns from alkaline to acidic and protects less", "why": "Healthy gingival secretion is alkaline. When the gingiva is irritated it tends to become acidic, which weakens its immunizing potential." },
-        { "text": "It turns from acidic to alkaline and protects more", "why": "The direction is reversed. The normal secretion is already alkaline, and irritation never improves its protection." },
-        { "text": "It stays alkaline but its flow rate becomes slower", "why": "The lecture describes a change in the nature of the secretion (its pH), not in its flow rate." },
-        { "text": "It becomes rich in calcium and hardens the plaque", "why": "Plaque does collect on rough margins and adds to the irritation, but this calcium effect is not in the lecture." }
+        { "text": "Only the defects were treated. Control diet, saliva and bacteria first.", "why": "This is the weakness of the surgical model used alone. The tissue was cut away but the microorganisms were ignored, so they attacked new and restored surfaces." },
+        { "text": "The margins were too short. Extend them to self-cleansing areas.", "why": "This is Black's old idea. It cuts more healthy tooth and does not remove the cause." },
+        { "text": "The material was wrong. Replace all the restorations with amalgam.", "why": "Caries also started on surfaces that had no restoration, so the material is not the cause." },
+        { "text": "Her salivary flow is normal. Restore the new lesions and review her in a year.", "why": "The average resting flow is 0.3 to 0.4 ml/min. Hers is about half of that." }
       ],
-      "say": "Subgingival extension irritates the gingiva. The secretion of normal gingiva is alkaline, but it tends to turn acidic, and this lowers its immunizing potential.",
+      "parts": [
+        { "q": "Why did caries return although the restorations were good?", "a": "Only the surgical model was used. The diseased tissue was removed, but the cariogenic microorganisms were ignored, so they attacked new and restored surfaces." },
+        { "q": "What does her salivary flow tell you?", "a": "It is low. The average resting flow is 0.3 to 0.4 ml/min, and the stimulated flow is 1 to 2 ml/min. Low flow contributes to caries and changes the treatment plan." },
+        { "q": "What is your treatment plan?", "a": "Medical model first: diet modification, adjusting salivary flow and buffering, plaque control, chlorhexidine to reduce mutans streptococci, fluoride, and fissure sealing. Then restore the cavitated lesions conservatively and follow up closely." }
+      ],
       "memory": {
-        "hook": "Angry gum turns acid. Healthy is alkaline, irritated is acidic.",
+        "hook": "New caries after good fillings? The dentist treated the hole, not the disease.",
         "also": [
-          ["Subgingival margin", "Irritated gum, acidic secretion, area open to new decay"],
-          ["1 micrometer of dentin removed", "30,000 to 70,000 dentinal tubules opened"],
-          ["Loss of cusp and ridge bulk", "Stress concentration, then fracture"],
-          ["Larger preparation", "More marginal leakage"]
+          ["New caries on new surfaces", "The cause was not controlled, start the medical model"],
+          ["Resting flow below 0.3 ml/min", "Low, a caries risk factor"],
+          ["Stimulated flow", "1 to 2 ml/min is the average"],
+          ["High mutans streptococci count", "Chlorhexidine as rinse, gel or varnish"]
         ]
       },
-      "source": { "page": 5, "lines": [[21, 23]] },
-      "related": [1, 11]
+      "sources": [ { "page": 14, "lines": [[25, 29]] }, { "page": 12, "lines": [[29, 31]] } ],
+      "related": [1, 21]
     },
     {
       "id": 3,
-      "topic": "Principles of the conservative approach",
-      "level": "easy",
-      "ask": "All of the following are principles of the conservative approach EXCEPT:",
-      "oral": "List the four principles of the conservative approach in restoring hard tooth structure defects.",
+      "topic": "Diagnosis of early occlusal lesions",
+      "level": "hard",
+      "case": "A 23-year-old man has a deep fissure on a lower first molar. There is no cavity. The explorer sticks slightly, and the bitewing radiograph looks normal. You are not sure if the lesion is active, and you want a finding that you can compare when he returns in six months.",
+      "ask": "What is the best next step?",
       "options": [
-        { "text": "Routine replacement of defective restorations", "why": "This is the exception. The conservative principle is repair rather than replacement of defective restorations." },
-        { "text": "Control of the causative factor of the disease", "why": "This is a real principle. Controlling cariogenicity prevents further demineralization." },
-        { "text": "Remineralization of early carious lesions", "why": "This is a real principle. Early lesions can regain minerals, so there is no need to cut them." },
-        { "text": "Minimal surgical intervention for cavitated lesions", "why": "This is a real principle. If cutting is needed, it is kept as small as possible." }
+        { "text": "Take a DIAGNOdent reading and compare it at the recall visit", "why": "It turns the fluorescence of bacterial by-products into a number. Its major advantage is that this number can be followed over time." },
+        { "text": "Press the explorer harder to make sure that it really sticks", "why": "Stickiness may come from the fissure shape or from probe pressure. Hard probing can also break the surface and start a cavity." },
+        { "text": "Trust the normal radiograph and write that there is no caries", "why": "Radiographs have minimal value for occlusal enamel caries, and they underestimate the size of the lesion." },
+        { "text": "Open the fissure, because a sticky fissure always means caries", "why": "Stickiness may come only from the shape of the fissure. The conservative approach avoids cutting whenever possible." }
       ],
-      "say": "1. Control the causative factor (cariogenicity). 2. Remineralize early carious lesions. 3. Minimal surgical intervention for cavitated lesions. 4. Repair rather than replace defective restorations.",
+      "parts": [
+        { "q": "Why can you not rely on the explorer here?", "a": "Stickiness may be due to fissure morphology or probe pressure. Probing may also disrupt the surface and predispose it to cavitation." },
+        { "q": "Why does a normal bitewing not exclude caries?", "a": "Radiography has minimal diagnostic value for occlusal enamel caries and underestimates the lesion. It is useful for initial approximal caries." },
+        { "q": "Which tool would you use, and what does it measure?", "a": "DIAGNOdent. It uses laser fluorescence from the metabolic by-products of mutans streptococci, and gives a number for bacterial activity that can be compared over time." }
+      ],
       "memory": {
-        "hook": "\"Careful Restoring Means Repairing\": Control, Remineralize, Minimal surgery, Repair.",
+        "hook": "Sticky does not mean sick. Get a number.",
         "also": [
-          ["Any option that says \"replace\"", "Not a conservative principle"],
-          ["Early lesion", "Remineralize it"],
-          ["Cavitated lesion", "Minimal surgery"],
-          ["Defective restoration", "Repair it first"]
+          ["A number for bacterial activity, follow-up", "DIAGNOdent"],
+          ["Explorer sticks", "May be only fissure shape or probe pressure"],
+          ["Normal X-ray, occlusal enamel lesion", "The X-ray cannot exclude it"],
+          ["Initial approximal caries", "Digital radiography is good here"]
         ]
       },
-      "source": { "page": 6, "lines": [[11, 16]] },
-      "related": [10, 27]
+      "sources": [ { "page": 8, "lines": [[34, 38]] }, { "page": 7, "lines": [[33, 37]] } ],
+      "related": [4, 46]
     },
     {
       "id": 4,
-      "topic": "Magnification tools",
-      "level": "medium",
-      "ask": "When working under a dental microscope, at which magnification are the majority of procedures carried out?",
-      "oral": "Compare loupes and microscopes in terms of magnification. Which range is used for most procedures, and which for localization?",
+      "topic": "Choice of diagnostic tool",
+      "level": "hard",
+      "case": "A 29-year-old woman feels discomfort in an upper premolar that has an old restoration. You suspect early caries around the restoration, and also a fracture line. She does not want any X-rays. You would like to see the tooth on the screen in real time.",
+      "ask": "Which diagnostic tool suits this case best?",
       "options": [
-        { "text": "2X to 5X", "why": "This is the magnification of loupes, not microscopes." },
-        { "text": "10X to 12X", "why": "The microscope offers 10X to 25X in total, and most of the work is done at the lower end, 10X to 12X." },
-        { "text": "16X to 25X", "why": "This higher range is for localization and identification, not for most of the procedure." },
-        { "text": "30X to 40X", "why": "This is beyond the range given for dental microscopes, which stops at 25X." }
+        { "text": "Fiber optic transillumination (DIFOTI)", "why": "It uses light, not radiation. It shows real-time images, and it detects incipient caries around restorations as well as fractures." },
+        { "text": "Laser fluorescence device (DIAGNOdent)", "why": "It gives a number for bacterial activity in occlusal caries. You need an image, and you also suspect a fracture." },
+        { "text": "Electrical caries monitor (ECM)", "why": "It measures the electrical resistance of a site on the tooth. It gives a reading, not an image." },
+        { "text": "Digital radiography with a low dose", "why": "The dose is lower than usual, but it is still an X-ray, and she has refused X-rays." }
       ],
-      "keepOrder": true,
-      "answer": 1,
-      "say": "Loupes give 2X to 5X. Microscopes give 10X to 25X. Most procedures are done at 10X to 12X, while localization and identification need 16X to 25X.",
+      "parts": [
+        { "q": "Which tool would you choose, and why?", "a": "DIFOTI. It needs no radiation, shows real-time images, and detects incipient caries around restorations as well as fractures." },
+        { "q": "How does it work?", "a": "Carious enamel transmits less light than sound enamel. A high-intensity light shines through the tooth, a camera captures the image, and a computer displays it." },
+        { "q": "What would a low reading on an electrical caries monitor mean?", "a": "Demineralized tissue. High readings mean well-mineralized tissue." }
+      ],
       "memory": {
-        "hook": "Loupes are low, microscopes are mega. Work low (10 to 12), search high (16 to 25).",
+        "hook": "Looking for a crack without X-rays? Shine a light through the tooth: DIFOTI.",
         "also": [
-          ["Loupes", "2X to 5X"],
-          ["Microscope, full range", "10X to 25X"],
-          ["Most procedures", "10X to 12X"],
-          ["Localization and identification", "16X to 25X"]
+          ["Fracture line, caries around a restoration, live image", "DIFOTI"],
+          ["Low electrical reading", "Demineralized tissue (ECM)"],
+          ["Number for bacteria", "DIAGNOdent"],
+          ["Showing the patient why treatment is needed", "Intraoral camera"]
         ]
       },
-      "source": { "page": 7, "lines": [[23, 27]] },
-      "related": [5, 6]
+      "sources": [ { "page": 9, "lines": [[5, 13]] } ],
+      "related": [3, 6]
     },
     {
       "id": 5,
-      "topic": "Diagnostic tools for early lesions",
-      "level": "medium",
-      "ask": "A dentist wants a numerical reading that reflects the cariogenic bacterial activity in an occlusal fissure, so the lesion can be monitored over time. Which tool is most suitable?",
-      "oral": "What is the working principle of the DIAGNOdent, and what is its major advantage?",
+      "topic": "Non-invasive treatment of root caries",
+      "level": "hard",
+      "case": "A 66-year-old man with root caries is afraid of drilling. You place the HealOzone cup on the lesion for 10 seconds. The tissue is still soft. He asks you to finish the filling today, because he travels tomorrow.",
+      "ask": "What is the correct next step?",
       "options": [
-        { "text": "DIAGNOdent (laser-based device)", "why": "It uses laser fluorescence from the metabolic by-products of mutans streptococci and turns it into a number. Its major advantage is this quantitative reading, which allows follow-up over time." },
-        { "text": "Electrical caries monitor (ECM)", "why": "ECM measures the electrical resistance of the tooth. It tells you about mineral loss, not about bacterial activity." },
-        { "text": "Fiber optic transillumination (DIFOTI)", "why": "DIFOTI shines light through the tooth and gives an image. It does not measure bacterial products." },
-        { "text": "Digital radiography", "why": "It is good for initial approximal caries but has minimal value for occlusal enamel caries, and it underestimates the lesion size." }
+        { "text": "Suction the ozone, give a home care kit, and restore in about 3 months", "why": "Ozone kills the microorganisms, but the tissue stays soft. It needs about 3 months of remineralization with dentifrice and mouth rinse before any restoration." },
+        { "text": "Restore the tooth today, because 99% of the microorganisms are dead", "why": "The number is right, but the treated tissue is still soft. It needs time to remineralize before any restoration." },
+        { "text": "Scrape the soft tissue with the special instruments, then restore the tooth today", "why": "This is the chemico-mechanical gel technique. Ozone treatment involves no cutting." },
+        { "text": "Repeat the ozone for three minutes, then restore the tooth today", "why": "Ten seconds is the described time. What the tissue needs now is time to remineralize." }
       ],
-      "say": "The DIAGNOdent uses laser fluorescence. Metabolic by-products of mutans streptococci fluoresce, and the device converts this into a number. Its major advantage is the quantitative reading, which lets you monitor the extent of decay over time.",
+      "parts": [
+        { "q": "What did the 10 seconds of ozone achieve?", "a": "It deactivated 99% of the bacteria, fungi and viruses. Ozone penetrates bacteria rapidly and kills them in their protected niches." },
+        { "q": "Why should you not restore the tooth today?", "a": "The treated tissue is still soft. Time must be allowed for remineralization." },
+        { "q": "What do you do instead?", "a": "Remove ozone remnants with suction, give a home care kit with dentifrice and mouth rinse, and wait about 3 months before any restorative procedure." }
+      ],
       "memory": {
-        "hook": "DIAGNOdent dials a number for bacteria.",
+        "hook": "Ozone kills in 10 seconds, but the tooth heals in 3 months.",
         "also": [
-          ["Fluorescence, bacteria, a number", "DIAGNOdent"],
-          ["Light passing through the tooth", "DIFOTI (the TI is TransIllumination)"],
-          ["Electrical resistance, low value means demineralized", "ECM (E is Electrical)"],
-          ["Initial approximal caries", "Digital radiography"]
+          ["Still soft after ozone", "Wait, and remineralize at home"],
+          ["99%", "Bacteria, fungi and viruses deactivated"],
+          ["Gel, wait, then gentle scraping", "Chemico-mechanical removal"],
+          ["Enzyme that digests carious dentin only", "Pronase"]
         ]
       },
-      "source": { "page": 8, "lines": [[34, 38]] },
-      "related": [4, 12]
+      "sources": [ { "page": 11, "lines": [[35, 40]] }, { "page": 12, "lines": [[1, 4]] } ],
+      "related": [6, 1]
     },
     {
       "id": 6,
-      "topic": "Minimal or non-invasive cutting tools",
+      "topic": "Choice of cutting tool",
       "level": "medium",
-      "ask": "Which caries removal method focuses on diseased tissue only and does not affect healthy dentine, enamel or soft tissue?",
-      "oral": "Which caries removal method acts on diseased tissue only? Describe how it is used, then compare it with air abrasion, laser and ultrasonic cutting.",
+      "case": "A 40-year-old woman has a large open cavity in a lower molar. The caries is deep and close to the pulp. The tooth is vital, with no spontaneous pain. You want to remove the diseased dentin only and leave the healthy dentin untouched.",
+      "ask": "Which method fits this case best?",
       "options": [
-        { "text": "Chemico-mechanical gel", "why": "The gel (amino acids with a weak sodium hypochlorite solution) softens diseased tissue only. It is left for several minutes, then gently scraped with special instruments." },
-        { "text": "Air abrasion", "why": "Aluminum oxide particles cut sound enamel, dentin and old restorations effectively, but the method is less effective at removing caries." },
-        { "text": "Laser cutting", "why": "Lasers are used with caution. They are inefficient at removing large amounts of tooth structure and they generate extensive heat." },
-        { "text": "Ultrasonic cutting", "why": "It is highly controlled, but the preparation cannot be completed with it alone. It is not described as selective for diseased tissue." }
+        { "text": "Chemico-mechanical gel with special hand instruments", "why": "The gel acts on diseased tissue only. The lecture recommends it for open coronal caries and for deep caries approaching the pulp." },
+        { "text": "Air abrasion with aluminum oxide particles", "why": "It cuts sound enamel and dentin effectively, but it is less effective at removing caries." },
+        { "text": "Laser cutting with a focused beam", "why": "Lasers are inefficient at removing large amounts of tooth structure, and they generate extensive heat." },
+        { "text": "Ultrasonic cutting tips for the whole cavity preparation", "why": "The preparation cannot be completed with ultrasonics alone." }
       ],
-      "say": "Chemico-mechanical removal. A gel of amino acids and weak sodium hypochlorite is applied for several minutes, then the softened tissue is gently scraped with special instruments. It does not affect healthy dentine, enamel or soft tissue.",
+      "parts": [
+        { "q": "Which method would you use, and why?", "a": "Chemico-mechanical removal. It focuses on diseased tissue only and does not affect healthy dentine, enamel or soft tissue." },
+        { "q": "How is it done?", "a": "Apply the gel (amino acids with a weak sodium hypochlorite solution) for several minutes, then gently scrape with special instruments that look like excavators." },
+        { "q": "In which other cases is it useful?", "a": "Root caries, and coronal caries with open access." }
+      ],
       "memory": {
         "hook": "The gel is picky. It touches only what is sick.",
         "also": [
-          ["Gel, wait, then gentle scraping", "Chemico-mechanical"],
-          ["Aluminum oxide in compressed air, weak on caries", "Air abrasion"],
+          ["Deep, open, close to the pulp", "Chemico-mechanical gel"],
+          ["Good on sound tooth, weak on caries", "Air abrasion"],
           ["Too much heat, slow on large amounts", "Laser"],
-          ["Cannot be used alone", "Ultrasonic"],
-          ["Digests carious dentin, no effect on enamel", "Pronase enzyme"]
+          ["Cannot finish the cavity alone", "Ultrasonic"]
         ]
       },
-      "source": { "page": 10, "lines": [[27, 30]] },
-      "related": [7, 12]
+      "sources": [ { "page": 10, "lines": [[27, 32]] } ],
+      "related": [7, 5]
     },
     {
       "id": 7,
-      "topic": "Ozone treatment",
-      "level": "medium",
-      "ask": "In ozone treatment, the HealOzone cup is placed over the lesion for 10 seconds. What does this achieve?",
-      "oral": "Describe ozone treatment of a carious lesion: how long it is applied, what it does, and what must happen before restoring the tooth.",
+      "topic": "Management of deep caries",
+      "level": "hard",
+      "case": "A 25-year-old man has deep caries in a lower first molar. He has no spontaneous pain, and the pulp shows no signs of pulpitis. After excavation you apply an acid red dye for one minute and rinse well. The side walls stay red. The floor over the pulp is soft and brown, but it has no red stain.",
+      "ask": "How should you continue?",
       "options": [
-        { "text": "It deactivates 99% of bacteria, fungi and viruses", "why": "Ozone is a powerful biocide. It penetrates the bacteria quickly and kills them in their protected niches, with no cutting." },
-        { "text": "It softens infected dentin so it can be scraped off", "why": "This describes the chemico-mechanical gel, not ozone." },
-        { "text": "It digests the nitrogen content of carious dentin", "why": "This describes the enzyme pronase, which solubilizes more than 90% of the nitrogen in carious dentin." },
-        { "text": "It hardens the lesion for same-day restoration", "why": "Ozone only kills the microorganisms. The treated tissue is still soft and needs about 3 months to remineralize with home care." }
+        { "text": "Remove the red dentin on the walls, keep the floor, and cap the pulp", "why": "Red dentin is infected and must go. The unstained floor is affected dentin that can remineralize, and the healthy pulp can be capped." },
+        { "text": "Remove all the soft dentin on the walls and floor, even if the pulp is exposed", "why": "This is Black's approach: remove everything, and treat the tooth endodontically if exposed. It sacrifices dentin that could remineralize." },
+        { "text": "Keep the walls and the floor, because soft dentin can remineralize", "why": "This is true for the floor only. The red walls are infected and loaded with microorganisms." },
+        { "text": "Remove the brown floor, and keep the stained dentin on the walls", "why": "This is reversed. The decision depends on the red stain, not on the brown color." }
       ],
-      "say": "The cup is placed for 10 seconds and deactivates 99% of bacteria, fungi and viruses. Suction then removes ozone remnants. The tissue is soft, so about 3 months of remineralization with home care kits is needed before any restoration.",
+      "parts": [
+        { "q": "What does the red stain on the walls mean?", "a": "The tissue is infected dentin, loaded with microorganisms. It should be removed." },
+        { "q": "What does the unstained soft floor mean?", "a": "It is affected dentin: demineralized, but not loaded with microorganisms. It can remineralize, so it is kept." },
+        { "q": "How would Black have treated this tooth, and what do we do today?", "a": "Black removed all caries, and treated the tooth endodontically if the pulp was exposed. The conservative approach is pulp capping, provided that there are no signs of pulpitis or degeneration." }
+      ],
       "memory": {
-        "hook": "Ozone is 10, 99, 3: ten seconds, 99% of microbes, three months to remineralize.",
+        "hook": "Red means remove. No red means remineralize.",
         "also": [
-          ["No cutting at all, powerful biocide", "Ozone"],
-          ["HealOzone, air through high voltage", "How ozone is produced"],
-          ["More than 90% of the nitrogen", "Pronase enzyme"],
-          ["Time before restoring", "About 3 months"]
+          ["Soft or brown, but not stained", "Affected dentin, keep it"],
+          ["Still red after rinsing", "Infected dentin, remove it"],
+          ["Deep caries, no sign of pulpitis", "Pulp capping"],
+          ["Signs of pulpitis or degeneration", "Pulp capping is not suitable"]
         ]
       },
-      "source": { "page": 11, "lines": [[35, 39]] },
-      "related": [6, 10]
+      "sources": [ { "page": 16, "lines": [[15, 17], [22, 26]] } ],
+      "related": [6, 3]
     },
     {
       "id": 8,
-      "topic": "Oral environment: salivary flow",
+      "topic": "Conservative cavity designs",
       "level": "hard",
-      "ask": "What is the average resting salivary flow rate?",
-      "oral": "What are the average resting and stimulated salivary flow rates, and why do they matter in planning treatment?",
+      "case": "A 71-year-old woman has gingival recession. A lower premolar has a cavity on the proximal root surface, gingival to the contact area. The marginal ridge and the occlusal surface are sound, and the embrasure is wide. You decide to restore the tooth with amalgam, without bonding.",
+      "ask": "Which preparation is correct?",
       "options": [
-        { "text": "0.03 to 0.04 ml/min", "why": "This is ten times lower than the normal resting average." },
-        { "text": "0.3 to 0.4 ml/min", "why": "This is the average flow at rest. It matters because salivary flow contributes to caries and may change the line of treatment." },
-        { "text": "1 to 2 ml/min", "why": "This is the stimulated flow rate, not the resting one." },
-        { "text": "3 to 4 ml/min", "why": "This is higher than even the stimulated flow rate." }
+        { "text": "Slot from the buccal side, with two retentive grooves", "why": "The slot suits proximal root cavities in older patients with recession. A non-bonded restoration needs grooves along the occluso-axial and gingivo-axial line angles." },
+        { "text": "Slot from the buccal side, with no retentive features", "why": "The design is right, but this amalgam is not bonded. Two retentive grooves are described for non-bonded restorations." },
+        { "text": "Simple box from the occlusal side, with proximal grooves", "why": "The box is for a small proximal lesion in a tooth with a narrow contact. Here the cavity is on the root and the embrasure is wide." },
+        { "text": "Tunnel from the occlusal fossa, with the ridge preserved", "why": "The tunnel starts in the fossa near the marginal ridge. This cavity is on the root, and the wide embrasure gives easy access from the side." }
       ],
-      "keepOrder": true,
-      "answer": 1,
-      "say": "Resting flow averages 0.3 to 0.4 ml/min and stimulated flow averages 1 to 2 ml/min. Salivary flow is a contributing factor in caries, so it can modify the treatment plan.",
+      "parts": [
+        { "q": "Which design would you choose, and what in the case points to it?", "a": "Slot preparation. The clues are old age, gingival recession, a proximal root cavity gingival to the contact, and a wide embrasure." },
+        { "q": "How do you approach the lesion, and how do you retain the amalgam?", "a": "From the buccal or lingual side. Place two retentive grooves along the occluso-axial and gingivo-axial line angles, because the restoration is not bonded." },
+        { "q": "What are the advantages of this design?", "a": "Better esthetics, no change in the occlusal relationship, the natural contact may be preserved, and patients accept it more easily." }
+      ],
       "memory": {
-        "hook": "At rest it starts with zero. Stimulated, it starts with one.",
+        "hook": "Slot is for a Senior, from the Side. No bond? Cut grooves.",
         "also": [
-          ["Resting flow", "0.3 to 0.4 ml/min"],
-          ["Stimulated flow", "1 to 2 ml/min"],
-          ["Caries-resistant person", "Higher buffering capacity against a drop in plaque pH"]
+          ["Recession, root cavity, wide embrasure", "Slot"],
+          ["Slot with a non-bonded material", "Two grooves: occluso-axial and gingivo-axial"],
+          ["Small proximal lesion, narrow contact, sound occlusal surface", "Simple box"],
+          ["Grooves of the simple box", "0.5 mm gingivally, tapering to 0.3 mm occlusally"]
         ]
       },
-      "source": { "page": 12, "lines": [[29, 31]] },
+      "sources": [ { "page": 18, "lines": [[3, 9], [15, 16]] } ],
       "related": [9, 10]
     },
     {
       "id": 9,
-      "topic": "Caries risk assessment",
-      "level": "easy",
-      "ask": "A patient at risk of caries with some initial lesions is classified as Preventive Care Advised (PCA). How should the lesions be managed?",
-      "oral": "What are the three categories of caries risk assessment, and how is each one managed?",
+      "topic": "Conservative cavity designs",
+      "level": "hard",
+      "case": "A 22-year-old man has a small carious lesion in dentin on the distal side of an upper premolar. The proximal enamel is not carious or cavitated, and sound dentin supports it. The marginal ridge is strong. You enter through the occlusal fossa, angle the bur diagonally toward the lesion, and leave both the ridge and the proximal enamel in place.",
+      "ask": "What did you prepare, and which material was suggested for it?",
       "options": [
-        { "text": "With the non-surgical (medical) model, without cutting", "why": "PCA patients are treated by the medical, or biological, model. The tooth structure is treated conservatively and not cut." },
-        { "text": "With operative treatment, as the lesions are irreversible", "why": "This is Operative Care Advised (OCA), for lesions that can no longer be reversed." },
-        { "text": "With no care, as the patient is dentally fit", "why": "This is No Care Advised (NCA), for patients with a low caries risk." },
-        { "text": "With small cavities in all of the initial lesions", "why": "Initial lesions can still remineralize. Cutting them goes against the medical model." }
+        { "text": "Partial tunnel, with highly viscous glass ionomer", "why": "The proximal enamel was left undisturbed, so the tunnel is partial. Highly viscous or packable glass ionomers were suggested for their better physical properties." },
+        { "text": "Total tunnel, with highly viscous glass ionomer", "why": "In the total tunnel the proximal enamel is carious and is removed. Here it was left in place." },
+        { "text": "Simple box, with amalgam or resin composite", "why": "The box has buccal and lingual walls that almost face each other. It is not a diagonal entry through the occlusal fossa." },
+        { "text": "Slot preparation, with resin-modified glass ionomer", "why": "The slot is approached from the buccal or lingual side, not through the occlusal fossa." }
       ],
-      "say": "NCA, no care advised: low risk, dentally fit. PCA, preventive care advised: at risk, may have initial lesions, treated by the medical model without cutting. OCA, operative care advised: irreversible lesions that need operative treatment.",
+      "parts": [
+        { "q": "Name the preparation and explain your answer.", "a": "Partial tunnel. The access is through the occlusal fossa, the marginal ridge is kept, and the proximal enamel is left undisturbed because it is not carious and has sound support." },
+        { "q": "When would it be a total tunnel?", "a": "When the proximal enamel is involved by the carious lesion and is removed during preparation." },
+        { "q": "What is the main advantage, and what is the main reservation?", "a": "It preserves the marginal ridge. However, it is still controversial, because no firm data support its unrestricted use." }
+      ],
       "memory": {
-        "hook": "Read the first letter. N is nothing, P is prevent, O is operate.",
+        "hook": "Partial keeps the proximal enamel. Total takes it.",
         "also": [
-          ["Low risk, dentally fit", "NCA"],
-          ["At risk, initial lesions", "PCA, medical model"],
-          ["Irreversible lesions", "OCA, operative treatment"],
-          ["\"Biological model\"", "Another name for the medical model"]
+          ["Entry through the fossa, ridge saved", "Tunnel"],
+          ["Proximal enamel carious and removed", "Total tunnel"],
+          ["Material suggested for tunnels", "Highly viscous or packable glass ionomer"],
+          ["Why it is not used for every case", "No firm data support unrestricted use"]
         ]
       },
-      "source": { "page": 13, "lines": [[26, 30]] },
-      "related": [10, 8]
+      "sources": [ { "page": 18, "lines": [[33, 41]] } ],
+      "related": [8, 25]
     },
     {
       "id": 10,
-      "topic": "Medical versus surgical model",
+      "topic": "Pit and fissure lesions",
       "level": "medium",
-      "ask": "When only the surgical model of treatment is followed, why can caries start again on new and restored surfaces?",
-      "oral": "Compare the medical and surgical models of caries treatment. Why can caries return when only the surgical model is used?",
+      "case": "A 16-year-old girl has caries in one pit of a lower second molar. It is limited to enamel. The other fissures are deep and catch the explorer, but they show no signs of caries.",
+      "ask": "What is the most conservative treatment that still treats the disease?",
       "options": [
-        { "text": "The causative microorganisms are left untreated", "why": "The surgical model drills and cuts away the diseased tissue but gives no attention to the microorganisms, so they can attack again." },
-        { "text": "The fissures are sealed before the lesion heals", "why": "Fissure sealing belongs to the medical model. It blocks the places where microbes and food collect." },
-        { "text": "The fluoride makes the tooth surface weaker", "why": "Fluoride is part of the medical model and helps remineralization. It does not weaken the surface." },
-        { "text": "The cavity is too small to hold the restoration", "why": "The surgical model usually removes more tissue, not less. Cavity size is not why the disease comes back." }
+        { "text": "Remove the caries only, restore with composite, and seal the other fissures", "why": "This is a preventive resin restoration. The cavity stays within the lesion, and fissures that catch without caries are sealed." },
+        { "text": "Extend the cavity through all the fissures of the tooth, and restore it with amalgam", "why": "This is Black's extension for prevention. It removes sound tooth structure without need." },
+        { "text": "Deepen the cavity into dentin for retention, then restore with composite", "why": "When caries is limited to enamel, there is no need to prepare into dentin. Bonding gives the retention." },
+        { "text": "Leave the caries, and check all the fissures again after six months", "why": "The carious pit needs treatment now, and the deep fissures are susceptible sites that should be sealed." }
       ],
-      "say": "The surgical model treats the defect by drilling and ignores the microorganisms, so they can attack new and restored surfaces. The medical model treats caries as a disease first: diet, saliva, plaque control, antimicrobials, remineralization, sealants and follow-up.",
+      "parts": [
+        { "q": "What is this treatment called?", "a": "Preventive resin restoration (PRR): removal of fissure caries and restoration with resin composite." },
+        { "q": "How deep and how wide should the cavity be?", "a": "Only as far as the lesion. No special retentive features, no extension into sound fissures, and no need to enter dentin when caries is limited to enamel." },
+        { "q": "What do you do with the other fissures, and why?", "a": "Seal them. They catch the explorer but have no signs of caries, so sealants block a habitat for microbes and food." }
+      ],
       "memory": {
-        "hook": "Surgical removes the hole. Medical removes the cause.",
+        "hook": "Fill the sick pit, seal the healthy ones.",
         "also": [
-          ["Diet, saliva, chlorhexidine, fluoride, sealants, follow-up", "Medical model"],
-          ["Drilling and cutting only", "Surgical model"],
-          ["Rapidly reduces mutans streptococci", "Chlorhexidine"],
-          ["Tissue beyond healing", "Surgical model is needed"]
+          ["Fissure caries restored with composite", "Preventive resin restoration"],
+          ["Fissure catches, but no caries", "Seal it"],
+          ["Caries in enamel only", "Do not go into dentin"],
+          ["Small cavity", "Flowable composite, which also acts as a sealant"]
         ]
       },
-      "source": { "page": 14, "lines": [[25, 29]] },
-      "related": [9, 3]
+      "sources": [ { "page": 17, "lines": [[11, 20]] }, { "page": 15, "lines": [[22, 24]] } ],
+      "related": [8, 11]
     },
     {
       "id": 11,
-      "topic": "Cavity preparation: Black versus conservative",
-      "level": "medium",
-      "ask": "According to the conservative approach, what is the correct depth of a cavity prepared for amalgam?",
-      "oral": "Compare the cavity width and depth according to Black and according to the conservative approach.",
+      "topic": "Position of the gingival margin",
+      "level": "hard",
+      "case": "A 52-year-old man has a wide Class II amalgam with its gingival margin deep under the gum. The gum bleeds, and new caries has started at that margin. A colleague says: \"The margin is in the gingival crevice, so it is in a caries-immune area. The patient must be the problem.\"",
+      "ask": "What is the best reply?",
       "options": [
-        { "text": "Just past the DEJ", "why": "In the conservative approach the amalgam cavity stops just past the DEJ, and its width is only what convenience needs." },
-        { "text": "About 0.5 mm below the DEJ", "why": "This is the depth in Black's cavity, not in the conservative one." },
-        { "text": "Within the enamel only", "why": "This is possible in modified cavities for resin composite, which bonds to the tooth. Amalgam needs to go past the DEJ." },
-        { "text": "About 2 mm below the DEJ", "why": "This is deeper than both approaches and would sacrifice sound dentin near the pulp." }
+        { "text": "The crevice is not immune. Irritation makes it acidic, so decay can start.", "why": "The crevice is no longer believed to be immune from caries. Gingival irritation creates an acidic medium, and the area becomes vulnerable to decay." },
+        { "text": "The crevice is immune, so this must be old caries that was left behind.", "why": "The idea of an immune crevice is outdated. New caries can start there." },
+        { "text": "The crevice is alkaline, and irritation makes it even more protective.", "why": "The normal secretion is alkaline, but irritation turns it acidic and lowers its protection." },
+        { "text": "The crevice is immune, but only when the restoration is not metallic.", "why": "The problem is the position of the margin, not the type of material." }
       ],
-      "say": "Black: width midway between the cusp tip and the depth of the fissure, depth about 0.5 mm below the DEJ. Conservative: width only for convenience, depth just past the DEJ for amalgam, and in enamel or dentin for composite.",
+      "parts": [
+        { "q": "Which old principle led to this margin position?", "a": "Black's extension for prevention, which placed margins in areas believed to be self-cleansing or caries-immune." },
+        { "q": "What is wrong with your colleague's argument?", "a": "The crevice is not immune. A subgingival margin irritates the gingiva, its secretion turns from alkaline to acidic, and the area becomes vulnerable to decay." },
+        { "q": "What other problems can an overextended cavity cause?", "a": "Weak remaining tooth, fracture, more marginal leakage, more pulp irritation, greater display of the restoration, higher cost, and difficult maintenance." },
+        { "q": "Where should the gingival margin be placed today?", "a": "Just far enough to include the defective lesion." }
+      ],
       "memory": {
-        "hook": "The DEJ is the door. Modern stops just inside it, Black walks in half a millimeter.",
+        "hook": "Angry gum turns acid. The crevice is a trap, not a shelter.",
         "also": [
-          ["Conservative depth, amalgam", "Just past the DEJ"],
-          ["Black's depth", "0.5 mm below the DEJ"],
-          ["Composite depth", "Enamel or dentin, both allowed"],
-          ["0.5 mm in a proximal question", "Clearance from the neighboring tooth"]
+          ["\"Caries-immune area\", \"self-cleansing area\"", "Black's old idea, no longer accepted"],
+          ["Subgingival margin, bleeding gum", "Acidic medium, open to new decay"],
+          ["Modern gingival margin", "Just includes the lesion"],
+          ["Clearance from the neighboring tooth", "0.5 mm"]
         ]
       },
-      "source": { "page": 15, "lines": [[33, 36]] },
-      "related": [1, 13]
-    },
-    {
-      "id": 12,
-      "topic": "Infected versus affected dentin",
-      "level": "medium",
-      "ask": "An acid red caries detection dye is painted over deep dentin, left for a minute and rinsed. No red stain remains. What does this mean?",
-      "oral": "How does a caries detection dye help you tell infected dentin from affected dentin?",
-      "options": [
-        { "text": "The remaining tissue is affected dentin and can be kept", "why": "No stain means the tissue is demineralized but not loaded with microorganisms. It can be remineralized, so it stays." },
-        { "text": "The remaining tissue is infected dentin and must go", "why": "Infected dentin would keep the red stain after washing. That stain is the sign to remove tissue." },
-        { "text": "The pulp is exposed and needs endodontic treatment", "why": "The dye shows the condition of the dentin, not of the pulp." },
-        { "text": "The dye was rinsed too early and must be repeated", "why": "One minute followed by adequate rinsing is the described technique, so the result can be trusted." }
-      ],
-      "say": "The acid red dye is painted on for a minute and rinsed. A remaining red stain means infected dentin, loaded with microorganisms, which is removed. No stain means affected dentin, demineralized without microorganisms, which can be remineralized.",
-      "memory": {
-        "hook": "Red means remove. No red means remineralize.",
-        "also": [
-          ["Infected dentin", "Loaded with microorganisms, remove it"],
-          ["Affected dentin", "Demineralized only, keep it"],
-          ["Deep caries with a healthy pulp", "Pulp capping (Black would do endodontic treatment if exposed)"],
-          ["Carisolv", "Dissolves the infected dentin chemically"]
-        ]
-      },
-      "source": { "page": 16, "lines": [[22, 26]] },
-      "related": [6, 5]
-    },
-    {
-      "id": 13,
-      "topic": "Conservative cavity designs",
-      "level": "easy",
-      "ask": "A 70-year-old patient with gingival recession has a cavity on the proximal root surface, gingival to the contact area. Which conservative design is most suitable?",
-      "oral": "When would you choose a slot preparation? Compare it with the tunnel, the simple box and the preventive resin restoration.",
-      "options": [
-        { "text": "Slot preparation", "why": "It is made for old patients with recession and root caries gingival to the contact. It is approached from the buccal or lingual side, so the marginal ridge and occlusal surface stay intact." },
-        { "text": "Tunnel preparation", "why": "The tunnel starts from the occlusal fossa and slopes toward a proximal lesion to save the marginal ridge. It is not for root surface cavities." },
-        { "text": "Simple box preparation", "why": "The box is for a small proximal lesion with narrow contact and no occlusal fissures or old occlusal restoration." },
-        { "text": "Preventive resin restoration", "why": "PRR removes fissure caries on the occlusal surface and restores it with resin composite." }
-      ],
-      "say": "Slot: old patients with recession and proximal root cavities, or wide embrasures, entered from buccal or lingual. Tunnel: entered through the occlusal fossa, saves the marginal ridge. Simple box: small proximal lesion, narrow contact, no occlusal step. PRR: fissure caries restored with composite.",
-      "memory": {
-        "hook": "Slot is for a Senior, from the Side.",
-        "also": [
-          ["Recession, root surface, wide embrasure", "Slot"],
-          ["Entry through the fossa, marginal ridge saved", "Tunnel"],
-          ["Proximal enamel left (partial) or removed (total)", "Partial tunnel or total tunnel"],
-          ["Small proximal lesion, narrow contact, no occlusal step", "Simple box"],
-          ["Fissure caries with composite", "PRR"]
-        ]
-      },
-      "source": { "page": 18, "lines": [[3, 6]] },
-      "related": [11, 1]
+      "sources": [ { "page": 17, "lines": [[1, 5]] }, { "page": 5, "lines": [[21, 23]] } ],
+      "related": [18, 10]
     }
   ]
 }

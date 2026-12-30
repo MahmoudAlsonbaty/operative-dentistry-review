@@ -1,6 +1,6 @@
 # Operative Dentistry Exam Review
 
-50 exam review questions taken from the 7 lecture files. Plain HTML, CSS and JavaScript, with no build step, no accounts and no tracking. Answers are saved only in the student's own browser.
+50 clinical case studies (12 medium, 38 hard). The patients are invented, but every case is solved only with information from the 7 lecture files. Plain HTML, CSS and JavaScript, with no build step, no accounts and no tracking. Answers are saved only in the student's own browser.
 
 To preview it, open `index.html` in any browser.
 
@@ -17,15 +17,23 @@ Do not upload the lecture PDFs. The site does not need them, and `.gitignore` al
 
 | Path | What it is |
 | --- | --- |
-| `content/*.json` | The questions, one file per lecture. **Edit these.** |
+| `content/*.json` | The cases, one file per lecture. **Edit these.** |
 | `assets/js/questions.js` | Generated from `content/`. Do not edit by hand. |
-| `assets/img/sources/` | Screenshots cut from the PDFs, one per question. |
+| `assets/img/sources/` | Screenshots cut from the PDFs, one or two per case. |
 | `assets/js/app.js`, `assets/css/styles.css` | The website. |
 | `tools/build.py` | Checks the content, cuts the screenshots, writes `questions.js`. |
 
-## Change or add questions
+## Change or add cases
 
-Edit the lecture file in `content/`. The correct option is always written **first**. The build gives it a position from A to D, unless `keepOrder` is set for numbers in rising order.
+Edit the lecture file in `content/`. Each case has:
+
+- `case`: the patient story
+- `ask` and `options`: the multiple choice version. Write the correct option **first**; the build gives it a position from A to D
+- `parts`: the open questions with their model answers
+- `memory`: a short `hook`, and `also` rows that pair a clue with its answer
+- `sources`: one or two places in the PDFs. Add `"lecture": "failure-1"` if the page is in another lecture
+
+Use only facts that are in the lectures.
 
 ```bash
 pip install pymupdf pillow
@@ -33,11 +41,11 @@ pip install pymupdf pillow
 # Text changes only
 python tools/build.py --skip-images
 
-# New questions, or changed page and line numbers
+# New cases, or changed page and line numbers
 python tools/build.py --pdfs "path/to/the/lecture/PDFs"
 ```
 
-The build stops with a clear message if something is missing, if a question has no memory note, or if there are more than 3 very hard questions.
+The build stops with a clear message if something is missing, if a case has no memory note, or if the share of hard cases is not about 75%.
 
 ## How pages and lines are counted
 

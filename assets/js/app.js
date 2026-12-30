@@ -9,9 +9,9 @@
   "use strict";
 
   var EXAM = window.EXAM;
-  var STORE_KEY = "operative-dentistry-review-v1";
+  var STORE_KEY = "operative-dentistry-review-v2";
   var LETTERS = ["A", "B", "C", "D"];
-  var LEVEL_LABEL = { easy: "Easy", medium: "Medium", hard: "Very hard, unlikely to come up" };
+  var LEVEL_LABEL = { medium: "Medium", hard: "Hard" };
 
   var view = document.getElementById("view");
   var dialogs = {
@@ -30,7 +30,7 @@
   var DEFAULTS = {
     mode: "choices",            // "choices" or "oral"
     showTopic: true,
-    skipHard: false,
+    mediumOnly: false,
     mix: false,
     seed: 1,
     largeText: false,
@@ -75,8 +75,8 @@
     } else if (state.set.type === "missed") {
       questions = questions.filter(function (q) { return state.set.ids.indexOf(q.id) !== -1; });
     }
-    if (state.skipHard && state.set.type !== "missed") {
-      questions = questions.filter(function (q) { return q.level !== "hard"; });
+    if (state.mediumOnly && state.set.type !== "missed") {
+      questions = questions.filter(function (q) { return q.level === "medium"; });
     }
     var ids = questions.map(function (q) { return q.id; });
     return state.mix ? shuffled(ids, state.seed) : ids;
@@ -125,7 +125,7 @@
     var done = all.filter(isDone).length;
     var status = "";
     if (done === all.length) {
-      status = 'You have answered all 50 questions. <button type="button" class="link-light" data-action="all-results">See your result</button>';
+      status = 'You have answered all 50 cases. <button type="button" class="link-light" data-action="all-results">See your result</button>';
     } else if (done > 0) {
       status = "You have answered " + done + " of " + all.length + ". You will continue where you stopped.";
     }
@@ -135,18 +135,18 @@
       var d = ids.filter(isDone).length;
       return '<li><button type="button" class="lecture" data-action="start-lecture" data-lecture="' + l.id + '">' +
         '<span class="lecture-title">' + esc(l.title) + "</span>" +
-        '<span class="lecture-count">' + (d ? d + " of " + ids.length + " done" : plural(ids.length, "question")) + "</span>" +
+        '<span class="lecture-count">' + (d ? d + " of " + ids.length + " done" : plural(ids.length, "case")) + "</span>" +
         '<span class="meter" aria-hidden="true"><i style="width:' + (100 * d / ids.length) + '%"></i></span>' +
         "</button></li>";
     }).join("");
 
     return '<section class="hero"><div class="hero-inner">' +
       "<h1>Operative Dentistry Exam Review</h1>" +
-      "<p>50 questions from your 7 lecture files. After each answer you get the reason, a memory note, and a picture of the lecture page it came from.</p>" +
+      "<p>50 clinical cases, all solved from your 7 lecture files. After each answer you get the reason, a memory note, and pictures of the lecture pages it came from.</p>" +
       '<h2 class="hero-ask">How do you want to practice?</h2>' +
       '<div class="modes">' +
-      modeButton("choices", "Choose from 4 answers", "Like the written exam") +
-      modeButton("oral", "Answer out loud", "Like the oral exam") +
+      modeButton("choices", "Choose from 4 answers", "Like an MCQ exam") +
+      modeButton("oral", "Answer in your own words", "Like the written or oral exam") +
       "</div>" +
       (status ? '<p class="hero-status">' + status + "</p>" : "") +
       "</div></section>" +
@@ -154,7 +154,7 @@
       '<div class="page">' +
       '<section><h2>Or study one lecture</h2><ul class="lectures">' + rows + "</ul></section>" +
       '<section class="notes-invite"><p class="hook">' + esc(byId[40].memory.hook) + "</p>" +
-      "<p>Every question comes with a memory note like this one. Read all 50 on one page the night before the exam.</p>" +
+      "<p>Every case comes with a memory note like this one. Read all 50 on one page the night before the exam.</p>" +
       '<a class="btn btn-ink" href="#notes">Read the memory notes</a></section>' +
       "</div>";
   }
@@ -170,7 +170,7 @@
     var order = currentOrder();
     if (order.indexOf(q.id) === -1) {          // opened from a link outside the current set
       state.set = { type: "all" };
-      if (q.level === "hard") state.skipHard = false;
+      if (q.level === "hard") state.mediumOnly = false;
       save();
       order = currentOrder();
     }
@@ -178,7 +178,7 @@
     var answer = state.answers[q.id];
     var oral = state.mode === "oral";
     var setName = state.set.type === "lecture" ? lectureById[state.set.lecture].title
-      : state.set.type === "missed" ? "Questions you missed" : "All lectures";
+      : state.set.type === "missed" ? "Cases you missed" : "All lectures";
 
     return '<div class="band"><div class="band-inner">' +
       '<p class="band-set">' + esc(setName) + "</p>" +
@@ -188,19 +188,19 @@
       "</div></div>" +
 
       '<article class="sheet">' +
-      '<div class="sheet-head"><span class="number">Question ' + q.id + '</span><span class="level level-' + q.level + '">' + LEVEL_LABEL[q.level] + "</span></div>" +
+      '<div class="sheet-head"><span class="number">Case ' + q.id + '</span><span class="level level-' + q.level + '">' + LEVEL_LABEL[q.level] + "</span></div>" +
       topicLine(q) +
       '<div class="switch" role="group" aria-label="How to answer">' +
-      switchButton("choices", "Choose from 4 answers") + switchButton("oral", "Answer out loud") + "</div>" +
-      '<h1 class="ask">' + esc(oral ? q.oral : q.ask) + "</h1>" +
-      (oral ? oralBlock(q, answer) : choicesBlock(q, answer)) +
+      switchButton("choices", "Choose from 4 answers") + switchButton("oral", "In your own words") + "</div>" +
+      '<p class="case">' + esc(q.case) + "</p>" +
+      (oral ? oralBlock(q, answer) : '<h1 class="ask">' + esc(q.ask) + "</h1>" + choicesBlock(q, answer)) +
       (answer ? feedback(q, answer, oral) : "") +
       "</article>" +
 
       '<div class="pager"><div class="pager-inner">' +
       '<button type="button" class="btn btn-quiet" data-action="previous"' + (position === 0 ? " disabled" : "") + ">Previous</button>" +
       '<button type="button" class="btn ' + (answer ? "btn-main" : "btn-quiet") + '" data-action="next">' +
-      (position === order.length - 1 ? "See my result" : answer ? "Next question" : "Skip") + "</button>" +
+      (position === order.length - 1 ? "See my result" : answer ? "Next case" : "Skip") + "</button>" +
       "</div></div>";
   }
 
@@ -230,27 +230,30 @@
     return '<ol class="options">' + items + "</ol>";
   }
 
+  /** The case with its open questions. After "Show the answers", each question is followed by its answer. */
   function oralBlock(q, answer) {
+    var parts = q.parts.map(function (part) {
+      return '<li><p class="part-q">' + esc(part.q) + "</p>" + (answer ? '<p class="part-a">' + esc(part.a) + "</p>" : "") + "</li>";
+    }).join("");
     if (!answer) {
-      return '<div class="oral"><p>Say your answer out loud first. Then check it.</p>' +
-        '<button type="button" class="btn btn-main" data-action="reveal">Show the answer</button></div>';
+      return '<h1 class="visually-hidden">Case questions</h1><ol class="parts">' + parts + "</ol>" +
+        '<div class="oral"><p>Say or write your answers first. Then check them.</p>' +
+        '<button type="button" class="btn btn-main" data-action="reveal">Show the answers</button></div>';
     }
-    return "";
+    return '<section class="model" id="verdict" tabindex="-1"><h1 class="model-title">Model answer</h1><ol class="parts">' + parts + "</ol>" +
+      '<div class="self"><p>Were your answers close to these?</p>' +
+      selfButton(true, "Yes, I knew it", answer) + selfButton(false, "No, I need to review it", answer) + "</div></section>";
   }
 
   function feedback(q, answer, oral) {
     var right = q.options[q.answer];
     var html = '<div class="feedback">';
 
-    if (oral) {
-      html += '<section class="verdict verdict-model" id="verdict" tabindex="-1"><h2>Model answer</h2><p>' + esc(q.say) + "</p>" +
-        '<div class="self"><p>Was your answer close to this?</p>' +
-        selfButton(true, "Yes, I knew it", answer) + selfButton(false, "No, I need to review it", answer) + "</div></section>";
-    } else {
-      var state_ = answer.choice === null ? "model" : answer.ok ? "right" : "wrong";
-      var title = { right: "Correct", wrong: "Not quite", model: "The answer" }[state_];
-      html += '<section class="verdict verdict-' + state_ + '" id="verdict" tabindex="-1"><h2>' + title + "</h2>" +
-        (state_ === "right" ? "" : "<p><b>The answer is " + LETTERS[q.answer] + ": " + esc(right.text) + "</b></p>") +
+    if (!oral) {
+      var result = answer.choice === null ? "model" : answer.ok ? "right" : "wrong";
+      var title = { right: "Correct", wrong: "Not quite", model: "The answer" }[result];
+      html += '<section class="verdict verdict-' + result + '" id="verdict" tabindex="-1"><h2>' + title + "</h2>" +
+        (result === "right" ? "" : "<p><b>The answer is " + LETTERS[q.answer] + ": " + esc(right.text) + "</b></p>") +
         "<p>" + esc(right.why) + "</p></section>";
     }
 
@@ -259,28 +262,26 @@
     var others = q.options.map(function (o, i) { return { o: o, i: i }; })
       .filter(function (x) { return x.i !== q.answer; })
       .sort(function (a, b) { return (b.i === answer.choice) - (a.i === answer.choice); });
-    var exceptQuestion = q.ask.indexOf("EXCEPT") !== -1;
     html += '<section class="others"><h2>' +
-      (exceptQuestion ? "About the other points" : oral ? "Easy to confuse with this" : "Why the other answers are wrong") + "</h2><ul>" +
+      (oral ? "Common mistakes in this case" : "Why the other answers are wrong") + "</h2><ul>" +
       others.map(function (x) {
         return "<li><b>" + (oral ? "" : LETTERS[x.i] + ". ") + esc(x.o.text) + "</b><span>" + esc(x.o.why) + "</span></li>";
       }).join("") + "</ul></section>";
 
-    var s = q.source;
-    html += '<section class="source"><h2>Where this is in your lecture</h2>' +
-      '<p class="where"><b>' + esc(lectureById[q.lecture].title) + "</b><span>" + esc(s.page) + "</span><span>" + esc(s.lines) + "</span></p>" +
-      '<button type="button" class="shot" data-action="open-photo" data-id="' + q.id + '">' +
-      '<img src="' + s.image + '" width="' + s.width + '" height="' + s.height + '" alt="' + esc("Picture of the lecture page. Highlighted text: " + s.quote) + '">' +
-      "<span>Tap the picture to make it bigger</span></button>" +
-      (s.lines.indexOf("Figure") === 0 ? "" : '<p class="hint">Lines are counted from the top of the page, including headings.' +
-        (s.lines.indexOf("table") !== -1 ? " Here they are counted from the top of the table." : "") + "</p>") +
-      "</section>";
+    html += '<section class="source"><h2>Where this is in your lectures</h2>' + q.sources.map(function (s, i) {
+      return '<p class="where"><b>' + esc(s.lecture) + "</b><span>" + esc(s.page) + "</span><span>" + esc(s.lines) + "</span></p>" +
+        '<button type="button" class="shot" data-action="open-photo" data-id="' + q.id + '" data-index="' + i + '">' +
+        '<img src="' + s.image + '" width="' + s.width + '" height="' + s.height + '" alt="' + esc("Picture of the lecture page. Highlighted text: " + s.quote) + '">' +
+        "<span>Tap the picture to make it bigger</span></button>";
+    }).join("") + '<p class="hint">Lines are counted from the top of the page, including headings.' +
+      (q.sources.some(function (s) { return s.lines.indexOf("table") !== -1; }) ? " In a table, they are counted from the top of the table." : "") +
+      "</p></section>";
 
-    html += '<section class="related"><h2>Similar questions to try</h2><ul>' + q.related.map(function (id) {
-      return '<li><a href="#q-' + id + '"><b>Question ' + id + "</b><span>" + esc(oral ? byId[id].oral : byId[id].ask) + "</span></a></li>";
+    html += '<section class="related"><h2>Similar cases to try</h2><ul>' + q.related.map(function (id) {
+      return '<li><a href="#q-' + id + '"><b>Case ' + id + ": " + esc(byId[id].topic) + "</b><span>" + esc(byId[id].case) + "</span></a></li>";
     }).join("") + "</ul></section>";
 
-    html += '<button type="button" class="link" data-action="retry">Clear my answer and try this question again</button>';
+    html += '<button type="button" class="link" data-action="retry">Clear my answer and try this case again</button>';
     return html + "</div>";
   }
 
@@ -291,7 +292,7 @@
   function memoryNote(q, tag) {
     return '<section class="memory"><' + tag + ' class="memory-title">Memory note</' + tag + '>' +
       '<p class="hook">' + esc(q.memory.hook) + "</p>" +
-      '<p class="memory-sub">If the question changes, match the clue to the answer</p>' +
+      '<p class="memory-sub">In another case, match the clue to the answer</p>' +
       '<dl class="clues">' + q.memory.also.map(function (row) {
         return "<div><dt>" + esc(row[0]) + "</dt><dd>" + esc(row[1]) + "</dd></div>";
       }).join("") + "</dl></section>";
@@ -301,7 +302,7 @@
 
   function notesView() {
     return '<div class="page notes"><h1>Memory notes</h1>' +
-      "<p>Read the yellow line first and try to remember it. The list under it helps when the exam asks the same idea in a different way.</p>" +
+      "<p>Read the yellow line first and try to remember it. The list under it shows which clue in a case points to which answer.</p>" +
       '<nav class="jump" aria-label="Lectures">' + EXAM.lectures.map(function (l) {
         return '<button type="button" data-action="jump" data-target="notes-' + l.id + '">' + esc(l.title) + "</button>";
       }).join("") + "</nav>" +
@@ -314,7 +315,7 @@
               '<dl class="clues">' + q.memory.also.map(function (row) {
                 return "<div><dt>" + esc(row[0]) + "</dt><dd>" + esc(row[1]) + "</dd></div>";
               }).join("") + "</dl>" +
-              '<a class="note-link" href="#q-' + q.id + '">Go to question ' + q.id + "</a></article>";
+              '<a class="note-link" href="#q-' + q.id + '">Go to case ' + q.id + "</a></article>";
           }).join("") + "</section>";
       }).join("") + "</div>";
   }
@@ -327,8 +328,8 @@
     var open = order.length - done.length;
 
     if (!done.length) {
-      return '<div class="page"><h1>Your result</h1><p>You have not answered any questions yet.</p>' +
-        '<button type="button" class="btn btn-main" data-action="start-all" data-mode="' + state.mode + '">Start the questions</button></div>';
+      return '<div class="page"><h1>Your result</h1><p>You have not answered any cases yet.</p>' +
+        '<button type="button" class="btn btn-main" data-action="start-all" data-mode="' + state.mode + '">Start the cases</button></div>';
     }
 
     var rows = EXAM.lectures.map(function (l) {
@@ -345,7 +346,7 @@
       : open ? "No mistakes so far." : "No mistakes. Read the memory notes once more before the exam.";
 
     return '<div class="page results"><h1>You got ' + right.length + " of " + done.length + " right</h1>" +
-      "<p>" + advice + (open ? " You still have " + plural(open, "question") + " to answer." : "") + "</p>" +
+      "<p>" + advice + (open ? " You still have " + plural(open, "case") + " to answer." : "") + "</p>" +
       '<div class="actions">' +
       (missed.length ? '<button type="button" class="btn btn-main" data-action="practice-missed">Practice the ' + (missed.length === 1 ? "one" : missed.length) + " I missed</button>" : "") +
       (open ? '<button type="button" class="btn ' + (missed.length ? "btn-quiet" : "btn-main") + '" data-action="continue">Continue, ' + open + " left</button>" : "") +
@@ -368,10 +369,10 @@
     }
     return dialogHead("settings", "Settings") +
       '<fieldset class="setting-mode"><legend>How to answer</legend><div class="switch">' +
-      switchButton("choices", "Choose from 4 answers") + switchButton("oral", "Answer out loud") + "</div></fieldset>" +
-      toggle("showTopic", "Show topic", "See what each question is about") +
-      toggle("skipHard", "Skip the very hard questions", "There are only 3, and they are unlikely to come up") +
-      toggle("mix", "Mix the order", "Questions from all lectures in random order") +
+      switchButton("choices", "Choose from 4 answers") + switchButton("oral", "In your own words") + "</div></fieldset>" +
+      toggle("showTopic", "Show topic", "See what each case is about") +
+      toggle("mediumOnly", "Medium cases only", "A good first round. There are 12 of them") +
+      toggle("mix", "Mix the order", "Cases from all lectures in random order") +
       toggle("largeText", "Larger text") +
       toggle("dark", "Dark screen", "Easier on the eyes at night") +
       '<div class="setting-reset"><button type="button" class="btn btn-quiet" data-action="ask-reset">Clear all my answers</button></div>';
@@ -379,7 +380,7 @@
 
   function listDialog() {
     var current = /^#q-(\d+)$/.exec(location.hash);
-    return dialogHead("list", "All questions") +
+    return dialogHead("list", "All cases") +
       '<p class="legend"><span class="chip is-right">1</span> Right <span class="chip is-wrong">2</span> To review <span class="chip">3</span> Not answered</p>' +
       EXAM.lectures.map(function (l) {
         return "<h3>" + esc(l.title) + '</h3><div class="chips">' +
@@ -389,7 +390,7 @@
             var cls = !a ? "" : a.ok === true ? " is-right" : a.ok === false ? " is-wrong" : " is-seen";
             return '<a class="chip' + cls + '" href="#q-' + q.id + '" data-action="close-and-go"' +
               (current && Number(current[1]) === q.id ? ' aria-current="true"' : "") +
-              ' aria-label="Question ' + q.id + ", " + status + '">' + q.id + "</a>";
+              ' aria-label="Case ' + q.id + ", " + status + '">' + q.id + "</a>";
           }).join("") + "</div>";
       }).join("");
   }
@@ -480,9 +481,9 @@
     "open-settings": function () { openDialog("settings", settingsDialog()); },
     "open-list": function () { openDialog("list", listDialog()); },
     "open-photo": function (el) {
-      var q = byId[el.dataset.id];
-      openDialog("photo", dialogHead("photo", esc(q.source.page) + ", " + esc(q.source.lines.toLowerCase())) +
-        '<div class="photo-scroll"><img src="' + q.source.image + '" alt="' + esc("Highlighted text: " + q.source.quote) + '"></div>');
+      var s = byId[el.dataset.id].sources[Number(el.dataset.index)];
+      openDialog("photo", dialogHead("photo", esc(s.page) + ", " + esc(s.lines.replace(/^Line/, "line"))) +
+        '<div class="photo-scroll"><img src="' + s.image + '" alt="' + esc("Highlighted text: " + s.quote) + '"></div>');
     },
     "close": closeDialogs,
     "close-and-go": closeDialogs,
@@ -544,7 +545,7 @@
     var q = currentQuestion();
     var name = location.hash.slice(1);
     var html, title = "Operative Dentistry Exam Review";
-    if (q) { html = questionView(q); title = "Question " + q.id + " | " + title; }
+    if (q) { html = questionView(q); title = "Case " + q.id + " | " + title; }
     else if (name === "notes") { html = notesView(); title = "Memory notes | " + title; }
     else if (name === "results") { html = resultsView(); title = "Your result | " + title; }
     else html = homeView();

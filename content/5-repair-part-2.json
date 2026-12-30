@@ -5,106 +5,122 @@
   "printedPageOffset": 0,
   "questions": [
     {
-      "id": 30,
-      "topic": "Repair of amalgam restorations",
-      "level": "medium",
-      "ask": "An old amalgam is repaired with a new mix of amalgam. What is the effect of the difference in composition between the two?",
-      "oral": "Describe how to repair an old amalgam restoration. What happens between the old and the new amalgam?",
+      "id": 31,
+      "topic": "Repair of an old restoration",
+      "level": "hard",
+      "case": "A 70-year-old man has a complex medical history, and he attends regularly. Part of the mesial side of his large old amalgam has broken off. The rest of the amalgam is sound, and there is no caries. A colleague refuses to repair it, because \"two different amalgams will corrode each other\".",
+      "ask": "What is the best decision?",
       "options": [
-        { "text": "It may induce corrosion, but this is insignificant", "why": "The two amalgams differ in composition, so some corrosion may occur, but the lecture calls the effect insignificant." },
-        { "text": "It causes severe corrosion, so repair is avoided", "why": "Corrosion may occur, but not enough to matter. Repairing old amalgam is an accepted procedure." },
-        { "text": "It prevents the new mix from being condensed", "why": "The new mix is condensed directly into the prepared defect, the same as during insertion." },
-        { "text": "It requires a silane layer between the two mixes", "why": "Silane is used for repairing ceramic and composite, never amalgam." }
+        { "text": "Repair it, using the old amalgam as one wall. The corrosion is insignificant.", "why": "The two amalgams differ in composition and may corrode, but the effect is insignificant. A regular attender with a complex medical history is also a good candidate for repair." },
+        { "text": "Replace all of it, because corrosion between the two amalgams is serious.", "why": "The lecture says that corrosion may occur, but its effect is insignificant." },
+        { "text": "Replace all of it, because his medical history is against a repair.", "why": "This is reversed. In the decision tree, complex medical histories favor repair or refurbishment." },
+        { "text": "Repair it, but place a silane layer between the old and the new amalgam.", "why": "Silane is described for repairing ceramic and composite, not amalgam." }
       ],
-      "say": "Leave the unaffected part and prepare the tooth, using the old restoration as one of the external walls. Add depth and retention, place a matrix if needed, and condense the new mix. The difference in composition may induce corrosion, but the effect is insignificant.",
+      "parts": [
+        { "q": "Repair or replace? Use the tooth and the patient in your answer.", "a": "Repair. The defect is localized and the rest is sound. He attends regularly and has a complex medical history, and both favor repair in the decision tree." },
+        { "q": "How do you answer your colleague?", "a": "The difference in composition may induce corrosion, but the effect is insignificant." },
+        { "q": "Describe the repair.", "a": "Leave the unaffected part, prepare the tooth with the old restoration as one of the external walls, add appropriate depth and retention, place a matrix if necessary, and condense the new amalgam into the defect." }
+      ],
       "memory": {
         "hook": "Old and new amalgam make a small spark, but no fire.",
         "also": [
-          ["Repairing old amalgam", "The old filling acts as one of the cavity walls"],
-          ["Defect found during insertion", "Prepare it like a small restoration, condense a new mix"],
-          ["Small marginal defect in amalgam", "Glass ionomer or resin composite"],
-          ["Silane", "Ceramic and composite only"]
+          ["Repairing old amalgam", "The old filling becomes one of the walls"],
+          ["Regular, medically complex, or elderly with advanced work", "Repair or refurbish"],
+          ["Irregular attender", "Replace"],
+          ["Small marginal defect in amalgam", "Glass ionomer or composite can repair it"]
         ]
       },
-      "source": { "page": 2, "lines": [[6, 8]], "column": "right", "columnTop": 105 },
-      "related": [31, 32]
-    },
-    {
-      "id": 31,
-      "topic": "Repair of direct composite restorations",
-      "level": "easy",
-      "ask": "A defect is noticed immediately after inserting a composite, before contouring. Why can more composite be added directly to it?",
-      "oral": "Why can fresh composite be added directly to a just-placed restoration? What changes if the restoration is old?",
-      "options": [
-        { "text": "The oxygen-inhibited layer allows it to bond", "why": "The surface of freshly cured composite still has an oxygen-inhibited layer that permits composite additions." },
-        { "text": "The silane coupling agent allows it to bond", "why": "Silane is used when repairing an old restoration, after roughening and etching." },
-        { "text": "The retention grooves hold it in place", "why": "Mechanical retention is used in amalgam repair. Fresh composite does not need it." },
-        { "text": "The acid-etched surface holds it in place", "why": "Etching is only needed if the layer was contoured or contaminated, or if the restoration is old." }
+      "sources": [
+        { "page": 2, "lines": [[2, 4], [6, 8]], "column": "right", "columnTop": 105 },
+        { "page": 6, "figure": "Figure 7", "crop": [48, 44, 440, 175], "mark": [203, 88, 354, 173] }
       ],
-      "say": "Fresh composite has an oxygen-inhibited surface layer that permits additions. If it was contoured or contaminated, re-etch and place adhesive first. An old restoration must be roughened, etched for 15 to 30 seconds, silanated and bonded before adding composite.",
-      "memory": {
-        "hook": "Fresh composite is still sticky, so just add more.",
-        "also": [
-          ["Fresh and untouched", "Add directly"],
-          ["Contoured or contaminated", "Re-etch, then adhesive"],
-          ["Old composite", "Roughen, etch, silane, bond, then add"],
-          ["Best way to roughen", "Intraoral sandblasting (air abrasion)"]
-        ]
-      },
-      "source": { "page": 3, "lines": [[5, 7]], "column": "left", "columnTop": 72 },
-      "related": [32, 30]
+      "related": [34, 27]
     },
     {
       "id": 32,
-      "topic": "Repair of indirect tooth-colored restorations",
-      "level": "medium",
-      "ask": "A chipped ceramic veneer will be repaired in the mouth. After roughening, how is the ceramic surface treated before bonding?",
-      "oral": "List the steps for repairing a chipped ceramic restoration in the mouth, including the acid, its concentration and time.",
+      "topic": "Adding to a composite restoration",
+      "level": "hard",
+      "case": "While building a Class IV composite, you cure the last layer and shape it with a bur. Then you notice that the incisal corner is short. Saliva has also touched the surface.",
+      "ask": "How should you add more composite?",
       "options": [
-        { "text": "10% hydrofluoric acid for 90 seconds, then silane", "why": "Hydrofluoric acid etches ceramic. It is rinsed for at least 60 seconds and dried, then silane gives a chemical bond between ceramic and resin." },
-        { "text": "Phosphoric acid for 30 seconds, then silane", "why": "Phosphoric acid for 30 seconds is used to clean a roughened resin composite, not to etch ceramic." },
-        { "text": "15% hydrochloric acid for 2 minutes, then silane", "why": "This is the etchant for resin infiltration (Icon) of white spots on enamel." },
-        { "text": "10% hydrofluoric acid for 90 seconds, without silane", "why": "The acid is right, but silane is still needed to mediate the chemical bond between ceramic and resin." }
+        { "text": "Re-etch the surface, apply adhesive, then add composite", "why": "If contouring or contamination occurs, the surface layer must be re-etched and adhesive placed before adding more composite." },
+        { "text": "Add composite directly, because the restoration is fresh", "why": "This works immediately after insertion and before contouring. This surface has been contoured and contaminated." },
+        { "text": "Apply silane to the surface, then add composite directly", "why": "Silane is described for old composite and for ceramic, and a bonding agent always follows it." },
+        { "text": "Remove the whole restoration, then build it again", "why": "Only a small part is missing, and composite can accept additions." }
       ],
-      "say": "1. Roughen with a diamond stone or air abrasion. 2. Apply 10% hydrofluoric acid gel for 90 seconds, rinse for at least 60 seconds and dry. 3. Silane. 4. Bonding agent, light cure. 5. Composite of the right shade: cure, contour, finish and polish.",
+      "parts": [
+        { "q": "When can you add composite directly, without any treatment?", "a": "Immediately after insertion and before contouring, because the oxygen-inhibited surface layer permits additions." },
+        { "q": "Why is that not possible here, and what do you do?", "a": "The surface was contoured and contaminated. Re-etch it, place adhesive, then add more composite." },
+        { "q": "What would you do if this composite were five years old?", "a": "Roughen it with a diamond stone or, better, by air abrasion, rinse and dry. Etch it together with the tooth margins for 15 to 30 seconds, wash and dry. Apply silane, then bonding agent and cure. Add composite in increments, contour, cure and polish." }
+      ],
       "memory": {
-        "hook": "Match the letter. hydroFluoric for Fired ceramic, hydroChloric for iCon, Phosphoric for Plastic resin.",
+        "hook": "Fresh and untouched: just add. Touched by a bur or saliva: etch and bond first.",
         "also": [
-          ["Ceramic", "10% hydrofluoric, 90 seconds, rinse at least 60"],
-          ["Resin composite", "Phosphoric, 30 seconds"],
-          ["White spots (Icon)", "15% hydrochloric, 2 minutes"],
-          ["Silane", "The chemical bridge between ceramic and resin"],
-          ["No hydrofluoric acid in the mouth?", "Air abrade the ceramic only"]
+          ["Just placed, not contoured", "Add directly, oxygen-inhibited layer"],
+          ["Contoured or contaminated", "Re-etch, adhesive, then add"],
+          ["Old composite", "Roughen, etch, silane, bond, then add"],
+          ["Best way to roughen", "Air abrasion in the mouth"]
         ]
       },
-      "source": { "page": 4, "lines": [[4, 5], [9, 10]] },
-      "related": [31, 41]
+      "sources": [ { "page": 3, "lines": [[5, 10]], "column": "left", "columnTop": 72 } ],
+      "related": [33, 19]
     },
     {
       "id": 33,
-      "topic": "Repair or replace: decision tree",
-      "level": "medium",
-      "ask": "According to the decision tree, which patient-centered finding favors replacement rather than repair?",
-      "oral": "According to the decision tree, which patients are better treated by repair or refurbishment, and which by replacement?",
+      "topic": "Repair of ceramic restorations",
+      "level": "hard",
+      "case": "A 30-year-old man chips the edge of a ceramic veneer the day before his wedding. The rest of the veneer is intact. You decide to repair it in the mouth with composite, but you do not want to use hydrofluoric acid close to his gums.",
+      "ask": "How should you treat the ceramic surface?",
       "options": [
-        { "text": "An irregular attender", "why": "Repaired restorations need follow-up. A patient who does not come regularly is better served by replacement." },
-        { "text": "A complex medical history", "why": "This favors repair or refurbishment, which is a simpler and shorter treatment." },
-        { "text": "A regular attender", "why": "This favors repair or refurbishment, because the restoration can be checked at each visit." },
-        { "text": "An elderly patient with advanced work", "why": "Advanced restorative treatment in elderly patients is listed under repair or refurbishment." }
+        { "text": "Air abrade it, rinse and dry, then apply silane and bonding agent", "why": "If hydrofluoric acid is not desired in the mouth, the ceramic is air abraded only, washed and dried. Silane then links the ceramic to the resin." },
+        { "text": "Air abrade it, rinse and dry, then apply bonding agent alone", "why": "The roughening is right, but silane is missing. It mediates the chemical bond between ceramic and resin." },
+        { "text": "Etch it with phosphoric acid for 30 seconds, then apply silane", "why": "Phosphoric acid is used to clean a roughened composite surface. It is not the etchant for ceramic." },
+        { "text": "Etch it with 15% hydrochloric acid for 2 minutes, then apply silane", "why": "Hydrochloric acid is the etchant for resin infiltration (Icon) on enamel, not for ceramic." }
       ],
-      "say": "Replace for the irregular attender. Repair or refurbish for the regular attender, patients with complex medical histories, and elderly patients with advanced restorative treatment. In general, monitoring, refurbishment and repair come first, and replacement is the final option.",
+      "parts": [
+        { "q": "What is the standard acid for ceramic, with its concentration and times?", "a": "10% hydrofluoric acid gel for 90 seconds, then rinse for at least 60 seconds and dry." },
+        { "q": "What will you do instead in this case?", "a": "Air abrade the ceramic surface only, rinse under copious water, and dry." },
+        { "q": "Complete the steps of the repair.", "a": "Apply silane, apply a resin bonding agent and light cure it, then add composite of the right shade, cure, contour, finish and polish." }
+      ],
       "memory": {
-        "hook": "If you may never see them again, replace it. Repair needs follow-up.",
+        "hook": "Match the letter. hydroFluoric for Fired ceramic, hydroChloric for iCon, Phosphoric for Plastic resin.",
         "also": [
-          ["Irregular attender", "Replace"],
-          ["Regular, medically complex, or elderly with advanced work", "Repair or refurbish"],
-          ["Secondary caries in the tree", "Treat as a separate lesion"],
-          ["Weak link of cast metal inlays and onlays", "The cement seal"],
-          ["Final option overall", "Replacement"]
+          ["Ceramic, acid allowed", "10% hydrofluoric, 90 seconds, rinse at least 60"],
+          ["Ceramic, no acid in the mouth", "Air abrade only"],
+          ["Indirect composite", "Roughen, phosphoric acid for 30 seconds"],
+          ["The bridge between ceramic and resin", "Silane, always"]
         ]
       },
-      "source": { "page": 6, "figure": "Figure 7", "crop": [48, 44, 440, 175], "mark": [80, 86, 166, 132] },
-      "related": [28, 27]
+      "sources": [ { "page": 4, "lines": [[3, 6], [9, 10]] } ],
+      "related": [32, 41]
+    },
+    {
+      "id": 34,
+      "topic": "Cast metal restorations",
+      "level": "hard",
+      "case": "A 64-year-old woman has a cast metal onlay that has served her for 15 years. The onlay is intact and firm. One small part of its margin is open. It is easy to reach, and there is no caries.",
+      "ask": "What is the weak point, and how should you manage it?",
+      "options": [
+        { "text": "The cement seal: repair the margin with composite or resin-modified glass ionomer", "why": "The cement seal is the weak link of cast metal restorations. If the restoration is intact and the defect is small and accessible, a small repair is done." },
+        { "text": "The cement seal: remove the onlay and make a new one for the same tooth", "why": "Replacement is the most common procedure once defects are found, but it is not needed when the onlay is intact and the defect is small and accessible." },
+        { "text": "The metal margin: repair the margin with amalgam, because both are metals", "why": "The weak link is the cement seal, not the metal. The repair materials are composite or resin-modified glass ionomer." },
+        { "text": "The metal margin: polish the margin until the opening is no longer visible", "why": "The weak link is the cement seal, and the lecture repairs this defect with composite or resin-modified glass ionomer." }
+      ],
+      "parts": [
+        { "q": "What is the weak link of cast metal inlays and onlays?", "a": "The cement seal." },
+        { "q": "Which findings allow you to repair instead of replace?", "a": "The restoration is intact, and the defective marginal area is small and accessible. There is also no caries." },
+        { "q": "Which materials do you use, and what is the general rule for all restorations?", "a": "Composite or resin-modified glass ionomer. Priority goes to monitoring, refurbishment and repair, and replacement is the final option." }
+      ],
+      "memory": {
+        "hook": "With cast metal, the cement is the weak link, not the metal.",
+        "also": [
+          ["Intact, small and accessible defect", "Repair with composite or resin-modified glass ionomer"],
+          ["Large or inaccessible defect", "Remove and replace"],
+          ["Order of priority for any restoration", "Monitor, refurbish, repair, and replace last"]
+        ]
+      },
+      "sources": [ { "page": 5, "lines": [[3, 7]] } ],
+      "related": [31, 24]
     }
   ]
 }

@@ -5,8 +5,8 @@ Builds the website data from the files in content/.
 What it does
   1. Reads every content/*.json file (one file per lecture).
   2. Checks the content for missing fields, wrong ids and similar mistakes.
-  3. Cuts a screenshot out of the lecture PDF for each question, highlights the
-     answer lines and numbers the lines in the left margin.
+  3. Cuts one or two screenshots out of the lecture PDFs for each case, highlights
+     the answer lines and numbers the lines in the left margin.
   4. Writes assets/js/questions.js, which the website loads.
 
 You only need this if you change or add questions. The website itself has no build step.
@@ -28,8 +28,8 @@ CONTENT = ROOT / "content"
 IMAGES = ROOT / "assets" / "img" / "sources"
 OUTPUT = ROOT / "assets" / "js" / "questions.js"
 
-LEVELS = ("easy", "medium", "hard")
-MAX_HARD = 3
+LEVELS = ("medium", "hard")
+HARD_SHARE = 0.75       # three quarters of the cases are hard
 CONTEXT_LINES = 3      # lines shown above and below the answer
 ZOOM = 2.6             # render scale, 72 dpi * 2.6
 GUTTER = 30            # width of the line-number margin, in PDF points
@@ -53,7 +53,7 @@ def validate(lectures):
         errors.append("Question ids must run 1, 2, 3... in file order with no gaps.")
     for q in questions:
         where = f"Question {q.get('id')}"
-        for field in ("topic", "level", "ask", "oral", "options", "say", "memory", "source", "related"):
+        for field in ("topic", "level", "case", "ask", "options", "parts", "memory", "sources", "related"):
             if not q.get(field):
                 errors.append(f"{where}: missing '{field}'.")
         if q["level"] not in LEVELS:
@@ -64,6 +64,10 @@ def validate(lectures):
             errors.append(f"{where}: every option needs 'text' and 'why'.")
         if len({o["text"] for o in q["options"]}) != 4:
             errors.append(f"{where}: two options have the same text.")
+        if len(q["parts"]) < 2 or any(not p.get("q") or not p.get("a") for p in q["parts"]):
+            errors.append(f"{where}: needs at least 2 parts, each with 'q' and 'a'.")
+        if any(s.get("lecture", lectures[0]["id"]) not in {l["id"] for l in lectures} for s in q["sources"]):
+            errors.append(f"{where}: a source names a lecture that does not exist.")
         if not q["memory"].get("hook") or len(q["memory"].get("also", [])) < 3:
             errors.append(f"{where}: memory needs a 'hook' and at least 3 'also' rows.")
         for r in q["related"]:
@@ -71,9 +75,9 @@ def validate(lectures):
                 errors.append(f"{where}: related question {r} is not valid.")
         if "\u2014" in json.dumps(q, ensure_ascii=False):
             errors.append(f"{where}: contains an em dash.")
-    hard = sum(q["level"] == "hard" for q in questions)
-    if hard > MAX_HARD:
-        errors.append(f"{hard} very hard questions, the maximum is {MAX_HARD}.")
+    hard = sum(q["level"] == "hard" for q in questions) / len(questions)
+    if abs(hard - HARD_SHARE) > 0.02:
+        errors.append(f"{hard:.0%} of the cases are hard, the target is {HARD_SHARE:.0%}.")
     return errors
 
 
@@ -223,18 +227,27 @@ def cut_figure(page, src):
     return highlight(image, [(x0 - left, y0 - top, x1 - left, y1 - top)]), src["figure"]
 
 
+def image_name(q, n):
+    return f"q{q['id']:02d}.webp" if n == 0 else f"q{q['id']:02d}-{n + 1}.webp"
+
+
 def build_images(lectures, pdf_folder):
     import pymupdf
     IMAGES.mkdir(parents=True, exist_ok=True)
+    pdfs = {lec["id"]: pymupdf.open(pdf_folder / lec["pdf"]) for lec in lectures}
+    kept = set()
     for lec in lectures:
-        doc = pymupdf.open(pdf_folder / lec["pdf"])
         for q in lec["questions"]:
-            src = q["source"]
-            page = doc[src["page"] - 1]
-            image, quote = (cut_figure if "figure" in src else cut_text)(page, src)
-            path = IMAGES / f"q{q['id']:02d}.webp"
-            image.save(path, "WEBP", quality=80, method=6)
-            q["_image"] = {"width": image.width, "height": image.height, "quote": quote}
+            for n, src in enumerate(q["sources"]):
+                page = pdfs[src.get("lecture", lec["id"])][src["page"] - 1]
+                image, quote = (cut_figure if "figure" in src else cut_text)(page, src)
+                name = image_name(q, n)
+                image.save(IMAGES / name, "WEBP", quality=80, method=6)
+                src["_image"] = {"width": image.width, "height": image.height, "quote": quote}
+                kept.add(name)
+    for path in IMAGES.glob("*.webp"):
+        if path.name not in kept:
+            path.unlink()
 
 
 # ---------------------------------------------------------------- output
@@ -277,27 +290,31 @@ def existing_images():
         return {}
     text = OUTPUT.read_text(encoding="utf-8")
     data = json.loads(text[text.index("{"):text.rindex("}") + 1])
-    return {q["id"]: q["source"] for q in data["questions"]}
+    return {q["id"]: q.get("sources", []) for q in data["questions"]}
 
 
 def write_output(lectures):
     old = existing_images()
-    out = {"lectures": [], "questions": []}
+    by_id = {lec["id"]: lec for lec in lectures}
+    out = {"lectures": [{"id": l["id"], "title": l["title"]} for l in lectures], "questions": []}
     for lec in lectures:
-        out["lectures"].append({"id": lec["id"], "title": lec["title"]})
         for q in lec["questions"]:
-            image = q.get("_image") or old.get(q["id"])
-            if not image:
-                sys.exit(f"Question {q['id']} has no screenshot yet. Run again with --pdfs.")
-            words = {k: typographic(q[k]) for k in ("topic", "ask", "oral", "options", "say", "memory")}
+            sources = []
+            for n, src in enumerate(q["sources"]):
+                before = old.get(q["id"], [])
+                image = src.get("_image") or (before[n] if n < len(before) else None)
+                if not image:
+                    sys.exit(f"Question {q['id']} has no screenshot yet. Run again with --pdfs.")
+                origin = by_id[src.get("lecture", lec["id"])]
+                sources.append({
+                    "image": f"assets/img/sources/{image_name(q, n)}",
+                    "width": image["width"], "height": image["height"], "quote": image["quote"],
+                    "lecture": origin["title"], "page": page_label(origin, src), "lines": line_label(src),
+                })
+            words = {k: typographic(q[k]) for k in ("topic", "case", "ask", "options", "parts", "memory")}
             out["questions"].append({
                 "id": q["id"], "lecture": lec["id"], "level": q["level"], **words,
-                "answer": q["answer"], "related": q["related"],
-                "source": {
-                    "image": f"assets/img/sources/q{q['id']:02d}.webp",
-                    "width": image["width"], "height": image["height"], "quote": image["quote"],
-                    "page": page_label(lec, q["source"]), "lines": line_label(q["source"]),
-                },
+                "answer": q["answer"], "related": q["related"], "sources": sources,
             })
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(
@@ -323,7 +340,7 @@ def main():
         build_images(lectures, args.pdfs)
     write_output(lectures)
     total = sum(len(l["questions"]) for l in lectures)
-    print(f"Built {total} questions. Correct answers: " +
+    print(f"Built {total} cases. Correct answers: " +
           ", ".join(f"{k} {v}" for k, v in zip("ABCD", counts)))
 
 

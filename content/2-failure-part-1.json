@@ -5,182 +5,211 @@
   "printedPageOffset": -1,
   "questions": [
     {
+      "id": 12,
+      "topic": "Failure of amalgam",
+      "level": "hard",
+      "case": "A 36-year-old woman feels a short electric pain with sweets and cold drinks in a lower first molar. Her two-year-old amalgam has a V-shaped crevice at the buccal end of the proximal marginal ridge. There is no caries. The notes say: correct alloy and mercury ratio, full trituration, dry field, and \"cavosurface angle beveled\".",
+      "ask": "What is the problem, and what caused it?",
+      "options": [
+        { "text": "Ditching, because the bevel left a thin edge of amalgam", "why": "A V-shaped marginal crevice is ditching. Amalgam is brittle, so the thin edge left by the bevel broke." },
+        { "text": "Ditching, because excess mercury made the amalgam expand", "why": "The diagnosis is right, but the notes show a correct mercury ratio and full trituration, so expansion is unlikely." },
+        { "text": "Isthmus fracture, because the cavosurface angle was beveled", "why": "An isthmus fracture runs where the occlusal part meets the proximal part. This defect is at the margin." },
+        { "text": "Corrosion, because moisture contaminated the amalgam mix", "why": "The field was dry. Corrosion shows as surface pitting and disintegration, not as one V-shaped crevice." }
+      ],
+      "parts": [
+        { "q": "What is your diagnosis?", "a": "Marginal degradation, or ditching: breakage of the thin edge of the restoration, which creates a V-shaped crevice. It is a mechanical failure." },
+        { "q": "What caused it here, and which causes can you exclude?", "a": "The beveled cavosurface angle left insufficient bulk at the margin. The notes exclude expansion from excess mercury, under-trituration and moisture." },
+        { "q": "Why is this site so often affected?", "a": "The buccal end of the proximal marginal ridge of the lower first molar is prone to beveling, trapped excess mercury and inadequate condensation." },
+        { "q": "How is ditching managed?", "a": "Very small: resurface with a finishing bur. Moderate: repair. Gross: replace. Note that the Repair lecture lists small to moderate ditching under finishing and polishing, so mention the size when you answer." }
+      ],
+      "memory": {
+        "hook": "Amalgam needs a square edge, 90 degrees. Bevel it and it breaks.",
+        "also": [
+          ["V-shaped crevice at the margin", "Ditching"],
+          ["Bevel, over-carving, thin flash", "Too little bulk at the margin"],
+          ["Mercury, Moisture, poor Mixing (the three M's)", "Too much expansion"],
+          ["Site most prone to ditching", "Lower first molar, buccal end of the proximal marginal ridge"]
+        ]
+      },
+      "sources": [ { "page": 7, "lines": [[5, 11]] }, { "page": 7, "lines": [[26, 30]] } ],
+      "related": [13, 26]
+    },
+    {
+      "id": 13,
+      "topic": "Failure of amalgam",
+      "level": "hard",
+      "case": "A 41-year-old man had a Class II amalgam one month ago. Food now packs between his teeth, and the gum bleeds. The proximal part of the amalgam moves under your probe. There is a fracture line where the occlusal part meets the proximal part. The axiopulpal line angle was left sharp, and the opposing tooth has a protruding plunger cusp.",
+      "ask": "What is the best treatment?",
+      "options": [
+        { "text": "Grind the plunger cusp, round the line angle, and place thicker amalgam", "why": "This is an isthmus fracture. The treatment removes both causes and gives more bulk at the isthmus." },
+        { "text": "Place new amalgam in the same cavity, and ask him to chew on the other side", "why": "The sharp angle and the plunger cusp are still there, so the new amalgam will break at the same place." },
+        { "text": "Grind the plunger cusp, narrow the isthmus sharply, and place new amalgam", "why": "A sudden constriction at the isthmus concentrates stress. It is a cause of this fracture." },
+        { "text": "Seal the fracture line with flowable composite, and monitor the restoration", "why": "The proximal part is already loose and irritates the gum. The restoration has failed and sealing cannot hold it." }
+      ],
+      "parts": [
+        { "q": "What is your diagnosis, and which signs support it?", "a": "Isthmus fracture. The fracture line is at the junction of the occlusal and proximal parts, the piece rocks, food packs, and the gum bleeds." },
+        { "q": "What are the causes in this patient?", "a": "The sharp axiopulpal line angle (stress concentration and less bulk) and the opposing plunger cusp." },
+        { "q": "List your treatment steps.", "a": "Search for the cause, selectively grind the plunger cusp, improve resistance and retention, round the axiopulpal line angle to increase bulk, correct the wall inclination, and handle the new amalgam properly. Consider an indirect restoration if the failed amalgam is large." }
+      ],
+      "memory": {
+        "hook": "Find out why it broke before you fill it again. Sharp corners and plunger cusps break amalgam.",
+        "also": [
+          ["Fracture where occlusal meets proximal", "Isthmus fracture, the most common site"],
+          ["Rocking piece, bleeding gum, food packing", "Isthmus fracture"],
+          ["More bulk at the isthmus", "Round the axiopulpal line angle"],
+          ["Opposing plunger cusp", "Selective grinding"],
+          ["Biting before the amalgam sets", "Also a cause of fracture"]
+        ]
+      },
+      "sources": [ { "page": 8, "lines": [[25, 31]] }, { "page": 9, "lines": [[1, 5]] } ],
+      "related": [12, 14]
+    },
+    {
       "id": 14,
-      "topic": "Types of restorative system failure",
-      "level": "easy",
-      "ask": "Which of the following is a biological failure of a restoration?",
-      "oral": "What are the three categories of restorative system failure? Define each and give examples.",
-      "options": [
-        { "text": "Recurrent caries", "why": "Biological failure means the system fails to inhibit recurrent caries, to protect the pulp and periodontal tissue, or to give a comfortable occlusion." },
-        { "text": "Marginal chipping", "why": "This is a mechanical failure. The restoration could not sustain the functional forces." },
-        { "text": "Loss of retention", "why": "This is a mechanical failure, in the same group as gross fracture and tooth fracture." },
-        { "text": "Marginal discoloration", "why": "This is an esthetic failure. The restoration no longer matches the tooth." }
-      ],
-      "say": "Mechanical: cannot sustain functional forces (chipping, fracture, loss of retention). Biological: cannot prevent recurrent caries or protect the pulp and periodontium (hypersensitivity, caries, gingival affection, cytotoxic reaction). Esthetic: does not match the tooth in color, size, shape, texture or translucency.",
-      "memory": {
-        "hook": "Ask what suffered. Strength is mechanical, living tissue is biological, looks are esthetic.",
-        "also": [
-          ["Chipping, fracture, loss of retention", "Mechanical"],
-          ["Caries, hypersensitivity, gingiva, pulp", "Biological"],
-          ["Any word with \"color\"", "Esthetic"]
-        ]
-      },
-      "source": { "page": 5, "lines": [[28, 30]] },
-      "related": [15, 21]
-    },
-    {
-      "id": 15,
-      "topic": "Factors affecting longevity",
-      "level": "easy",
-      "ask": "Which factor is the most detrimental in caries recurrence around restorations?",
-      "oral": "What is the most detrimental factor in caries recurrence around restorations? Which other factors help plaque stay on the restoration?",
-      "options": [
-        { "text": "The patient's caries risk", "why": "The lecture names the patient's caries risk as the most detrimental factor in caries recurrence around restorations." },
-        { "text": "An unpolished restoration surface", "why": "A rough surface with high surface energy holds more plaque. This makes recurrence more likely, but it is not the main factor." },
-        { "text": "Crowding of the teeth", "why": "Crowding and abnormal occlusal relationships help plaque stay. They contribute, but are not the main factor." },
-        { "text": "Increased salivary viscosity", "why": "Thicker saliva and reduced flow favor plaque retention. This is a contributing factor only." }
-      ],
-      "say": "The patient's caries risk. Factors that favor plaque retention also help: high surface energy of an unpolished restoration, increased salivary viscosity and decreased flow, poor oral hygiene, and crowding.",
-      "memory": {
-        "hook": "The biggest risk sits in the chair, not in the cavity.",
-        "also": [
-          ["\"Most detrimental factor\"", "Patient caries risk"],
-          ["Rough surface, thick saliva, poor hygiene, crowding", "They help plaque stay, contributing only"],
-          ["Three groups of longevity factors", "Patient, operator, material"]
-        ]
-      },
-      "source": { "page": 4, "lines": [[3, 5]] },
-      "related": [23, 14]
-    },
-    {
-      "id": 16,
-      "topic": "Marginal degradation (ditching) of amalgam",
+      "topic": "Fracture of a restored tooth",
       "level": "medium",
-      "ask": "Which of the following leads to ditching of amalgam by leaving insufficient bulk at the margin?",
-      "oral": "What is ditching of amalgam? Group its causes into insufficient bulk, excessive expansion and age changes.",
+      "case": "A 55-year-old woman breaks the palatal cusp of an upper premolar while eating. The tooth has an old MOD amalgam that is wider than two thirds of the intercuspal distance. The buccal cusp is thin. The pulp is healthy. She asks for \"the same filling again\".",
+      "ask": "What is the best plan?",
       "options": [
-        { "text": "Beveling of the cavosurface angle", "why": "A bevel leaves a thin edge of amalgam. Amalgam is brittle, so the thin edge breaks and leaves a V-shaped crevice." },
-        { "text": "Under-trituration of the alloy", "why": "This is a cause of ditching, but through excessive expansion and not through lack of bulk." },
-        { "text": "Moisture contamination during setting", "why": "This also works through excessive expansion of the amalgam." },
-        { "text": "Creep and corrosion over time", "why": "These are age-dependent changes in the microstructure, a separate group of causes." }
+        { "text": "Reduce the weak cusps and cover them with an indirect restoration", "why": "The cavity is wider than two thirds of the intercuspal distance, so the cusps need coverage. Inlays and onlays reinforce weak cusps." },
+        { "text": "Place a new MOD amalgam, because amalgam reinforces weak cusps", "why": "Amalgam has low tensile strength. It cannot support or reinforce weak cusps." },
+        { "text": "Place a new MOD amalgam, and leave the thin buccal cusp as it is", "why": "Weak cusps should be eliminated during preparation or reinforced. Leaving the thin cusp repeats the same problem." },
+        { "text": "Smooth the broken edge of the cusp, and monitor the tooth every six months", "why": "Polishing suits small enamel fractures. A cusp fracture needs a complex bonded or an indirect restoration." }
       ],
-      "say": "Ditching is breakage of the thin edge of the restoration margin, creating a V-shaped crevice. Insufficient bulk: beveled cavosurface angle, over-carving, thin flashes. Excessive expansion: under-trituration, excess mercury, moisture. Age changes: creep and corrosion.",
-      "memory": {
-        "hook": "Thin edge, broken edge. Three M's make amalgam swell: Mercury, Moisture, poor Mixing.",
-        "also": [
-          ["Bevel, over-carving, thin flash", "Not enough bulk"],
-          ["Excess mercury, moisture, under-trituration", "Too much expansion"],
-          ["Creep and corrosion", "Age changes"],
-          ["Site most prone to ditching", "Buccal end of the proximal marginal ridge, lower first molar"],
-          ["Gross ditching", "Replace the restoration"]
-        ]
-      },
-      "source": { "page": 7, "lines": [[5, 11]] },
-      "related": [17, 26]
-    },
-    {
-      "id": 17,
-      "topic": "Isthmus fracture of amalgam",
-      "level": "medium",
-      "ask": "A Class II amalgam has fractured at the isthmus. When the cavity is corrected, which change increases the bulk of amalgam in this area?",
-      "oral": "Where is the isthmus, why does amalgam fracture there, and how do you treat it?",
-      "options": [
-        { "text": "Rounding the axiopulpal line angle", "why": "Rounding this angle, with correct inclination of the walls, gives thicker amalgam at the isthmus and avoids stress concentration." },
-        { "text": "Narrowing the isthmus suddenly", "why": "A sudden constriction at the isthmus concentrates stress. It is a cause of the fracture." },
-        { "text": "Diverging the buccal and lingual walls", "why": "Divergent walls are inadequate retentive features. They are listed as a cause of isthmus fracture." },
-        { "text": "Inclining the gingival seat", "why": "An inclined or absent gingival seat is also a cause of the fracture, not a treatment." }
+      "parts": [
+        { "q": "Why did the cusp fracture?", "a": "The cavity was wider than two thirds of the intercuspal distance and the cusps were not capped. Amalgam lacks the tensile strength to support weak cusps." },
+        { "q": "What is your treatment?", "a": "Eliminate undermined enamel and weak cusps, round the line angles, and reinforce the tooth with an indirect restoration such as an onlay that covers the cusps." },
+        { "q": "How do you answer her request for the same filling?", "a": "The cavity is already too wide. Amalgam cannot support the remaining weak cusp, so it could fracture as well." }
       ],
-      "say": "The isthmus is the junction between the occlusal part and the proximal, buccal or lingual part. It is the most common site of amalgam fracture. Find the cause first, improve resistance and retention, round the axiopulpal line angle for more bulk, and correct any plunger cusp.",
-      "memory": {
-        "hook": "Sharp corner, short life. Round it and thicken it.",
-        "also": [
-          ["Most common site of amalgam fracture", "Isthmus"],
-          ["Sudden constriction or sharp angle", "Stress concentration"],
-          ["Bleeding gum from a rocking piece", "Fractured isthmus"],
-          ["First step of treatment", "Search for the cause"],
-          ["Opposing plunger cusp", "Selective grinding"]
-        ]
-      },
-      "source": { "page": 8, "lines": [[29, 31]] },
-      "related": [16, 18]
-    },
-    {
-      "id": 18,
-      "topic": "Tooth fracture with amalgam",
-      "level": "medium",
-      "ask": "Without cusp capping, a tooth restored with amalgam is liable to fracture when the cavity width exceeds how much of the intercuspal distance?",
-      "oral": "When does a tooth restored with amalgam become liable to fracture, and how can this be prevented?",
-      "options": [
-        { "text": "One quarter", "why": "A cavity this narrow leaves strong cusps. It is well below the limit in the lecture." },
-        { "text": "One third", "why": "The remaining cusps still have enough dentin support at this width." },
-        { "text": "One half", "why": "The cusps are weaker here, but the limit given in the lecture is two thirds." },
-        { "text": "Two thirds", "why": "Beyond two thirds of the intercuspal distance the cusps lack support. Amalgam cannot reinforce them, so they should be capped." }
-      ],
-      "keepOrder": true,
-      "answer": 3,
-      "say": "When the cavity width exceeds two thirds of the intercuspal distance without cusp capping. Prevent it by removing undermined enamel and weak cusps, rounding line angles, and reinforcing weak cusps with inlays or onlays.",
       "memory": {
         "hook": "Two thirds wide? Cap the side.",
         "also": [
-          ["Width over 2/3 of the intercuspal distance", "Cusp capping"],
-          ["Cracked-tooth syndrome", "More with amalgam than with composite"],
-          ["Why amalgam does not help the cusps", "Low tensile strength, it cannot reinforce"],
-          ["Weak cusps and ridges", "Reinforce with inlays or onlays"]
+          ["Cavity wider than 2/3 of the intercuspal distance", "Cusp capping"],
+          ["Cracked-tooth syndrome", "More common with amalgam than composite"],
+          ["Small enamel fracture beside a filling", "Polish or reseal with composite"],
+          ["Cusp fracture", "Complex bonded or indirect restoration"]
         ]
       },
-      "source": { "page": 9, "lines": [[7, 11]] },
-      "related": [17, 24]
+      "sources": [ { "page": 9, "lines": [[7, 11]] }, { "lecture": "repair-1", "page": 5, "lines": [[17, 19]] } ],
+      "related": [13, 24]
     },
     {
-      "id": 19,
-      "topic": "Biological behavior of amalgam",
-      "level": "easy",
-      "ask": "The marginal seal of an amalgam restoration improves with time. What is responsible for this?",
-      "oral": "Why does the adaptation of amalgam improve with time, and how does this affect post-restoration sensitivity?",
+      "id": 15,
+      "topic": "Pain after an amalgam restoration",
+      "level": "hard",
+      "case": "A 33-year-old man had an amalgam placed in an upper molar yesterday. He feels a sudden sharp shock at the moment his teeth touch, then it disappears. Cold drinks do not bother him. The margins are sealed, a base was placed, and articulating paper shows no high spot. The opposing lower molar has a crown made of a different metal.",
+      "ask": "What is the most likely cause of the pain?",
       "options": [
-        { "text": "Corrosion products filling the gap", "why": "Metal oxides from corrosion fill the microscopic gaps at the interface. This reduces microleakage and the risk of recurrent caries." },
-        { "text": "Chemical bonding to dentin", "why": "Amalgam does not bond to the tooth. It depends on macromechanical retention." },
-        { "text": "Creep of the amalgam at the margin", "why": "Creep is an age change that damages the margin and leads to ditching." },
-        { "text": "Continued setting expansion", "why": "Excessive expansion is a cause of marginal degradation. It does not seal the margin." }
+        { "text": "Galvanic current between two dissimilar metals", "why": "The new amalgam contacts an opposing restoration of a dissimilar metal. The shock appears at the moment of contact, and the other causes are excluded." },
+        { "text": "Premature contact on a high amalgam restoration", "why": "This also gives pain on contact, but the articulating paper shows no high spot." },
+        { "text": "Thermal conduction through a deep amalgam restoration", "why": "This gives pain with cold. Cold does not bother him, and a base protects the dentin." },
+        { "text": "Osmotic fluid that enters through a leaking margin", "why": "This needs a leaking margin or a crack. His margins are sealed." }
       ],
-      "say": "Corrosion products, typically oxides of the metals in amalgam, fill the microscopic gaps at the interface. This reduces microleakage and recurrent caries. It also explains why cold sensitivity after a recent amalgam usually fades in a short time.",
+      "parts": [
+        { "q": "What is the cause, and which finding points to it?", "a": "Galvanic stimulation. The new amalgam contacts a crown of a dissimilar metal, and the shock comes exactly on contact." },
+        { "q": "How did you exclude the other causes?", "a": "No high spot excludes premature contact. No pain with cold, and a base in place, make thermal conduction unlikely. Sealed margins exclude osmotic stimuli." },
+        { "q": "How could this have been prevented?", "a": "By inspecting the opposing restoration, so that two dissimilar metals do not meet." }
+      ],
       "memory": {
-        "hook": "Amalgam rusts itself shut.",
+        "hook": "A shock when two metals touch: the mouth became a battery.",
         "also": [
-          ["Seal improves with time", "Amalgam, by corrosion products"],
-          ["New amalgam, cold pain that fades soon", "Normal, the adaptation is improving"],
-          ["Pain that lingers", "Suspect a procedural error"],
-          ["Pain on contact with a different metal", "Galvanic stimulus"]
+          ["Shock on contact with a different metal", "Galvanic"],
+          ["Pain with cold, large deep amalgam", "Thermal, protect the dentin with a base"],
+          ["Leak, crack or fracture", "Osmotic and chemical stimuli"],
+          ["Pain on biting, high spot", "Tactile, adjust the occlusion"]
         ]
       },
-      "source": { "page": 10, "lines": [[5, 8]] },
-      "related": [23, 20]
+      "sources": [ { "page": 10, "lines": [[15, 24]] } ],
+      "related": [16, 20]
     },
     {
-      "id": 20,
-      "topic": "Esthetic failures of amalgam",
+      "id": 16,
+      "topic": "Pain after an amalgam restoration",
       "level": "medium",
-      "ask": "After removing an old amalgam, you find a dark area on the cavity floor. It is hard to excavate and slightly shiny. What is it?",
-      "oral": "Differentiate between tarnish, corrosion, amalgam blues and amalgam tattoo.",
+      "case": "A 28-year-old woman had a small amalgam placed four days ago. Cold water gives a sharp pain that stops as soon as the cold is removed. There is no pain on biting. The margins are good, and a liner was used.",
+      "ask": "What should you do today?",
       "options": [
-        { "text": "Amalgam blues", "why": "Metallic ions and corrosion products have passed into the dentinal tubules under the old amalgam. The area is hard and slightly shiny, which separates it from caries." },
-        { "text": "Chronic soft caries", "why": "This is the look-alike. Caries would be soft and easy to excavate, not hard and shiny." },
-        { "text": "Amalgam tattoo", "why": "A tattoo is a dark grey or blue macule in the oral mucosa next to a restored tooth, not inside the cavity." },
-        { "text": "Tarnish", "why": "Tarnish is a dull, dark grey film on the surface of the amalgam itself. It is not destructive and only needs repolishing." }
+        { "text": "Reassure her and review, because the sensitivity should fade", "why": "Cold sensitivity that stops at once is common with a recent amalgam. It usually fades in a short time as the adaptation improves." },
+        { "text": "Replace the amalgam with a bonded composite restoration", "why": "Nothing in the restoration is wrong. Replacement would cost more tooth structure without need." },
+        { "text": "Start root canal treatment today, because the pulp is now inflamed", "why": "The pain stops as soon as the cold is removed. This fits the usual sensitivity after a recent amalgam." },
+        { "text": "Remove the high spot, because the restoration is too high", "why": "A premature contact causes pain from pressure. She has no pain on biting." }
       ],
-      "say": "Tarnish: surface oxidation, dull grey, repolish. Corrosion: disintegration with pitting and marginal breakdown, replace. Amalgam blues: metal ions in the dentinal tubules, dark but hard and slightly shiny. Amalgam tattoo: dark macule in the mucosa beside a restored tooth.",
+      "parts": [
+        { "q": "What is your diagnosis?", "a": "Post-restoration hypersensitivity: pain on cold that subsides immediately when the stimulus is removed, after a recent amalgam." },
+        { "q": "Why do you expect it to fade?", "a": "Corrosion products, mostly metal oxides, fill the microscopic gaps at the interface. The adaptation improves and leakage decreases." },
+        { "q": "When would you become concerned?", "a": "If the pain lingers. That could be due to a procedural error." }
+      ],
+      "memory": {
+        "hook": "Amalgam rusts itself shut, so give it a little time.",
+        "also": [
+          ["New amalgam, cold pain that stops at once", "Reassure and review"],
+          ["Pain that lingers", "Suspect a procedural error"],
+          ["What closes the gap", "Corrosion products (metal oxides)"],
+          ["Benefit of this seal", "Less microleakage and less recurrent caries"]
+        ]
+      },
+      "sources": [ { "page": 10, "lines": [[5, 8], [11, 13]] } ],
+      "related": [15, 21]
+    },
+    {
+      "id": 17,
+      "topic": "Esthetic failure of amalgam",
+      "level": "hard",
+      "case": "A 48-year-old man has an old amalgam with surface pitting and broken margins. You remove it. The cavity floor is dark blue-black. It is hard to excavate and slightly shiny. Your assistant asks if you will keep drilling until the floor is white.",
+      "ask": "What are the two diagnoses, and what is the right decision?",
+      "options": [
+        { "text": "Corrosion of the amalgam, and amalgam blues: stop drilling", "why": "Pitting with marginal breakdown is corrosion. A dark floor that is hard and slightly shiny is amalgam blues, so sound dentin should not be removed." },
+        { "text": "Corrosion of the amalgam, and chronic caries: remove the floor", "why": "The first diagnosis is right, but caries would be soft. This floor is hard to excavate and shiny." },
+        { "text": "Tarnish of the amalgam, and amalgam blues: stop drilling", "why": "Tarnish is only a dull surface film and does not destroy the amalgam. Pitting and broken margins mean corrosion." },
+        { "text": "Tarnish of the amalgam, and amalgam tattoo: stop drilling", "why": "Both are wrong. The surface is pitted, and a tattoo is found in the oral mucosa, not in dentin." }
+      ],
+      "parts": [
+        { "q": "What was wrong with the old amalgam, and was removing it justified?", "a": "Corrosion: disintegration of the outer surface with pitting and marginal breakdown. It is treated by replacement, so removal was justified." },
+        { "q": "What is the dark floor, and how do you prove it is not caries?", "a": "Amalgam blues: metallic ions and corrosion products that entered the dentinal tubules. It is hard to excavate and slightly shiny, while caries is soft." },
+        { "q": "How would tarnish and amalgam tattoo look?", "a": "Tarnish is a dull, dark grey surface that is not destructive and only needs repolishing. A tattoo is a dark grey or blue macule in the mucosa beside a restored tooth." }
+      ],
       "memory": {
         "hook": "Tarnish is on Top. Corrosion Crumbles. Blues are Below. Tattoo is in the Tissue.",
         "also": [
-          ["Dull grey surface, not destructive", "Tarnish, repolish"],
-          ["Pitting and marginal breakdown", "Corrosion, replace"],
-          ["Dark, hard, shiny cavity floor", "Amalgam blues"],
-          ["Dark spot on the gum", "Amalgam tattoo"],
-          ["Less corrosion with", "High-copper amalgam"]
+          ["Dull surface, nothing broken", "Tarnish, repolish"],
+          ["Pitting and broken margins", "Corrosion, replace"],
+          ["Dark floor, hard and shiny", "Amalgam blues, not caries"],
+          ["Dark floor, soft", "Caries, remove it"],
+          ["Dark spot on the gum", "Amalgam tattoo"]
         ]
       },
-      "source": { "page": 12, "lines": [[1, 4]] },
-      "related": [19, 29]
+      "sources": [ { "page": 12, "lines": [[1, 4]] }, { "page": 11, "lines": [[22, 31]] } ],
+      "related": [30, 7]
+    },
+    {
+      "id": 18,
+      "topic": "Gingival and periodontal problems",
+      "level": "hard",
+      "case": "A 44-year-old woman has had a long, dull, itching ache between two lower molars since a Class II amalgam was placed two months ago. The gum bleeds. The radiograph shows a gross gingival overhang, and the gingival margin lies deep under the gum.",
+      "ask": "What went wrong, and what is the treatment?",
+      "options": [
+        { "text": "Poor matrix and wedge, and a margin too deep: replace the restoration", "why": "Overhangs come from improper matrix and wedge selection, and the deep margin encroaches on the biological width. A gross overhang is treated by replacement." },
+        { "text": "Poor matrix and wedge, and a margin too deep: polish the overhang", "why": "The cause is right, but polishing is only for minimal overhangs. This one is gross." },
+        { "text": "Under-trituration, and excess mercury in the mix: replace the restoration", "why": "These errors cause expansion and ditching. They do not create a gingival overhang." },
+        { "text": "Premature contact on the new amalgam: adjust the bite and review later", "why": "A high spot gives pain on biting. It does not explain the overhang or the bleeding." }
+      ],
+      "parts": [
+        { "q": "What type of failure is this?", "a": "A biological failure: gingival and periodontal affection. The clues are the long, dull, itching ache and the bleeding gum." },
+        { "q": "Which errors caused it?", "a": "Improper matrix band and wedge, which left a gingival overhang, and a deep subgingival margin that encroaches on the biological width." },
+        { "q": "How do you treat it, and what if the overhang were small?", "a": "Replace the restoration, because the overhang is gross. A minimal overhang can be smoothed and polished." }
+      ],
+      "memory": {
+        "hook": "Dull and long is the gum. Sharp and short is the dentin.",
+        "also": [
+          ["How to find an overhang", "By eye, by touch, and on the radiograph"],
+          ["Large overhang", "Replace"],
+          ["Minimal overhang", "Smooth and polish"],
+          ["Margin deep under the gum", "Encroaches on the biological width"],
+          ["How to avoid overhangs", "Correct matrix band and wedge"]
+        ]
+      },
+      "sources": [ { "page": 11, "lines": [[16, 20]] }, { "lecture": "repair-1", "page": 6, "lines": [[1, 5]] } ],
+      "related": [29, 11]
     }
   ]
 }

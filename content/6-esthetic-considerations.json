@@ -5,314 +5,331 @@
   "printedPageOffset": 0,
   "questions": [
     {
-      "id": 34,
-      "topic": "Causes of esthetic problems: enamel defects",
-      "level": "easy",
-      "ask": "A patient has a quantitative enamel defect: the enamel is reduced in amount, with pits and grooves. What is the diagnosis?",
-      "oral": "Differentiate between enamel hypoplasia and hypomineralization. Where do MIH and fluorosis fit?",
+      "id": 35,
+      "topic": "Developmental enamel defects",
+      "level": "medium",
+      "case": "An 8-year-old girl has yellow-brown patches with clear borders on one lower first permanent molar and two incisors. Part of the molar enamel broke away after the tooth erupted. The other teeth look normal, and she had no excess fluoride.",
+      "ask": "What is the most likely diagnosis, and what type of defect is it?",
       "options": [
-        { "text": "Enamel hypoplasia", "why": "Hypoplasia is a quantitative defect. There is less enamel, often with pits or grooves." },
-        { "text": "Enamel hypomineralization", "why": "This is a qualitative defect. The enamel quality is poor, not its quantity." },
-        { "text": "Molar-incisor hypomineralization", "why": "MIH is a qualitative defect with demarcated opacities. It affects at least one first permanent molar." },
-        { "text": "Dental fluorosis", "why": "Fluorosis comes from excess fluoride during enamel development. It increases porosity and hypomineralization, so it is also about quality." }
+        { "text": "Molar-incisor hypomineralization, a qualitative defect", "why": "It affects at least one first permanent molar, and incisors may be involved. The opacities are demarcated, and the weak enamel may break down after eruption." },
+        { "text": "Dental fluorosis, a qualitative defect of the enamel", "why": "Fluorosis comes from excessive fluoride during enamel development, which she did not have." },
+        { "text": "Hypoplastic amelogenesis imperfecta, a quantitative defect", "why": "Here the enamel matrix is deficient, so the enamel is thin and may be pitted. Her enamel has patches of poor quality." },
+        { "text": "Enamel hypoplasia, a quantitative defect of the enamel", "why": "Hypoplasia means less enamel, often with pits or grooves. Demarcated opacities point to poor quality instead." }
       ],
-      "say": "Hypoplasia is quantitative: reduced enamel, often with pits or grooves. Hypomineralization is qualitative: poor enamel quality. MIH and fluorosis are both hypomineralization. MIH affects at least one first permanent molar, and fluorosis comes from excess fluoride during development.",
+      "parts": [
+        { "q": "What is your diagnosis, and which findings support it?", "a": "Molar-incisor hypomineralization (MIH). A first permanent molar is affected with incisors, the opacities are demarcated, and the enamel broke down after eruption." },
+        { "q": "Why did the enamel break away after eruption?", "a": "Reduced mineralization makes the enamel weaker, so it may break down under chewing forces." },
+        { "q": "How do you separate a qualitative defect from a quantitative one?", "a": "Qualitative: poor enamel quality, such as hypomineralization. Quantitative: a reduced amount of enamel, often with pits or grooves, such as hypoplasia." }
+      ],
       "memory": {
-        "hook": "HypoPLASia: not enough PLASter on the wall. HypoMINERALization: enough plaster, poor quality.",
+        "hook": "MIH: the name gives the teeth. Molar first, Incisors may join, Hypomineralized enamel breaks.",
         "also": [
-          ["Quantity, thin, pits or grooves", "Hypoplasia"],
-          ["Quality, opaque or soft", "Hypomineralization"],
-          ["First permanent molar, with or without incisors", "MIH"],
-          ["Too much fluoride, birth to about 8 years", "Fluorosis"],
+          ["Patches with clear borders, broken molar enamel", "MIH, qualitative"],
+          ["Excess fluoride while the enamel forms", "Fluorosis, qualitative"],
+          ["Thin enamel, pits or grooves", "Hypoplasia, quantitative"],
+          ["Normal thickness at first, soft and easily lost", "Hypocalcified amelogenesis imperfecta"],
           ["Opalescent color, weak dentin", "Dentinogenesis imperfecta"]
         ]
       },
-      "source": { "page": 2, "lines": [[20, 23]] },
-      "related": [40, 35]
-    },
-    {
-      "id": 35,
-      "topic": "Bleaching: how it works",
-      "level": "easy",
-      "ask": "How does peroxide make a tooth appear lighter during bleaching?",
-      "oral": "Explain the mechanism of bleaching. What does it not whiten?",
-      "options": [
-        { "text": "It oxidizes the colored organic molecules", "why": "Reactive species from peroxide diffuse through enamel and dentin and oxidize the chromogens. They absorb less visible light, so the tooth looks lighter." },
-        { "text": "It removes a thin layer of stained enamel", "why": "This is microabrasion. Bleaching changes pigments and does not intentionally remove enamel." },
-        { "text": "It fills the enamel pores with a clear resin", "why": "This is resin infiltration, used to mask white spots." },
-        { "text": "It coats the enamel with a white mineral", "why": "Nothing is deposited on the tooth. The color change happens inside, in the pigments." }
-      ],
-      "say": "Peroxide diffuses through enamel and dentin. Its reactive species oxidize organic colored molecules (chromogens), which then absorb less visible light. It is an oxidation-reduction process. It does not whiten existing composite, veneers or crowns.",
-      "memory": {
-        "hook": "Bleach changes the stain, not the tooth, and never the filling.",
-        "also": [
-          ["Chromogens, oxidation", "Bleaching"],
-          ["Extrinsic stain only", "Scaling and polishing"],
-          ["Composite, veneers, crowns", "Do not whiten, a mismatch may appear"],
-          ["Light, heat or laser", "Not essential, better results not guaranteed"]
-        ]
-      },
-      "source": { "page": 5, "lines": [[7, 10]] },
-      "related": [38, 40]
+      "sources": [ { "page": 3, "lines": [[11, 14]] }, { "page": 2, "lines": [[20, 23]] } ],
+      "related": [40, 42]
     },
     {
       "id": 36,
-      "topic": "Bleaching techniques",
-      "level": "medium",
-      "ask": "In which bleaching technique is the palatal access left temporarily open, which creates a risk of contamination?",
-      "oral": "Compare the walking bleach technique with inside-outside bleaching.",
+      "topic": "Planning a bleaching case",
+      "level": "hard",
+      "case": "A 35-year-old woman wants whiter front teeth. She has a ceramic crown on one central incisor, a leaking composite on the lateral incisor, and bleeding gums.",
+      "ask": "What is the correct order of treatment?",
       "options": [
-        { "text": "Inside-outside bleaching", "why": "The gel is placed in the pulp chamber and in a custom tray, and the access stays open during treatment. Careful cleaning and close review are necessary." },
-        { "text": "Walking bleach", "why": "This is the look-alike. The agent is also placed in the pulp chamber, but it is sealed temporarily between visits." },
-        { "text": "At-home (nightguard) bleaching", "why": "This is a vital technique. The gel is worn in a tray over intact teeth, with no access cavity." },
-        { "text": "In-office bleaching", "why": "The dentist applies the gel to the external tooth surface. There is no access cavity." }
+        { "text": "Treat the gums and the leak, bleach, wait two weeks, then match the restorations", "why": "Gum disease and leaking restorations are managed first. Restorations do not bleach, so they are matched later, when the bond and the shade have recovered." },
+        { "text": "Make a whiter crown and filling first, then bleach the natural teeth to match", "why": "Restorations do not bleach, so a mismatch may appear afterwards. Her gum disease and the leak have also been ignored." },
+        { "text": "Bleach the teeth first, then bond a new composite filling on the same day to finish", "why": "Residual peroxide interferes with resin polymerization and bonding, and disease should be treated first." },
+        { "text": "Refuse to bleach, because a ceramic crown is an absolute contraindication", "why": "A crown is a limitation that must be explained. The adjacent natural teeth can still be whitened." }
       ],
-      "say": "Both treat selected root-filled teeth and both need a sealed cervical barrier. Walking bleach: the agent is sealed inside the chamber between visits. Inside-outside: gel is placed inside the chamber and in a custom tray, and the palatal access stays open, so contamination is a risk.",
+      "parts": [
+        { "q": "What must be treated before bleaching?", "a": "The gingival disease and the leaking restoration. Active caries, significant sensitivity and exposed dentin would also come first." },
+        { "q": "What will you explain to her about the crown?", "a": "Crowns, veneers and fillings do not bleach, so a mismatch may appear. It is a limitation to discuss during planning, not an absolute contraindication." },
+        { "q": "When will you place the final composite, and why?", "a": "About two weeks after bleaching. This lets the bonding conditions recover and the shade be reassessed, because residual peroxide interferes with polymerization and bonding." }
+      ],
       "memory": {
-        "hook": "Inside-outside leaves the door open. Walking bleach closes the door and walks away.",
+        "hook": "Heal, bleach, wait, then match.",
         "also": [
-          ["Access open, custom tray, 10% carbamide peroxide", "Inside-outside"],
-          ["Sealed in the chamber between visits", "Walking bleach"],
-          ["Vital teeth, patient wears the tray", "At-home (nightguard)"],
-          ["Vital teeth, dentist applies the gel", "In-office"],
-          ["Strips and pens bought directly", "Over-the-counter"]
+          ["Caries, gum disease, leaking filling", "Treat before bleaching"],
+          ["Crown, veneer or filling in the smile", "Will not whiten: explain, and match later"],
+          ["Composite after bleaching", "Wait about two weeks"],
+          ["Must bond immediately", "Sodium ascorbate may be considered"],
+          ["Pregnancy", "Defer: safety evidence is insufficient"]
         ]
       },
-      "source": { "page": 10, "lines": [[25, 26]] },
-      "related": [37, 35]
+      "sources": [ { "page": 9, "lines": [[13, 15], [20, 22]] }, { "page": 13, "lines": [[5, 7]] } ],
+      "related": [39, 45]
     },
     {
       "id": 37,
-      "topic": "Intracoronal bleaching of non-vital teeth",
-      "level": "easy",
-      "ask": "What is the key complication of intracoronal bleaching of a root-filled tooth?",
-      "oral": "What is the key complication of intracoronal bleaching, and how do you reduce its risk?",
+      "topic": "Bleaching a non-vital tooth",
+      "level": "hard",
+      "case": "A 24-year-old man has a dark upper central incisor after an old injury. The root canal treatment is good and the crown is sound. You plan the walking bleach technique.",
+      "ask": "Which step is essential, and which complication does it help to prevent?",
       "options": [
-        { "text": "External cervical root resorption", "why": "The lecture stresses that the complication is external cervical resorption, not internal. A cervical barrier reduces exposure of the root and cervical tissues." },
-        { "text": "Internal root resorption", "why": "This is the classic trap. The lecture states clearly that it is not internal root resorption." },
-        { "text": "Irreversible pulpitis", "why": "The tooth is already root filled, so there is no vital pulp to become inflamed." },
-        { "text": "Enamel hypoplasia", "why": "Hypoplasia happens while the tooth is developing. Bleaching cannot cause it." }
+        { "text": "A cervical barrier over the root filling, against external cervical resorption", "why": "The barrier separates the pulp chamber from the root filling and reduces exposure of the root and cervical tissues. The key complication is external cervical root resorption." },
+        { "text": "A cervical barrier over the root filling, against internal root resorption", "why": "The step is right, but the complication is not. The lecture states that it is external, not internal." },
+        { "text": "Heat activation of the bleaching agent, against external cervical resorption", "why": "Heat activation should be avoided in intracoronal bleaching. It does not prevent resorption." },
+        { "text": "Placing the bleaching agent inside the root canal, against internal root resorption", "why": "The agent goes in the coronal pulp chamber, above the barrier. It is never placed in the root canal." }
       ],
-      "say": "External cervical root resorption. Reduce the risk with a sound cervical barrier between the pulp chamber and the root filling, avoid heat activation and unnecessarily high concentrations, select cases carefully and monitor them.",
+      "parts": [
+        { "q": "What do you check before starting?", "a": "The cause of the discoloration, the quality of the root canal treatment, the restorability of the tooth, and the condition of the surrounding tissues." },
+        { "q": "Describe the walking bleach technique.", "a": "Place a sound cervical barrier, put the bleaching agent in the coronal pulp chamber above it, seal the access temporarily, and review after the prescribed interval." },
+        { "q": "What is the key complication, and how do you reduce the risk?", "a": "External cervical root resorption. Use a cervical barrier, avoid heat and unnecessarily high concentrations, select the case carefully, and monitor it." }
+      ],
       "memory": {
-        "hook": "The bleach goes inside, but the damage shows outside.",
+        "hook": "The bleach goes inside, the damage shows outside. The barrier stands between them.",
         "also": [
-          ["Resorption after bleaching", "External and cervical, never internal"],
-          ["What protects the root filling", "A sealed cervical barrier"],
-          ["What to avoid", "Heat activation and high concentration"],
-          ["Where the agent goes", "Pulp chamber, not the root canal"]
+          ["Resorption after internal bleaching", "External and cervical, never internal"],
+          ["Where the agent goes", "Pulp chamber, above the barrier"],
+          ["What to avoid", "Heat and unnecessarily high concentration"],
+          ["Established agent for walking bleach", "Sodium perborate mixed with water"]
         ]
       },
-      "source": { "page": 10, "lines": [[10, 12]] },
-      "related": [36, 38]
+      "sources": [ { "page": 10, "lines": [[1, 5], [10, 12]] } ],
+      "related": [38, 36]
     },
     {
       "id": 38,
-      "topic": "When to avoid or postpone bleaching",
-      "level": "medium",
-      "ask": "Which finding is a treatment limitation to explain to the patient, rather than a reason to postpone bleaching?",
-      "oral": "When should bleaching be avoided or postponed? How do you handle a patient who has crowns or veneers?",
+      "topic": "Bleaching a non-vital tooth",
+      "level": "hard",
+      "case": "A 29-year-old man needs bleaching of a dark, root-filled canine. He travels for work and cannot come for frequent reviews. He also admits that he often forgets to clean his teeth. You are choosing between walking bleach and inside-outside bleaching.",
+      "ask": "Which technique is safer for him, and why?",
       "options": [
-        { "text": "A crown on a neighboring tooth", "why": "Crowns, veneers and fillings do not bleach. This must be explained during planning, but the adjacent natural teeth can still be whitened." },
-        { "text": "Active caries in a molar", "why": "Active caries should be treated first, so bleaching is postponed." },
-        { "text": "A leaking anterior restoration", "why": "Leaking restorations need assessment and management before bleaching." },
-        { "text": "A current pregnancy", "why": "Elective bleaching is generally deferred in pregnancy because the safety evidence is insufficient." }
+        { "text": "Walking bleach, because the chamber is sealed between visits", "why": "The access is closed temporarily, so there is less risk of contamination. Inside-outside bleaching needs careful cleaning and close review, which he cannot offer." },
+        { "text": "Inside-outside, because the tray keeps the open access clean", "why": "The palatal access stays open and can be contaminated. The tray holds the gel, but it does not seal the tooth." },
+        { "text": "Walking bleach, because it does not need a cervical barrier", "why": "The choice is right, but the reason is wrong. Both techniques need a cervical barrier to protect the root filling." },
+        { "text": "Inside-outside, because the gel is used on the outside only", "why": "The gel is placed both in the pulp chamber and in the tray against the outer surface." }
       ],
-      "say": "Treat active caries and gum disease first. Manage sensitivity, exposed dentin, cracked teeth and leaking restorations before bleaching. Defer it in pregnancy, and avoid it with a known allergy to an ingredient. Crowns, veneers and fillings are a limitation to explain, not a contraindication.",
+      "parts": [
+        { "q": "What is the main difference between the two techniques?", "a": "In walking bleach the agent is sealed in the chamber between visits. In inside-outside bleaching, gel is placed in the chamber and in a custom tray, and the palatal access stays open." },
+        { "q": "Why is inside-outside bleaching risky for this patient?", "a": "The open access can be contaminated. It needs careful cleaning, close review and definitive closure afterwards, and he cannot provide this." },
+        { "q": "What do both techniques have in common?", "a": "Both are for selected root-filled teeth, and both need a well-sealed cervical barrier." }
+      ],
       "memory": {
-        "hook": "Disease? Treat first. Crown? Just explain.",
+        "hook": "Inside-outside leaves the door open. Walking bleach closes the door and walks away.",
         "also": [
-          ["Caries, gum disease", "Treat before bleaching"],
-          ["Pregnancy", "Defer: not enough evidence, not proven harm"],
-          ["Crowns, veneers, fillings", "Explain, they will not change color"],
-          ["Sensitivity during bleaching", "Potassium nitrate or fluoride, never potassium iodide"],
-          ["Gel on the gum", "Stop, remove the gel, rinse with water"]
+          ["Careless patient, few visits", "Do not leave the access open"],
+          ["Gel in the chamber and in a tray", "Inside-outside, commonly 10% carbamide peroxide"],
+          ["Agent sealed inside between visits", "Walking bleach"],
+          ["Needed in both", "Cervical barrier"]
         ]
       },
-      "source": { "page": 9, "lines": [[20, 22]] },
-      "related": [35, 39]
+      "sources": [ { "page": 10, "lines": [[19, 26]] }, { "page": 11, "lines": [[1, 2]] } ],
+      "related": [37, 39]
     },
     {
       "id": 39,
-      "topic": "Composite bonding after bleaching",
-      "level": "easy",
-      "ask": "How long after bleaching is it preferable to wait before placing a composite restoration?",
-      "oral": "When should composite bonding be done after bleaching, and why?",
+      "topic": "Problems during bleaching",
+      "level": "hard",
+      "case": "A 26-year-old woman is bleaching at home with a custom tray and 20% carbamide peroxide that you gave her. The instructions say 2 to 4 hours a day. To finish faster, she has worn it all night for a week. Her teeth are now very sensitive and her gums are sore.",
+      "ask": "What is the right advice?",
       "options": [
-        { "text": "No waiting is needed", "why": "Residual peroxide interferes with resin polymerization and bonding, so immediate bonding is avoided when possible." },
-        { "text": "24 to 48 hours", "why": "This is the period of the so-called white diet, which the lecture says is not a universal requirement. It is too short for bonding." },
-        { "text": "About two weeks", "why": "Two weeks allows the bonding conditions to recover and the shade to be reassessed." },
-        { "text": "About six months", "why": "This delay is not needed. About two weeks is commonly enough." }
+        { "text": "Pause, let me assess the cause, and use potassium nitrate or fluoride", "why": "She exceeded the prescribed time. Treatment is paused and the cause assessed, and potassium nitrate or fluoride products may be used for sensitivity." },
+        { "text": "Continue at the same rate, and use a potassium iodide gel for the pain", "why": "She should pause, not continue. The lecture also warns against using potassium iodide instead of potassium nitrate." },
+        { "text": "Change to a 35% gel overnight, so the treatment ends more quickly", "why": "In the lecture's example, 35% is used for only 30 to 60 minutes a day. Higher concentration is not safer or better." },
+        { "text": "Continue, but drink only cold water, because heat reverses bleaching", "why": "Cold may provoke more pain, and the lecture rejects the claim that heat reverses bleaching." }
       ],
-      "keepOrder": true,
-      "answer": 2,
-      "say": "About two weeks. Residual peroxide can interfere with resin polymerization and bonding, and the shade needs time before it is reassessed. If immediate bonding cannot be avoided, a sodium ascorbate antioxidant protocol may be considered.",
+      "parts": [
+        { "q": "What was her mistake?", "a": "She wore a 20% gel overnight. Not every concentration is suitable for overnight use, and overuse causes sensitivity and irritation." },
+        { "q": "What will you do now?", "a": "Pause treatment, assess the cause, and use potassium nitrate and/or fluoride desensitizing products. Persistent or severe symptoms need reassessment." },
+        { "q": "What wear times does the lecture give for 10%, 20% and 35%?", "a": "For the Opalescence examples: 10% for 8 to 10 hours or overnight, 20% for 2 to 4 hours daily, and 35% for 30 to 60 minutes daily. These are product-specific." },
+        { "q": "What if the gel touches the gums?", "a": "Stop, remove the gel and rinse thoroughly with water. Vitamin E is not a substitute." }
+      ],
       "memory": {
-        "hook": "Two weeks for two reasons: the bond recovers and the shade settles.",
+        "hook": "The stronger the gel, the shorter the time: 10 all night, 20 a few hours, 35 under an hour.",
         "also": [
-          ["Why wait", "Residual peroxide disturbs polymerization and bonding"],
-          ["Must bond now", "Sodium ascorbate (evidence is mainly laboratory)"],
-          ["24 to 48 hours", "The \"white diet\", not a universal rule"]
+          ["Sensitivity during bleaching", "Pause, then potassium NITRATE or fluoride"],
+          ["Potassium iodide", "The trap answer, never use it here"],
+          ["Gel on the gums", "Stop, remove, rinse with water"],
+          ["Higher concentration", "Not safer and not better"]
         ]
       },
-      "source": { "page": 13, "lines": [[5, 7]] },
-      "related": [38, 35]
+      "sources": [ { "page": 8, "lines": [[14, 18]] }, { "page": 12, "lines": [[8, 12]] } ],
+      "related": [36, 38]
     },
     {
       "id": 40,
-      "topic": "Conservative treatment of enamel discoloration",
-      "level": "easy",
-      "ask": "After orthodontic treatment, a patient has non-cavitated white spots. Which treatment masks them by filling the porous enamel instead of removing it?",
-      "oral": "Compare resin infiltration, microabrasion and macroabrasion for treating enamel discoloration.",
+      "topic": "White spots after orthodontics",
+      "level": "hard",
+      "case": "An 18-year-old man has just finished orthodontic treatment. Four front teeth have white spots with an intact surface. One lower premolar has a brown spot with a small cavity in it. He wants the least invasive treatment.",
+      "ask": "What is the best plan?",
       "options": [
-        { "text": "Resin infiltration", "why": "A low-viscosity resin penetrates the porous enamel. It helps arrest the lesion and reduces the optical contrast with sound enamel, so the spot is masked." },
-        { "text": "Microabrasion", "why": "This removes a very superficial enamel layer with an acid-abrasive slurry in a rotary cup." },
-        { "text": "Macroabrasion", "why": "This removes localized superficial defects mechanically with a fine diamond under water cooling." },
-        { "text": "Esthetic recontouring", "why": "This reshapes the tooth by selective grinding. It changes the form, not white spots." }
+        { "text": "Resin infiltration for the white spots, and a restoration for the cavity", "why": "Infiltration is for non-cavitated lesions, including white spots after orthodontics. A cavitated lesion needs other management." },
+        { "text": "Resin infiltration for all five teeth, because all the lesions are small", "why": "Infiltration is for non-cavitated lesions. The premolar lesion is already cavitated." },
+        { "text": "Microabrasion for all five teeth, because it removes the discolored layer", "why": "It removes a superficial enamel layer, while infiltration preserves tooth structure. A cavitated lesion also needs other management." },
+        { "text": "Ceramic veneers for the front teeth, and infiltration for the premolar", "why": "The least invasive suitable approach comes first, and the premolar lesion is already cavitated." }
       ],
-      "say": "Resin infiltration fills enamel porosities with a low-viscosity resin and preserves tooth structure. Microabrasion removes a very superficial layer with acid and abrasive. Macroabrasion removes localized superficial defects with a fine diamond under water cooling.",
+      "parts": [
+        { "q": "Why are the front teeth suitable for resin infiltration?", "a": "The lesions are non-cavitated white spots after orthodontics. A low-viscosity resin fills the porous enamel, helps arrest the lesion, and reduces the optical contrast with sound enamel." },
+        { "q": "Why is the premolar not suitable?", "a": "It is cavitated. Cavitated lesions and deep dentinal caries need other management." },
+        { "q": "What will you tell him about the result and the follow-up?", "a": "White spots after orthodontics may respond well, but not every opacity is completely masked. He still needs good oral hygiene, prevention and regular reviews, because infiltration does not remove his caries risk." }
+      ],
       "memory": {
-        "hook": "Infiltration fills. Abrasion files.",
+        "hook": "Infiltration fills pores, not holes.",
         "also": [
-          ["Low-viscosity resin, post-orthodontic white spots", "Resin infiltration"],
-          ["Acid with abrasive in a rotary cup", "Microabrasion"],
-          ["Fine diamond with water cooling", "Macroabrasion"],
-          ["Cavitated lesion or deep dentin caries", "Not suitable for infiltration"],
-          ["Mild fluorosis, superficial stain", "Microabrasion or macroabrasion"]
+          ["White spot, surface intact, after braces", "Resin infiltration"],
+          ["Cavity, or deep dentin caries", "Not suitable for infiltration"],
+          ["Proximal lesion, not cavitated, outer third of dentin (D1)", "May still qualify"],
+          ["Removes a thin enamel layer with acid and abrasive", "Microabrasion"]
         ]
       },
-      "source": { "page": 13, "lines": [[12, 15]] },
-      "related": [41, 34]
+      "sources": [ { "page": 14, "lines": [[22, 24]] }, { "page": 13, "lines": [[12, 15], [21, 23]] } ],
+      "related": [41, 1]
     },
     {
       "id": 41,
-      "topic": "Resin infiltration (Icon) steps",
+      "topic": "White spots after orthodontics",
       "level": "hard",
-      "ask": "In the smooth-surface Icon protocol, what are the correct etching step and first infiltration time?",
-      "oral": "List the steps of the smooth-surface Icon protocol in order, with the times.",
+      "case": "A dentist treats white spots with Icon, but they are still clearly visible. The notes say: rubber dam, phosphoric acid for 30 seconds, rinse, Icon Dry for 30 seconds, infiltrant for 3 minutes, light cure for 40 seconds, polish.",
+      "ask": "Which two steps were wrong?",
       "options": [
-        { "text": "15% hydrochloric acid for 2 minutes, then infiltrant for 3 minutes", "why": "Both steps are correct. A second infiltration of 1 minute follows, and each infiltration is light-cured for at least 40 seconds." },
-        { "text": "15% hydrochloric acid for 30 seconds, then infiltrant for 1 minute", "why": "The acid is right but the times are not. 30 seconds is the rinsing and Icon Dry time, and 1 minute is the second infiltration." },
-        { "text": "10% hydrofluoric acid for 90 seconds, then infiltrant for 3 minutes", "why": "This acid and time are for etching ceramic during repair, not for enamel." },
-        { "text": "Phosphoric acid for 30 seconds, then infiltrant for 2 minutes", "why": "Phosphoric acid is used to clean roughened composite in repairs. Icon uses hydrochloric acid." }
+        { "text": "The etching step, and the missing second infiltration", "why": "Icon needs 15% hydrochloric acid for 2 minutes. A second infiltration of 1 minute, with another light cure, is part of the standard protocol." },
+        { "text": "The etching step, and the drying step with Icon Dry", "why": "The etching was wrong, but Icon Dry for 30 seconds is correct. It also gives a preview of the result." },
+        { "text": "The first infiltration time, and the light-curing time", "why": "Both were correct: 3 minutes for the first infiltration, and at least 40 seconds of curing." },
+        { "text": "The missing second infiltration, and the rubber dam", "why": "The second infiltration was missing, but the rubber dam is correct. Isolation keeps the field dry." }
       ],
-      "say": "Clean, isolate, etch with 15% hydrochloric acid for 2 minutes, rinse for at least 30 seconds, Icon Dry (ethanol) for 30 seconds and dry, infiltrate for 3 minutes, cure for at least 40 seconds, infiltrate again for 1 minute, cure for at least 40 seconds, then polish.",
+      "parts": [
+        { "q": "Correct the etching step.", "a": "15% hydrochloric acid gel for 2 minutes, then rinse for at least 30 seconds." },
+        { "q": "Which step is missing after the first light cure?", "a": "The second infiltration: reapply the infiltrant for 1 minute, remove the excess, and cure again for at least 40 seconds." },
+        { "q": "What is the purpose of Icon Dry?", "a": "It is an ethanol-based drying agent. Its wetting effect previews whether the opacity is reduced enough." },
+        { "q": "What else can make infiltration fail?", "a": "Salivary contamination, inadequate drying, wrong timing, or using ordinary flowable composite instead of the dedicated infiltrant." }
+      ],
       "memory": {
         "hook": "Icon counts 2, 3, 1: etch two minutes, infiltrate three, infiltrate again one.",
         "also": [
-          ["Etchant", "15% hydrochloric acid, 2 minutes"],
+          ["Acid for Icon", "15% hydroChloric for iCon"],
           ["Icon Dry", "Ethanol, 30 seconds, previews the result"],
-          ["First and second infiltration", "3 minutes, then 1 minute"],
-          ["Every light cure", "At least 40 seconds"],
-          ["Which acid for Icon?", "hydroChloric for iCon"]
+          ["Second infiltration", "1 minute, part of the protocol and not optional"],
+          ["Each light cure", "At least 40 seconds"]
         ]
       },
-      "source": { "page": 14, "lines": [[3, 5], [10, 11]] },
-      "related": [40, 32]
+      "sources": [ { "page": 14, "lines": [[3, 5]] }, { "page": 14, "lines": [[15, 17]] } ],
+      "related": [40, 33]
     },
     {
       "id": 42,
-      "topic": "Principles of illusion",
+      "topic": "Deep and superficial discoloration",
       "level": "medium",
-      "ask": "How can a wide central incisor be made to look narrower without changing its actual mesiodistal width?",
-      "oral": "How do line angles, lines and grooves change the apparent width and length of a tooth?",
+      "case": "A 33-year-old woman took tetracycline as a child. Her front teeth have deep grey bands. Bleaching gave little improvement. She asks for microabrasion, because \"it saves the enamel\". Her bite is normal, and she has enough enamel.",
+      "ask": "What is the best advice?",
       "options": [
-        { "text": "Move the proximal line angles closer together", "why": "This narrows the flat facial surface that reflects light, so the tooth looks narrower while its real width stays the same." },
-        { "text": "Move the proximal line angles farther apart", "why": "This widens the reflective area and makes the tooth look wider." },
-        { "text": "Add horizontal grooves to the facial surface", "why": "Horizontal features emphasize width and make the tooth look wider and shorter." },
-        { "text": "Increase the vertical contact area", "why": "This, with narrow incisal embrasures, makes a long tooth look shorter, not narrower." }
+        { "text": "Microabrasion is not suitable. Consider veneers for this deep stain.", "why": "Abrasion methods are for superficial enamel stains. Substantial intrinsic discoloration from tetracycline may need a veneer when conservative methods fail." },
+        { "text": "Microabrasion is suitable, because the stain is in surface enamel.", "why": "Tetracycline discoloration is intrinsic, from exposure during tooth development. Her bands are deep." },
+        { "text": "Macroabrasion is better, because a diamond can reach the deep stain.", "why": "Macroabrasion is also limited to localized superficial enamel defects." },
+        { "text": "Scaling and polishing is enough, because the stain is extrinsic.", "why": "Scaling and polishing removes only deposits and minor extrinsic stains." }
       ],
-      "say": "Narrower: line angles closer together, vertical emphasis. Wider: line angles farther apart, horizontal grooves. Shorter: increased vertical contact area, narrow incisal embrasures, cervical and incisal fifths inclined lingually. Longer: vertical grooves and ridges.",
+      "parts": [
+        { "q": "What type of stain is this?", "a": "An intrinsic stain, from tetracycline exposure during tooth development." },
+        { "q": "Why will microabrasion not help her?", "a": "It removes only a very superficial stained enamel layer. It should not be used for deep discoloration." },
+        { "q": "What do you suggest, and what must you check first?", "a": "Veneers, because conservative methods did not achieve the result. Check the remaining enamel, bruxism, occlusal interference, periodontal health and her expectations." }
+      ],
       "memory": {
-        "hook": "Think of a striped shirt. Vertical makes you tall and slim, horizontal makes you wide.",
+        "hook": "Shallow stain, rub it off. Deep stain, cover it up.",
         "also": [
-          ["Line angles closer", "Narrower"],
-          ["Line angles farther apart", "Wider"],
-          ["Vertical grooves", "Longer"],
-          ["Long contact area, narrow embrasures", "Shorter"],
-          ["Real width", "Does not change, only the light does"]
+          ["Tetracycline, bleaching failed", "Consider a veneer"],
+          ["Mild fluorosis, superficial stain", "Microabrasion or macroabrasion"],
+          ["Coffee or tea stain on the surface", "Scaling and polishing"],
+          ["Acid-abrasive slurry in a rotary cup", "Microabrasion"],
+          ["Fine diamond with water cooling", "Macroabrasion"]
         ]
       },
-      "source": { "page": 17, "lines": [[11, 13]] },
-      "related": [43, 44]
+      "sources": [ { "page": 23, "lines": [[21, 23]] }, { "page": 15, "lines": [[11, 13]] } ],
+      "related": [45, 35]
     },
     {
       "id": 43,
-      "topic": "Selective grinding (esthetic recontouring)",
-      "level": "medium",
-      "ask": "In which situation is selective grinding contraindicated?",
-      "oral": "What are the indications and contraindications of selective grinding?",
+      "topic": "Principles of illusion",
+      "level": "hard",
+      "case": "You close a gap between two upper central incisors with composite. The contact is good, but the teeth now look too wide. The gap must stay closed, so you cannot make the teeth narrower.",
+      "ask": "How can you make them look narrower?",
       "options": [
-        { "text": "A malposition that needs major orthodontic movement", "why": "Grinding changes the contour of the tooth, not its position. A substantial positional problem needs orthodontic treatment." },
-        { "text": "A minor supra-eruption that can be reduced in enamel", "why": "This is an indication, as long as the reduction stays in enamel and does not disturb the occlusion." },
-        { "text": "A slight asymmetry between two corresponding teeth", "why": "This is an indication. Small mismatches in form and small contour irregularities respond well." },
-        { "text": "A small correction that needs no added material", "why": "This is an indication: conservative correction with minimal enamel removal and no restorative material." }
+        { "text": "Bring the line angles closer together, and add subtle vertical texture", "why": "Closer line angles narrow the surface that reflects light. Vertical features emphasize height and reduce the apparent width." },
+        { "text": "Bring the line angles closer together, and add horizontal grooves", "why": "The first step helps, but horizontal grooves emphasize width and work against it." },
+        { "text": "Move the line angles farther apart, and add subtle vertical texture", "why": "The texture helps, but moving the line angles apart widens the reflective area." },
+        { "text": "Keep the line angles as they are, and make the contact area longer vertically", "why": "A longer vertical contact area is described for making a long tooth look shorter, not narrower." }
       ],
-      "say": "Indications: minor crowding, minor supra-eruption, small asymmetry or irregular contour, all within enamel. Contraindications: occlusal disharmony, thin enamel, need for orthodontics, hypersensitivity, a large pulp chamber, deep discoloration, large anterior restorations, or a result the patient does not accept.",
+      "parts": [
+        { "q": "How do line angles change the apparent width?", "a": "They set the width of the visible reflective facial surface. Closer together looks narrower, and farther apart looks wider. The real mesiodistal width does not change." },
+        { "q": "What does surface texture add?", "a": "Vertical lines and grooves accentuate height and give a taller, narrower look. Horizontal ones give a wider, shorter look." },
+        { "q": "How would you make a long tooth look shorter?", "a": "Increase the vertical contact area, keep the incisal embrasures narrow, and incline the cervical and incisal fifths lingually." }
+      ],
       "memory": {
-        "hook": "You can file a tooth, but you cannot file it into place.",
+        "hook": "Dress the tooth in vertical stripes, and pull its edges in.",
         "also": [
-          ["\"Minor\", \"small\", \"slight\", within enamel", "Indicated"],
-          ["Orthodontic problem", "Contraindicated"],
-          ["Thin enamel, large pulp, hypersensitivity", "Contraindicated"],
-          ["Deep discoloration, large anterior restorations", "Contraindicated"],
-          ["Another name", "Enameloplasty or esthetic recontouring"]
+          ["Too wide", "Line angles closer, vertical texture"],
+          ["Too narrow", "Line angles farther apart, horizontal features"],
+          ["Too long", "Longer contact area, narrow embrasures"],
+          ["Too short", "Vertical grooves and ridges"],
+          ["What really changes", "The reflected light, not the size"]
         ]
       },
-      "source": { "page": 20, "lines": [[18, 18]] },
-      "related": [42, 40]
+      "sources": [ { "page": 17, "lines": [[11, 14]] }, { "page": 17, "lines": [[1, 4]] } ],
+      "related": [44, 45]
     },
     {
       "id": 44,
-      "topic": "Direct composite layering and shades",
-      "level": "easy",
-      "ask": "A tooth has dark underlying discoloration. Which composite shade is applied first to block it?",
-      "oral": "What is the role of the opaque, dentin, enamel and translucent shades in composite layering?",
+      "topic": "Esthetic recontouring",
+      "level": "hard",
+      "case": "A 20-year-old man wants his front teeth \"filed straight\" before his graduation next month. One lateral incisor is rotated and clearly behind the others. His teeth are sensitive to cold, and the radiograph shows large pulp chambers.",
+      "ask": "What is the best decision?",
       "options": [
-        { "text": "Opaque shade", "why": "Opaque shades block dark underlying discoloration before the other composite layers are applied." },
-        { "text": "Dentin shade", "why": "Dentin shades are relatively opaque and give the main color, but they are not necessarily as opaque as a masking agent." },
-        { "text": "Enamel shade", "why": "Enamel shades modify the appearance of the dentin layer underneath. They do not block a dark background." },
-        { "text": "Translucent shade", "why": "Translucent shades are relatively clear and used for incisal and proximal effects. The dark color would show through." }
+        { "text": "Do not grind. Investigate the sensitivity, and refer him for orthodontics.", "why": "He has three contraindications: a positional problem that needs orthodontics, significant sensitivity, and large pulp chambers." },
+        { "text": "Desensitize the teeth first, then grind them until they look straight.", "why": "Treating the sensitivity does not change the large pulp or the position of the tooth." },
+        { "text": "Grind only the lateral incisor, because it is the only one out of line.", "why": "Grinding changes the shape of a tooth, not its position. The rotation would remain." },
+        { "text": "Grind the neighboring teeth to match, because they are easier to reach.", "why": "Large pulp chambers make the reduction inappropriate, and the lateral incisor would stay rotated." }
       ],
-      "say": "Opaque or masking shade blocks dark discoloration and goes on first. Dentin shade gives the main chromatic body. Enamel shade modifies the final value and shade. Translucent shade creates incisal and proximal effects. Select the shade before the tooth dehydrates.",
+      "parts": [
+        { "q": "Which findings are against selective grinding?", "a": "A positional problem that needs substantial orthodontic treatment, significant hypersensitivity, and large pulp chambers." },
+        { "q": "When is selective grinding a good choice?", "a": "For minor crowding or malposition, minor supra-eruption, small mismatches or asymmetry, when only minimal reduction within enamel is needed." },
+        { "q": "What do you tell him?", "a": "Grinding refines the contour but cannot move a tooth. It also carries a risk of pulpal injury here. The sensitivity needs investigation, and the position needs orthodontics." }
+      ],
       "memory": {
-        "hook": "Build from blackout curtain to clear glass: Opaque, Dentin, Enamel, Translucent.",
+        "hook": "You can file a tooth, but you cannot file it into place.",
         "also": [
-          ["Hide a dark background", "Opaque"],
-          ["Main color of the restoration", "Dentin shade"],
-          ["Final value and shade", "Enamel shade"],
-          ["Incisal and proximal effects", "Translucent shade"],
-          ["When to select the shade", "Before isolation dries the tooth"]
+          ["Rotated or clearly out of line", "Orthodontics"],
+          ["Large pulp, thin enamel, sensitivity", "Do not grind"],
+          ["Minor, small, within enamel", "Grinding is suitable"],
+          ["Deep stain or large anterior fillings", "Grinding will not solve it"]
         ]
       },
-      "source": { "page": 21, "lines": [[23, 24]] },
-      "related": [45, 49]
+      "sources": [ { "page": 20, "lines": [[15, 20]] } ],
+      "related": [43, 42]
     },
     {
       "id": 45,
-      "topic": "Veneers: direct and indirect",
-      "level": "medium",
-      "ask": "Which of the following is an advantage of direct composite veneers?",
-      "oral": "What are the advantages and limitations of direct composite veneers compared with indirect veneers?",
+      "topic": "Veneers and composite layering",
+      "level": "hard",
+      "case": "A 22-year-old student has one upper central incisor with a dark intrinsic stain. Bleaching did not help. The enamel is adequate and the bite is normal. She wants one visit, the lowest starting cost, and something that can be fixed easily if it chips.",
+      "ask": "What is the best treatment plan?",
       "options": [
-        { "text": "They can be repaired inside the mouth", "why": "Intraoral repair is a listed advantage, with immediate improvement, shade control, minimal preparation and a generally lower initial cost than ceramic." },
-        { "text": "They keep their color without staining", "why": "Staining and surface changes over time are listed limitations of direct composite veneers." },
-        { "text": "They need no maintenance after placement", "why": "They have maintenance needs and may chip or wear. A low initial cost does not remove the long-term cost." },
-        { "text": "They are made from an impression or scan", "why": "This describes custom indirect veneers, which are made outside the mouth and then bonded with resin." }
+        { "text": "Direct composite veneer, starting with an opaque shade", "why": "It is often done in one visit, costs less at the start, and can be repaired in the mouth. An opaque shade blocks the dark color before the other layers." },
+        { "text": "Direct composite veneer, starting with a translucent shade", "why": "The treatment is right, but a translucent shade would let the dark color show through." },
+        { "text": "Indirect ceramic veneer, made from an impression or scan", "why": "A laboratory ceramic veneer generally has a higher initial cost, and it needs an impression, a try-in and cementation." },
+        { "text": "Full ceramic crown, to cover the whole clinical crown", "why": "A crown is generally more invasive than a veneer. Full coverage is not chosen when a more conservative option is suitable." }
       ],
-      "say": "Advantages: often one visit, immediate esthetic improvement, shade control, minimal preparation, lower initial cost, intraoral repair. Limitations: staining, chipping, wear and maintenance. Indirect veneers are made from an impression or digital record and bonded with a resin-luting system.",
+      "parts": [
+        { "q": "Why does a direct composite veneer suit her?", "a": "Often one chairside visit, immediate esthetic improvement, generally lower initial cost, minimal preparation, and the possibility of intraoral repair." },
+        { "q": "Describe the role of each shade in the layering.", "a": "Opaque blocks the dark background. Dentin shade gives the main color. Enamel shade modifies the final value and shade. Translucent shade creates incisal and proximal effects." },
+        { "q": "What limitations must you explain to her?", "a": "Staining and surface changes over time, possible chipping or wear, and long-term maintenance costs." },
+        { "q": "When do you select the shade?", "a": "Before prolonged isolation or dehydration changes the appearance of the tooth." }
+      ],
       "memory": {
-        "hook": "Direct means same chair, same day, and repaired in the same mouth.",
+        "hook": "Direct means same chair, same day, same-mouth repair. Dark tooth? Close the curtain first: opaque.",
         "also": [
-          ["One visit, intraoral repair, lower initial cost", "Direct composite veneer"],
-          ["Impression or scan, try-in, resin luting", "Indirect veneer"],
-          ["Clear silicone index from a wax-up", "Injection molding technique"],
-          ["Bruxism, interference, excessive wear", "Higher risk for veneers"],
-          ["Most invasive option", "Full-coverage crown"]
+          ["One visit, low initial cost, easy repair", "Direct composite veneer"],
+          ["Impression or scan, try-in, resin cement", "Indirect veneer"],
+          ["Layering order from dark to clear", "Opaque, Dentin, Enamel, Translucent"],
+          ["Bruxism or excessive incisal wear", "Higher risk for veneers"],
+          ["Transparent index from a wax-up", "Injection molding technique"]
         ]
       },
-      "source": { "page": 24, "lines": [[23, 25]] },
-      "related": [44, 24]
+      "sources": [ { "page": 24, "lines": [[12, 14], [23, 25]] }, { "page": 21, "lines": [[23, 24]] } ],
+      "related": [42, 23]
     }
   ]
 }
