@@ -5,7 +5,7 @@ Builds the website data from the files in content/.
 What it does
   1. Reads every content/*.json file (one file per lecture).
   2. Checks the content for missing fields, wrong ids and similar mistakes.
-  3. Cuts one or two screenshots out of the lecture PDFs for each case, highlights
+  3. Cuts one or more screenshots out of the lecture PDFs for each case, highlights
      the answer lines and numbers the lines in the left margin.
   4. Writes assets/js/questions.js, which the website loads.
 

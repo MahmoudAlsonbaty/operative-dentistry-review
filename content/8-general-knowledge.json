@@ -4,171 +4,369 @@
   "general": true,
   "questions": [
     {
-      "id": 51,
+      "id": 65,
       "topic": "Classification of cavities",
-      "level": "medium",
-      "case": "A 30-year-old man has three carious lesions. The first is on the distal surface of an upper canine, and the incisal angle is intact. The second is on the mesial surface of an upper central incisor, and the incisal angle is lost. The third is in the gingival third of the buccal surface of a lower premolar.",
-      "ask": "What are Black's classes of these three lesions, in order?",
+      "level": "hard",
+      "case": "A patient with a high caries risk has four lesions. W is in the pit on the palatal surface of an upper lateral incisor. X is on the tip of a molar cusp. Y is on the mesial surface of an upper premolar. Z is on the distal surface of a lower canine, and the incisal angle is intact.",
+      "ask": "Use Black's classes. In which lesions does your lecture support high-viscosity glass ionomer as a permanent filling?",
       "options": [
-        { "text": "Class III, Class IV, Class V", "why": "Proximal lesions of anterior teeth are Class III when the incisal angle is intact, and Class IV when it is involved. The gingival third of a buccal or lingual surface is Class V." },
-        { "text": "Class II, Class IV, Class V", "why": "Class II is for the proximal surfaces of premolars and molars. A canine is an anterior tooth." },
-        { "text": "Class III, Class III, Class V", "why": "The second lesion has lost the incisal angle, so it is Class IV." },
-        { "text": "Class IV, Class III, Class I", "why": "The first two are reversed, and Class I is for pits and fissures." }
+        {
+          "text": "W and Z",
+          "why": "W is Class I, because pits belong to Class I on front teeth too. Z is Class III. The lecture supports Class I, III and V."
+        },
+        {
+          "text": "W and Y",
+          "why": "W is right, but Y is the proximal surface of a premolar: Class II, where glass ionomer is considered temporary."
+        },
+        {
+          "text": "Y and Z",
+          "why": "Z is right, but Y is Class II."
+        },
+        {
+          "text": "Only Z",
+          "why": "The palatal pit of a lateral incisor is Class I, not Class III, and Class I is also supported."
+        }
       ],
       "parts": [
-        { "q": "Give the class of each lesion, with the reason.", "a": "Canine: Class III, proximal surface of an anterior tooth with the incisal angle intact. Central incisor: Class IV, proximal surface with the incisal angle involved. Premolar: Class V, gingival third of the buccal surface." },
-        { "q": "What are Class I and Class II?", "a": "Class I: pits and fissures. Class II: proximal surfaces of premolars and molars." },
-        { "q": "How does the class change the material in your lectures?", "a": "High-viscosity glass ionomer can be permanent in Class I, III and V, but it is better considered temporary in Class II." }
+        {
+          "q": "Give the class of each lesion.",
+          "a": "W: Class I. X: Class VI. Y: Class II. Z: Class III."
+        },
+        {
+          "q": "When does a proximal lesion of a front tooth become Class IV?",
+          "a": "When it involves the incisal angle."
+        },
+        {
+          "q": "Why is Class II a problem for glass ionomer?",
+          "a": "The material is brittle with low flexural strength, so it is prone to fracture and chipping there."
+        },
+        {
+          "q": "Which class is a lesion in the gingival third of the buccal surface?",
+          "a": "Class V. A buccal pit of a molar is still Class I."
+        }
       ],
       "memory": {
-        "hook": "One is pits. Two is back sides. Three is front sides. Four takes the corner. Five is by the gum.",
+        "hook": "A pit is always Class I, wherever it hides.",
         "also": [
-          ["Pits and fissures", "Class I"],
-          ["Proximal, premolar or molar", "Class II"],
-          ["Proximal, incisor or canine, corner intact", "Class III"],
-          ["Proximal, incisor or canine, corner lost", "Class IV"],
-          ["Gingival third, buccal or lingual", "Class V"]
+          [
+            "Pit on any tooth",
+            "Class I"
+          ],
+          [
+            "Proximal, back tooth",
+            "Class II"
+          ],
+          [
+            "Proximal, front tooth, corner intact",
+            "Class III"
+          ],
+          [
+            "Cusp tip or incisal edge",
+            "Class VI"
+          ]
         ]
       },
+      "related": [
+        20,
+        67
+      ],
       "general": {
         "mention": "Your lectures use the cavity classes, for example in the glass ionomer section (Failure of Restorations, Part 2, page 8 of the PDF), but they do not define them.",
         "reference": "Semmelweis University, Black's classification of cavities",
         "url": "https://semmelweis.hu/konzervalo-fogaszat/files/2021/03/Black-classification-pdf.pdf"
-      },
-      "related": [25, 8]
+      }
     },
     {
-      "id": 52,
-      "topic": "Diagnosis of the pulp",
+      "id": 66,
+      "topic": "Diagnosis of the pulp and apical tissues",
       "level": "medium",
-      "case": "A 38-year-old woman has deep caries in a lower molar. For three days the tooth has hurt by itself, and it wakes her at night. On the cold test, the pain stays for about a minute after the cold is removed. The tooth is not tender to percussion, and the radiograph shows no change around the roots.",
-      "ask": "What is the pulpal diagnosis, and is pulp capping suitable?",
+      "case": "A 50-year-old man had strong pain with cold in a lower molar for several weeks. Then the pain stopped, and he was happy. Today the tooth does not respond to cold, but it hurts when he bites and when you tap it. There is no swelling and no sinus tract. He asks for a simple filling, \"because the nerve has calmed down\".",
+      "ask": "What is the diagnosis, and what is the treatment?",
       "options": [
-        { "text": "Symptomatic irreversible pulpitis: pulp capping is not suitable", "why": "Spontaneous pain, and cold pain that lingers for 30 seconds or more, mean that the inflamed pulp is not expected to heal. The pulp itself needs treatment." },
-        { "text": "Reversible pulpitis: pulp capping is suitable after caries removal", "why": "In reversible pulpitis the pain needs a stimulus and goes away within a couple of seconds. Her pain is spontaneous and lingers." },
-        { "text": "Pulp necrosis: pulp capping is not suitable, and the tooth is dead", "why": "A necrotic pulp does not respond to the cold test. This tooth responds strongly." },
-        { "text": "Normal pulp: only the caries and the cavity need to be treated", "why": "A normal pulp gives a mild response to cold that lasts no more than one or two seconds." }
+        {
+          "text": "Pulp necrosis with symptomatic apical periodontitis: root canal treatment",
+          "why": "No response to cold suggests a necrotic pulp. Pain on biting and percussion shows that the tissue around the root is inflamed."
+        },
+        {
+          "text": "Reversible pulpitis with normal apical tissues: remove the caries and fill",
+          "why": "In reversible pulpitis, the pulp still responds to cold, and percussion is normal."
+        },
+        {
+          "text": "Irreversible pulpitis with normal apical tissues: root canal treatment",
+          "why": "The treatment is right, but in irreversible pulpitis the tooth responds to cold with lingering pain, and here percussion hurts."
+        },
+        {
+          "text": "Pulp necrosis with chronic apical abscess: root canal treatment and drainage",
+          "why": "The pulp diagnosis is right, but a chronic apical abscess drains through a sinus tract."
+        }
       ],
       "parts": [
-        { "q": "What is the diagnosis, and which findings support it?", "a": "Symptomatic irreversible pulpitis. The pain is spontaneous, it wakes her at night, and it lingers long after the cold is removed." },
-        { "q": "The tooth is not tender to percussion. Does this exclude the diagnosis?", "a": "No. The inflammation may not have reached the tissues around the root yet, so percussion can be normal." },
-        { "q": "What is the treatment, and why not pulp capping?", "a": "Root canal treatment is indicated, because the inflamed pulp is not expected to heal. Your lecture also limits pulp capping to pulps with no clinical sign of pulpitis or degeneration." }
+        {
+          "q": "Why did the cold pain stop?",
+          "a": "The inflamed pulp died, so it can no longer respond."
+        },
+        {
+          "q": "Would pulp capping be possible?",
+          "a": "No. Your lecture allows it only if the pulp shows no sign of pulpitis or degeneration."
+        },
+        {
+          "q": "Which two tests give you the two halves of the diagnosis?",
+          "a": "A pulp test, such as cold, for the pulp. Percussion, palpation and biting for the tissue around the root."
+        },
+        {
+          "q": "How would the tooth respond to cold in reversible pulpitis?",
+          "a": "With a short pain that stops within a few seconds."
+        }
       ],
       "memory": {
-        "hook": "Pain that leaves with the cold: the pulp can heal. Pain that stays, or comes alone: it cannot.",
+        "hook": "Silence after a storm is not healing: cold tests the pulp, tapping tests the root.",
         "also": [
-          ["Short pain, only with a stimulus", "Reversible pulpitis"],
-          ["Spontaneous, wakes the patient, lingers", "Irreversible pulpitis"],
-          ["No response to cold", "Suspect necrosis"],
-          ["Mild response, one or two seconds", "Normal pulp"]
+          [
+            "Lingering or spontaneous pain",
+            "Irreversible pulpitis"
+          ],
+          [
+            "No response to cold",
+            "Suspect necrosis"
+          ],
+          [
+            "Pain on tapping or biting",
+            "Apical tissues inflamed"
+          ],
+          [
+            "Sinus tract",
+            "Chronic apical abscess"
+          ]
         ]
       },
+      "related": [
+        16,
+        67
+      ],
       "general": {
         "mention": "Your lectures say that pulp capping needs a pulp with no sign of pulpitis (Conservative Approach, page 16), but they do not explain how to diagnose pulpitis.",
         "reference": "American Association of Endodontists, Endodontic Diagnosis (2013)",
         "url": "https://www.aae.org/specialty/wp-content/uploads/sites/2/2023/12/Fall2013-EndoDiagnosis.pdf"
-      },
-      "related": [7, 16]
+      }
     },
     {
-      "id": 53,
-      "topic": "Pain on biting",
+      "id": 67,
+      "topic": "Types of tooth cracks",
       "level": "hard",
-      "case": "A 45-year-old man has sharp pain when he bites on hard food, and sometimes when he releases the bite. Cold also hurts. He cannot say which lower molar it is. One molar has a large old amalgam. The radiograph is normal, and articulating paper shows no high spot. Biting on a cotton roll over one cusp of that molar brings the same sharp pain.",
-      "ask": "What is the most likely diagnosis, and what is the right permanent treatment?",
+      "case": "You remove a large old amalgam from a lower molar. A crack runs from mesial to distal, through both marginal ridges. When you wedge gently, the two halves move separately, and the fracture continues far below the gum on the root. The patient asks for an onlay \"to hold the tooth together\".",
+      "ask": "What is the diagnosis, and what do you tell him?",
       "options": [
-        { "text": "Cracked tooth syndrome: a restoration that protects the cusps", "why": "Pain on biting that can be repeated on one cusp is typical of a crack. The permanent restoration must protect the cusps, for example an onlay or a crown." },
-        { "text": "Cracked tooth syndrome: a new amalgam with the same cavity design", "why": "The diagnosis is right, but the same design leaves the cusps unprotected, so the crack keeps opening under load." },
-        { "text": "Galvanic pain: replacement of the old amalgam with a composite", "why": "Galvanic pain needs contact between two different metals. His pain comes from hard food and a cotton roll." },
-        { "text": "Premature contact: adjustment of the bite and a review in a month", "why": "Articulating paper shows no high spot, and pressure on a single cusp reproduces the pain." }
+        {
+          "text": "Split tooth: the crack is complete, so the tooth cannot be saved intact",
+          "why": "Separate movement of the segments shows a complete fracture. A fracture that goes far down the root usually means extraction."
+        },
+        {
+          "text": "Cracked tooth: the crack is incomplete, so an onlay can protect the cusps",
+          "why": "In a cracked tooth, the segments do not move when you wedge."
+        },
+        {
+          "text": "Fractured cusp: only one cusp is affected, so remove it and place an onlay",
+          "why": "A fractured cusp usually involves one marginal ridge and one groove, and only the cusp breaks off."
+        },
+        {
+          "text": "Craze line: only the enamel is affected, so polish it and review in a year",
+          "why": "A craze line is limited to enamel and gives no separate movement."
+        }
       ],
       "parts": [
-        { "q": "What is the diagnosis, and which clues point to it?", "a": "Cracked tooth syndrome. Sharp pain on biting hard food, sometimes on release, sensitivity to cold, a large old restoration, and pain when one cusp is loaded." },
-        { "q": "Why is the radiograph normal?", "a": "Cracks tend to run in a mesiodistal direction, so they often do not show on a radiograph." },
-        { "q": "How do you treat it?", "a": "Stabilize the tooth and adjust the occlusion first. Then place a permanent restoration that protects the cusps. If irreversible pulpitis develops, endodontic treatment is needed." }
+        {
+          "q": "How does transillumination separate a craze line from a crack?",
+          "a": "With a craze line, the whole crown lights up. A crack in the dentin blocks the light, so only one segment lights up."
+        },
+        {
+          "q": "Which device in your lecture uses the same principle?",
+          "a": "DIFOTI, digital imaging fiber optic transillumination, which also detects fractures."
+        },
+        {
+          "q": "What would you do for a tooth that is cracked, but not split?",
+          "a": "Assess the pulp and protect the cusps with an onlay or crown. The prognosis stays uncertain."
+        },
+        {
+          "q": "Why are such cracks common beside old amalgams?",
+          "a": "Amalgam lacks the tensile strength to support weak cusps, and tooth fracture is more prominent with amalgam than with composite."
+        }
       ],
       "memory": {
-        "hook": "Hurts when he bites, normal on the X-ray: test each cusp and think crack.",
+        "hook": "Wedge it: if the halves dance alone, the tooth is gone.",
         "also": [
-          ["Sharp pain on biting, one cusp", "Cracked tooth"],
-          ["Shock when two different metals touch", "Galvanic"],
-          ["Pain on closing, high spot on the paper", "Premature contact"],
-          ["Permanent treatment of a cracked tooth", "Protect the cusps"]
+          [
+            "Halves move separately",
+            "Split tooth"
+          ],
+          [
+            "Crack, but no movement",
+            "Cracked tooth, cover the cusps"
+          ],
+          [
+            "One cusp breaks off",
+            "Fractured cusp"
+          ],
+          [
+            "Whole crown lights up",
+            "Craze line"
+          ]
         ]
       },
+      "related": [
+        35,
+        23
+      ],
       "general": {
-        "mention": "Your lectures name cracked-tooth syndrome as a common failure with amalgam (Failure of Restorations, Part 1, pages 6 and 9 of the PDF), but they do not describe its symptoms or tests.",
-        "reference": "Lynch and McConnell, The Cracked Tooth Syndrome, Journal of the Canadian Dental Association (2002)",
-        "url": "https://cda-adc.ca/JCDA/vol-68/issue-8/470.pdf"
-      },
-      "related": [14, 15]
+        "mention": "Your lectures mention cracked-tooth syndrome and superficial craze lines (Failure of Restorations, Part 1, page 9 of the PDF, and Esthetic Considerations, page 11), but they do not describe the types of cracks.",
+        "reference": "American Association of Endodontists, Cracking the Cracked Tooth Code (2008)",
+        "url": "https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/07/ecfesum08.pdf"
+      }
     },
     {
-      "id": 54,
-      "topic": "Loss of tooth surface without caries",
-      "level": "hard",
-      "case": "A 42-year-old man has had acid reflux for years. The palatal surfaces of his upper front teeth are smooth and thin. On his lower molars, the amalgam restorations stand higher than the tooth surface around them. He does not grind his teeth, and he brushes gently with a soft brush.",
-      "ask": "What is the main cause, and what comes first in the treatment?",
+      "id": 68,
+      "topic": "Types of tooth wear",
+      "level": "medium",
+      "case": "Patient Y drinks lemon water slowly all day. The cusp tips of his lower molars are cupped, and the upper front teeth look smooth, glossy and flat on the facial side. The palatal surfaces are normal. Patient Z has flat, sharp-edged facets on the upper and lower canines, and the facets fit together exactly.",
+      "ask": "What is the cause in each patient, and what is the first step?",
       "options": [
-        { "text": "Erosion: identify and control the acid before restoring the teeth", "why": "Stomach acid mainly affects the palatal surfaces of the upper teeth. It dissolves tooth but not amalgam, so restorations stand proud. The cause is controlled first." },
-        { "text": "Erosion: restore the thin teeth first, and then look for the cause", "why": "The diagnosis is right, but the order is wrong. The acid would continue to dissolve the tooth around the new restorations." },
-        { "text": "Attrition: make a night guard first, and then restore the teeth", "why": "Attrition is tooth-to-tooth wear, so it is found where the teeth meet. He does not grind his teeth." },
-        { "text": "Abrasion: correct the brushing first, and then restore the teeth", "why": "Abrasion comes from foreign objects that rub the tooth, such as a hard brush. He brushes gently with a soft one." }
+        {
+          "text": "Y: acid from the diet, reduce the contact. Z: grinding, manage the occlusal load.",
+          "why": "Cupped cusps and smooth facial surfaces suggest dietary acid. Flat facets that match suggest attrition."
+        },
+        {
+          "text": "Y: acid from the stomach, refer him first. Z: grinding, manage the occlusal load.",
+          "why": "Z is right. Stomach acid affects mainly the palatal surfaces of the upper teeth, and these are normal in Y."
+        },
+        {
+          "text": "Y: grinding, manage the occlusal load. Z: acid from the diet, reduce the contact.",
+          "why": "This is reversed. Attrition gives flat matching facets, and acid gives rounded, cupped surfaces."
+        },
+        {
+          "text": "Y: hard toothbrushing, change the brush. Z: grinding, manage the occlusal load.",
+          "why": "Z is right. Abrasion often gives wedge-shaped lesions at the neck of the tooth, not cupped cusps."
+        }
       ],
       "parts": [
-        { "q": "What is the diagnosis, and which findings support it?", "a": "Dental erosion from stomach acid. The clues are acid reflux, smooth loss on the palatal surfaces of the upper front teeth, and restorations that stand higher than the tooth." },
-        { "q": "How do attrition and abrasion differ from erosion?", "a": "Attrition is wear from tooth-to-tooth contact. Abrasion is wear from a foreign object moving over the tooth. Erosion is loss by acid that does not come from bacteria." },
-        { "q": "What is your plan?", "a": "Identify and control the cause first, with a medical referral for the reflux and preventive care. Restore the teeth after that, or together with prevention." }
+        {
+          "q": "Give Y practical advice about his lemon water.",
+          "a": "Drink it less often, with meals and not in small sips, and choose plain water between meals. Wait a while before brushing."
+        },
+        {
+          "q": "How does abrasion look?",
+          "a": "Often wedge-shaped, near the gum, with sharp edges."
+        },
+        {
+          "q": "Z asks for veneers. What does your lecture say?",
+          "a": "Bruxism and excessive incisal wear increase the risk of complications. Manage the load first."
+        },
+        {
+          "q": "Which causes of lost tooth substance does your Esthetic lecture list?",
+          "a": "Traumatic fracture, erosion, attrition and abrasion."
+        }
       ],
       "memory": {
-        "hook": "aTTrition is Tooth to Tooth. aBrasion is the Brush. Erosion is acid Eating the tooth.",
+        "hook": "Acid makes cups. Teeth make mirrors. Brushes make wedges.",
         "also": [
-          ["Palatal surfaces of upper front teeth, reflux", "Erosion from stomach acid"],
-          ["Restorations stand higher than the tooth", "Erosion"],
-          ["Flat wear where the teeth meet", "Attrition"],
-          ["Hard brushing", "Abrasion"],
-          ["First step in erosion", "Control the acid, then restore"]
+          [
+            "Cupped, smooth, glossy",
+            "Erosion"
+          ],
+          [
+            "Upper palatal surfaces",
+            "Think of stomach acid"
+          ],
+          [
+            "Flat matching facets",
+            "Attrition"
+          ],
+          [
+            "Wedge at the neck",
+            "Abrasion"
+          ]
         ]
       },
+      "related": [
+        55,
+        47
+      ],
       "general": {
         "mention": "Your lectures list erosion, attrition and abrasion as causes of lost tooth substance (Esthetic Considerations, page 2), but they do not explain how to tell them apart.",
         "reference": "Royal College of Surgeons of England, Clinical guidelines for dental erosion (2021)",
         "url": "https://www.rcseng.ac.uk/-/media/files/rcs/fds/guidelines/erosion-guidelines_2021_v4_mj.pdf"
-      },
-      "related": [42, 53]
+      }
     },
     {
-      "id": 55,
-      "topic": "Deep gingival margins",
+      "id": 69,
+      "topic": "Cavity shape and shrinkage stress",
       "level": "hard",
-      "case": "A 36-year-old woman breaks the palatal cusp of an upper premolar. The tooth can be restored, but the fracture line ends below the gum, only 1 mm above the alveolar bone. The dentist wants to place the margin of the new crown on the fracture line.",
-      "ask": "What is the main problem, and what is the best solution?",
+      "case": "A dentist fills three similar-sized cavities with the same composite, adhesive and technique. X is a box-shaped Class I in a molar. Y is a Class II with one proximal box. Z is an incisal corner (Class IV). Only one tooth becomes sensitive to cold, although all the margins look good.",
+      "ask": "Which tooth is it most likely to be, and why?",
       "options": [
-        { "text": "The margin invades the biological width: lengthen the crown or extrude the tooth", "why": "The attachment needs about 2 mm above the bone. Surgical crown lengthening or orthodontic extrusion increases the distance between the margin and the bone." },
-        { "text": "The margin invades the biological width: place it there and improve her brushing", "why": "The problem is right, but good brushing does not give the attachment the space it needs. The gum would stay inflamed." },
-        { "text": "The margin is only hard to reach: place it there with a better matrix and wedge", "why": "Access is a real difficulty, but the main problem is biological. A perfect margin this close to the bone still causes inflammation." },
-        { "text": "There is no real problem: a distance of 1 mm is enough for a healthy attachment", "why": "The biological width averages about 2 mm, so 1 mm is not enough." }
+        {
+          "text": "X: it has the most bonded walls and only one free surface, so the stress is highest",
+          "why": "The configuration factor is the bonded area divided by the free area. In X it is about five to one, and shrinkage stress rises with this ratio."
+        },
+        {
+          "text": "Y: it has the largest number of free surfaces, so the composite shrinks the most",
+          "why": "Free surfaces let the composite flow and relieve stress. More free surface means less stress."
+        },
+        {
+          "text": "Z: it has only one or two bonded walls, so the bond has to carry the whole stress",
+          "why": "A cavity with few bonded walls has a low ratio and low shrinkage stress."
+        },
+        {
+          "text": "All the same: the shape does not matter if the composite and technique are identical",
+          "why": "The material and technique are the same, but the ratio of bonded to free surfaces is different."
+        }
       ],
       "parts": [
-        { "q": "What is the biological width, and how wide is it?", "a": "The epithelial and connective tissue attachment above the alveolar bone. It averages about 2 mm (2.04 mm)." },
-        { "q": "What happens if the margin invades it?", "a": "Chronic gingival inflammation and bleeding, and there may be recession, pockets and loss of alveolar bone." },
-        { "q": "How far should the margin be from the bone, and how can you create the space?", "a": "About 3 mm is commonly used, and at least 2.5 mm. Create it by surgical crown lengthening or by orthodontic extrusion." }
+        {
+          "q": "How do you calculate the ratio for X and Y?",
+          "a": "X: four walls and the floor are bonded, and one surface is free, so 5 to 1. Y: one wall is missing, so about 4 to 2, or 2 to 1."
+        },
+        {
+          "q": "What can shrinkage stress do, according to your lecture?",
+          "a": "It causes marginal leakage, cusp deflection and post-operative sensitivity, especially in deep cavities."
+        },
+        {
+          "q": "Which of your cavities has a special risk of cusp deflection?",
+          "a": "An MOD cavity in an upper premolar."
+        },
+        {
+          "q": "Is the C-factor enough to predict every failure?",
+          "a": "No. It is a simple guide. The material, depth, bonding and technique also matter."
+        }
       ],
       "memory": {
-        "hook": "Two millimeters to attach, three to be safe.",
+        "hook": "More walls to pull on, more pain. Free surfaces let composite relax.",
         "also": [
-          ["Average biological width", "About 2 mm (2.04 mm)"],
-          ["Safe distance from margin to bone", "About 3 mm"],
-          ["Margin too close, gum always inflamed", "Biological width invaded"],
-          ["How to gain space", "Crown lengthening or orthodontic extrusion"]
+          [
+            "Class I box",
+            "Highest ratio, about 5 to 1"
+          ],
+          [
+            "Class IV corner",
+            "Low ratio"
+          ],
+          [
+            "Formula",
+            "Bonded divided by free surfaces"
+          ],
+          [
+            "High ratio",
+            "More shrinkage stress"
+          ]
         ]
       },
+      "related": [
+        15,
+        14
+      ],
       "general": {
-        "mention": "Your lectures warn about deep margins that encroach on the biological width (Failure of Restorations, Part 1, page 11 of the PDF), but they do not define it or give its size.",
-        "reference": "Nugala and others, Biologic width and its importance in periodontal and restorative dentistry, Journal of Conservative Dentistry (2012)",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3284004"
-      },
-      "related": [18, 11]
+        "mention": "Your lectures explain that shrinkage stress causes sensitivity and cusp deflection, and they name cavity configuration as a cause of failure (Failure of Restorations, Part 2, pages 2 and 3 of the PDF), but they do not explain the configuration factor (C-factor).",
+        "reference": "Antonucci and others, Polymerization Stress Development in Dental Composites: Effect of Cavity Design Factor, Materials (2009)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4583149"
+      }
     }
   ]
 }

@@ -5,150 +5,592 @@
   "printedPageOffset": 0,
   "questions": [
     {
-      "id": 46,
-      "topic": "AI in caries detection",
-      "level": "medium",
-      "case": "A new graduate uploads a panoramic radiograph to an AI program. The program finds no caries. The patient has food packing between two lower molars, and the contact area is not clear on the image. The graduate wants to write \"no caries\" in the file.",
-      "ask": "What is the best advice?",
+      "id": 59,
+      "topic": "AI in caries and restoration detection",
+      "level": "hard",
+      "case": "A clinic manager wants an AI program to read one panoramic radiograph for each new patient. The program should do two jobs: list all restorations and find early caries. He says that this saves time and that \"the accuracy is above 90%\".",
+      "ask": "What is the best reply?",
       "options": [
-        { "text": "Take bitewing radiographs, examine the teeth, and then decide", "why": "Bitewings are more effective than panoramic radiographs for caries detection. AI assists the dentist, but the decision stays with the dentist." },
-        { "text": "Accept the result, because AI is more accurate than a dentist", "why": "AI supports diagnosis and does not replace the dentist. The image used here was also not the best one." },
-        { "text": "Repeat the panoramic radiograph, and run the program again", "why": "The type of image is the problem. A second panoramic has the same weakness." },
-        { "text": "Open the contact area, because AI often misses early caries", "why": "AI is described as highly accurate for caries, but the image was not the best one. Early detection aims to avoid or delay restorative treatment." }
+        {
+          "text": "Good for listing restorations, but take bitewings and examine the teeth for early caries",
+          "why": "On panoramic radiographs, AI classified up to eleven types of restorations with 93.6% accuracy. For caries, bitewings are more effective."
+        },
+        {
+          "text": "Good for finding early caries, but take photographs for the list of restorations",
+          "why": "This is reversed. On photographs, the accuracy was only about 80% for metal and 60% for tooth-colored restorations."
+        },
+        {
+          "text": "Good for both jobs, because an accuracy above 90% applies to every use of the image",
+          "why": "The 93.6% belongs to the classification of restorations. It says nothing about early caries on this image."
+        },
+        {
+          "text": "Good for neither job, because AI programs are trained to read only photographs",
+          "why": "AI models can analyze photographs, bitewings and panoramic radiographs."
+        }
       ],
       "parts": [
-        { "q": "What is wrong with the image that was used?", "a": "Panoramic radiographs are less effective than bitewings for caries detection, and the contact area is not clear." },
-        { "q": "What is the role of AI in this decision?", "a": "It supports diagnosis and makes it more consistent. It does not replace the dentist, who combines the result with the clinical examination." },
-        { "q": "How was the program trained to find caries?", "a": "A neural network was trained on large sets of dental images labeled by experienced dentists, so it learned to recognize patterns of caries." }
+        {
+          "q": "How does AI recognize a restoration on a radiograph?",
+          "a": "Gray-level thresholding separates it from the tooth. Shape, size, density, borders, location and surface area help to classify it."
+        },
+        {
+          "q": "Which early lesions will even a bitewing miss?",
+          "a": "Occlusal enamel caries and superficial dentinal caries. Radiographs have minimal value there."
+        },
+        {
+          "q": "Which tools can help on the occlusal surface?",
+          "a": "DIAGNOdent, DIFOTI and the electrical caries monitor."
+        },
+        {
+          "q": "Who prepared the images that the program learned from?",
+          "a": "Experienced specialists, who first labeled and classified the restorations by hand."
+        }
       ],
       "memory": {
-        "hook": "AI gives a second opinion, not the final word. For caries, give it a bitewing.",
+        "hook": "Panorama for the fillings, bitewing for the decay.",
         "also": [
-          ["Bitewing or panoramic for caries", "Bitewing"],
-          ["Who makes the final decision", "The dentist"],
-          ["How it learned", "Many images labeled by experienced dentists"],
-          ["Reported accuracy in caries detection", "83.6% to 97.1%"]
+          [
+            "Restorations on a panoramic radiograph",
+            "93.6%, up to eleven types"
+          ],
+          [
+            "Caries",
+            "Bitewing is better than panoramic"
+          ],
+          [
+            "Occlusal enamel caries",
+            "Radiographs are weak"
+          ],
+          [
+            "An accuracy number",
+            "Ask: for which job, on which image?"
+          ]
         ]
       },
-      "sources": [ { "page": 4, "lines": [[16, 20]] }, { "page": 2, "lines": [[7, 10]] } ],
-      "related": [47, 3]
+      "sources": [
+        {
+          "page": 7,
+          "lines": [
+            [
+              13,
+              18
+            ]
+          ]
+        },
+        {
+          "page": 4,
+          "lines": [
+            [
+              19,
+              20
+            ]
+          ]
+        },
+        {
+          "page": 8,
+          "lines": [
+            [
+              23,
+              29
+            ]
+          ],
+          "lecture": "conservative"
+        }
+      ],
+      "related": [
+        6,
+        63
+      ]
     },
     {
-      "id": 47,
-      "topic": "Limitations of AI",
+      "id": 60,
+      "topic": "AI in shade determination",
       "level": "hard",
-      "case": "A faculty trains an AI program on its own patients. The training set has 9,000 images of sound teeth, 800 of enamel caries, and only 40 of root caries. In the same clinic, with the same X-ray machine, the program works well on new patients but keeps missing root caries.",
-      "ask": "Which limitation of AI explains this best?",
-      "options": [
-        { "text": "Class imbalance in the training data", "why": "Root caries is badly under-represented. Unequal representation lowers accuracy for the less common conditions." },
-        { "text": "Limited generalizability of the model", "why": "This appears when the program is used in a different population or setting. Here the clinic and the machine are the same." },
-        { "text": "Overfitting of the model to its data", "why": "An overfitted model performs poorly on new cases in general. This one works well on new patients, except for one rare condition." },
-        { "text": "High computational requirements of AI", "why": "This is about hardware such as RAM and GPUs. The program runs well here." }
-      ],
-      "parts": [
-        { "q": "Name the limitation, and show it from the numbers.", "a": "Class imbalance. There are only 40 images of root caries against 9,000 of sound teeth, so the program learned very little about root caries." },
-        { "q": "How would limited generalizability look different?", "a": "The program would work well in its own clinic, and poorly in another population or clinical setting." },
-        { "q": "How would overfitting look different?", "a": "It would perform very well on the training images, and poorly on new cases in general." },
-        { "q": "What should the faculty do?", "a": "Add many more well-labeled images of root caries. AI depends on large volumes of high-quality, labeled data." }
-      ],
-      "memory": {
-        "hook": "Rare in the training, missed in the clinic.",
-        "also": [
-          ["One rare condition is missed", "Class imbalance"],
-          ["Good at home, poor in another clinic or population", "Limited generalizability"],
-          ["Good on training images, poor on all new cases", "Overfitting"],
-          ["Wrong results from incomplete or biased data", "Subjective outcomes due to biased data"]
-        ]
-      },
-      "sources": [ { "page": 12, "lines": [[25, 26]] }, { "page": 13, "lines": [[1, 5]] } ],
-      "related": [48, 46]
-    },
-    {
-      "id": 48,
-      "topic": "AI in restoration design",
-      "level": "hard",
-      "case": "A 63-year-old man has severe tooth wear and several old restorations. The laboratory wants to mill his onlays directly from the design of an AI program. The technician says: \"Studies show a deviation of only 150 micrometers, so nobody needs to check it.\"",
-      "ask": "What is the best answer to the technician?",
-      "options": [
-        { "text": "Check and adjust the design, as the program learned from young, healthy teeth", "why": "Most AI design systems were trained on young, healthy teeth. Their accuracy and reliability for worn dentition remain uncertain." },
-        { "text": "Mill the design now, as the 150 micrometer result covers worn teeth as well", "why": "The number is right and is considered clinically acceptable, but it does not prove accuracy in a worn dentition." },
-        { "text": "Design it by hand, as manual designs are generally more precise than AI", "why": "Research found the opposite when natural tooth morphology was the reference: automated designs were generally more precise." },
-        { "text": "Mill the design now, as AI is able to work with minimal human input in every case", "why": "AI needs only minimal human intervention, but for worn teeth its accuracy is still uncertain." }
-      ],
-      "parts": [
-        { "q": "What does the 150 micrometer figure mean?", "a": "It is the mean deviation between the AI-designed restoration and the original tooth surface. It is considered clinically acceptable." },
-        { "q": "Why can you not rely on it for this patient?", "a": "Most systems were trained on young, healthy teeth. Their accuracy for worn or heavily restored teeth is uncertain." },
-        { "q": "How does AI design a restoration?", "a": "It analyzes scans of the damaged, adjacent and opposing teeth and the occlusion, uses anatomical landmarks, and generates a biogeneric tooth reconstruction." }
-      ],
-      "memory": {
-        "hook": "Trained on the young, lost with the old.",
-        "also": [
-          ["Worn or heavily restored teeth", "AI design is uncertain, check it"],
-          ["150 micrometers", "Mean deviation, clinically acceptable"],
-          ["Automated or manual design, natural tooth as reference", "Automated was generally more precise"],
-          ["Biogeneric reconstruction", "Built from scans of healthy teeth"]
-        ]
-      },
-      "sources": [ { "page": 11, "lines": [[6, 9], [15, 17]] }, { "page": 12, "lines": [[1, 3]] } ],
-      "related": [47, 49]
-    },
-    {
-      "id": 49,
-      "topic": "AI in restoration detection",
-      "level": "hard",
-      "case": "An AI program reads the intraoral photographs of a new patient. It lists three amalgams correctly, but reports that two premolars have no restorations. You can see old composites in both premolars. The clinic manager says that the program is broken.",
+      "case": "A patient finishes bleaching in the morning. In the afternoon, after an hour under a rubber dam, the dentist records the shade with an AI system for a new ceramic crown. The crown matches the recorded CIELab values exactly. Three weeks later it no longer matches the neighboring teeth.",
       "ask": "What is the best explanation?",
       "options": [
-        { "text": "This is a known weakness: on photographs, AI finds metal better than tooth-colored fillings", "why": "Accuracy on intraoral photographs is about 80% for metallic restorations, and around 60% for tooth-colored ones." },
-        { "text": "The program is broken: AI finds metal and tooth-colored fillings equally well on photographs", "why": "The reported accuracies are clearly different, about 80% against 60%." },
-        { "text": "This is a known weakness: AI finds tooth-colored fillings better than metal on photographs", "why": "This is reversed. Tooth-colored restorations are the difficult ones, even for experienced dentists." },
-        { "text": "The program is broken: AI reaches 93.6% accuracy for all fillings on photographs", "why": "The figure of 93.6% was reported for panoramic radiographs, not for photographs." }
+        {
+          "text": "The shade was recorded too early, on teeth that were just bleached and dried out",
+          "why": "After bleaching, the shade is reassessed after about two weeks. It should also be selected before isolation dries the tooth."
+        },
+        {
+          "text": "The system is subjective, because its result depends on the eye of the dentist",
+          "why": "These systems rely on instrumental measurements. Visual matching is the subjective method."
+        },
+        {
+          "text": "The crown has become lighter, because ceramic continues to bleach by itself",
+          "why": "Ceramic does not bleach. The natural teeth changed, not the crown."
+        },
+        {
+          "text": "The numbers are the problem, because CIELab cannot describe tooth color",
+          "why": "CIELab values are objective, and they allow accurate classification and prediction."
+        }
       ],
       "parts": [
-        { "q": "Is the program broken? Support your answer with numbers.", "a": "No. On intraoral photographs, accuracy is about 80% for metallic restorations and around 60% for tooth-colored ones." },
-        { "q": "Which images gave a better result, and what did AI achieve?", "a": "Panoramic radiographs. AI classified up to eleven types of restorations with an overall accuracy of 93.6%." },
-        { "q": "How should the clinic use the program?", "a": "As a supportive tool during the initial examination. The dentist must confirm the findings, especially for tooth-colored restorations." }
+        {
+          "q": "What two timing errors were made?",
+          "a": "The shade was recorded right after bleaching, and after a long time under the rubber dam."
+        },
+        {
+          "q": "How does the AI system measure shade?",
+          "a": "Vita Classical shades are converted into CIELab values (L*, a*, b*), and neural networks reduce the difference between predicted and desired shade."
+        },
+        {
+          "q": "Can AI predict the color after bleaching?",
+          "a": "It has been explored for this, because such changes are difficult to estimate with traditional methods."
+        },
+        {
+          "q": "What will you do now?",
+          "a": "The crown cannot be bleached. Reassess the shade now that it is stable, and match a new restoration to it."
+        }
       ],
       "memory": {
-        "hook": "Metal shines, composite hides: 80 against 60.",
+        "hook": "A perfect measurement at the wrong time is still wrong.",
         "also": [
-          ["Metallic, on a photograph", "About 80%"],
-          ["Tooth-colored, on a photograph", "About 60%"],
-          ["Eleven types, on a panoramic", "93.6%"],
-          ["Technique that separates a filling from the tooth on X-ray", "Gray-level thresholding"]
+          [
+            "Shade for a crown after bleaching",
+            "Wait about two weeks"
+          ],
+          [
+            "Shade under a rubber dam",
+            "Too late, the tooth is dry"
+          ],
+          [
+            "AI shade matching",
+            "Objective, CIELab"
+          ],
+          [
+            "Crown or veneer does not match after bleaching",
+            "The teeth changed, not the ceramic"
+          ]
         ]
       },
-      "sources": [ { "page": 7, "lines": [[13, 18]] } ],
-      "related": [48, 46]
+      "sources": [
+        {
+          "page": 13,
+          "lines": [
+            [
+              5,
+              7
+            ]
+          ],
+          "lecture": "esthetic"
+        },
+        {
+          "page": 21,
+          "lines": [
+            [
+              8,
+              10
+            ]
+          ],
+          "lecture": "esthetic"
+        },
+        {
+          "page": 9,
+          "lines": [
+            [
+              10,
+              12
+            ]
+          ]
+        }
+      ],
+      "related": [
+        52,
+        43
+      ]
     },
     {
-      "id": 50,
-      "topic": "AI in shade selection",
-      "level": "medium",
-      "case": "A dentist and a technician disagree about the shade of a crown. One says A2 and the other says A3. The clinic lighting is poor. They decide to use an AI shade-matching system.",
-      "ask": "How does the system help them to agree?",
+      "id": 61,
+      "topic": "AI in restoration design",
+      "level": "hard",
+      "case": "A 21-year-old woman with healthy, unworn teeth breaks one cusp of a molar. An AI program designs a ceramic onlay. Compared with an old scan of her intact tooth, the design deviates by 140 micrometers, and the ceramic over the cusp is 1.4 mm thick. The technician says: \"The shape is useless. I am always more precise than a program.\"",
+      "ask": "What do you decide?",
       "options": [
-        { "text": "It turns the shade into CIELab values and measures the difference", "why": "Shades from the Vita Classical guide are converted into objective CIELab values (L*, a*, b*), so matching no longer depends on human perception." },
-        { "text": "It shows the tooth to more observers and takes the average answer", "why": "This would still be visual and subjective. The system uses instrumental measurements." },
-        { "text": "It separates the tooth from the filling by gray-level thresholding", "why": "This is used to detect restorations on radiographs, not to match color." },
-        { "text": "It rebuilds the tooth from landmarks and copies the shade as well", "why": "Landmarks are used for restoration design. They describe shape, not color." }
+        {
+          "text": "Accept the shape after your check, but ask for at least 2 mm of ceramic over the cusp",
+          "why": "About 150 micrometers of deviation is considered clinically acceptable. The thickness is the real problem, because thin ceramic leads to bulk fracture."
+        },
+        {
+          "text": "Accept the shape after your check, and accept the thickness, as the tooth is not worn",
+          "why": "The shape is acceptable, but 1.4 mm is below the minimum of 2 mm in areas of cuspal coverage."
+        },
+        {
+          "text": "Reject the shape, and ask for a manual design with at least 2 mm of ceramic over the cusp",
+          "why": "The thickness must be corrected, but the shape is within the accepted deviation."
+        },
+        {
+          "text": "Reject the shape and AI in general, because it is not reliable even for healthy teeth",
+          "why": "Healthy teeth are exactly what these systems were trained on. The doubt concerns worn or heavily restored teeth."
+        }
       ],
       "parts": [
-        { "q": "Why did they disagree in the first place?", "a": "Visual shade matching is subjective and prone to error. It is affected by lighting, translucency, surface texture and the surrounding structures." },
-        { "q": "How does AI make shade matching objective?", "a": "It uses instrumental measurements. Vita Classical shades are converted into CIELab values (L*, a*, b*), and neural networks adjust until the difference between predicted and desired shade is acceptable." },
-        { "q": "How accurate is it, and what is the reservation?", "a": "Up to 90%. The number of studies is still limited, so more research is needed." }
+        {
+          "q": "Is the technician's statement about precision correct?",
+          "a": "No. Fully automated designs were generally more precise than manual ones when the natural tooth was the reference."
+        },
+        {
+          "q": "When would you trust the AI design less?",
+          "a": "In worn, damaged or heavily restored teeth, because most systems were trained with young, healthy teeth."
+        },
+        {
+          "q": "How does the program build the missing cusp?",
+          "a": "It analyzes the scan: the shape, size and position of the damaged tooth, the adjacent and opposing teeth, and the occlusion. It then generates a biogeneric reconstruction."
+        },
+        {
+          "q": "What else do you check in the preparation for this onlay?",
+          "a": "Rounded line angles, butt joints at all margins, and a good marginal fit."
+        }
       ],
       "memory": {
-        "hook": "Two people disagree on the shade? Send it to the LAB: CIELab.",
+        "hook": "The shape can miss by 150 micrometers. The thickness cannot miss 2 millimeters.",
         "also": [
-          ["Shade turned into numbers", "CIELab (L*, a*, b*)"],
-          ["Problem with the human eye", "Subjective, affected by lighting"],
-          ["Accuracy of computer-aided matching", "Up to 90%"],
-          ["Where color matching by computer came from", "Painting and textiles"]
+          [
+            "Deviation up to about 150 micrometers",
+            "Clinically acceptable"
+          ],
+          [
+            "Healthy, unworn teeth",
+            "Where AI design works best"
+          ],
+          [
+            "Worn or heavily restored teeth",
+            "Uncertain"
+          ],
+          [
+            "Ceramic over a cusp",
+            "At least 2 mm"
+          ]
         ]
       },
-      "sources": [ { "page": 9, "lines": [[9, 12]] }, { "page": 8, "lines": [[10, 14]] } ],
-      "related": [45, 49]
+      "sources": [
+        {
+          "page": 11,
+          "lines": [
+            [
+              5,
+              17
+            ]
+          ]
+        },
+        {
+          "page": 12,
+          "lines": [
+            [
+              1,
+              3
+            ]
+          ]
+        },
+        {
+          "page": 7,
+          "lines": [
+            [
+              22,
+              29
+            ]
+          ],
+          "lecture": "failure-2"
+        },
+        {
+          "page": 10,
+          "lines": [
+            [
+              18,
+              21
+            ]
+          ]
+        }
+      ],
+      "related": [
+        19,
+        64
+      ]
+    },
+    {
+      "id": 62,
+      "topic": "AI limitations: new populations",
+      "level": "hard",
+      "case": "A clinic buys an AI program that was trained on patients from a city with a normal fluoride level. In the clinic's own area, the water contains far too much fluoride. A 19-year-old man who grew up there has superficial brown spots on his front teeth. The program marks them as caries, and a new dentist prepares to drill. The surfaces are hard and intact.",
+      "ask": "Which limitation is this, and what should be done?",
+      "options": [
+        {
+          "text": "Limited generalizability: this looks like fluorosis, so consider microabrasion",
+          "why": "The program meets a population that differs from its training data. Mild fluorosis with superficial stains may be treated by microabrasion."
+        },
+        {
+          "text": "Limited generalizability: this is early caries, so open the lesions conservatively",
+          "why": "The limitation is right, but the history and the hard, intact surface point to fluorosis. Drilling is not justified."
+        },
+        {
+          "text": "Class imbalance in the data: this looks like fluorosis, so consider full crowns",
+          "why": "The problem is a different population, not one rare class, and crowns are far too invasive for a superficial stain."
+        },
+        {
+          "text": "Overfitting to the images: this is early caries, so seal the spots with resin",
+          "why": "The program failed because the population changed, and the findings point to fluorosis."
+        }
+      ],
+      "parts": [
+        {
+          "q": "Why does the program fail here?",
+          "a": "AI models perform well only in conditions similar to their training data. Poor generalizability limits their use across different populations."
+        },
+        {
+          "q": "Why is the period of exposure important?",
+          "a": "Fluoride must act while the enamel is developing. For most permanent teeth this is from birth to about eight years."
+        },
+        {
+          "q": "What if the stain were deep?",
+          "a": "Neither microabrasion nor macroabrasion should be used for deep discoloration. A veneer may be considered for selected cases."
+        },
+        {
+          "q": "What should the clinic do with the program?",
+          "a": "Use it only to support the dentist, and check its results carefully in this population."
+        }
+      ],
+      "memory": {
+        "hook": "New population, new mistakes. Check the patient, not only the screen.",
+        "also": [
+          [
+            "Works in one city, fails in another",
+            "Limited generalizability"
+          ],
+          [
+            "High fluoride in childhood, superficial brown stain",
+            "Mild fluorosis"
+          ],
+          [
+            "Hard, intact surface",
+            "Do not drill"
+          ],
+          [
+            "Misses one rare condition",
+            "Class imbalance"
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "page": 12,
+          "lines": [
+            [
+              21,
+              24
+            ]
+          ]
+        },
+        {
+          "page": 3,
+          "lines": [
+            [
+              21,
+              26
+            ]
+          ],
+          "lecture": "esthetic"
+        },
+        {
+          "page": 15,
+          "lines": [
+            [
+              11,
+              16
+            ]
+          ],
+          "lecture": "esthetic"
+        }
+      ],
+      "related": [
+        31,
+        63
+      ]
+    },
+    {
+      "id": 63,
+      "topic": "AI limitations: accuracy and privacy",
+      "level": "hard",
+      "case": "A company offers you a caries program with \"99% accuracy on the 20,000 images that we used to train it\". You test it on 50 new images from the same city and the same type of machine. It fails with every kind of lesion. To improve it, the company asks you for your patients' files, with names and phone numbers.",
+      "ask": "Which limitation does your test show, and what is the problem with the request?",
+      "options": [
+        {
+          "text": "Overfitting, and a risk to data privacy and confidentiality",
+          "why": "The program learned its training images too closely, so it performs poorly on new cases. Patient files raise legal and ethical concerns."
+        },
+        {
+          "text": "Class imbalance, and a risk to data privacy and confidentiality",
+          "why": "The second part is right, but class imbalance affects mainly the rare conditions. This program fails with every lesion."
+        },
+        {
+          "text": "Limited generalizability, and a risk to data privacy and confidentiality",
+          "why": "The second part is right. Limited generalizability appears in different populations or settings, but here they are the same."
+        },
+        {
+          "text": "Overfitting, and an unfair increase in the cost of maintenance",
+          "why": "The first part is right, but the serious problem with names and phone numbers is confidentiality."
+        }
+      ],
+      "parts": [
+        {
+          "q": "What should you ask when you see \"99% accuracy\"?",
+          "a": "On which images? Performance must be measured on new, previously unseen cases."
+        },
+        {
+          "q": "How does the lecture describe good training data?",
+          "a": "Large volumes of high-quality, well-labeled data. Biased or incomplete data gives subjective or inaccurate results."
+        },
+        {
+          "q": "Which reported accuracy for caries detection is realistic?",
+          "a": "Systematic reviews reported 83.6% to 97.1%."
+        },
+        {
+          "q": "Who is responsible if the program is wrong?",
+          "a": "Legal responsibility is still an unsolved obstacle. AI assists dentists, it does not replace them."
+        }
+      ],
+      "memory": {
+        "hook": "Perfect at home, lost with strangers: overfitting.",
+        "also": [
+          [
+            "Fails on all new cases, same setting",
+            "Overfitting"
+          ],
+          [
+            "Fails in another population",
+            "Limited generalizability"
+          ],
+          [
+            "Fails on one rare condition",
+            "Class imbalance"
+          ],
+          [
+            "Patient names leave the clinic",
+            "Privacy, legal and ethical"
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "page": 13,
+          "lines": [
+            [
+              3,
+              9
+            ]
+          ]
+        },
+        {
+          "page": 12,
+          "lines": [
+            [
+              21,
+              26
+            ]
+          ]
+        },
+        {
+          "page": 14,
+          "lines": [
+            [
+              5,
+              7
+            ]
+          ]
+        }
+      ],
+      "related": [
+        62,
+        64
+      ]
+    },
+    {
+      "id": 64,
+      "topic": "AI limitations: people and society",
+      "level": "medium",
+      "case": "After one year with AI, a clinic reports four problems. W: a frightened patient received a perfect explanation on the screen, but nothing calmed her. X: young dentists can no longer read a radiograph without the program. Y: a village clinic nearby cannot get the system, so its patients receive less. Z: after a wrong diagnosis, nobody knows who is legally responsible.",
+      "ask": "Which limitations do W, X, Y and Z show, in this order?",
+      "options": [
+        {
+          "text": "Lack of emotional intelligence; overdependence; social inequality; legal and ethical challenges",
+          "why": "AI cannot empathize, too much reliance reduces skills, unequal access increases disparities, and responsibility is unclear."
+        },
+        {
+          "text": "Lack of emotional intelligence; employment concerns; social inequality; legal and ethical challenges",
+          "why": "Employment concerns are about job displacement. The problem in X is the loss of clinical skills."
+        },
+        {
+          "text": "Reliability concerns; overdependence; social inequality; legal and ethical challenges",
+          "why": "W's explanation was correct. What was missing was empathy, not reliability."
+        },
+        {
+          "text": "Lack of emotional intelligence; overdependence; legal and ethical challenges; social inequality",
+          "why": "W and X are right, but Y and Z are reversed."
+        }
+      ],
+      "parts": [
+        {
+          "q": "Why does emotional intelligence matter in dentistry?",
+          "a": "It is essential in managing the patient's anxiety, fear and expectations."
+        },
+        {
+          "q": "What can overdependence reduce?",
+          "a": "Critical thinking and clinical skills."
+        },
+        {
+          "q": "Will AI replace dentists?",
+          "a": "It is more likely to change roles than to replace dentists completely."
+        },
+        {
+          "q": "Name three limitations that make a system hard to install.",
+          "a": "High computational requirements, system complexity and integration challenges, and the high cost of development and maintenance."
+        }
+      ],
+      "memory": {
+        "hook": "No heart, no skills, no access, no one responsible.",
+        "also": [
+          [
+            "Correct, but cold",
+            "Lack of emotional intelligence"
+          ],
+          [
+            "Dentists lose their skills",
+            "Overdependence"
+          ],
+          [
+            "Only rich clinics have it",
+            "Social inequality"
+          ],
+          [
+            "Who is responsible?",
+            "Legal and ethical"
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "page": 13,
+          "lines": [
+            [
+              22,
+              25
+            ]
+          ]
+        },
+        {
+          "page": 14,
+          "lines": [
+            [
+              5,
+              16
+            ]
+          ]
+        }
+      ],
+      "related": [
+        63,
+        62
+      ]
     }
   ]
 }

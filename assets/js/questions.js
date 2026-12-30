@@ -39,76 +39,98 @@ window.EXAM = {
    "id": 1,
    "lecture": "conservative",
    "level": "medium",
-   "topic": "Caries risk assessment",
-   "case": "A 19-year-old student drinks soda and snacks on sweets several times a day. He has white spot lesions on the buccal surfaces of his upper molars. The surfaces are intact, and the bitewing radiographs show no cavities. He is worried and asks you to “drill and fill” them.",
-   "ask": "How should he be classified, and how should the lesions be managed?",
+   "topic": "Caries risk assessment and the medical model",
+   "case": "You assess three new patients. X comes to every check-up. Her resting salivary flow is 0.35 ml/min, her saliva buffers acid well, and she has no lesions. Y has the same salivary flow, but his saliva buffers acid poorly. He snacks all day and has initial lesions without cavities. Z has the same risk factors as Y, and also two cavities that can no longer be remineralized.",
+   "ask": "How do you classify the three patients, and how do you start with Z?",
    "options": [
     {
-     "text": "Preventive care advised: medical model, without cutting",
-     "why": "He is at risk and has initial lesions that can still be reversed. These patients are treated by the medical model, and the tooth is not cut."
+     "text": "X: no care. Y: preventive care. Z: operative care, but start with the medical model",
+     "why": "X has a low risk. Y is at risk with initial lesions. Z has irreversible lesions, but caries is treated as a disease before any restorative procedure."
     },
     {
-     "text": "Operative care advised: open the lesions, then seal them",
-     "why": "There is nothing to open. The surfaces are intact and the lesions are reversible."
+     "text": "X: preventive care. Y: preventive care. Z: operative care, but start with the medical model",
+     "why": "X has a normal flow, good buffering and no lesions, so she is a low-risk patient: no care advised."
     },
     {
-     "text": "Operative care advised: small composite restorations",
-     "why": "Operative care is for irreversible lesions. Intact white spots can still remineralize."
+     "text": "X: no care. Y: preventive care. Z: operative care, and start with the two fillings",
+     "why": "The categories are right, but without control of the cause, the bacteria attack the new and restored surfaces again."
     },
     {
-     "text": "No care advised: check again at the next routine visit",
-     "why": "This is for patients with a low caries risk. His diet and his lesions put him at risk."
+     "text": "X: no care. Y: operative care. Z: operative care, but start with the medical model",
+     "why": "Y’s lesions are initial and not cavitated. They are managed without cutting."
     }
    ],
    "parts": [
     {
-     "q": "Which caries risk category does he belong to, and why?",
-     "a": "Preventive care advised (PCA). He is at risk because of his frequent sugar intake, and he already has initial lesions."
+     "q": "What are the average salivary flow rates?",
+     "a": "Resting: 0.3 to 0.4 ml/min. Stimulated: 1 to 2 ml/min."
     },
     {
-     "q": "How would you treat him?",
-     "a": "With the medical (non-surgical) model: diet and habit modification, plaque control, antimicrobials such as chlorhexidine if needed, remineralization with fluoride, and close follow-up."
+     "q": "X and Y have the same flow. Why is Y still at risk?",
+     "a": "Flow is only one factor. Caries-resistant people have a higher capacity to buffer a drop in plaque pH, and he also snacks all day."
     },
     {
-     "q": "Why should these lesions not be drilled?",
-     "a": "The surface is intact, so the tooth can still gain minerals. Operative care is only for irreversible lesions."
+     "q": "Which factors belong to a caries risk assessment?",
+     "a": "Amount of plaque, type of bacteria, diet, salivary secretion and buffering, fluoride intake, socioeconomic conditions and general health."
+    },
+    {
+     "q": "What do you use to remineralize Y’s lesions?",
+     "a": "Fluoride solutions or gels, hydroxyapatite, calcium phosphates, or triclosan/copolymer/sodium fluoride."
     }
    ],
    "memory": {
-    "hook": "No hole, no drill. Intact surface means heal it.",
+    "hook": "N, P, O: No lesion, No care. Potential to heal, Prevent. Open for good, Operate.",
     "also": [
      [
-      "White spots, intact surface, patient at risk",
-      "PCA, medical model"
+      "Low risk, no lesions",
+      "No care advised"
      ],
      [
-      "Low risk, dentally fit",
-      "NCA, no care advised"
+      "At risk, initial lesions",
+      "Preventive care, medical model"
      ],
      [
-      "Irreversible lesion",
-      "OCA, operative care"
+      "Irreversible lesions",
+      "Operative care, after disease control"
      ],
      [
-      "How to remember NCA, PCA, OCA",
-      "Nothing, Prevent, Operate"
+      "Normal flow, poor buffering",
+      "Still a risk"
      ]
     ]
    },
    "answer": 0,
    "related": [
     2,
-    40
+    21
    ],
    "sources": [
     {
      "image": "assets/img/sources/q01.webp",
      "width": 1232,
-     "height": 629,
-     "quote": "1. No care advised (NCA): in patients with low caries risk value and therefore considered dentally fit. 2. Preventive care advising (PCA): If the patient is at risk. This category of patients could have some initial lesions that require management. Patients are treated by a non-surgical model for treatment, which is also termed biological model or medical model for treatment. Tooth structures would not be cut but rather treated conservatively. 3. Operative care advised (OCA): when the lesions are irreversible and must be treated by operative intervention.",
+     "height": 905,
+     "quote": "▪ Factors that are to be considered in the caries risk assessment are the amount of plaque, type of bacteria, type of diet, salivary secretion, salivary buffering capacity, amounts of fluorides ingested, socioeconomic conditions and general patient’s health. ▪ According to this caries risk assessment, the patient could be either classified as: 1. No care advised (NCA): in patients with low caries risk value and therefore considered dentally fit. 2. Preventive care advising (PCA): If the patient is at risk. This category of patients could have some initial lesions that require management. Patients are treated by a non-surgical model for treatment, which is also termed biological model or medical model for treatment. Tooth structures would not be cut but rather treated conservatively. 3. Operative care advised (OCA): when the lesions are irreversible and must be treated by operative intervention.",
      "lecture": "Conservative Approach",
      "page": "Page 13",
-     "lines": "Lines 24 to 32"
+     "lines": "Lines 18 to 32"
+    },
+    {
+     "image": "assets/img/sources/q01-2.webp",
+     "width": 1209,
+     "height": 590,
+     "quote": "The rate of salivary flow is very important, as it can be a contributing factor in the occurrence of caries. The resting flow rate has an average that ranges between 0.3-0.4 ml/min while the stimulated flow rate has an average rate between 1-2 ml/min. These measurements are considered essential as they might modify the line of treatment that could be designed for a patient. Furthermore, the buffering effect of saliva is an important parameter as caries resistant persons show higher capacity to buffer any lowering in the plaque pH. This could again dictate a different strategy of treatment.",
+     "lecture": "Conservative Approach",
+     "page": "Page 12",
+     "lines": "Lines 28 to 35"
+    },
+    {
+     "image": "assets/img/sources/q01-3.webp",
+     "width": 1209,
+     "height": 1350,
+     "quote": "Medical model deals with caries as a disease that should be treated prior to any restorative procedure. It includes the following: In the surgical model, the diseased tissues are beyond healing potentials and could not be remineralized. Diseased tissues are dealt with by drilling and cutting away without giving attention to the microorganisms as causative factor. This gives a chance for the cariogenic organisms to reattack new and restored surfaces and hence restart the cariogenic process again.",
+     "lecture": "Conservative Approach",
+     "page": "Page 14",
+     "lines": "Lines 2 to 3 and 25 to 29"
     }
    ]
   },
@@ -116,85 +138,115 @@ window.EXAM = {
    "id": 2,
    "lecture": "conservative",
    "level": "hard",
-   "topic": "Medical versus surgical model",
-   "case": "A 34-year-old woman had six carious teeth restored one year ago. The restorations were well made. Today she has new caries on four other surfaces and at the margins of two restorations. Nobody asked about her diet. Tests show a high count of mutans streptococci and a resting salivary flow of 0.15 ml/min.",
-   "ask": "What is the best explanation, and what is the right first step?",
+   "topic": "Conservative outline form versus Black",
+   "case": "A lower molar needs a Class II amalgam. The distal lesion continues into a carious central fissure. The mesial pit is separate. It catches the explorer, but it shows no sign of caries. Your supervisor asks you to describe a conservative outline.",
+   "ask": "Which description is right?",
    "options": [
     {
-     "text": "The margins were too short. Extend them to self-cleansing areas.",
-     "why": "This is Black’s old idea. It cuts more healthy tooth and does not remove the cause."
+     "text": "All pits and fissures, just past the DEJ, 0.5 mm clearance, margin at the end of the lesion",
+     "why": "Removing every pit and fissure is Black’s extension for prevention. The mesial pit is sound."
     },
     {
-     "text": "Only the defects were treated. Control diet, saliva and bacteria first.",
-     "why": "This is the weakness of the surgical model used alone. The tissue was cut away but the microorganisms were ignored, so they attacked new and restored surfaces."
+     "text": "Connected carious fissures only, just past the DEJ, 0.5 mm clearance, margin at the end of the lesion",
+     "why": "Caries and convenience dictate the outline. For amalgam the depth is just past the DEJ, and the gingival margin only includes the lesion."
     },
     {
-     "text": "The material was wrong. Replace all the restorations with amalgam.",
-     "why": "Caries also started on surfaces that had no restoration, so the material is not the cause."
+     "text": "Connected carious fissures only, 0.5 mm below the DEJ, 0.5 mm clearance, margin at the end of the lesion",
+     "why": "About 0.5 mm below the DEJ is Black’s depth. The conservative depth for amalgam is just past the DEJ."
     },
     {
-     "text": "Her salivary flow is normal. Restore the new lesions and review her in a year.",
-     "why": "The average resting flow is 0.3 to 0.4 ml/min. Hers is about half of that."
+     "text": "Connected carious fissures only, just past the DEJ, 0.5 mm clearance, margin under the healthy gum crest",
+     "why": "A margin below the gum crest is Black’s idea. The crevice is no longer believed to be immune from caries."
     }
    ],
    "parts": [
     {
-     "q": "Why did caries return although the restorations were good?",
-     "a": "Only the surgical model was used. The diseased tissue was removed, but the cariogenic microorganisms were ignored, so they attacked new and restored surfaces."
+     "q": "What do you do with the mesial pit, and what if it had a little caries in the enamel only?",
+     "a": "Seal it, because it has no signs of caries. With caries limited to enamel, make a preventive resin restoration: remove only the caries, do not cut into dentin, and fill it with a flowable composite that may also act as a sealant."
     },
     {
-     "q": "What does her salivary flow tell you?",
-     "a": "It is low. The average resting flow is 0.3 to 0.4 ml/min, and the stimulated flow is 1 to 2 ml/min. Low flow contributes to caries and changes the treatment plan."
+     "q": "A second fissure is shallow and sound. How can you treat it?",
+     "a": "By enameloplasty, if it penetrates half of the enamel thickness or less."
     },
     {
-     "q": "What is your treatment plan?",
-     "a": "Medical model first: diet modification, adjusting salivary flow and buffering, plaque control, chlorhexidine to reduce mutans streptococci, fluoride, and fissure sealing. Then restore the cavitated lesions conservatively and follow up closely."
+     "q": "Why did Black extend his cavities, and what is the criticism?",
+     "a": "He wanted the margins in self-cleansing or caries-immune areas. Elderton (1984) showed that self-cleansing areas are virtually non-existent."
+    },
+    {
+     "q": "What would change if you used bonded composite?",
+     "a": "The depth could be in enamel or dentin, and bonding reduces the need for retentive cutting."
+    },
+    {
+     "q": "Name the consequences of overextension.",
+     "a": "A weaker tooth, structural and marginal failure, more pulpal and gingival irritation, more display, more time and cost, and difficult maintenance."
+    },
+    {
+     "q": "Which resistance features must this amalgam cavity still have?",
+     "a": "A flat, straight pulpal floor, a 90 degree cavosurface angle, and enough depth for a sufficient bulk of amalgam."
     }
    ],
    "memory": {
-    "hook": "New caries after good fillings? The dentist treated the hole, not the disease.",
+    "hook": "Black extended to prevent. Today we prevent, so we do not extend.",
     "also": [
      [
-      "New caries on new surfaces",
-      "The cause was not controlled, start the medical model"
+      "0.5 mm below the DEJ, all fissures, margin under the gum",
+      "Black"
      ],
      [
-      "Resting flow below 0.3 ml/min",
-      "Low, a caries risk factor"
+      "Just past the DEJ, lesion only",
+      "Conservative, amalgam"
      ],
      [
-      "Stimulated flow",
-      "1 to 2 ml/min is the average"
+      "Clearance from the neighbor",
+      "0.5 mm"
      ],
      [
-      "High mutans streptococci count",
-      "Chlorhexidine as rinse, gel or varnish"
+      "Sticky pit without caries",
+      "Seal it"
      ]
     ]
    },
    "answer": 1,
    "related": [
-    1,
-    21
+    4,
+    1
    ],
    "sources": [
     {
      "image": "assets/img/sources/q02.webp",
      "width": 1209,
-     "height": 510,
-     "quote": "In the surgical model, the diseased tissues are beyond healing potentials and could not be remineralized. Diseased tissues are dealt with by drilling and cutting away without giving attention to the microorganisms as causative factor. This gives a chance for the cariogenic organisms to reattack new and restored surfaces and hence restart the cariogenic process again.",
+     "height": 1004,
+     "quote": "▪ Caries and convenience dictate the outline form of the cavity. ▪ In occlusal surfaces, extensions include all contiguous fissures only. On the other hand, shallow fissures penetrating half or less the enamel thickness (1/3) are removed by enameloplasty. Main fissures should be included in the outline. However, it’s indicated to seal any pits, fissures or grooves using fissure sealants that sustain catches with an explorer but without any signs of caries. ▪ In proximal surfaces, the facial and lingual margins are extended just beyond the contact to free it with the approximating tooth with a clearance of 0.5 mm. The gingival margin is extended just to include the defective lesion. ▪ According to the conservative approach: it allows the cavity width to be extended just to provide convenience. The cavity depth is located just past the DEJ for amalgam while it could be in dentin or enamel in modified cavities for resin composite.",
      "lecture": "Conservative Approach",
-     "page": "Page 14",
-     "lines": "Lines 25 to 29"
+     "page": "Page 15",
+     "lines": "Lines 18 to 28 and 33 to 36"
     },
     {
      "image": "assets/img/sources/q02-2.webp",
      "width": 1209,
-     "height": 371,
-     "quote": "factor in the occurrence of caries. The resting flow rate has an average that ranges between 0.3-0.4 ml/min while the stimulated flow rate has an average rate between 1-2 ml/min. These measurements are considered essential as",
+     "height": 330,
+     "quote": "refinements to satisfy certain requirements. The concept of extending approximal walls to be localized in self-cleansable areas is subject to controversy as Elderton in 1984 denoted that the so-called self- cleansing areas are virtually non-existent. This was demonstrated readily by disclosing solutions.",
      "lecture": "Conservative Approach",
-     "page": "Page 12",
-     "lines": "Lines 29 to 31"
+     "page": "Page 16",
+     "lines": "Lines 35 to 39"
+    },
+    {
+     "image": "assets/img/sources/q02-3.webp",
+     "width": 1209,
+     "height": 1036,
+     "quote": "▪ It is also considered that the placement of cervical margins into gingival crevice is not recommended as this area is no longer believed to be immune from caries. any irritation to gingival tissues will result in initiation of an acidic-medium and thus the area becomes vulnerable to future decay. ▪ It’s a technique that allows the removal of fissure caries, including any associated dentinal caries and its restoration with a resin composite material. ▪ No attempt to make special retentive features or extension into sound pits and fissures. It’s not necessary to prepare beyond the lesion. ▪ When caries is limited to enamel, there’s no need to prepare into dentin. However, small cavities could be restored with a flowable composite that may also act as a fissure sealant.",
+     "lecture": "Conservative Approach",
+     "page": "Page 17",
+     "lines": "Lines 1 to 5 and 11 to 20"
+    },
+    {
+     "image": "assets/img/sources/q02-4.webp",
+     "width": 1405,
+     "height": 612,
+     "quote": "some underdeveloped countries. To have a properly functioning amalgam restorations, it depends on having properly triturated mix which should be applied correctly, while during cavity preparation, to provide macromechanical methods for retention and certain resistance features e.g. flat and straight pulpal floor, 90 degrees cavosurface angle (CSA) and sufficient depth to allow for a sufficient bulk of the material. The most common types of failure of amalgam are tooth fracture;",
+     "lecture": "Failure of Restorations, Part 1",
+     "page": "Page 6 of the PDF (printed as page 5)",
+     "lines": "Lines 18 to 22"
     }
    ]
   },
@@ -202,85 +254,89 @@ window.EXAM = {
    "id": 3,
    "lecture": "conservative",
    "level": "hard",
-   "topic": "Diagnosis of early occlusal lesions",
-   "case": "A 23-year-old man has a deep fissure on a lower first molar. There is no cavity. The explorer sticks slightly, and the bitewing radiograph looks normal. You are not sure if the lesion is active, and you want a finding that you can compare when he returns in six months.",
-   "ask": "What is the best next step?",
+   "topic": "Minimal and non-invasive cutting tools",
+   "case": "A molar has a small carious lesion. Carious enamel still covers the soft dentin, so there is no open access. The patient refuses the rotary drill. Four students suggest a plan.",
+   "ask": "Which plan can work?",
    "options": [
     {
-     "text": "Press the explorer harder to make sure that it really sticks",
-     "why": "Stickiness may come from the fissure shape or from probe pressure. Hard probing can also break the surface and start a cavity."
+     "text": "The enzyme pronase to open the enamel, then more pronase for the soft dentin",
+     "why": "Pronase digests carious dentin, but it cannot remove sound or carious enamel."
     },
     {
-     "text": "Trust the normal radiograph and write that there is no caries",
-     "why": "Radiographs have minimal value for occlusal enamel caries, and they underestimate the size of the lesion."
+     "text": "A laser to remove large amounts of enamel quickly, then again for the soft dentin",
+     "why": "Lasers are inefficient at removing large amounts of enamel and dentin, and they generate extensive heat."
     },
     {
-     "text": "Open the fissure, because a sticky fissure always means caries",
-     "why": "Stickiness may come only from the shape of the fissure. The conservative approach avoids cutting whenever possible."
+     "text": "Ultrasonic tips to open the enamel, then ultrasonic tips for all of the soft dentin",
+     "why": "Preparations could not be totally performed with ultrasonics, so they cannot be used alone."
     },
     {
-     "text": "Take a DIAGNOdent reading and compare it at the recall visit",
-     "why": "It turns the fluorescence of bacterial by-products into a number. Its major advantage is that this number can be followed over time."
+     "text": "Air abrasion to open the enamel, then chemico-mechanical gel for the soft dentin",
+     "why": "Air abrasion cuts enamel effectively but removes caries poorly. The gel dissolves the diseased tissue when there is open access. Each tool covers the weakness of the other."
     }
    ],
    "parts": [
     {
-     "q": "Why can you not rely on the explorer here?",
-     "a": "Stickiness may be due to fissure morphology or probe pressure. Probing may also disrupt the surface and predispose it to cavitation."
+     "q": "Describe the use of the chemico-mechanical gel.",
+     "a": "Apply it on the diseased tissue for several minutes, then scrape gently with special instruments that resemble excavators."
     },
     {
-     "q": "Why does a normal bitewing not exclude caries?",
-     "a": "Radiography has minimal diagnostic value for occlusal enamel caries and underestimates the lesion. It is useful for initial approximal caries."
+     "q": "Why was air abrasion little used after 1950, and why did it return?",
+     "a": "The materials then needed large cavities with definite walls, which it cannot cut. Bonding made very conservative cavities possible."
     },
     {
-     "q": "Which tool would you use, and what does it measure?",
-     "a": "DIAGNOdent. It uses laser fluorescence from the metabolic by-products of mutans streptococci, and gives a number for bacterial activity that can be compared over time."
+     "q": "Which protective measures does air abrasion need?",
+     "a": "Rubber dam, high-velocity suction, and face shields or protective masks."
+    },
+    {
+     "q": "What does pronase do to sound dentin?",
+     "a": "Nothing. It does not attack sound dentin, but it solubilizes more than 90% of the nitrogen in carious dentin."
     }
    ],
    "memory": {
-    "hook": "Sticky does not mean sick. Get a number.",
+    "hook": "Air opens, gel cleans. Pronase cannot touch enamel, laser cannot do bulk, ultrasound cannot work alone.",
     "also": [
      [
-      "A number for bacterial activity, follow-up",
-      "DIAGNOdent"
+      "Cuts enamel, poor on caries",
+      "Air abrasion"
      ],
      [
-      "Explorer sticks",
-      "May be only fissure shape or probe pressure"
+      "Only carious dentin, never enamel",
+      "Pronase"
      ],
      [
-      "Normal X-ray, occlusal enamel lesion",
-      "The X-ray cannot exclude it"
+      "Heat, slow on large amounts",
+      "Laser"
      ],
      [
-      "Initial approximal caries",
-      "Digital radiography is good here"
+      "Cannot be used alone",
+      "Ultrasonic"
      ]
     ]
    },
    "answer": 3,
    "related": [
-    4,
-    46
+    5,
+    2
    ],
    "sources": [
     {
      "image": "assets/img/sources/q03.webp",
      "width": 1209,
-     "height": 408,
-     "quote": "▪ The device based on the fluorescing nature of bacterial (mutans streptococci) metabolic by-products. ▪ This fluorescence is detected into a meaningful numerical figure that can be used in the diagnostic protocol. It thus allows measuring the level of cariogenic bacterial activity.",
+     "height": 1545,
+     "quote": "▪ This technique allows the flow of a stream of compressed air (40-140 psi) that carries aluminum oxide particles (20-50µm), which strike the tooth surface to effectively cut sound enamel, dentin and defective restorations that are to be replaced. However, it’s less effective in achieving caries removal. ▪ The recommended procedure for caries removal using this technique consists of applying the gel over the diseased tissue for several minutes until it performs its action then gentle scrapping is done using specially designed instruments that resemble excavators. ▪ This gel focuses on diseased tissues only. The specially designed instruments are used to remove the unsupported mineral in the softened materials. ▪ It does not affect healthy dentine, enamel or soft tissue. However, it could be used in root caries, coronal caries with open access and in deep caries approaching the pulp. success. The preparations could not be totally performed using this technique and hence they cannot be used alone.",
      "lecture": "Conservative Approach",
-     "page": "Page 8",
-     "lines": "Lines 34 to 38"
+     "page": "Page 10",
+     "lines": "Lines 8 to 12 and 22 to 32 and 39 to 41"
     },
     {
      "image": "assets/img/sources/q03-2.webp",
-     "width": 1242,
-     "height": 360,
-     "quote": "▪ The use of sharp explorer and the analysis of high-quality bitewing radiographs have been the main methods of diagnosis of the dentist up to the present day. Probing may disrupt the tooth surface and predispose to cavitation or may results in misdiagnosis because stickiness may be due to fissure morphology or probe pressure.",
+     "width": 1208,
+     "height": 669,
+     "quote": "▪ Lasers are used with caution for cavity preparations, as they are inefficient at removing large amounts of enamel and dentin and result in generating extensive amounts of heat. Enzymes This approach is still surrounded with extensive research. The enzyme preparation pronase successfully disintegrates decayed dentin. It’s said to perform digestion of carious dentin. Pronase does not attack sound dentin but solubilizes more than 90% of the nitrogen present in carious dentin. It has no ability to remove sound or carious enamel.",
      "lecture": "Conservative Approach",
-     "page": "Page 7",
-     "lines": "Lines 33 to 37"
+     "page": "Page 11",
+     "lines": "Lines 10 to 18"
     }
    ]
   },
@@ -288,76 +344,89 @@ window.EXAM = {
    "id": 4,
    "lecture": "conservative",
    "level": "hard",
-   "topic": "Choice of diagnostic tool",
-   "case": "A 29-year-old woman feels discomfort in an upper premolar that has an old restoration. You suspect early caries around the restoration, and also a fracture line. She does not want any X-rays. You would like to see the tooth on the screen in real time.",
-   "ask": "Which diagnostic tool suits this case best?",
+   "topic": "Simple box preparation",
+   "case": "An upper premolar had a small proximal lesion, a narrow contact and a sound occlusal surface. A student prepared a simple box and filled it with amalgam, without bonding. The filling came out in one piece after a month. The notes say: “walls diverging occlusally, no occlusal step, no grooves”.",
+   "ask": "Which changes will hold the new amalgam and still protect the sound occlusal surface?",
    "options": [
     {
-     "text": "Electrical caries monitor (ECM)",
-     "why": "It measures the electrical resistance of a site on the tooth. It gives a reading, not an image."
+     "text": "Buccal and lingual walls left as they are now, and an occlusal step for retention",
+     "why": "The walls would still diverge, and the step cuts sound tooth structure."
     },
     {
-     "text": "Fiber optic transillumination (DIFOTI)",
-     "why": "It uses light, not radiation. It shows real-time images, and it detects incipient caries around restorations as well as fractures."
+     "text": "Buccal and lingual walls almost facing each other, and proximal retentive grooves",
+     "why": "The walls give maximum retention when they almost face each other. The grooves compensate for the missing occlusal part."
     },
     {
-     "text": "Digital radiography with a low dose",
-     "why": "The dose is lower than usual, but it is still an X-ray, and she has refused X-rays."
+     "text": "Buccal and lingual walls left as they are now, and a wider proximal box",
+     "why": "Diverging walls cause the loss of retention. A wider box only removes more tooth."
     },
     {
-     "text": "Laser fluorescence device (DIAGNOdent)",
-     "why": "It gives a number for bacterial activity in occlusal caries. You need an image, and you also suspect a fracture."
+     "text": "Buccal and lingual walls almost facing each other, and an occlusal step for retention",
+     "why": "The walls are right, but a simple box has no occlusal step. It would cut the sound occlusal surface."
     }
    ],
    "parts": [
     {
-     "q": "Which tool would you choose, and why?",
-     "a": "DIFOTI. It needs no radiation, shows real-time images, and detects incipient caries around restorations as well as fractures."
+     "q": "Give the dimensions and position of the grooves.",
+     "a": "In the facial and lingual walls: 0.5 mm deep at the gingival point angles, tapering to 0.3 mm at the occlusal surface."
     },
     {
-     "q": "How does it work?",
-     "a": "Carious enamel transmits less light than sound enamel. A high-intensity light shines through the tooth, a camera captures the image, and a computer displays it."
+     "q": "How do you classify this failure?",
+     "a": "Dislodgement, a mechanical failure caused by an inadequate retention mechanism."
     },
     {
-     "q": "What would a low reading on an electrical caries monitor mean?",
-     "a": "Demineralized tissue. High readings mean well-mineralized tissue."
+     "q": "When would you choose a slot instead?",
+     "a": "In a patient with gingival recession and a root cavity gingival to the contact, or with a wide embrasure that gives easy access."
+    },
+    {
+     "q": "How would the box look for composite?",
+     "a": "It could have rounded margins, and bonding would reduce the need for grooves."
     }
    ],
    "memory": {
-    "hook": "Looking for a crack without X-rays? Shine a light through the tooth: DIFOTI.",
+    "hook": "A box without a step must hug: walls face to face, grooves in both.",
     "also": [
      [
-      "Fracture line, caries around a restoration, live image",
-      "DIFOTI"
+      "Diverging walls",
+      "Amalgam falls out"
      ],
      [
-      "Low electrical reading",
-      "Demineralized tissue (ECM)"
+      "Simple box",
+      "No occlusal step"
      ],
      [
-      "Number for bacteria",
-      "DIAGNOdent"
+      "Groove depth",
+      "0.5 mm at the gum, 0.3 mm on top"
      ],
      [
-      "Showing the patient why treatment is needed",
-      "Intraoral camera"
+      "Narrow contact, sound occlusal surface",
+      "Simple box"
      ]
     ]
    },
    "answer": 1,
    "related": [
-    3,
-    6
+    13,
+    2
    ],
    "sources": [
     {
      "image": "assets/img/sources/q04.webp",
      "width": 1209,
-     "height": 629,
-     "quote": "▪ Its technology is based on the fact that carious enamel has a lower index of light transmission than sound enamel. The diagnostic tool allows the capture and view of real-time digital images on a computer monitor. It is a handpiece enables dentist to view decay on occlusal surfaces, around restorations, in addition to both facial and lingual surfaces. It detects incipient caries as well as fractures.",
+     "height": 918,
+     "quote": "Indication It’s used to restore a small proximal lesion without either occlusal fissures or previously inserted occlusal restoration. It’s limited to teeth with narrow interproximal contact. The outline could have rounded margins as in resinous material or could be in the form of box with definite walls as in case of amalgamrestoration. It’s mainly used to avoid cutting into sound occlusal surfaces. Outline Buccal and lingual walls of the box should be almost facing each other to maximize retention. It’s done without an occlusal step. Preparation To compensate for the lack of occlusal portion that allows retention, proximal retentive grooves could be prepared on the expense of facial and lingual walls. These grooves have a depth of 0.5 mm at the gingival point angles and tapered to be 0.3 mm at the occlusal surface.",
      "lecture": "Conservative Approach",
-     "page": "Page 9",
-     "lines": "Lines 5 to 13"
+     "page": "Page 17",
+     "lines": "Lines 22 to 38"
+    },
+    {
+     "image": "assets/img/sources/q04-2.webp",
+     "width": 1405,
+     "height": 602,
+     "quote": "3) Dislodgement of the Restoration: Total loss of the restoration Clinical picture: Totally dislodged restoration or it may show rocking if entrapped inside the tooth. Causes: a. Inadequacy of retention mechanism.",
+     "lecture": "Failure of Restorations, Part 1",
+     "page": "Page 9 of the PDF (printed as page 8)",
+     "lines": "Lines 23 to 28"
     }
    ]
   },
@@ -365,162 +434,228 @@ window.EXAM = {
    "id": 5,
    "lecture": "conservative",
    "level": "hard",
-   "topic": "Non-invasive treatment of root caries",
-   "case": "A 66-year-old man with root caries is afraid of drilling. You place the HealOzone cup on the lesion for 10 seconds. The tissue is still soft. He asks you to finish the filling today, because he travels tomorrow.",
-   "ask": "What is the correct next step?",
+   "topic": "Tunnel preparation and air abrasion",
+   "case": "You reach a proximal lesion in a premolar through the occlusal fossa, using air abrasion. The marginal ridge is intact. The path is open, but soft caries stays in the dentin, although you have worked for some time. At the end of the tunnel, the proximal enamel is carious too.",
+   "ask": "What do you do next?",
    "options": [
     {
-     "text": "Suction the ozone, give a home care kit, and restore in about 3 months",
-     "why": "Ozone kills the microorganisms, but the tissue stays soft. It needs about 3 months of remineralization with dentifrice and mouth rinse before any restoration."
+     "text": "Remove the soft caries with another method, and remove the carious proximal enamel",
+     "why": "Air abrasion is less effective at removing caries. Carious proximal enamel is removed, and the marginal ridge is kept."
     },
     {
-     "text": "Repeat the ozone for three minutes, then restore the tooth today",
-     "why": "Ten seconds is the described time. What the tissue needs now is time to remineralize."
+     "text": "Remove the marginal ridge now, and change the preparation to a full Class II cavity",
+     "why": "The ridge is intact and not undermined. Keeping it is the purpose of this design."
     },
     {
-     "text": "Restore the tooth today, because 99% of the microorganisms are dead",
-     "why": "The number is right, but the treated tissue is still soft. It needs time to remineralize before any restoration."
+     "text": "Continue with air abrasion for the soft caries, and remove the carious proximal enamel",
+     "why": "The second step is right, but air abrasion cuts hard tissue well and removes caries poorly."
     },
     {
-     "text": "Scrape the soft tissue with the special instruments, then restore the tooth today",
-     "why": "This is the chemico-mechanical gel technique. Ozone treatment involves no cutting."
+     "text": "Remove the soft caries with another method, and keep the carious proximal enamel",
+     "why": "The first step is right, but the proximal enamel is kept only if it is not carious or cavitated and is supported by sound dentin."
     }
    ],
    "parts": [
     {
-     "q": "What did the 10 seconds of ozone achieve?",
-     "a": "It deactivated 99% of the bacteria, fungi and viruses. Ozone penetrates bacteria rapidly and kills them in their protected niches."
+     "q": "What is the preparation called when it is finished, and what would it be called if the enamel were kept?",
+     "a": "A total tunnel, because the proximal enamel is removed. If it were kept, it would be a partial tunnel."
     },
     {
-     "q": "Why should you not restore the tooth today?",
-     "a": "The treated tissue is still soft. Time must be allowed for remineralization."
+     "q": "Which method could remove the soft caries selectively?",
+     "a": "The chemico-mechanical gel with its special hand instruments. It focuses on diseased tissue only."
     },
     {
-     "q": "What do you do instead?",
-     "a": "Remove ozone remnants with suction, give a home care kit with dentifrice and mouth rinse, and wait about 3 months before any restorative procedure."
+     "q": "How do you protect the marginal ridge?",
+     "a": "Enter in the fossa near the ridge, then incline the cutting tool diagonally, so the ridge is not undermined."
+    },
+    {
+     "q": "You work with a microscope. Which magnification do you use to find the lesion, and which one to work?",
+     "a": "16X to 25X for localization and identification, and 10X to 12X for most procedures. Loupes give 2X to 5X."
+    },
+    {
+     "q": "Which material was suggested, and what does your Failure lecture warn about it?",
+     "a": "Highly viscous glass ionomer, for its physical properties. The Failure lecture warns that glass ionomer is brittle and prone to fracture, particularly in Class II restorations. Tunnels are also controversial, because no firm data support their unrestricted use."
     }
    ],
    "memory": {
-    "hook": "Ozone kills in 10 seconds, but the tooth heals in 3 months.",
+    "hook": "Air makes the tunnel, but it does not clean it.",
     "also": [
      [
-      "Still soft after ozone",
-      "Wait, and remineralize at home"
+      "Soft caries left after air abrasion",
+      "Change the tool"
      ],
      [
-      "99%",
-      "Bacteria, fungi and viruses deactivated"
+      "Carious proximal enamel",
+      "Remove it: total tunnel"
      ],
      [
-      "Gel, wait, then gentle scraping",
-      "Chemico-mechanical removal"
+      "Sound, supported proximal enamel",
+      "Keep it: partial tunnel"
      ],
      [
-      "Enzyme that digests carious dentin only",
-      "Pronase"
+      "Marginal ridge",
+      "Always kept"
      ]
     ]
    },
    "answer": 0,
    "related": [
-    6,
-    1
+    3,
+    4
    ],
    "sources": [
     {
      "image": "assets/img/sources/q05.webp",
-     "width": 1208,
-     "height": 368,
-     "quote": "passing air through high voltage. Ozone reaches the lesion via a handpiece covered by a cup that is placed on the lesion for a period of 10 seconds. This results in deactivation of 99% of bacteria, fungi and viruses. ▪ This is followed by suction to eliminate any",
+     "width": 1209,
+     "height": 394,
+     "quote": "that carries aluminum oxide particles (20-50µm), which strike the tooth surface to effectively cut sound enamel, dentin and defective restorations that are to be replaced. However, it’s less effective in achieving caries removal.",
      "lecture": "Conservative Approach",
-     "page": "Page 11",
-     "lines": "Lines 35 to 40"
+     "page": "Page 10",
+     "lines": "Lines 9 to 12"
     },
     {
      "image": "assets/img/sources/q05-2.webp",
      "width": 1209,
-     "height": 331,
-     "quote": "ozone remnants. A time lapse should be allowed for remineralization of treated tissues which are rather soft before any restorative procedure. ▪ This takes about 3 months and is done using home care kits containing dentifrices and mouth rinses. If this methodology becomes widespread",
+     "height": 723,
+     "quote": "The access could be directly on the lesion by trepanning the occlusal enamel in the fossa near the marginal ridge keeping it untouched. A diagonal inclination of the cutting tool is then done to keep the marginal ridge without undermining. ▪ Air-abrasion has proven effectiveness lately in performing such a design. The decayed tissue is then removed with or without involvement of the approximal enamel. This is referred to, as “partial tunnel” preparation when this approximal enamel is left undisturbed as it’s neither carious nor cavitated but left supported by sound dentin. The “total tunnel” is the preparation at which the approximal enamel is involved by carious lesion and removed during the preparation. ▪ Highly viscous or packable glass-ionomers were suggested by virtue of their enhanced physical properties.",
      "lecture": "Conservative Approach",
-     "page": "Page 12",
-     "lines": "Lines 1 to 4"
+     "page": "Page 18",
+     "lines": "Lines 27 to 41"
+    },
+    {
+     "image": "assets/img/sources/q05-3.webp",
+     "width": 1140,
+     "height": 109,
+     "quote": "▪ The tunnel preparation and restoration are controversy as no firm data have been given to support its use unrestrictedly.",
+     "lecture": "Conservative Approach",
+     "page": "Page 19",
+     "lines": "Lines 1 to 2"
+    },
+    {
+     "image": "assets/img/sources/q05-4.webp",
+     "width": 1242,
+     "height": 908,
+     "quote": "Loupes ▪ They are similar in appearance to eyeglasses and allow a magnification in the range of 2X-5X. ▪ They allow a magnification in the range of 10X- 25X. ▪ The majority of procedures are undergone in the range of 10X-12X while localization and identification require 16X-25X.",
+     "lecture": "Conservative Approach",
+     "page": "Page 7",
+     "lines": "Lines 14 to 16 and 23 to 27"
+    },
+    {
+     "image": "assets/img/sources/q05-5.webp",
+     "width": 1406,
+     "height": 664,
+     "quote": "The material is relatively brittle with low flexural strength, making it prone to fractures and chipping, particularly in Class II restorations. While high-viscosity glass ionomers can perform well as permanent restorations in Class I, III, and V cavities, especially for patients with high caries risk, their use in Class II cases is better considered temporary, as they often require repair or replacement over time.",
+     "lecture": "Failure of Restorations, Part 2",
+     "page": "Page 8 of the PDF (printed as page 7)",
+     "lines": "Lines 4 to 8"
     }
    ]
   },
   {
    "id": 6,
    "lecture": "conservative",
-   "level": "medium",
-   "topic": "Choice of cutting tool",
-   "case": "A 40-year-old woman has a large open cavity in a lower molar. The caries is deep and close to the pulp. The tooth is vital, with no spontaneous pain. You want to remove the diseased dentin only and leave the healthy dentin untouched.",
-   "ask": "Which method fits this case best?",
+   "level": "hard",
+   "topic": "Electrical caries monitor",
+   "case": "You use an electrical caries monitor on three molars with intact occlusal surfaces. Tooth X gives a high value. Tooth Y gives a low value. Tooth Z also gives a low value, but saliva reached the site during the reading. The radiograph shows nothing in the three teeth.",
+   "ask": "How do you read the results?",
    "options": [
     {
-     "text": "Ultrasonic cutting tips for the whole cavity preparation",
-     "why": "The preparation cannot be completed with ultrasonics alone."
+     "text": "X, Y and Z are all sound, because the radiograph and the surfaces are both normal",
+     "why": "The device can detect demineralization while the surface is still intact, and radiographs have minimal value for occlusal enamel caries."
     },
     {
-     "text": "Laser cutting with a focused beam",
-     "why": "Lasers are inefficient at removing large amounts of tooth structure, and they generate extensive heat."
+     "text": "X is well mineralized, Y and Z are demineralized, and both need the same treatment",
+     "why": "X and Y are right, but Z’s low value is not reliable, because saliva was present."
     },
     {
-     "text": "Air abrasion with aluminum oxide particles",
-     "why": "It cuts sound enamel and dentin effectively, but it is less effective at removing caries."
+     "text": "X is demineralized, Y is well mineralized, and Z must be measured again after drying",
+     "why": "Z is right, but X and Y are reversed. The device measures electrical resistance, and sound tissue resists more."
     },
     {
-     "text": "Chemico-mechanical gel with special hand instruments",
-     "why": "The gel acts on diseased tissue only. The lecture recommends it for open coronal caries and for deep caries approaching the pulp."
+     "text": "X is well mineralized, Y is demineralized, and Z must be measured again after drying",
+     "why": "High values mean well-mineralized tissue, and low values mean demineralized tissue. The reading must be taken with controlled drying, without saliva."
     }
    ],
    "parts": [
     {
-     "q": "Which method would you use, and why?",
-     "a": "Chemico-mechanical removal. It focuses on diseased tissue only and does not affect healthy dentine, enamel or soft tissue."
+     "q": "What is the principle of this device?",
+     "a": "Sound and carious tissues have different electrical conductivity. It measures the electrical resistance of a site."
     },
     {
-     "q": "How is it done?",
-     "a": "Apply the gel (amino acids with a weak sodium hypochlorite solution) for several minutes, then gently scrape with special instruments that look like excavators."
+     "q": "How do you treat Y?",
+     "a": "No cutting. Assess the risk and start the medical model. The AI lecture names fluoride varnish, resin infiltration and fissure sealants as non-invasive options for early lesions."
     },
     {
-     "q": "In which other cases is it useful?",
-     "a": "Root caries, and coronal caries with open access."
+     "q": "How does DIAGNOdent differ?",
+     "a": "It uses laser fluorescence from bacterial by-products, and a higher number means more caries activity."
+    },
+    {
+     "q": "Can one device alone prove caries?",
+     "a": "No. No diagnostic tool has made caries detection fully proved."
     }
    ],
    "memory": {
-    "hook": "The gel is picky. It touches only what is sick.",
+    "hook": "ECM: High is Healthy, Low is Losing mineral. DIAGNOdent is the opposite.",
     "also": [
      [
-      "Deep, open, close to the pulp",
-      "Chemico-mechanical gel"
+      "High ECM value",
+      "Well mineralized"
      ],
      [
-      "Good on sound tooth, weak on caries",
-      "Air abrasion"
+      "Low ECM value",
+      "Demineralized"
      ],
      [
-      "Too much heat, slow on large amounts",
-      "Laser"
+      "High DIAGNOdent value",
+      "More bacterial activity"
      ],
      [
-      "Cannot finish the cavity alone",
-      "Ultrasonic"
+      "Saliva on the site",
+      "Reading not valid"
      ]
     ]
    },
    "answer": 3,
    "related": [
     7,
-    5
+    59
    ],
    "sources": [
     {
      "image": "assets/img/sources/q06.webp",
      "width": 1209,
-     "height": 510,
-     "quote": "▪ This gel focuses on diseased tissues only. The specially designed instruments are used to remove the unsupported mineral in the softened materials. ▪ It does not affect healthy dentine, enamel or soft tissue. However, it could be used in root caries, coronal caries with open access and in deep caries approaching the pulp.",
+     "height": 736,
+     "quote": "Electrical caries monitor (ECM) ▪ It’s based on the electrical conductivity differences between sound dentinal tissues and carious dental tissues. ▪ It works effectively for detection of occlusal caries and measures the electrical resistance of a site on the tooth during controlled drying in the absence of saliva. ▪ High measurements indicate well-mineralized tissue while low values indicate demineralized tissue. It has the ability to detect demineralization even when the surface remains macroscopically intact.",
      "lecture": "Conservative Approach",
-     "page": "Page 10",
-     "lines": "Lines 27 to 32"
+     "page": "Page 9",
+     "lines": "Lines 18 to 28"
+    },
+    {
+     "image": "assets/img/sources/q06-2.webp",
+     "width": 1209,
+     "height": 868,
+     "quote": "▪ It was found to diagnose initial approximal caries lesions adequately while it possesses minimal diagnostic value for detection of occlusal enamel caries and superficial dentinal caries ▪ The main disadvantage lies in that radiography underestimates the size of the lesion considerably and provides high false positive results when used for occlusal caries detection. ▪ The device based on the fluorescing nature of bacterial (mutans streptococci) metabolic by-products. ▪ This fluorescence is detected into a meaningful numerical figure that can be used in the diagnostic protocol. It thus allows measuring the level of cariogenic bacterial activity.",
+     "lecture": "Conservative Approach",
+     "page": "Page 8",
+     "lines": "Lines 23 to 29 and 34 to 38"
+    },
+    {
+     "image": "assets/img/sources/q06-3.webp",
+     "width": 1242,
+     "height": 369,
+     "quote": "▪ Till the moment, no diagnostic tool could make caries detection fully proved.",
+     "lecture": "Conservative Approach",
+     "page": "Page 7",
+     "lines": "Lines 31 to 32"
+    },
+    {
+     "image": "assets/img/sources/q06-4.webp",
+     "width": 1178,
+     "height": 552,
+     "quote": "and maintain teeth for a longer period. Early diagnosis allows these lesions to be managed using non-invasive approaches such as fluoride varnish application, resin infiltration, and fissure sealants.",
+     "lecture": "Artificial Intelligence in Restorative Dentistry",
+     "page": "Page 4",
+     "lines": "Lines 4 to 6"
     }
    ]
   },
@@ -528,1258 +663,479 @@ window.EXAM = {
    "id": 7,
    "lecture": "conservative",
    "level": "hard",
-   "topic": "Management of deep caries",
-   "case": "A 25-year-old man has deep caries in a lower first molar. He has no spontaneous pain, and the pulp shows no signs of pulpitis. After excavation you apply an acid red dye for one minute and rinse well. The side walls stay red. The floor over the pulp is soft and brown, but it has no red stain.",
-   "ask": "How should you continue?",
+   "topic": "Diagnosis of early occlusal lesions",
+   "case": "A 20-year-old man had a DIAGNOdent reading on a molar fissure six months ago. Today the reading is much higher. The surface is intact. An AI program reads his panoramic radiograph and reports “no caries”. He drinks soda all day and says: “The computer says that I am fine.”",
+   "ask": "What is the best decision?",
    "options": [
     {
-     "text": "Remove the brown floor, and keep the stained dentin on the walls",
-     "why": "This is reversed. The decision depends on the red stain, not on the brown color."
+     "text": "Ignore both results: wait until the explorer sticks before you decide anything",
+     "why": "Probing may damage the surface, and sticking may come only from the fissure shape or the probe pressure."
     },
     {
-     "text": "Keep the walls and the floor, because soft dentin can remineralize",
-     "why": "This is true for the floor only. The red walls are infected and loaded with microorganisms."
+     "text": "Open the fissure today: a rising number proves that the lesion is irreversible",
+     "why": "The number shows activity, not irreversibility. Without a cavity, the lesion is managed without cutting."
     },
     {
-     "text": "Remove the red dentin on the walls, keep the floor, and cap the pulp",
-     "why": "Red dentin is infected and must go. The unstained floor is affected dentin that can remineralize, and the healthy pulp can be capped."
+     "text": "Treat it as an active early lesion: start the medical model and repeat the readings",
+     "why": "The number reflects bacterial activity and can be followed over time. It is rising, he is at risk, and there is no cavity."
     },
     {
-     "text": "Remove all the soft dentin on the walls and floor, even if the pulp is exposed",
-     "why": "This is Black’s approach: remove everything, and treat the tooth endodontically if exposed. It sacrifices dentin that could remineralize."
+     "text": "Trust the AI report: a panoramic radiograph is the best image for finding caries",
+     "why": "Bitewings are more effective than panoramic radiographs, and radiographs have minimal value for occlusal enamel caries."
     }
    ],
    "parts": [
     {
-     "q": "What does the red stain on the walls mean?",
-     "a": "The tissue is infected dentin, loaded with microorganisms. It should be removed."
+     "q": "Why is the DIAGNOdent result stronger evidence than the AI report here?",
+     "a": "It is made for occlusal caries and gives numbers that can be compared. The AI program read an image that shows early occlusal lesions poorly."
     },
     {
-     "q": "What does the unstained soft floor mean?",
-     "a": "It is affected dentin: demineralized, but not loaded with microorganisms. It can remineralize, so it is kept."
+     "q": "Which risk category fits him?",
+     "a": "Preventive care advised: he is at risk, with an initial lesion."
     },
     {
-     "q": "How would Black have treated this tooth, and what do we do today?",
-     "a": "Black removed all caries, and treated the tooth endodontically if the pulp was exposed. The conservative approach is pulp capping, provided that there are no signs of pulpitis or degeneration."
+     "q": "What does his treatment include?",
+     "a": "Diet change, plaque control, fluoride, sealing of the susceptible fissure, and new readings at the follow-up."
+    },
+    {
+     "q": "What do you tell him about AI?",
+     "a": "It assists the dentist and does not replace the examination. Its result also depends on the image that it receives."
     }
    ],
    "memory": {
-    "hook": "Red means remove. No red means remineralize.",
+    "hook": "A rising number beats a silent X-ray.",
     "also": [
      [
-      "Soft or brown, but not stained",
-      "Affected dentin, keep it"
+      "DIAGNOdent number goes up",
+      "Active, start the medical model"
      ],
      [
-      "Still red after rinsing",
-      "Infected dentin, remove it"
+      "AI on a panoramic radiograph",
+      "Weak for caries"
      ],
      [
-      "Deep caries, no sign of pulpitis",
-      "Pulp capping"
+      "Intact surface",
+      "No cutting"
      ],
      [
-      "Signs of pulpitis or degeneration",
-      "Pulp capping is not suitable"
+      "Sticky explorer",
+      "Not proof"
      ]
     ]
    },
    "answer": 2,
    "related": [
     6,
-    3
+    59
    ],
    "sources": [
     {
      "image": "assets/img/sources/q07.webp",
      "width": 1209,
-     "height": 725,
-     "quote": "▪ According to the conservative approach: it dictates a pulp capping procedure provided that the pulp does not show any clinical manifestation of pulpitis or degeneration. painted using a minibrush over the carious tissue then left for a minute and rinsed adequately. If a red stain remains after washing this indicates the presence of diseased tissue which should be removed. If no stains are left after washing this indicates that remaining tissues could be considered as affected dentin that could be remineralized.",
+     "height": 868,
+     "quote": "▪ It was found to diagnose initial approximal caries lesions adequately while it possesses minimal diagnostic value for detection of occlusal enamel caries and superficial dentinal caries ▪ The main disadvantage lies in that radiography underestimates the size of the lesion considerably and provides high false positive results when used for occlusal caries detection. ▪ The device based on the fluorescing nature of bacterial (mutans streptococci) metabolic by-products. ▪ This fluorescence is detected into a meaningful numerical figure that can be used in the diagnostic protocol. It thus allows measuring the level of cariogenic bacterial activity.",
      "lecture": "Conservative Approach",
-     "page": "Page 16",
-     "lines": "Lines 15 to 17 and 22 to 26"
+     "page": "Page 8",
+     "lines": "Lines 23 to 29 and 34 to 38"
+    },
+    {
+     "image": "assets/img/sources/q07-2.webp",
+     "width": 1209,
+     "height": 291,
+     "quote": "▪ Its major advantage is the quantitative nature of its readings which allows a basic guideline that could be used to monitor longitudinally the extent of decay.",
+     "lecture": "Conservative Approach",
+     "page": "Page 9",
+     "lines": "Lines 1 to 3"
+    },
+    {
+     "image": "assets/img/sources/q07-3.webp",
+     "width": 1178,
+     "height": 483,
+     "quote": "making. Among these modalities, bitewing radiographs are considered more effective than panoramic radiographs for caries detection.",
+     "lecture": "Artificial Intelligence in Restorative Dentistry",
+     "page": "Page 4",
+     "lines": "Lines 19 to 20"
     }
    ]
   },
   {
    "id": 8,
-   "lecture": "conservative",
-   "level": "hard",
-   "topic": "Conservative cavity designs",
-   "case": "A 71-year-old woman has gingival recession. A lower premolar has a cavity on the proximal root surface, gingival to the contact area. The marginal ridge and the occlusal surface are sound, and the embrasure is wide. You decide to restore the tooth with amalgam, without bonding.",
-   "ask": "Which preparation is correct?",
+   "lecture": "failure-1",
+   "level": "medium",
+   "topic": "Sensitivity after amalgam",
+   "case": "Two patients have short pain in teeth with amalgam. Y received a large, deep amalgam two months ago. Cold still hurts, exactly as in the first week. The margins are sealed, and the notes say “no liner or base”. Z has a ten-year-old amalgam. Sweet and sour foods hurt, and you see a hairline crack that starts at the margin.",
+   "ask": "Which stimulus reaches the dentin in each patient, and how?",
    "options": [
     {
-     "text": "Slot from the buccal side, with no retentive features",
-     "why": "The design is right, but this amalgam is not bonded. Two retentive grooves are described for non-bonded restorations."
+     "text": "Y: osmotic, through a leaking margin. Z: thermal, through a deep floor.",
+     "why": "This is reversed. Y’s margins are sealed, and Z’s pain comes with sweet and sour foods."
     },
     {
-     "text": "Tunnel from the occlusal fossa, with the ridge preserved",
-     "why": "The tunnel starts in the fossa near the marginal ridge. This cavity is on the root, and the wide embrasure gives easy access from the side."
+     "text": "Y: thermal, through a deep unprotected floor. Z: galvanic, from another metal.",
+     "why": "Y is right. A galvanic shock comes from contact with a dissimilar metal, not from sweet and sour foods."
     },
     {
-     "text": "Slot from the buccal side, with two retentive grooves",
-     "why": "The slot suits proximal root cavities in older patients with recession. A non-bonded restoration needs grooves along the occluso-axial and gingivo-axial line angles."
+     "text": "Y: thermal, through a deep unprotected floor. Z: osmotic, through the crack.",
+     "why": "Deep amalgam conducts temperature to unprotected dentin. Osmotic fluids penetrate through leakage, or through a hairline crack in the tooth or restoration."
     },
     {
-     "text": "Simple box from the occlusal side, with proximal grooves",
-     "why": "The box is for a small proximal lesion in a tooth with a narrow contact. Here the cavity is on the root and the embrasure is wide."
+     "text": "Y: normal early sensitivity that will fade. Z: osmotic, through the crack.",
+     "why": "Z is right. In Y, the pain should have faded within a short time. If it lingers, suspect a procedural error."
     }
    ],
    "parts": [
     {
-     "q": "Which design would you choose, and what in the case points to it?",
-     "a": "Slot preparation. The clues are old age, gingival recession, a proximal root cavity gingival to the contact, and a wide embrasure."
+     "q": "Name the four types of stimuli behind sensitivity after an amalgam.",
+     "a": "Thermal, chemical and osmotic, galvanic, and tactile from the pressure of a premature contact."
     },
     {
-     "q": "How do you approach the lesion, and how do you retain the amalgam?",
-     "a": "From the buccal or lingual side. Place two retentive grooves along the occluso-axial and gingivo-axial line angles, because the restoration is not bonded."
+     "q": "Why does normal sensitivity after amalgam fade?",
+     "a": "The adaptation of the amalgam improves, because corrosion products fill the microscopic gaps."
     },
     {
-     "q": "What are the advantages of this design?",
-     "a": "Better esthetics, no change in the occlusal relationship, the natural contact may be preserved, and patients accept it more easily."
+     "q": "How could Y’s problem have been prevented?",
+     "a": "By protecting the dentin with a varnish, liner or base, especially in a deep cavity."
+    },
+    {
+     "q": "What else do you check in any sensitive tooth?",
+     "a": "Occlusal interferences, premature contacts and the opposing restoration."
     }
    ],
    "memory": {
-    "hook": "Slot is for a Senior, from the Side. No bond? Cut grooves.",
+    "hook": "Cold comes through depth, sweets come through cracks, shocks come from metals, pressure comes from height.",
     "also": [
      [
-      "Recession, root cavity, wide embrasure",
-      "Slot"
+      "Deep amalgam, no base, cold",
+      "Thermal"
      ],
      [
-      "Slot with a non-bonded material",
-      "Two grooves: occluso-axial and gingivo-axial"
+      "Sweet and sour, a crack or a gap",
+      "Osmotic"
      ],
      [
-      "Small proximal lesion, narrow contact, sound occlusal surface",
-      "Simple box"
+      "Contact with another metal",
+      "Galvanic"
      ],
      [
-      "Grooves of the simple box",
-      "0.5 mm gingivally, tapering to 0.3 mm occlusally"
+      "Still painful after weeks",
+      "A procedural error"
      ]
     ]
    },
    "answer": 2,
    "related": [
-    9,
-    10
+    15,
+    67
    ],
    "sources": [
     {
      "image": "assets/img/sources/q08.webp",
-     "width": 1209,
-     "height": 800,
-     "quote": "This type of preparation is used in old patients suffering from gingival recession and experience cavities on the proximal surface of the root gingival to contact area. It could also be used in case of wide embrasures that allow easy access to the proximal lesion without involvement of marginal ridges and occlusal surfaces. Two retentive grooves could be placed along the occluso-axial and gingivo-axial line angles if retention is required for non-bonded restorations.",
-     "lecture": "Conservative Approach",
-     "page": "Page 18",
-     "lines": "Lines 3 to 9 and 15 to 16"
+     "width": 1406,
+     "height": 969,
+     "quote": "Pain occurs on cold that subsides immediately on stimulus removal. Usually, it fades within a short time if amalgam is recently placed due to improved amalgam adaptation, however if it lingers this could be due to a procedural error. Causes: Inadequate Dentin Protection against: a. Thermal stresses conducted through large deep amalgam restorations. b. Chemical and osmotic: Stimuli by osmotic fluids that penetrate through leakage, hairy crack or fracture in the tooth or restoration. c. Galvanic stimuli generated due to immediate contact with opposing dissimilar metals. d. Tactile stimuli: Pressure of premature contact. 1. Dentin protection with cavity varnishes liners/bases especially in deep cavities.",
+     "lecture": "Failure of Restorations, Part 1",
+     "page": "Page 10 of the PDF (printed as page 9)",
+     "lines": "Lines 11 to 20 and 22"
+    },
+    {
+     "image": "assets/img/sources/q08-2.webp",
+     "width": 1331,
+     "height": 281,
+     "quote": "Clinical manifestations: 1. Hypersensitivity short electric pain on eating sweet and sour or cold drinking.",
+     "lecture": "Failure of Restorations, Part 1",
+     "page": "Page 7 of the PDF (printed as page 6)",
+     "lines": "Lines 1 to 2"
     }
    ]
   },
   {
    "id": 9,
-   "lecture": "conservative",
-   "level": "hard",
-   "topic": "Conservative cavity designs",
-   "case": "A 22-year-old man has a small carious lesion in dentin on the distal side of an upper premolar. The proximal enamel is not carious or cavitated, and sound dentin supports it. The marginal ridge is strong. You enter through the occlusal fossa, angle the bur diagonally toward the lesion, and leave both the ridge and the proximal enamel in place.",
-   "ask": "What did you prepare, and which material was suggested for it?",
+   "lecture": "failure-1",
+   "level": "medium",
+   "topic": "Esthetic failures of amalgam",
+   "case": "A man is worried about three grey spots in his mouth. X is an amalgam with a dull, dark grey surface and intact margins. Y is an amalgam with a pitted surface and margins that are breaking. Z is a flat, blue-grey spot on the gum beside a restored tooth.",
+   "ask": "What are the three spots, and what do X and Y need?",
    "options": [
     {
-     "text": "Simple box, with amalgam or resin composite",
-     "why": "The box has buccal and lingual walls that almost face each other. It is not a diagonal entry through the occlusal fossa."
+     "text": "Tarnish, repolish; corrosion, replace; amalgam blues",
+     "why": "X and Y are right, but amalgam blues is a discoloration of the tooth. Z is in the mucosa."
     },
     {
-     "text": "Partial tunnel, with highly viscous glass ionomer",
-     "why": "The proximal enamel was left undisturbed, so the tunnel is partial. Highly viscous or packable glass ionomers were suggested for their better physical properties."
+     "text": "Tarnish, repolish; corrosion, replace; amalgam tattoo",
+     "why": "Tarnish is only a surface oxidation. Corrosion disintegrates the surface and margins. A tattoo is pigment in the oral mucosa."
     },
     {
-     "text": "Total tunnel, with highly viscous glass ionomer",
-     "why": "In the total tunnel the proximal enamel is carious and is removed. Here it was left in place."
+     "text": "Corrosion, replace; tarnish, repolish; amalgam tattoo",
+     "why": "X and Y are reversed. A dull surface with intact margins is tarnish."
     },
     {
-     "text": "Slot preparation, with resin-modified glass ionomer",
-     "why": "The slot is approached from the buccal or lingual side, not through the occlusal fossa."
+     "text": "Tarnish, replace; corrosion, repolish; amalgam tattoo",
+     "why": "The diagnoses are right, but the treatments are reversed. Tarnish is not destructive to the amalgam."
     }
    ],
    "parts": [
     {
-     "q": "Name the preparation and explain your answer.",
-     "a": "Partial tunnel. The access is through the occlusal fossa, the marginal ridge is kept, and the proximal enamel is left undisturbed because it is not carious and has sound support."
+     "q": "What causes tarnish?",
+     "a": "Contact with oxygen and sulfides in the mouth."
     },
     {
-     "q": "When would it be a total tunnel?",
-     "a": "When the proximal enamel is involved by the carious lesion and is removed during preparation."
+     "q": "How can corrosion be reduced?",
+     "a": "High-copper amalgam, adequate condensing, burnishing and polishing, and good oral hygiene."
     },
     {
-     "q": "What is the main advantage, and what is the main reservation?",
-     "a": "It preserves the marginal ridge. However, it is still controversial, because no firm data support its unrestricted use."
+     "q": "Corrosion products can also be useful. How?",
+     "a": "They fill the microscopic gaps at the interface, which reduces microleakage and the risk of recurrent caries."
+    },
+    {
+     "q": "If Y had only a few small pits and good margins, would you replace it?",
+     "a": "No. Small pits in a metallic restoration are finished and polished."
     }
    ],
    "memory": {
-    "hook": "Partial keeps the proximal enamel. Total takes it.",
+    "hook": "Tarnish is a dull Top. Corrosion is a Crumbling edge. A tattoo is in the skin.",
     "also": [
      [
-      "Entry through the fossa, ridge saved",
-      "Tunnel"
+      "Dull, dark, intact",
+      "Tarnish, repolish"
      ],
      [
-      "Proximal enamel carious and removed",
-      "Total tunnel"
+      "Pitted, margins breaking",
+      "Corrosion, replace"
      ],
      [
-      "Material suggested for tunnels",
-      "Highly viscous or packable glass ionomer"
+      "Spot on the gum",
+      "Amalgam tattoo"
      ],
      [
-      "Why it is not used for every case",
-      "No firm data support unrestricted use"
+      "Dark floor or shadow in the tooth",
+      "Amalgam blues"
      ]
     ]
    },
    "answer": 1,
    "related": [
-    8,
-    25
+    24,
+    10
    ],
    "sources": [
     {
      "image": "assets/img/sources/q09.webp",
-     "width": 1209,
-     "height": 488,
-     "quote": "performing such a design. The decayed tissue is then removed with or without involvement of the approximal enamel. This is referred to, as “partial tunnel” preparation when this approximal enamel is left undisturbed as it’s neither carious nor cavitated but left supported by sound dentin. The “total tunnel” is the preparation at which the approximal enamel is involved by carious lesion and removed during the preparation. ▪ Highly viscous or packable glass-ionomers were suggested by virtue of their enhanced physical properties.",
-     "lecture": "Conservative Approach",
-     "page": "Page 18",
-     "lines": "Lines 33 to 41"
+     "width": 1405,
+     "height": 753,
+     "quote": "III. Esthetic Failures 1) Tarnish : The oxidation that attacks the surface of the amalgam and extends slightly below the surface. • Results from contact with oxygen and sulfides in the mouth. • Causes a dark grey, dull appearance that is not destructive to the amalgam. • Treatment by only repolishing. 2) Corrosion : It is the disintegration of the outer surface causing marginal breakdown & surface pitting. • Less common with high-copper amalgams • Could be less happened by: ▪Adequate condensing. ▪Burnishing & polishing. ▪Good Oral hygiene. • Treatment by replacement.",
+     "lecture": "Failure of Restorations, Part 1",
+     "page": "Page 11 of the PDF (printed as page 10)",
+     "lines": "Lines 21 to 31"
+    },
+    {
+     "image": "assets/img/sources/q09-2.webp",
+     "width": 1405,
+     "height": 434,
+     "quote": "• Also Amalgam blues could appear through thin or undermined enamel that reflects the underneath dark blue amalgam discoloration. 4. Amalgam tattoos: Exogenous pigmentation in the oral mucosa. • It can be in the form of dark-grey or blue macule. • located at the area adjacent to a restored tooth.",
+     "lecture": "Failure of Restorations, Part 1",
+     "page": "Page 12 of the PDF (printed as page 11)",
+     "lines": "Lines 5 to 9"
+    },
+    {
+     "image": "assets/img/sources/q09-3.webp",
+     "width": 1462,
+     "height": 460,
+     "quote": "a. Small pits in metallic restoration →finishing and polishing.",
+     "lecture": "Repair versus Replacement, Part 1",
+     "page": "Page 6",
+     "lines": "Line 22"
     }
    ]
   },
   {
    "id": 10,
-   "lecture": "conservative",
-   "level": "medium",
-   "topic": "Pit and fissure lesions",
-   "case": "A 16-year-old girl has caries in one pit of a lower second molar. It is limited to enamel. The other fissures are deep and catch the explorer, but they show no signs of caries.",
-   "ask": "What is the most conservative treatment that still treats the disease?",
+   "lecture": "failure-1",
+   "level": "hard",
+   "topic": "Marginal degradation of amalgam (ditching)",
+   "case": "An amalgam has a moderate ditch along its margin after five months. The cavity had 90 degree margins, and the field was dry. The notes describe the technique: “short trituration, light condensation, strong burnishing of the margins”.",
+   "ask": "What do the three mistakes have in common, and how do you treat the ditch?",
    "options": [
     {
-     "text": "Leave the caries, and check all the fissures again after six months",
-     "why": "The carious pit needs treatment now, and the deep fissures are susceptible sites that should be sealed."
+     "text": "They leave the amalgam too thin at the edge: replace it",
+     "why": "Thin edges come from beveling, over-carving or marginal flashes. The margins were 90 degrees here."
     },
     {
-     "text": "Deepen the cavity into dentin for retention, then restore with composite",
-     "why": "When caries is limited to enamel, there is no need to prepare into dentin. Bonding gives the retention."
+     "text": "They leave the mix of the amalgam too dry: repair it",
+     "why": "A dry mix causes voids. These three mistakes are the listed causes of excess mercury."
     },
     {
-     "text": "Remove the caries only, restore with composite, and seal the other fissures",
-     "why": "This is a preventive resin restoration. The cavity stays within the lesion, and fissures that catch without caries are sealed."
+     "text": "They leave excess mercury in the amalgam: repair it",
+     "why": "Under-trituration, inadequate condensation and excessive burnishing at the margins all lead to excess mercury. It lowers the strength and increases the expansion. Moderate ditching is repaired."
     },
     {
-     "text": "Extend the cavity through all the fissures of the tooth, and restore it with amalgam",
-     "why": "This is Black’s extension for prevention. It removes sound tooth structure without need."
+     "text": "They leave excess mercury in the amalgam: replace it",
+     "why": "The cause is right, but total replacement is for gross ditching."
     }
    ],
    "parts": [
     {
-     "q": "What is this treatment called?",
-     "a": "Preventive resin restoration (PRR): removal of fissure caries and restoration with resin composite."
+     "q": "How does excess mercury damage the margin?",
+     "a": "The amalgam becomes weaker and expands more, so the edge loses its support and breaks."
     },
     {
-     "q": "How deep and how wide should the cavity be?",
-     "a": "Only as far as the lesion. No special retentive features, no extension into sound fissures, and no need to enter dentin when caries is limited to enamel."
+     "q": "Which other mistake can also give excess mercury?",
+     "a": "A wrong alloy to mercury ratio."
     },
     {
-     "q": "What do you do with the other fissures, and why?",
-     "a": "Seal them. They catch the explorer but have no signs of caries, so sealants block a habitat for microbes and food."
+     "q": "How would you treat a very small ditch and a gross one?",
+     "a": "Very small: resurface with a finishing bur. Gross: replace the restoration."
+    },
+    {
+     "q": "Do your two lectures agree about a moderate ditch?",
+     "a": "No. The Failure lecture says repair. The Repair lecture says finishing and polishing for a small or moderate margin, and it may also be sealed. State the size and mention both."
     }
    ],
    "memory": {
-    "hook": "Fill the sick pit, seal the healthy ones.",
+    "hook": "Mix it well, press it hard, burnish it gently: that is how mercury leaves.",
     "also": [
      [
-      "Fissure caries restored with composite",
-      "Preventive resin restoration"
+      "Short trituration, weak condensation, hard burnishing",
+      "Excess mercury"
      ],
      [
-      "Fissure catches, but no caries",
-      "Seal it"
+      "Bevel, over-carving, flash",
+      "Thin edge"
      ],
      [
-      "Caries in enamel only",
-      "Do not go into dentin"
+      "Too dry mix",
+      "Voids"
      ],
      [
-      "Small cavity",
-      "Flowable composite, which also acts as a sealant"
+      "Moderate ditch",
+      "Repair"
      ]
     ]
    },
    "answer": 2,
    "related": [
-    8,
-    11
+    11,
+    22
    ],
    "sources": [
     {
      "image": "assets/img/sources/q10.webp",
-     "width": 1209,
-     "height": 746,
-     "quote": "▪ It’s a technique that allows the removal of fissure caries, including any associated dentinal caries and its restoration with a resin composite material. ▪ No attempt to make special retentive features or extension into sound pits and fissures. It’s not necessary to prepare beyond the lesion. ▪ When caries is limited to enamel, there’s no need to prepare into dentin. However, small cavities could be restored with a flowable composite that may also act as a fissure sealant.",
-     "lecture": "Conservative Approach",
-     "page": "Page 17",
-     "lines": "Lines 11 to 20"
+     "width": 1331,
+     "height": 1346,
+     "quote": "a. Insufficient bulk at the margin resulted from (Beveling of CSA - Over carving - Leaving thin marginal flashes) 3.Presence of excess mercury. Excess mercury tends to lower the strength of amalgam and increase its expansion due to: a. Wrong proportioning of alloy / mercury ratio. b. Under trituration and squeezing. c. Inadequate condensation force. d. Excessive burnishing of amalgam at margins.",
+     "lecture": "Failure of Restorations, Part 1",
+     "page": "Page 7 of the PDF (printed as page 6)",
+     "lines": "Lines 7 to 8 and 20 to 25"
     },
     {
      "image": "assets/img/sources/q10-2.webp",
-     "width": 1209,
-     "height": 354,
-     "quote": "included in the outline. However, it’s indicated to seal any pits, fissures or grooves using fissure sealants that sustain catches with an explorer but without any signs of caries.",
-     "lecture": "Conservative Approach",
-     "page": "Page 15",
-     "lines": "Lines 22 to 24"
+     "width": 1416,
+     "height": 448,
+     "quote": "▪Very small ditching: Resurfacing with finishing bur. ▪Moderate ditching: Repair. ▪Gross ditching: Total replacement of the restoration.",
+     "lecture": "Failure of Restorations, Part 1",
+     "page": "Page 8 of the PDF (printed as page 7)",
+     "lines": "Lines 3 to 5"
+    },
+    {
+     "image": "assets/img/sources/q10-3.webp",
+     "width": 1462,
+     "height": 689,
+     "quote": "2) Marginal breakdown: a. Non carious ditched margins →10% of failed restoration (Mjor 2002) b. If it is small/moderate size →Refurbishment by finishing and polishing of the margin c. Also, it may be sealed with pit and fissure sealant, flowable composite or even amalgam.",
+     "lecture": "Repair versus Replacement, Part 1",
+     "page": "Page 5",
+     "lines": "Lines 9 to 12"
     }
    ]
   },
   {
    "id": 11,
-   "lecture": "conservative",
+   "lecture": "failure-1",
    "level": "hard",
-   "topic": "Position of the gingival margin",
-   "case": "A 52-year-old man has a wide Class II amalgam with its gingival margin deep under the gum. The gum bleeds, and new caries has started at that margin. A colleague says: “The margin is in the gingival crevice, so it is in a caries-immune area. The patient must be the problem.”",
-   "ask": "What is the best reply?",
+   "topic": "Voids and repair during amalgam insertion",
+   "case": "You are condensing a Class II amalgam. The mix is starting to dry. When you remove the matrix, you see a clear void at the marginal ridge. The rest of the amalgam is well condensed.",
+   "ask": "What should you do now?",
    "options": [
     {
-     "text": "The crevice is immune, but only when the restoration is not metallic.",
-     "why": "The problem is the position of the margin, not the type of material."
+     "text": "Leave the void, because corrosion products will fill it and seal it with time",
+     "why": "Corrosion products fill microscopic gaps at the interface. They do not repair a visible void."
     },
     {
-     "text": "The crevice is immune, so this must be old caries that was left behind.",
-     "why": "The idea of an immune crevice is outdated. New caries can start there."
+     "text": "Press the rest of the same mix into the void before the amalgam sets completely",
+     "why": "The mix is already drying. A mix that is too dry is itself a cause of voids."
     },
     {
-     "text": "The crevice is not immune. Irritation makes it acidic, so decay can start.",
-     "why": "The crevice is no longer believed to be immune from caries. Gingival irritation creates an acidic medium, and the area becomes vulnerable to decay."
+     "text": "Re-prepare the area like a small cavity with retention, and condense a fresh mix",
+     "why": "This is the repair during insertion: a small preparation with depth and retention inside the existing amalgam, a matrix if needed, and a new mix."
     },
     {
-     "text": "The crevice is alkaline, and irritation makes it even more protective.",
-     "why": "The normal secretion is alkaline, but irritation turns it acidic and lowers its protection."
+     "text": "Burnish the marginal ridge hard until the surface of the void closes completely",
+     "why": "Excessive burnishing at the margins is linked to excess mercury, which weakens the amalgam. The void stays underneath."
     }
    ],
    "parts": [
     {
-     "q": "Which old principle led to this margin position?",
-     "a": "Black’s extension for prevention, which placed margins in areas believed to be self-cleansing or caries-immune."
+     "q": "Why is a void dangerous?",
+     "a": "It lowers the density and strength of the amalgam, and concentrates stress, which speeds up fracture."
     },
     {
-     "q": "What is wrong with your colleague’s argument?",
-     "a": "The crevice is not immune. A subgingival margin irritates the gingiva, its secretion turns from alkaline to acidic, and the area becomes vulnerable to decay."
+     "q": "What causes voids?",
+     "a": "Inadequate condensation force, a mix that is too dry, moisture contamination of zinc-containing amalgam, and corrosion."
     },
     {
-     "q": "What other problems can an overextended cavity cause?",
-     "a": "Weak remaining tooth, fracture, more marginal leakage, more pulp irritation, greater display of the restoration, higher cost, and difficult maintenance."
+     "q": "Describe the repair step by step.",
+     "a": "Prepare the defect like a small restoration, give it depth and retention within the amalgam, place a matrix if necessary, and condense a new mix directly into it."
     },
     {
-     "q": "Where should the gingival margin be placed today?",
-     "a": "Just far enough to include the defective lesion."
+     "q": "How would the repair differ if the amalgam were ten years old?",
+     "a": "Leave the unaffected part and use the old amalgam as one of the walls, then follow the same steps. The two amalgams may corrode, but the effect is insignificant."
     }
    ],
    "memory": {
-    "hook": "Angry gum turns acid. The crevice is a trap, not a shelter.",
+    "hook": "A void will not heal, and a dry mix will not fill it. Fresh cavity, fresh mix.",
     "also": [
      [
-      "“Caries-immune area”, “self-cleansing area”",
-      "Black’s old idea, no longer accepted"
+      "Void seen during insertion",
+      "Small preparation, new mix"
      ],
      [
-      "Subgingival margin, bleeding gum",
-      "Acidic medium, open to new decay"
+      "Too dry mix, weak condensation",
+      "Causes of voids"
      ],
      [
-      "Modern gingival margin",
-      "Just includes the lesion"
+      "Hard burnishing at the margin",
+      "Excess mercury"
      ],
      [
-      "Clearance from the neighboring tooth",
-      "0.5 mm"
+      "Corrosion products",
+      "Close microscopic gaps only"
      ]
     ]
    },
    "answer": 2,
-   "related": [
-    18,
-    10
-   ],
-   "sources": [
-    {
-     "image": "assets/img/sources/q11.webp",
-     "width": 1209,
-     "height": 347,
-     "quote": "▪ It is also considered that the placement of cervical margins into gingival crevice is not recommended as this area is no longer believed to be immune from caries. any irritation to gingival tissues will result in initiation of an acidic-medium and thus the area becomes vulnerable to future decay.",
-     "lecture": "Conservative Approach",
-     "page": "Page 17",
-     "lines": "Lines 1 to 5"
-    },
-    {
-     "image": "assets/img/sources/q11-2.webp",
-     "width": 1209,
-     "height": 403,
-     "quote": "• Extension of cavity walls subgingivally leads to gingival irritation. The secretion of the normal gingiva which is alkaline tends to turn acidic in nature and thus negatively affecting its immunizing potential.",
-     "lecture": "Conservative Approach",
-     "page": "Page 5",
-     "lines": "Lines 21 to 23"
-    }
-   ]
-  },
-  {
-   "id": 12,
-   "lecture": "failure-1",
-   "level": "hard",
-   "topic": "Failure of amalgam",
-   "case": "A 36-year-old woman feels a short electric pain with sweets and cold drinks in a lower first molar. Her two-year-old amalgam has a V-shaped crevice at the buccal end of the proximal marginal ridge. There is no caries. The notes say: correct alloy and mercury ratio, full trituration, dry field, and “cavosurface angle beveled”.",
-   "ask": "What is the problem, and what caused it?",
-   "options": [
-    {
-     "text": "Ditching, because excess mercury made the amalgam expand",
-     "why": "The diagnosis is right, but the notes show a correct mercury ratio and full trituration, so expansion is unlikely."
-    },
-    {
-     "text": "Isthmus fracture, because the cavosurface angle was beveled",
-     "why": "An isthmus fracture runs where the occlusal part meets the proximal part. This defect is at the margin."
-    },
-    {
-     "text": "Corrosion, because moisture contaminated the amalgam mix",
-     "why": "The field was dry. Corrosion shows as surface pitting and disintegration, not as one V-shaped crevice."
-    },
-    {
-     "text": "Ditching, because the bevel left a thin edge of amalgam",
-     "why": "A V-shaped marginal crevice is ditching. Amalgam is brittle, so the thin edge left by the bevel broke."
-    }
-   ],
-   "parts": [
-    {
-     "q": "What is your diagnosis?",
-     "a": "Marginal degradation, or ditching: breakage of the thin edge of the restoration, which creates a V-shaped crevice. It is a mechanical failure."
-    },
-    {
-     "q": "What caused it here, and which causes can you exclude?",
-     "a": "The beveled cavosurface angle left insufficient bulk at the margin. The notes exclude expansion from excess mercury, under-trituration and moisture."
-    },
-    {
-     "q": "Why is this site so often affected?",
-     "a": "The buccal end of the proximal marginal ridge of the lower first molar is prone to beveling, trapped excess mercury and inadequate condensation."
-    },
-    {
-     "q": "How is ditching managed?",
-     "a": "Very small: resurface with a finishing bur. Moderate: repair. Gross: replace. Note that the Repair lecture lists small to moderate ditching under finishing and polishing, so mention the size when you answer."
-    }
-   ],
-   "memory": {
-    "hook": "Amalgam needs a square edge, 90 degrees. Bevel it and it breaks.",
-    "also": [
-     [
-      "V-shaped crevice at the margin",
-      "Ditching"
-     ],
-     [
-      "Bevel, over-carving, thin flash",
-      "Too little bulk at the margin"
-     ],
-     [
-      "Mercury, Moisture, poor Mixing (the three M’s)",
-      "Too much expansion"
-     ],
-     [
-      "Site most prone to ditching",
-      "Lower first molar, buccal end of the proximal marginal ridge"
-     ]
-    ]
-   },
-   "answer": 3,
-   "related": [
-    13,
-    26
-   ],
-   "sources": [
-    {
-     "image": "assets/img/sources/q12.webp",
-     "width": 1331,
-     "height": 701,
-     "quote": "1.Depletion of support at tooth restoration margin due to a. Insufficient bulk at the margin resulted from (Beveling of CSA - Over carving - Leaving thin marginal flashes) b. Excessive expansion resulted from (Under trituration - Excess mercury -Moisture contamination during setting) c. Age dependent changes in the microstructure as creep and corrosion.",
-     "lecture": "Failure of Restorations, Part 1",
-     "page": "Page 7 of the PDF (printed as page 6)",
-     "lines": "Lines 5 to 11"
-    },
-    {
-     "image": "assets/img/sources/q12-2.webp",
-     "width": 1331,
-     "height": 442,
-     "quote": "N.B. All cavity margins are prone to ditch especially buccal end of proximal marginal ridge of lower first molar because it is commonly subjected to: a. Beveling of CSA during cavity preparation, b. Trapping of excess mercury. c. Inadequate condensation.",
-     "lecture": "Failure of Restorations, Part 1",
-     "page": "Page 7 of the PDF (printed as page 6)",
-     "lines": "Lines 26 to 30"
-    }
-   ]
-  },
-  {
-   "id": 13,
-   "lecture": "failure-1",
-   "level": "hard",
-   "topic": "Failure of amalgam",
-   "case": "A 41-year-old man had a Class II amalgam one month ago. Food now packs between his teeth, and the gum bleeds. The proximal part of the amalgam moves under your probe. There is a fracture line where the occlusal part meets the proximal part. The axiopulpal line angle was left sharp, and the opposing tooth has a protruding plunger cusp.",
-   "ask": "What is the best treatment?",
-   "options": [
-    {
-     "text": "Grind the plunger cusp, round the line angle, and place thicker amalgam",
-     "why": "This is an isthmus fracture. The treatment removes both causes and gives more bulk at the isthmus."
-    },
-    {
-     "text": "Place new amalgam in the same cavity, and ask him to chew on the other side",
-     "why": "The sharp angle and the plunger cusp are still there, so the new amalgam will break at the same place."
-    },
-    {
-     "text": "Grind the plunger cusp, narrow the isthmus sharply, and place new amalgam",
-     "why": "A sudden constriction at the isthmus concentrates stress. It is a cause of this fracture."
-    },
-    {
-     "text": "Seal the fracture line with flowable composite, and monitor the restoration",
-     "why": "The proximal part is already loose and irritates the gum. The restoration has failed and sealing cannot hold it."
-    }
-   ],
-   "parts": [
-    {
-     "q": "What is your diagnosis, and which signs support it?",
-     "a": "Isthmus fracture. The fracture line is at the junction of the occlusal and proximal parts, the piece rocks, food packs, and the gum bleeds."
-    },
-    {
-     "q": "What are the causes in this patient?",
-     "a": "The sharp axiopulpal line angle (stress concentration and less bulk) and the opposing plunger cusp."
-    },
-    {
-     "q": "List your treatment steps.",
-     "a": "Search for the cause, selectively grind the plunger cusp, improve resistance and retention, round the axiopulpal line angle to increase bulk, correct the wall inclination, and handle the new amalgam properly. Consider an indirect restoration if the failed amalgam is large."
-    }
-   ],
-   "memory": {
-    "hook": "Find out why it broke before you fill it again. Sharp corners and plunger cusps break amalgam.",
-    "also": [
-     [
-      "Fracture where occlusal meets proximal",
-      "Isthmus fracture, the most common site"
-     ],
-     [
-      "Rocking piece, bleeding gum, food packing",
-      "Isthmus fracture"
-     ],
-     [
-      "More bulk at the isthmus",
-      "Round the axiopulpal line angle"
-     ],
-     [
-      "Opposing plunger cusp",
-      "Selective grinding"
-     ],
-     [
-      "Biting before the amalgam sets",
-      "Also a cause of fracture"
-     ]
-    ]
-   },
-   "answer": 0,
    "related": [
     12,
-    14
-   ],
-   "sources": [
-    {
-     "image": "assets/img/sources/q13.webp",
-     "width": 1416,
-     "height": 559,
-     "quote": "4. The presence of premature occlusal contact. 5. The presence of protruded or over erupted opposing plunger cusp. 6. Forceful biting on amalgam before sufficient setting or sudden biting on a hard object Treatment: 1. Search for the cause of fracture. 2. Improve resistance and retention forms. 3. Increase bulk of amalgam at the isthmus area by: Rounding the axiopulpal line angle and",
-     "lecture": "Failure of Restorations, Part 1",
-     "page": "Page 8 of the PDF (printed as page 7)",
-     "lines": "Lines 25 to 31"
-    },
-    {
-     "image": "assets/img/sources/q13-2.webp",
-     "width": 1405,
-     "height": 504,
-     "quote": "correct inclination of the walls. 4. Selective grinding of opposing plunger cusp. 5. Removal of any surface discontinuity. 6. Proper handling and manipulation of amalgam restoration. 7. Consider the need for indirect restoration if a failed large amalgam restoration.",
-     "lecture": "Failure of Restorations, Part 1",
-     "page": "Page 9 of the PDF (printed as page 8)",
-     "lines": "Lines 1 to 5"
-    }
-   ]
-  },
-  {
-   "id": 14,
-   "lecture": "failure-1",
-   "level": "medium",
-   "topic": "Fracture of a restored tooth",
-   "case": "A 55-year-old woman breaks the palatal cusp of an upper premolar while eating. The tooth has an old MOD amalgam that is wider than two thirds of the intercuspal distance. The buccal cusp is thin. The pulp is healthy. She asks for “the same filling again”.",
-   "ask": "What is the best plan?",
-   "options": [
-    {
-     "text": "Place a new MOD amalgam, because amalgam reinforces weak cusps",
-     "why": "Amalgam has low tensile strength. It cannot support or reinforce weak cusps."
-    },
-    {
-     "text": "Smooth the broken edge of the cusp, and monitor the tooth every six months",
-     "why": "Polishing suits small enamel fractures. A cusp fracture needs a complex bonded or an indirect restoration."
-    },
-    {
-     "text": "Reduce the weak cusps and cover them with an indirect restoration",
-     "why": "The cavity is wider than two thirds of the intercuspal distance, so the cusps need coverage. Inlays and onlays reinforce weak cusps."
-    },
-    {
-     "text": "Place a new MOD amalgam, and leave the thin buccal cusp as it is",
-     "why": "Weak cusps should be eliminated during preparation or reinforced. Leaving the thin cusp repeats the same problem."
-    }
-   ],
-   "parts": [
-    {
-     "q": "Why did the cusp fracture?",
-     "a": "The cavity was wider than two thirds of the intercuspal distance and the cusps were not capped. Amalgam lacks the tensile strength to support weak cusps."
-    },
-    {
-     "q": "What is your treatment?",
-     "a": "Eliminate undermined enamel and weak cusps, round the line angles, and reinforce the tooth with an indirect restoration such as an onlay that covers the cusps."
-    },
-    {
-     "q": "How do you answer her request for the same filling?",
-     "a": "The cavity is already too wide. Amalgam cannot support the remaining weak cusp, so it could fracture as well."
-    }
-   ],
-   "memory": {
-    "hook": "Two thirds wide? Cap the side.",
-    "also": [
-     [
-      "Cavity wider than 2/3 of the intercuspal distance",
-      "Cusp capping"
-     ],
-     [
-      "Cracked-tooth syndrome",
-      "More common with amalgam than composite"
-     ],
-     [
-      "Small enamel fracture beside a filling",
-      "Polish or reseal with composite"
-     ],
-     [
-      "Cusp fracture",
-      "Complex bonded or indirect restoration"
-     ]
-    ]
-   },
-   "answer": 2,
-   "related": [
-    13,
-    24
-   ],
-   "sources": [
-    {
-     "image": "assets/img/sources/q14.webp",
-     "width": 1405,
-     "height": 665,
-     "quote": "Fractured cusp or ridge under functional forces due to lack of sufficient tooth support and reinforcement. E.g., if the Cavity width exceeds 2/3 the Inter Cuspal Distance without cusp capping. N.b. Tooth fracture and “cracked-tooth syndrome” are more prominent in amalgam than on resin composite restorations.",
-     "lecture": "Failure of Restorations, Part 1",
-     "page": "Page 9 of the PDF (printed as page 8)",
-     "lines": "Lines 7 to 11"
-    },
-    {
-     "image": "assets/img/sources/q14-2.webp",
-     "width": 1462,
-     "height": 608,
-     "quote": "a. Small enamel fractures →refurbishing and polishing of enamel or reseal by composite. b. Medium fractures →repair with resin composite using bonding and mechanical means of retention. c. Cusp fracture →complex bonded restoration or indirect restoration.",
-     "lecture": "Repair versus Replacement, Part 1",
-     "page": "Page 5",
-     "lines": "Lines 17 to 19"
-    }
-   ]
-  },
-  {
-   "id": 15,
-   "lecture": "failure-1",
-   "level": "hard",
-   "topic": "Pain after an amalgam restoration",
-   "case": "A 33-year-old man had an amalgam placed in an upper molar yesterday. He feels a sudden sharp shock at the moment his teeth touch, then it disappears. Cold drinks do not bother him. The margins are sealed, a base was placed, and articulating paper shows no high spot. The opposing lower molar has a crown made of a different metal.",
-   "ask": "What is the most likely cause of the pain?",
-   "options": [
-    {
-     "text": "Galvanic current between two dissimilar metals",
-     "why": "The new amalgam contacts an opposing restoration of a dissimilar metal. The shock appears at the moment of contact, and the other causes are excluded."
-    },
-    {
-     "text": "Premature contact on a high amalgam restoration",
-     "why": "This also gives pain on contact, but the articulating paper shows no high spot."
-    },
-    {
-     "text": "Osmotic fluid that enters through a leaking margin",
-     "why": "This needs a leaking margin or a crack. His margins are sealed."
-    },
-    {
-     "text": "Thermal conduction through a deep amalgam restoration",
-     "why": "This gives pain with cold. Cold does not bother him, and a base protects the dentin."
-    }
-   ],
-   "parts": [
-    {
-     "q": "What is the cause, and which finding points to it?",
-     "a": "Galvanic stimulation. The new amalgam contacts a crown of a dissimilar metal, and the shock comes exactly on contact."
-    },
-    {
-     "q": "How did you exclude the other causes?",
-     "a": "No high spot excludes premature contact. No pain with cold, and a base in place, make thermal conduction unlikely. Sealed margins exclude osmotic stimuli."
-    },
-    {
-     "q": "How could this have been prevented?",
-     "a": "By inspecting the opposing restoration, so that two dissimilar metals do not meet."
-    }
-   ],
-   "memory": {
-    "hook": "A shock when two metals touch: the mouth became a battery.",
-    "also": [
-     [
-      "Shock on contact with a different metal",
-      "Galvanic"
-     ],
-     [
-      "Pain with cold, large deep amalgam",
-      "Thermal, protect the dentin with a base"
-     ],
-     [
-      "Leak, crack or fracture",
-      "Osmotic and chemical stimuli"
-     ],
-     [
-      "Pain on biting, high spot",
-      "Tactile, adjust the occlusion"
-     ]
-    ]
-   },
-   "answer": 0,
-   "related": [
-    16,
-    20
-   ],
-   "sources": [
-    {
-     "image": "assets/img/sources/q15.webp",
-     "width": 1406,
-     "height": 862,
-     "quote": "Inadequate Dentin Protection against: a. Thermal stresses conducted through large deep amalgam restorations. b. Chemical and osmotic: Stimuli by osmotic fluids that penetrate through leakage, hairy crack or fracture in the tooth or restoration. c. Galvanic stimuli generated due to immediate contact with opposing dissimilar metals. d. Tactile stimuli: Pressure of premature contact. Prevention & Treatment 1. Dentin protection with cavity varnishes liners/bases especially in deep cavities. 2. Elimination of occlusal interferences and pre-mature contacts. 3. Inspection of the opposing restoration to avoid galvanism.",
-     "lecture": "Failure of Restorations, Part 1",
-     "page": "Page 10 of the PDF (printed as page 9)",
-     "lines": "Lines 15 to 24"
-    }
-   ]
-  },
-  {
-   "id": 16,
-   "lecture": "failure-1",
-   "level": "medium",
-   "topic": "Pain after an amalgam restoration",
-   "case": "A 28-year-old woman had a small amalgam placed four days ago. Cold water gives a sharp pain that stops as soon as the cold is removed. There is no pain on biting. The margins are good, and a liner was used.",
-   "ask": "What should you do today?",
-   "options": [
-    {
-     "text": "Reassure her and review, because the sensitivity should fade",
-     "why": "Cold sensitivity that stops at once is common with a recent amalgam. It usually fades in a short time as the adaptation improves."
-    },
-    {
-     "text": "Replace the amalgam with a bonded composite restoration",
-     "why": "Nothing in the restoration is wrong. Replacement would cost more tooth structure without need."
-    },
-    {
-     "text": "Remove the high spot, because the restoration is too high",
-     "why": "A premature contact causes pain from pressure. She has no pain on biting."
-    },
-    {
-     "text": "Start root canal treatment today, because the pulp is now inflamed",
-     "why": "The pain stops as soon as the cold is removed. This fits the usual sensitivity after a recent amalgam."
-    }
-   ],
-   "parts": [
-    {
-     "q": "What is your diagnosis?",
-     "a": "Post-restoration hypersensitivity: pain on cold that subsides immediately when the stimulus is removed, after a recent amalgam."
-    },
-    {
-     "q": "Why do you expect it to fade?",
-     "a": "Corrosion products, mostly metal oxides, fill the microscopic gaps at the interface. The adaptation improves and leakage decreases."
-    },
-    {
-     "q": "When would you become concerned?",
-     "a": "If the pain lingers. That could be due to a procedural error."
-    }
-   ],
-   "memory": {
-    "hook": "Amalgam rusts itself shut, so give it a little time.",
-    "also": [
-     [
-      "New amalgam, cold pain that stops at once",
-      "Reassure and review"
-     ],
-     [
-      "Pain that lingers",
-      "Suspect a procedural error"
-     ],
-     [
-      "What closes the gap",
-      "Corrosion products (metal oxides)"
-     ],
-     [
-      "Benefit of this seal",
-      "Less microleakage and less recurrent caries"
-     ]
-    ]
-   },
-   "answer": 0,
-   "related": [
-    15,
-    21
-   ],
-   "sources": [
-    {
-     "image": "assets/img/sources/q16.webp",
-     "width": 1406,
-     "height": 819,
-     "quote": "Amalgam restorations have a unique characteristic. Their adaptation can increase over time due to the formation of corrosion products, typically oxides of the metals in the amalgam, which can fill in the microscopic gaps and irregularities in the tooth restoration interface. This feature helps to seal the restoration more effectively, reducing microleakage and the risk of recurrent caries. Pain occurs on cold that subsides immediately on stimulus removal. Usually, it fades within a short time if amalgam is recently placed due to improved amalgam adaptation, however if it lingers this could be due to a procedural error.",
-     "lecture": "Failure of Restorations, Part 1",
-     "page": "Page 10 of the PDF (printed as page 9)",
-     "lines": "Lines 5 to 8 and 11 to 13"
-    }
-   ]
-  },
-  {
-   "id": 17,
-   "lecture": "failure-1",
-   "level": "hard",
-   "topic": "Esthetic failure of amalgam",
-   "case": "A 48-year-old man has an old amalgam with surface pitting and broken margins. You remove it. The cavity floor is dark blue-black. It is hard to excavate and slightly shiny. Your assistant asks if you will keep drilling until the floor is white.",
-   "ask": "What are the two diagnoses, and what is the right decision?",
-   "options": [
-    {
-     "text": "Corrosion of the amalgam, and chronic caries: remove the floor",
-     "why": "The first diagnosis is right, but caries would be soft. This floor is hard to excavate and shiny."
-    },
-    {
-     "text": "Tarnish of the amalgam, and amalgam blues: stop drilling",
-     "why": "Tarnish is only a dull surface film and does not destroy the amalgam. Pitting and broken margins mean corrosion."
-    },
-    {
-     "text": "Tarnish of the amalgam, and amalgam tattoo: stop drilling",
-     "why": "Both are wrong. The surface is pitted, and a tattoo is found in the oral mucosa, not in dentin."
-    },
-    {
-     "text": "Corrosion of the amalgam, and amalgam blues: stop drilling",
-     "why": "Pitting with marginal breakdown is corrosion. A dark floor that is hard and slightly shiny is amalgam blues, so sound dentin should not be removed."
-    }
-   ],
-   "parts": [
-    {
-     "q": "What was wrong with the old amalgam, and was removing it justified?",
-     "a": "Corrosion: disintegration of the outer surface with pitting and marginal breakdown. It is treated by replacement, so removal was justified."
-    },
-    {
-     "q": "What is the dark floor, and how do you prove it is not caries?",
-     "a": "Amalgam blues: metallic ions and corrosion products that entered the dentinal tubules. It is hard to excavate and slightly shiny, while caries is soft."
-    },
-    {
-     "q": "How would tarnish and amalgam tattoo look?",
-     "a": "Tarnish is a dull, dark grey surface that is not destructive and only needs repolishing. A tattoo is a dark grey or blue macule in the mucosa beside a restored tooth."
-    }
-   ],
-   "memory": {
-    "hook": "Tarnish is on Top. Corrosion Crumbles. Blues are Below. Tattoo is in the Tissue.",
-    "also": [
-     [
-      "Dull surface, nothing broken",
-      "Tarnish, repolish"
-     ],
-     [
-      "Pitting and broken margins",
-      "Corrosion, replace"
-     ],
-     [
-      "Dark floor, hard and shiny",
-      "Amalgam blues, not caries"
-     ],
-     [
-      "Dark floor, soft",
-      "Caries, remove it"
-     ],
-     [
-      "Dark spot on the gum",
-      "Amalgam tattoo"
-     ]
-    ]
-   },
-   "answer": 3,
-   "related": [
-    30,
-    7
-   ],
-   "sources": [
-    {
-     "image": "assets/img/sources/q17.webp",
-     "width": 1405,
-     "height": 397,
-     "quote": "3) Amalgam blues:Penetration of metallic ions and corrosive products through dentinal tubules. • It is commonly seen at the tooth cavity preparation floor below the old amalgam restoration. This could be differentiated from chronic soft caries by being hard to be excavated and slightly shiny.",
-     "lecture": "Failure of Restorations, Part 1",
-     "page": "Page 12 of the PDF (printed as page 11)",
-     "lines": "Lines 1 to 4"
-    },
-    {
-     "image": "assets/img/sources/q17-2.webp",
-     "width": 1405,
-     "height": 699,
-     "quote": "1) Tarnish : The oxidation that attacks the surface of the amalgam and extends slightly below the surface. • Results from contact with oxygen and sulfides in the mouth. • Causes a dark grey, dull appearance that is not destructive to the amalgam. • Treatment by only repolishing. 2) Corrosion : It is the disintegration of the outer surface causing marginal breakdown & surface pitting. • Less common with high-copper amalgams • Could be less happened by: ▪Adequate condensing. ▪Burnishing & polishing. ▪Good Oral hygiene. • Treatment by replacement.",
-     "lecture": "Failure of Restorations, Part 1",
-     "page": "Page 11 of the PDF (printed as page 10)",
-     "lines": "Lines 22 to 31"
-    }
-   ]
-  },
-  {
-   "id": 18,
-   "lecture": "failure-1",
-   "level": "hard",
-   "topic": "Gingival and periodontal problems",
-   "case": "A 44-year-old woman has had a long, dull, itching ache between two lower molars since a Class II amalgam was placed two months ago. The gum bleeds. The radiograph shows a gross gingival overhang, and the gingival margin lies deep under the gum.",
-   "ask": "What went wrong, and what is the treatment?",
-   "options": [
-    {
-     "text": "Poor matrix and wedge, and a margin too deep: polish the overhang",
-     "why": "The cause is right, but polishing is only for minimal overhangs. This one is gross."
-    },
-    {
-     "text": "Under-trituration, and excess mercury in the mix: replace the restoration",
-     "why": "These errors cause expansion and ditching. They do not create a gingival overhang."
-    },
-    {
-     "text": "Premature contact on the new amalgam: adjust the bite and review later",
-     "why": "A high spot gives pain on biting. It does not explain the overhang or the bleeding."
-    },
-    {
-     "text": "Poor matrix and wedge, and a margin too deep: replace the restoration",
-     "why": "Overhangs come from improper matrix and wedge selection, and the deep margin encroaches on the biological width. A gross overhang is treated by replacement."
-    }
-   ],
-   "parts": [
-    {
-     "q": "What type of failure is this?",
-     "a": "A biological failure: gingival and periodontal affection. The clues are the long, dull, itching ache and the bleeding gum."
-    },
-    {
-     "q": "Which errors caused it?",
-     "a": "Improper matrix band and wedge, which left a gingival overhang, and a deep subgingival margin that encroaches on the biological width."
-    },
-    {
-     "q": "How do you treat it, and what if the overhang were small?",
-     "a": "Replace the restoration, because the overhang is gross. A minimal overhang can be smoothed and polished."
-    }
-   ],
-   "memory": {
-    "hook": "Dull and long is the gum. Sharp and short is the dentin.",
-    "also": [
-     [
-      "How to find an overhang",
-      "By eye, by touch, and on the radiograph"
-     ],
-     [
-      "Large overhang",
-      "Replace"
-     ],
-     [
-      "Minimal overhang",
-      "Smooth and polish"
-     ],
-     [
-      "Margin deep under the gum",
-      "Encroaches on the biological width"
-     ],
-     [
-      "How to avoid overhangs",
-      "Correct matrix band and wedge"
-     ]
-    ]
-   },
-   "answer": 3,
-   "related": [
-    29,
-    11
-   ],
-   "sources": [
-    {
-     "image": "assets/img/sources/q18.webp",
-     "width": 1405,
-     "height": 581,
-     "quote": "b) During tooth restoration • Improper selection of matrix bands and wedges • Gingival overhangs & Rough cervical restoration margins. • Deep subgingival restoration margins encroaching the biological width. • Treatment by replacement.",
-     "lecture": "Failure of Restorations, Part 1",
-     "page": "Page 11 of the PDF (printed as page 10)",
-     "lines": "Lines 16 to 20"
-    },
-    {
-     "image": "assets/img/sources/q18-2.webp",
-     "width": 1462,
-     "height": 553,
-     "quote": "6) Marginal overhangs and submargination: a. Overhangs may lead to periodontal problems if present gingivally and secondary caries. b. Overhangs can be diagnosed visually, tactile, and radiographically. c. Minimal marginal overhangs →smoothening and polishing. d. Gross gingival overhangs →replacement.",
-     "lecture": "Repair versus Replacement, Part 1",
-     "page": "Page 6",
-     "lines": "Lines 1 to 5"
-    }
-   ]
-  },
-  {
-   "id": 19,
-   "lecture": "failure-2",
-   "level": "hard",
-   "topic": "Failure of direct composite",
-   "case": "A 31-year-old man returns with a Class II composite in his hand. It fell out in one piece five days after placement. The cavity is clean, with no caries and no tooth fracture. The notes say: no rubber dam, heavy saliva, and adhesive cured for less than the recommended time.",
-   "ask": "What is the cause, and what is the right treatment?",
-   "options": [
-    {
-     "text": "Secondary caries under the filling: remove the caries and repair it",
-     "why": "The cavity is clean. Secondary caries is a main reason for failure over time, not within days."
-    },
-    {
-     "text": "Faulty bonding: replace it fully, with better isolation and retention",
-     "why": "Moisture and poor adhesive curing cause early dislodgement. The treatment is total replacement, with improved retention and checked occlusion."
-    },
-    {
-     "text": "Slow breakdown of the adhesive: replace it fully, with better retention",
-     "why": "Hydrolytic breakdown of the adhesive is gradual. It cannot explain a loss after five days."
-    },
-    {
-     "text": "Low filler content in the composite: repair it with a stronger composite",
-     "why": "Low filler content causes bulk fracture. This restoration came out in one piece."
-    }
-   ],
-   "parts": [
-    {
-     "q": "What type of failure is this, and why did it happen so early?",
-     "a": "Dislodgement, a mechanical failure. Moisture contamination and improper curing of the adhesive are procedural errors, and these cause loss within a short time."
-    },
-    {
-     "q": "How will you treat it?",
-     "a": "Total replacement: reassess the cavity, improve retention, isolate with a rubber dam, apply and cure the adhesive correctly, and readjust the occlusion."
-    },
-    {
-     "q": "If the composite had failed after eight years, what would you expect instead?",
-     "a": "Secondary caries or restoration fracture. These are the main reasons for failure of direct composite over time."
-    }
-   ],
-   "memory": {
-    "hook": "Falls out early, blame the bond. Fails late, blame caries or fracture.",
-    "also": [
-     [
-      "Lost within days, clean cavity",
-      "Moisture or adhesive error, replace"
-     ],
-     [
-      "Fails after years",
-      "Secondary caries or fracture"
-     ],
-     [
-      "Broken in pieces, voids, poor curing",
-      "Bulk fracture"
-     ],
-     [
-      "Small chip at a beveled edge",
-      "Marginal chipping, repair if possible"
-     ]
-    ]
-   },
-   "answer": 1,
-   "related": [
-    20,
-    32
-   ],
-   "sources": [
-    {
-     "image": "assets/img/sources/q19.webp",
-     "width": 1406,
-     "height": 818,
-     "quote": "3) Dislodgement of restoration Causes: 1. Moisture contamination during bonding. 2. Deficient bonding to tooth due to improper adhesive application and/or curing. n.b. These procedural errors during bonding will lead to early dislodgement of the restoration within a short time. 3. Excessive tipping by functional or para- functional forces. Treatment: • Total replacement with re-assessment and improving retention • Occlusion must be readjusted.",
-     "lecture": "Failure of Restorations, Part 2",
-     "page": "Page 3 of the PDF (printed as page 2)",
-     "lines": "Lines 4 to 11"
-    },
-    {
-     "image": "assets/img/sources/q19-2.webp",
-     "width": 1413,
-     "height": 475,
-     "quote": "The main reasons for the clinical failure of direct resin composite restorations over time are secondary caries and restoration fractures.",
-     "lecture": "Failure of Restorations, Part 2",
-     "page": "Page 2 of the PDF (printed as page 1)",
-     "lines": "Lines 10 to 11"
-    }
-   ]
-  },
-  {
-   "id": 20,
-   "lecture": "failure-2",
-   "level": "hard",
-   "topic": "Pain after a composite restoration",
-   "case": "A 27-year-old woman has had sharp, brief pain on chewing since an MOD composite was placed in an upper second premolar. A rubber dam was used, and a self-etch adhesive was applied accurately. The margins are sealed, and there is no premature contact.",
-   "ask": "What is the most likely cause?",
-   "options": [
-    {
-     "text": "Marginal leakage caused by moisture during bonding",
-     "why": "Leakage is a real cause in other cases, but a rubber dam was used and the margins are sealed."
-    },
-    {
-     "text": "Cusp deflection from polymerization shrinkage stress",
-     "why": "Excessive polymerization shrinkage stress deflects the cusps. This is described especially in MOD cavities in upper premolars."
-    },
-    {
-     "text": "Occlusal interference from a restoration that is too high",
-     "why": "This is also a real cause, but the case says there is no premature contact."
-    },
-    {
-     "text": "The use of self-etch instead of etch-and-rinse adhesive",
-     "why": "The adhesive strategy does not influence hypersensitivity if each type is applied accurately, as it was here."
-    }
-   ],
-   "parts": [
-    {
-     "q": "What is the cause, and which details point to it?",
-     "a": "Cusp deflection from excessive polymerization shrinkage stress. The clue is an MOD cavity in an upper premolar, with every other cause excluded."
-    },
-    {
-     "q": "A colleague blames the self-etch adhesive. What do you say?",
-     "a": "Etch-and-rinse or self-etch does not influence post-operative hypersensitivity in posterior composites, if each is applied accurately."
-    },
-    {
-     "q": "What other causes would you check in a similar case?",
-     "a": "Marginal leakage from improper bonding, thin remaining dentin in deep cavities, premature contacts, and heat from the light-curing device."
-    }
-   ],
-   "memory": {
-    "hook": "MOD in an upper premolar: the composite shrinks, and the cusps bend.",
-    "also": [
-     [
-      "Self-etch or etch-and-rinse",
-      "No difference if applied accurately"
-     ],
-     [
-      "Pain after a high filling",
-      "Adjust the occlusion"
-     ],
-     [
-      "Deep cavity",
-      "Thin dentin, shrinkage stress, curing heat"
-     ],
-     [
-      "Very deep cavity, free monomers (HEMA, Bis-GMA)",
-      "Cytotoxic pulp reaction, remove and replace"
-     ]
-    ]
-   },
-   "answer": 1,
-   "related": [
-    15,
-    19
-   ],
-   "sources": [
-    {
-     "image": "assets/img/sources/q20.webp",
-     "width": 1406,
-     "height": 531,
-     "quote": "2. Increased incidence of polymerization shrinkage and shrinkage stress Especially in deep cavities Due to a. Increased polymerization shrinkage and stresses. b. Reduced thickness of the remaining dentin bridge where dentin tubular number and permeability increase. 3. Cusp deflection due to excessive polymerization shrinkage stresses especially in MOD cavities in upper premolars.",
-     "lecture": "Failure of Restorations, Part 2",
-     "page": "Page 3 of the PDF (printed as page 2)",
-     "lines": "Lines 24 to 30"
-    },
-    {
-     "image": "assets/img/sources/q20-2.webp",
-     "width": 1406,
-     "height": 495,
-     "quote": "4. Presence of premature contacts and occlusal interferences. 5. Heat generated from light cure devices especially in deep cavities N.B. The adhesive strategy type either Etch and Rinse or Self Etch does not influence the incidence postoperative hypersensitivity in posterior resin composite restorations if each one of them is applied accurately.",
-     "lecture": "Failure of Restorations, Part 2",
-     "page": "Page 4 of the PDF (printed as page 3)",
-     "lines": "Lines 1 to 6"
-    }
-   ]
-  },
-  {
-   "id": 21,
-   "lecture": "failure-2",
-   "level": "hard",
-   "topic": "Recurrent caries",
-   "case": "A 50-year-old man with poor oral hygiene has recurrent caries around a Class II composite for the second time. Both composites were placed with good isolation. An amalgam of the same age in the next molar has no caries. He asks you why.",
-   "ask": "Which explanation is correct?",
-   "options": [
-    {
-     "text": "Composite corrodes along its margin, while amalgam bonds to the tooth",
-     "why": "This is reversed. Corrosion belongs to amalgam, and amalgam does not bond to the tooth."
-    },
-    {
-     "text": "Composite collects less plaque, while amalgam releases calcium and phosphate",
-     "why": "Composite collects more plaque. Calcium and phosphate are added to new bioactive composites, not to amalgam."
-    },
-    {
-     "text": "Composite conducts heat to the pulp, while amalgam buffers the acid of plaque",
-     "why": "Heat conduction is described for metallic restorations, and amalgam is not described as an acid buffer."
-    },
-    {
-     "text": "Composite shrinks and cannot fight bacteria, while amalgam seals its own margin",
-     "why": "Composite shrinks, collects more plaque and has no antibacterial or buffering effect. Corrosion products close the gap around amalgam over time."
-    }
-   ],
-   "parts": [
-    {
-     "q": "Give the material-related reasons for recurrent caries around composite.",
-     "a": "Polymerization shrinkage with microleakage, higher plaque accumulation, release of compounds that stimulate bacterial growth, and lack of antibacterial and acid-buffering effects."
-    },
-    {
-     "q": "Why is the amalgam protected?",
-     "a": "Its corrosion products fill the microscopic gaps at the interface, which reduces microleakage and recurrent caries."
-    },
-    {
-     "q": "What will you do for this patient, apart from the restoration?",
-     "a": "Control his caries risk, which is the most detrimental factor: oral hygiene and diet education, proper isolation and bonding, consider a bioactive composite, and monitor him regularly."
-    }
-   ],
-   "memory": {
-    "hook": "Amalgam rusts its gap shut. Composite shrinks its gap open.",
-    "also": [
-     [
-      "High caries risk, composite or amalgam?",
-      "Composite has more recurrent caries"
-     ],
-     [
-      "Most detrimental factor in recurrence",
-      "The patient’s caries risk"
-     ],
-     [
-      "Bioactive composite contains",
-      "Calcium, phosphate, chlorhexidine or silver nanoparticles"
-     ],
-     [
-      "Gap closes with time",
-      "Amalgam, by corrosion products"
-     ]
-    ]
-   },
-   "answer": 3,
-   "related": [
-    2,
     27
    ],
    "sources": [
     {
-     "image": "assets/img/sources/q21.webp",
-     "width": 1406,
-     "height": 718,
-     "quote": "Resin-based composites are more susceptible to recurrent caries than amalgam restorations especially in high-caries-risk patients. This is due to material-inherent properties such as a. Polymerization shrinkage and subsequent microleakage, b. Higher plaque accumulation, c. Release of bacterial growth-stimulating compounds. d. Lack of antibacterial and acid-buffering effects.",
-     "lecture": "Failure of Restorations, Part 2",
-     "page": "Page 4 of the PDF (printed as page 3)",
-     "lines": "Lines 12 to 18"
+     "image": "assets/img/sources/q11.webp",
+     "width": 747,
+     "height": 567,
+     "quote": "1. Defective area re-prepared as if it is a small restoration 2. Appropriate depth and retention features should be prepared within the existing amalgam restoration. 3. If necessary, a matrix should be placed. 4. New mix of amalgam is condensed directly into the defect.",
+     "lecture": "Repair versus Replacement, Part 2",
+     "page": "Page 2",
+     "lines": "Lines 2 to 9, left side of the table"
     },
     {
-     "image": "assets/img/sources/q21-2.webp",
+     "image": "assets/img/sources/q11-2.webp",
+     "width": 1331,
+     "height": 1077,
+     "quote": "2.Voids The presence of voids in amalgam restoration produces a decrease in density and strength of amalgam accelerating its fracture by stress concentration. Voids may be resulted from: a. Inadequate condensation force. b. Too dry amalgam mix. c. Moisture contamination of zinc containing amalgam. d. Corrosion d. Excessive burnishing of amalgam at margins.",
+     "lecture": "Failure of Restorations, Part 1",
+     "page": "Page 7 of the PDF (printed as page 6)",
+     "lines": "Lines 12 to 19 and 25"
+    },
+    {
+     "image": "assets/img/sources/q11-3.webp",
      "width": 1406,
      "height": 550,
      "quote": "Amalgam restorations have a unique characteristic. Their adaptation can increase over time due to the formation of corrosion products, typically oxides of the metals in the amalgam, which can fill in the microscopic gaps and irregularities in the tooth restoration interface. This feature helps to seal the restoration more effectively, reducing microleakage and the risk of recurrent caries.",
@@ -1790,623 +1146,1073 @@ window.EXAM = {
    ]
   },
   {
-   "id": 22,
-   "lecture": "failure-2",
+   "id": 12,
+   "lecture": "failure-1",
    "level": "hard",
-   "topic": "Discoloration of composite",
-   "case": "While you polish a Class I composite, the disc becomes very hot. A white line appears along the margin. The patient returns a year later, and the same line is now brown. There is no caries and no sensitivity.",
-   "ask": "What explains the change, and what is the treatment?",
+   "topic": "Isthmus fracture of amalgam",
+   "case": "Two Class II amalgams break at the isthmus. Y was placed this morning in a well-designed cavity, and the patient bit on hard bread an hour later. Z was placed two years ago. When you remove it, you find old caries under the gingival seat.",
+   "ask": "How do the two treatments differ?",
    "options": [
     {
-     "text": "The resin changed color under long UV exposure: replace the restoration",
-     "why": "This is bulk discoloration, which affects the whole restoration and not only the margin."
+     "text": "Y: widen the isthmus before refilling, and allow biting. Z: remove the caries first, then refill.",
+     "why": "Z is right. Y’s cavity was well designed, so widening it wastes sound tooth."
     },
     {
-     "text": "The surface stayed soft from air-inhibited curing: finish and polish the whole surface",
-     "why": "Soft spots cause surface discoloration. This stain is a line at the margin."
+     "text": "Y: refill the same cavity, and no biting before it sets. Z: refill the same cavity, and lower the bite.",
+     "why": "Y is right. In Z, the caries at the seat would stay, and so would the cause."
     },
     {
-     "text": "The bond leaked from the first day, and stain entered: replace the restoration",
-     "why": "Leakage gives a brown or orange margin, but it does not start as a white line right after finishing."
+     "text": "Y: wait for the pieces to seal by corrosion. Z: remove the caries first, then refill.",
+     "why": "Z is right. Corrosion products fill microscopic gaps, not a fracture."
     },
     {
-     "text": "Enamel cracks trapped polishing debris, then broke and stained: seal the margin",
-     "why": "Excessive polishing heat causes thin enamel cracks. They trap debris and look white, then break and turn brown. The margin can be sealed."
+     "text": "Y: refill the same cavity, and no biting before it sets. Z: remove the caries first, then refill.",
+     "why": "The cause is found and corrected first. In Y, it was forceful biting before sufficient setting. In Z, the caries left the amalgam without support."
     }
    ],
    "parts": [
     {
-     "q": "What was the white line?",
-     "a": "Thin enamel cracks at the margin that trapped polishing debris."
+     "q": "Why does caries at the gingival seat break the isthmus?",
+     "a": "The proximal part of the amalgam loses its support, so stress concentrates at the junction with the occlusal part."
     },
     {
-     "q": "What caused it here, and what else can cause it?",
-     "a": "Excessive heat from polishing. Other causes are polymerization shrinkage stress and very thin margins."
+     "q": "Name the signs of an isthmus fracture.",
+     "a": "Sensitivity, a rocking fragment with gingival bleeding, food impaction and recurrent caries."
     },
     {
-     "q": "Why did it turn brown, and how do you manage it?",
-     "a": "The cracks eventually break and take up stain. Prevention comes first, and the margin can be sealed."
+     "q": "What does the decision tree say about a bulk fracture?",
+     "a": "Diagnose the cause. If the fracture is small, repair. If it is not small, replace."
+    },
+    {
+     "q": "Z’s cavity is now very large. What should you consider?",
+     "a": "An indirect restoration."
     }
    ],
    "memory": {
-    "hook": "White first, then brown: a crack. Brown from the start: a leak.",
+    "hook": "A broken amalgam always answers one question first: why?",
     "also": [
      [
-      "White line right after finishing",
-      "Enamel cracks, from heat, shrinkage or thin margins"
+      "Broken within hours",
+      "Biting before setting"
      ],
      [
-      "Brown or orange margin",
-      "Marginal leakage, seal or replace"
+      "Caries under the seat",
+      "No support, remove it first"
      ],
      [
-      "Stain on the surface only",
-      "Polish or resurface"
+      "Most common site of amalgam fracture",
+      "The isthmus"
      ],
      [
-      "Color changed all through",
-      "Bulk discoloration, replace"
+      "Large failed amalgam",
+      "Consider an indirect restoration"
      ]
     ]
    },
    "answer": 3,
    "related": [
-    23,
-    20
+    14,
+    11
    ],
    "sources": [
     {
-     "image": "assets/img/sources/q22.webp",
-     "width": 1538,
-     "height": 941,
-     "quote": "White line appears at the junction between the resin composite and tooth structure after finishing. Causes Thin enamel cracks which trap polishing debris at the marginal area. These cracks will eventually break and turn brown over time. • Due to: 1.Excessive heat from polishing 2.Polymerization shrinkage stresses of the composite or the adhesive. 3. Very thin margins Treatment by Prevention first or Margin sealing.",
-     "lecture": "Failure of Restorations, Part 2",
-     "page": "Page 6 of the PDF (printed as page 5)",
-     "lines": "Lines 14 to 23"
+     "image": "assets/img/sources/q12.webp",
+     "width": 1416,
+     "height": 1528,
+     "quote": "Isthmus Fracture Fracture at the junction between the occlusal, and the auxiliary portion (proximal, buccal, or lingual) of the compound restorations is the most commonly observed site for amalgam fracture. d. Residual caries at the gingival seat leading to lack of support to amalgam proximally. 6. Forceful biting on amalgam before sufficient setting or sudden biting on a hard object Treatment: 1. Search for the cause of fracture.",
+     "lecture": "Failure of Restorations, Part 1",
+     "page": "Page 8 of the PDF (printed as page 7)",
+     "lines": "Lines 7 to 9 and 22 and 27 to 29"
+    },
+    {
+     "image": "assets/img/sources/q12-2.webp",
+     "width": 1405,
+     "height": 441,
+     "quote": "7. Consider the need for indirect restoration if a failed large amalgam restoration.",
+     "lecture": "Failure of Restorations, Part 1",
+     "page": "Page 9 of the PDF (printed as page 8)",
+     "lines": "Line 5"
+    },
+    {
+     "image": "assets/img/sources/q12-3.webp",
+     "width": 1137,
+     "height": 221,
+     "quote": "Figure 7",
+     "lecture": "Repair versus Replacement, Part 2",
+     "page": "Page 6",
+     "lines": "Figure 7"
     }
    ]
   },
   {
-   "id": 23,
-   "lecture": "failure-2",
-   "level": "medium",
-   "topic": "Discoloration of composite",
-   "case": "A 60-year-old woman has an old composite (peroxide-amine-cured resin) on an upper incisor, placed many years ago. It is now dark yellow through its whole thickness. Finishing and polishing made no difference. The margins are sound, and there is no caries.",
-   "ask": "What is the diagnosis, and what is the treatment?",
+   "id": 13,
+   "lecture": "failure-1",
+   "level": "hard",
+   "topic": "Dislodged amalgam and choice of material",
+   "case": "A small Class II amalgam falls out in one piece. The cavity is shallow, its buccal and lingual walls diverge, and there is no caries. The patient is 30, with a low caries risk and excellent hygiene, and a rubber dam can be placed. He asks for the option that removes the least tooth.",
+   "ask": "What do you recommend?",
    "options": [
     {
-     "text": "Bulk discoloration: replace the restoration",
-     "why": "The color changed through the whole thickness, and polishing did not help. Bulk discoloration is treated by replacement."
+     "text": "Bonded composite, because bonding reduces the need for retentive cutting",
+     "why": "The amalgam failed because the cavity had no retention. Bonding gives a micromechanical attachment, so little or no extra cutting is needed."
     },
     {
-     "text": "Shade mismatch: add a surface layer of composite",
-     "why": "A mismatch is present from the first day. Here the color changed over many years."
+     "text": "New amalgam in the same cavity, because the old one simply wore out",
+     "why": "The walls still diverge, so the retention is still inadequate. The new amalgam would be lost as well."
     },
     {
-     "text": "Marginal discoloration: seal the margins with resin",
-     "why": "The margins are sound, and the stain is not limited to them."
+     "text": "New amalgam in a deeper cavity, because amalgam needs undercuts",
+     "why": "This could work, but it removes sound tooth, which is what he wants to avoid."
     },
     {
-     "text": "Surface discoloration: polish it with finer discs",
-     "why": "Surface stains improve with polishing. This one did not, so it is not on the surface."
+     "text": "High-viscosity glass ionomer, because it is permanent in every class",
+     "why": "In Class II it is better considered temporary, because it fractures and chips."
     }
    ],
    "parts": [
     {
-     "q": "What is the diagnosis, and why is it not a surface stain?",
-     "a": "Bulk discoloration. The whole thickness is dark, and finishing and polishing made no difference."
+     "q": "What type of failure is this, and what caused it?",
+     "a": "Dislodgement, a mechanical failure. The retention was inadequate because the walls diverge and the cavity is shallow."
     },
     {
-     "q": "What caused it?",
-     "a": "A chemical shift in peroxide-amine-cured resin with long exposure to UV light. Porosity and trapped air voids can also cause bulk discoloration."
+     "q": "Why does composite need less cutting than amalgam?",
+     "a": "Amalgam needs macromechanical retention. Bonding offers a micromechanical attachment, which minimizes cutting for retentive features."
     },
     {
-     "q": "What is the treatment for each type of discoloration?",
-     "a": "Surface: finishing and polishing, or resurfacing. Marginal: margin sealing or replacement, depending on severity. Bulk: replacement."
+     "q": "Which conditions in this patient favor composite?",
+     "a": "A low caries risk, good hygiene, and isolation with a rubber dam. In a high-risk patient, recurrent caries would be a greater concern."
     }
    ],
    "memory": {
-    "hook": "Polishing cleans the skin only. Dark all the way through means replace.",
+    "hook": "Amalgam holds by shape. Composite holds by bond.",
     "also": [
      [
-      "Whole thickness, old peroxide-amine-cured resin",
-      "Bulk discoloration, replace"
+      "Amalgam lost in one piece",
+      "Look for poor retention"
      ],
      [
-      "Rough surface, soft spots",
-      "Surface discoloration, polish"
+      "Diverging walls",
+      "Inadequate retention for amalgam"
      ],
      [
-      "Line along the margin",
-      "Marginal discoloration, seal"
+      "Low risk, dry field, least cutting",
+      "Bonded composite"
      ],
      [
-      "Wrong color from the first day",
-      "Shade mismatch, resurface with another shade"
+      "High caries risk",
+      "Think twice about composite"
      ]
     ]
    },
    "answer": 0,
    "related": [
-    22,
-    45
+    4,
+    1
    ],
    "sources": [
     {
-     "image": "assets/img/sources/q23.webp",
+     "image": "assets/img/sources/q13.webp",
      "width": 1405,
-     "height": 279,
-     "quote": "4)Bulk Discoloration • Chemical shift in peroxide-amine-cured resins on long exposure to UV light.",
-     "lecture": "Failure of Restorations, Part 2",
-     "page": "Page 6 of the PDF (printed as page 5)",
-     "lines": "Lines 29 to 30"
+     "height": 602,
+     "quote": "3) Dislodgement of the Restoration: Total loss of the restoration Clinical picture: Totally dislodged restoration or it may show rocking if entrapped inside the tooth. Causes: a. Inadequacy of retention mechanism.",
+     "lecture": "Failure of Restorations, Part 1",
+     "page": "Page 9 of the PDF (printed as page 8)",
+     "lines": "Lines 23 to 28"
     },
     {
-     "image": "assets/img/sources/q23-2.webp",
-     "width": 1410,
-     "height": 443,
-     "quote": "• Excessive porosity and trapped air voids with resulting \"spongy spots\" cause unfavorable changes of optical characteristics. • Not commonly present now. • Treatment by Replacement.",
-     "lecture": "Failure of Restorations, Part 2",
-     "page": "Page 7 of the PDF (printed as page 6)",
-     "lines": "Lines 1 to 4"
-    }
-   ]
-  },
-  {
-   "id": 24,
-   "lecture": "failure-2",
-   "level": "hard",
-   "topic": "Failure of indirect restorations",
-   "case": "A ceramic onlay on a lower molar fractures through the covered cusp after six months. The onlay was only 1 mm thick there. The preparation has sharp internal line angles and a beveled occlusal margin. There is no caries, and the tooth can be restored.",
-   "ask": "Which changes are needed in the new preparation?",
-   "options": [
-    {
-     "text": "Rounded line angles, at least 2 mm thickness, and beveled margins",
-     "why": "The first two are right, but beveled margins cause marginal breakdown in indirect restorations."
-    },
-    {
-     "text": "The same preparation and thickness, with a stronger resin cement for support",
-     "why": "A stronger cement does not correct the thin ceramic or the sharp angles, which are the causes."
-    },
-    {
-     "text": "Rounded line angles, at least 2 mm thickness, and butt joint margins",
-     "why": "All three errors are corrected. Rounding and thickness prevent bulk fracture, and butt joints prevent marginal chipping."
-    },
-    {
-     "text": "Sharp line angles, 1.5 mm thickness, and butt joint margins",
-     "why": "All line angles should be rounded, and 1.5 mm is still below the minimum of 2 mm."
-    }
-   ],
-   "parts": [
-    {
-     "q": "Why did the onlay fracture?",
-     "a": "Its thickness was inappropriate, and the line angles were not rounded. Bulk fracture usually occurs in areas of cuspal coverage, and at the isthmus near the marginal ridge."
-    },
-    {
-     "q": "How will you correct the preparation?",
-     "a": "Round all the line angles, reduce the cusp to allow at least 2 mm of material, and make butt joint margins."
-    },
-    {
-     "q": "Fracture is not the main way partial ceramic restorations fail. What is?",
-     "a": "Loss of retention. Indirect resin composite, in contrast, fails mainly by secondary caries and fracture."
-    }
-   ],
-   "memory": {
-    "hook": "Ceramic likes it thick, round and square-edged: 2 mm, round angles, butt joint.",
-    "also": [
-     [
-      "Ceramic onlay came off in one piece",
-      "Loss of retention, its main way to fail"
-     ],
-     [
-      "Broken over a cusp or at the isthmus",
-      "Bulk fracture, too thin or sharp angles"
-     ],
-     [
-      "Beveled margin",
-      "Marginal breakdown"
-     ],
-     [
-      "Indirect composite",
-      "Secondary caries and fracture"
-     ]
-    ]
-   },
-   "answer": 2,
-   "related": [
-    14,
-    33
-   ],
-   "sources": [
-    {
-     "image": "assets/img/sources/q24.webp",
-     "width": 1410,
-     "height": 1007,
-     "quote": "1. Poor marginal fit. 2. Beveling of occlusal or gingival margin 3. Wear of resin cement. Treatment: I. Create a butt joint in all margins •Usually in: Areas of cuspal coverage & Isthmus adjacent to marginal ridges. •Causes: • Inappropriate thickness of the restoration. •Insufficient support of the restoration by tooth structure. •Treatment: •Proper cavity designs such that all line angles are rounded; to and proper cusp reduction to allow for sufficient thickness of the material a minimum of 2 mm.",
-     "lecture": "Failure of Restorations, Part 2",
-     "page": "Page 7 of the PDF (printed as page 6)",
-     "lines": "Lines 15 to 19 and 23 to 29"
-    }
-   ]
-  },
-  {
-   "id": 25,
-   "lecture": "failure-2",
-   "level": "hard",
-   "topic": "Glass ionomer restorations",
-   "case": "A 72-year-old man with a dry mouth and a high caries risk needs two Class V root restorations and one Class II restoration in a molar. The dentist plans high-viscosity glass ionomer for all three teeth, as permanent restorations.",
-   "ask": "How would you judge this plan?",
-   "options": [
-    {
-     "text": "Good for all three teeth, because he has a high caries risk",
-     "why": "High caries risk supports glass ionomer, but it does not remove the risk of fracture in a Class II."
-    },
-    {
-     "text": "Good for the Class II, but only temporary for the Class V lesions",
-     "why": "This is reversed. The Class II is where it fractures and chips."
-    },
-    {
-     "text": "Good for the Class V lesions, but only temporary for the Class II",
-     "why": "High-viscosity glass ionomer performs well in Class I, III and V, especially with high caries risk. In Class II it is better considered temporary."
-    },
-    {
-     "text": "Wrong for all three teeth, because glass ionomer is brittle",
-     "why": "It is brittle, but the high-viscosity type performs well as a permanent restoration in Class I, III and V."
-    }
-   ],
-   "parts": [
-    {
-     "q": "Why is glass ionomer a good choice for his root lesions?",
-     "a": "High-viscosity glass ionomer performs well as a permanent restoration in Class I, III and V, especially for patients with high caries risk."
-    },
-    {
-     "q": "Why is it a problem in the Class II cavity?",
-     "a": "It is relatively brittle with low flexural strength, so it is prone to fracture and chipping. In Class II it often needs repair or replacement over time."
-    },
-    {
-     "q": "What precaution is needed during placement?",
-     "a": "Protect it from moisture changes during the initial setting phase, because it is highly sensitive to them."
-    }
-   ],
-   "memory": {
-    "hook": "It is called GLASS ionomer, and glass breaks in Class II.",
-    "also": [
-     [
-      "High caries risk, Class I, III or V",
-      "High-viscosity glass ionomer can be permanent"
-     ],
-     [
-      "Class II",
-      "Temporary"
-     ],
-     [
-      "Main reason for failure in posterior teeth",
-      "Bulk and marginal fracture"
-     ],
-     [
-      "Early setting phase",
-      "Very sensitive to moisture"
-     ]
-    ]
-   },
-   "answer": 2,
-   "related": [
-    9,
-    21
-   ],
-   "sources": [
-    {
-     "image": "assets/img/sources/q25.webp",
+     "image": "assets/img/sources/q13-2.webp",
      "width": 1406,
-     "height": 771,
-     "quote": "The material is relatively brittle with low flexural strength, making it prone to fractures and chipping, particularly in Class II restorations. While high-viscosity glass ionomers can perform well as permanent restorations in Class I, III, and V cavities, especially for patients with high caries risk, their use in Class II cases is better considered temporary, as they often require repair or replacement over time.  Bulk and marginal fractures are the main reason for failure of glass ionomer restorations in posterior teeth.",
-     "lecture": "Failure of Restorations, Part 2",
-     "page": "Page 8 of the PDF (printed as page 7)",
-     "lines": "Lines 4 to 10"
+     "height": 344,
+     "quote": "Treatment: Evaluation of the retention and available tooth structure followed by replacing of the restoration by a different suitable restoration.",
+     "lecture": "Failure of Restorations, Part 1",
+     "page": "Page 10 of the PDF (printed as page 9)",
+     "lines": "Lines 2 to 3"
+    },
+    {
+     "image": "assets/img/sources/q13-3.webp",
+     "width": 1209,
+     "height": 212,
+     "quote": "▪ The retention was mainly macromechanical in Black’s cavities, as bondodontics was not yet developed at that time. Nowadays, bonding",
+     "lecture": "Conservative Approach",
+     "page": "Page 15",
+     "lines": "Lines 37 to 38"
+    },
+    {
+     "image": "assets/img/sources/q13-4.webp",
+     "width": 1209,
+     "height": 220,
+     "quote": "offers a micromechanical level of attachment to tooth structure thus minimizing the need for cutting to create retentive features.",
+     "lecture": "Conservative Approach",
+     "page": "Page 16",
+     "lines": "Lines 1 to 2"
     }
    ]
   },
   {
-   "id": 26,
-   "lecture": "repair-1",
-   "level": "medium",
-   "topic": "Repair or replace",
-   "case": "A 39-year-old man attends every six months and has a low caries risk. One of his posterior amalgams has a 0.25 mm marginal defect. There is no caries and no pain. He read online that old amalgams must always be changed.",
-   "ask": "What is the most appropriate management?",
+   "id": 14,
+   "lecture": "failure-2",
+   "level": "hard",
+   "topic": "Bulk fracture of composite",
+   "case": "Two large posterior composites break in bulk. In Y, the inside is soft and full of small voids. The bite is even, and the patient does not grind. In Z, the composite is dense and hard, and articulating paper shows a heavy premature contact on it.",
+   "ask": "What is the main cause in each tooth, and what do you correct?",
    "options": [
     {
-     "text": "Replace the amalgam with a composite restoration",
-     "why": "Replacement is the last option. It removes more tooth structure and costs at least as much as the first restoration."
+     "text": "Y: excessive stress, correct the contact. Z: weak material, correct the placement and curing.",
+     "why": "This is reversed. Y has an even bite, and Z’s composite is dense and hard."
     },
     {
-     "text": "Monitor the restoration at his regular visits",
-     "why": "A very minor flaw in a low caries risk patient needs only scheduled assessment. This is the lecture’s own example."
+     "text": "Y: wear with age, correct nothing. Z: excessive stress, correct the contact.",
+     "why": "Z is right. Soft composite with voids points to a problem during placement, not to age."
     },
     {
-     "text": "Replace the amalgam with a new amalgam restoration",
-     "why": "The restoration is still working. Replacing it would only make the cavity larger."
+     "text": "Y: weak material, correct the placement and curing. Z: excessive stress, correct the contact.",
+     "why": "Voids and inadequate curing lower the flexure strength. A premature contact causes excessive flexure stress."
     },
     {
-     "text": "Cut out the margin and repair it with new amalgam",
-     "why": "Repair is for a defective or fractured part. This defect is too small to need cutting."
+     "text": "Y: weak material, correct the placement and curing. Z: weak material, use amalgam next time.",
+     "why": "Y is right. Z’s material is sound, so any restoration would suffer under the same contact."
     }
    ],
    "parts": [
     {
-     "q": "How would you manage this restoration, and why?",
-     "a": "Monitoring. The flaw is very minor, there is no caries, his risk is low, and he attends regularly."
+     "q": "Which factors lower the flexure strength of composite?",
+     "a": "Inadequate conversion from improper curing, moisture contamination, internal voids and low filler content."
     },
     {
-     "q": "List the five treatment options for a failed restoration, from least to most invasive.",
-     "a": "Monitoring, refurbishment, sealing, repair, replacement."
+     "q": "Which factors increase the stress?",
+     "a": "Inadequate retention, premature contact, structural or surface discontinuities, and excessive functional forces."
     },
     {
-     "q": "What do you tell him about changing old amalgams?",
-     "a": "Replacement weakens the tooth, may irritate the pulp and gum, and costs at least as much as the first restoration. It is done only when there is a reason."
+     "q": "How do you treat a bulk fracture?",
+     "a": "Find and correct the cause first. Repair a small fracture, and replace the restoration if the fracture is extensive."
+    },
+    {
+     "q": "What can strengthen a composite in a high-stress area?",
+     "a": "Fiber reinforcement."
+    },
+    {
+     "q": "In another tooth, only a small piece chips off a beveled occlusal margin. What are the causes, and what do you do?",
+     "a": "A bevel in a stress area, thin flashes, inadequate finishing or curing, contamination, or a one-step self-etch system. Repair it whenever possible."
     }
    ],
    "memory": {
-    "hook": "“My Restoration Should Really Remain”: Monitor, Refurbish, Seal, Repair, Replace.",
+    "hook": "Look inside the piece, then look at the bite: weak material or strong force.",
     "also": [
      [
-      "Tiny defect, low risk, regular visits",
-      "Monitor"
+      "Soft, full of voids",
+      "Low flexure strength"
      ],
      [
-      "Rough edge or lost shine",
-      "Refurbish"
+      "Dense, but a high contact",
+      "Excessive stress"
      ],
      [
-      "Small gap without caries",
-      "Seal with resin"
-     ],
-     [
-      "One defective part, the rest is sound",
+      "Small fracture",
       "Repair"
      ],
      [
-      "Last resort",
-      "Replace"
+      "High-stress area",
+      "Fiber reinforcement"
      ]
     ]
    },
-   "answer": 1,
+   "answer": 2,
    "related": [
-    27,
+    57,
     12
    ],
    "sources": [
     {
-     "image": "assets/img/sources/q26.webp",
+     "image": "assets/img/sources/q14.webp",
+     "width": 1413,
+     "height": 701,
+     "quote": "1. limitations of the materials’ mechanical properties, cavity configuration, and a patient's occlusion. 2. Excessive flexure stresses (Inadequate retention/ premature contact/presence of structural or surface discontinuities/excessive functional forces). 3. Low flexure strength (inadequate degree of conversion from improper light curing- moisture contamination-internal voids- low filler content) Treatment: 1. Repair small fractures or replace the restoration if extensive. 2. Fiber reinforcement may be used in high stress-bearing areas.",
+     "lecture": "Failure of Restorations, Part 2",
+     "page": "Page 2 of the PDF (printed as page 1)",
+     "lines": "Lines 19 to 25"
+    },
+    {
+     "image": "assets/img/sources/q14-2.webp",
+     "width": 1413,
+     "height": 227,
+     "quote": "Causes: 1. Beveling of the cavo-surface angle in stress areas.",
+     "lecture": "Failure of Restorations, Part 2",
+     "page": "Page 2 of the PDF (printed as page 1)",
+     "lines": "Line 30"
+    },
+    {
+     "image": "assets/img/sources/q14-3.webp",
+     "width": 1406,
+     "height": 387,
+     "quote": "2. Presence of very thin flashes. 3. Inadequate finishing. 4. Inadequate curing. 5. Contamination with fluids. 6. Restorations bonded with one step self-etch systems Treatment: Repair whenever possible",
+     "lecture": "Failure of Restorations, Part 2",
+     "page": "Page 3 of the PDF (printed as page 2)",
+     "lines": "Lines 1 to 3"
+    },
+    {
+     "image": "assets/img/sources/q14-4.webp",
      "width": 1462,
-     "height": 562,
-     "quote": "1. Monitoring: involves scheduled assessment to observe the condition of a failing restoration with very minor flaw without immediate intervention e.g., 0.25 mm marginal defect of a posterior amalgam restoration in a low caries risk patient.",
-     "lecture": "Repair versus Replacement, Part 1",
-     "page": "Page 3",
-     "lines": "Lines 18 to 20"
-    }
-   ]
-  },
-  {
-   "id": 27,
-   "lecture": "repair-1",
-   "level": "hard",
-   "topic": "Repair or replace",
-   "case": "A 32-year-old woman has good oral hygiene, a low caries risk and regular visits. Her four-year-old occlusal composite has localized secondary caries at one margin. It is shallow and easy to reach. The rest of the restoration is sound, and the tooth has no symptoms.",
-   "ask": "What is the best management?",
-   "options": [
-    {
-     "text": "Replace the whole restoration, because the caries came back",
-     "why": "Recurrent caries is on the list for replacement, but accessible caries without deep undermining is an indication for repair."
-    },
-    {
-     "text": "Remove the caries completely, and repair that part only",
-     "why": "Localized occlusal secondary caries has easy access, so it is repaired after complete caries removal. The patient also fits the criteria for repair."
-    },
-    {
-     "text": "Refurbish the margin by finishing and polishing it well",
-     "why": "Polishing improves a surface defect. It does not remove caries."
-    },
-    {
-     "text": "Seal the margin with a resin sealant, and monitor the tooth",
-     "why": "Sealing is only for small non-carious gaps. Here there is caries."
-    }
-   ],
-   "parts": [
-    {
-     "q": "Repair or replace? Justify your decision from the tooth.",
-     "a": "Repair. The caries is localized, occlusal and easy to access, it does not undermine deeply, the rest of the restoration is sound, and there are no symptoms."
-    },
-    {
-     "q": "Justify it from the patient.",
-     "a": "She has good oral hygiene, a low caries risk and attends regularly. These are the patients recommended for repair."
-    },
-    {
-     "q": "What are the advantages of repair over replacement?",
-     "a": "It conserves tooth structure, increases the life of the restoration at low cost, saves time, money and effort, and the technique is simple."
-    }
-   ],
-   "memory": {
-    "hook": "Easy to reach, shallow, and the rest is sound: patch it, do not scrap it.",
-    "also": [
-     [
-      "Localized, accessible caries",
-      "Remove the caries and repair"
-     ],
-     [
-      "Deep undermining or no access",
-      "Replace"
-     ],
-     [
-      "Gap without caries",
-      "Seal"
-     ],
-     [
-      "Symptoms or lost retention",
-      "Replace"
-     ]
-    ]
-   },
-   "answer": 1,
-   "related": [
-    28,
-    26
-   ],
-   "sources": [
-    {
-     "image": "assets/img/sources/q27.webp",
-     "width": 1462,
-     "height": 476,
-     "quote": "d. Occlusal localized secondary caries →easy access →repair after complete removal of caries.",
+     "height": 618,
+     "quote": "3) Bulk fracture: It is very important to know the reason for the fracture. The cause must be corrected first before replacement.",
      "lecture": "Repair versus Replacement, Part 1",
      "page": "Page 5",
-     "lines": "Line 8"
-    },
-    {
-     "image": "assets/img/sources/q27-2.webp",
-     "width": 1462,
-     "height": 928,
-     "quote": "General indications of repair: 1. Isolated or localized defects and chippings. 2. Marginal breakdown of enamel or minor/localized cusp fracture. 3. If the rest of restoration was found to be clinically sound. 4. Accessible secondary caries without deep undermining. 5. Besides, the previous tooth-specific criteria, there are suggested patient-centered criteria when deciding on repair. Researchers recommend a careful selection of patients who have good oral hygiene, low to moderate caries risk, and attend on a regular basis.",
-     "lecture": "Repair versus Replacement, Part 1",
-     "page": "Page 4",
-     "lines": "Lines 6 to 13"
+     "lines": "Lines 13 to 15"
     }
    ]
   },
   {
-   "id": 28,
-   "lecture": "repair-1",
+   "id": 15,
+   "lecture": "failure-2",
    "level": "hard",
-   "topic": "Repair or replace",
-   "case": "A 45-year-old man has secondary caries in two teeth. In an upper lateral incisor there is a small lesion at the proximal margin of a composite, and you can reach it from the palatal side. In a lower molar there is cervical caries under the proximal part of a restoration, and you cannot reach it without removing the restoration.",
-   "ask": "What is the best plan?",
+   "topic": "Sensitivity after composite",
+   "case": "A dentist places two occlusal composites in one patient on the same day, with the same etch-and-rinse adhesive and the same careful technique. The tooth with the shallow cavity is comfortable. The tooth with the very deep cavity is sensitive to cold. The bite is correct in both. He decides to change to a self-etch adhesive.",
+   "ask": "What does the comparison show?",
    "options": [
     {
-     "text": "Repair the incisor from the palatal side, and replace the molar restoration",
-     "why": "Access decides. Anterior teeth can be reached from the buccal or palatal side, but cervical caries in posterior teeth has difficult proximal access."
+     "text": "The depth is the difference: thin remaining dentin and more shrinkage stress",
+     "why": "The adhesive and technique were the same. Deep cavities have more shrinkage stress and a thinner dentin bridge, with more permeable tubules."
     },
     {
-     "text": "Repair both restorations, because repair always conserves the most tooth structure",
-     "why": "The molar caries cannot be reached or fully removed through a repair, so disease would be left behind."
+     "text": "The adhesive is the difference: etch-and-rinse causes more sensitivity",
+     "why": "Both teeth had the same adhesive, and the strategy does not influence sensitivity when it is applied accurately."
     },
     {
-     "text": "Replace the incisor restoration, and repair the molar restoration",
-     "why": "This is reversed. The incisor has easy access, and the molar does not."
+     "text": "The bite is the difference: deep fillings always end in premature contacts",
+     "why": "The bite is correct in both teeth."
     },
     {
-     "text": "Replace both restorations, because both of them have secondary caries",
-     "why": "The incisor lesion is small and accessible. Replacement is needed there only if the caries is extensive."
+     "text": "The patient is the difference: some patients are sensitive to every composite",
+     "why": "It is the same patient, and the other tooth is comfortable."
     }
    ],
    "parts": [
     {
-     "q": "What will you do for the incisor, and when would you change your mind?",
-     "a": "Repair it through the palatal access after removing the caries. Replace it if the caries is extensive."
+     "q": "What happens to dentin when you cut deeper?",
+     "a": "The number of tubules and the permeability increase near the pulp. Removing only 1 micrometer of dentin exposes 30,000 to 70,000 tubules."
     },
     {
-     "q": "What will you do for the molar, and why?",
-     "a": "Replace the restoration. Cervical caries in molars and premolars has difficult access to the proximal area."
+     "q": "Which step of the procedure can also irritate a deep tooth?",
+     "a": "Light curing. The device generates heat, which matters especially in deep cavities."
     },
     {
-     "q": "How would you manage localized occlusal secondary caries?",
-     "a": "Repair after complete caries removal, because access is easy."
+     "q": "If the pain continues, how do you treat it?",
+     "a": "Find the cause accurately, remove any interferences, then replace the filling with proper bonding to enamel and dentin."
+    },
+    {
+     "q": "Name two other causes that you must exclude.",
+     "a": "Marginal leakage from improper bonding, and cusp deflection."
     }
    ],
    "memory": {
-    "hook": "Can you reach it? Repair. Cannot reach it? Replace.",
+    "hook": "Do not blame the bottle. Measure the depth.",
     "also": [
      [
-      "Cervical proximal caries, molar or premolar",
-      "Replace"
+      "Deep cavity, sensitive",
+      "Thin dentin, more stress"
      ],
      [
-      "Proximal caries, anterior tooth, small",
-      "Repair from the buccal or palatal side"
+      "Etch-and-rinse or self-etch",
+      "No difference if accurate"
      ],
      [
-      "Proximal caries, anterior tooth, extensive",
-      "Replace"
+      "Heat in a deep cavity",
+      "The curing light"
      ],
      [
-      "Localized occlusal caries",
-      "Repair"
-     ],
-     [
-      "Most common reason for replacement",
-      "Secondary caries"
+      "First step of treatment",
+      "Find the cause"
      ]
     ]
    },
    "answer": 0,
    "related": [
-    27,
-    29
+    8,
+    16
    ],
    "sources": [
     {
-     "image": "assets/img/sources/q28.webp",
+     "image": "assets/img/sources/q15.webp",
+     "width": 1406,
+     "height": 531,
+     "quote": "2. Increased incidence of polymerization shrinkage and shrinkage stress Especially in deep cavities Due to a. Increased polymerization shrinkage and stresses. b. Reduced thickness of the remaining dentin bridge where dentin tubular number and permeability increase.",
+     "lecture": "Failure of Restorations, Part 2",
+     "page": "Page 3 of the PDF (printed as page 2)",
+     "lines": "Lines 24 to 28"
+    },
+    {
+     "image": "assets/img/sources/q15-2.webp",
+     "width": 1406,
+     "height": 719,
+     "quote": "5. Heat generated from light cure devices especially in deep cavities The adhesive strategy type either Etch and Rinse or Self Etch does not influence the incidence postoperative hypersensitivity in posterior resin composite restorations if each one of them is applied accurately. a. Spot the cause accurately. b. Removal of any occlusal interferences. c. Replace with proper bonding and adhesion to enamel and dentin.",
+     "lecture": "Failure of Restorations, Part 2",
+     "page": "Page 4 of the PDF (printed as page 3)",
+     "lines": "Lines 2 and 4 to 6 and 8 to 10"
+    },
+    {
+     "image": "assets/img/sources/q15-3.webp",
+     "width": 1209,
+     "height": 440,
+     "quote": "• Removal of 1 micrometer of dentinal tissues leads to exposure of 30,000 to 70,000 dentinal tubules. This allows the opening of a large number of channels or pathways to the pulp tissues if not adequately obliterated by the restorative material.",
+     "lecture": "Conservative Approach",
+     "page": "Page 5",
+     "lines": "Lines 5 to 8"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "lecture": "failure-2",
+   "level": "hard",
+   "topic": "Pulp reaction under deep composite",
+   "case": "A 47-year-old woman had very deep caries in an upper molar, with a healthy pulp. The dentist kept the affected dentin on the floor, because it did not hold the caries dye, and placed composite directly on it. The field was dry, the margins are sealed, and the bite is correct. Two weeks later the tooth shows signs of pulp inflammation.",
+   "ask": "Which explanation and treatment fit best?",
+   "options": [
+    {
+     "text": "Free monomers irritated the pulp: remove the composite and replace it",
+     "why": "Residual Bis-GMA and HEMA can cause a cytotoxic pulp reaction, especially in very deep cavities. The treatment is removal and replacement."
+    },
+    {
+     "text": "Infected dentin was left behind: open the tooth and remove the whole floor",
+     "why": "Dentin that does not hold the dye is affected, not infected. Keeping it was right."
+    },
+    {
+     "text": "Leakage has reached the pulp: seal the margins again and review after a month",
+     "why": "The margins are already sealed. In a very deep cavity, think of the material on the floor."
+    },
+    {
+     "text": "The adhesive type was wrong: repeat the filling with a different strategy",
+     "why": "Etch-and-rinse or self-etch does not influence sensitivity if it is applied accurately."
+    }
+   ],
+   "parts": [
+    {
+     "q": "How do free monomers harm the pulp?",
+     "a": "They induce inflammation. Together with cytokines and cellular mediators, they can cause cytotoxicity."
+    },
+    {
+     "q": "What other source of irritating substances exists over time?",
+     "a": "Leachable substances from mechanical or chemical degradation of the composite."
+    },
+    {
+     "q": "Why is depth so important?",
+     "a": "The remaining dentin is thin, and the number and permeability of the tubules increase."
+    },
+    {
+     "q": "Would you cap the pulp now?",
+     "a": "Pulp capping requires a pulp without any sign of pulpitis or degeneration. This tooth now has signs of inflammation."
+    }
+   ],
+   "memory": {
+    "hook": "Very deep composite, angry pulp: think of free monomers.",
+    "also": [
+     [
+      "Pulp symptoms after a very deep composite",
+      "Cytotoxic reaction"
+     ],
+     [
+      "The two monomers",
+      "Bis-GMA and HEMA"
+     ],
+     [
+      "Treatment",
+      "Remove and replace"
+     ],
+     [
+      "Dentin that does not hold the dye",
+      "Affected, can stay"
+     ]
+    ]
+   },
+   "answer": 0,
+   "related": [
+    15,
+    66
+   ],
+   "sources": [
+    {
+     "image": "assets/img/sources/q16.webp",
+     "width": 1405,
+     "height": 711,
+     "quote": "4) Cyto-toxic pulp reactions Causes: -The residual free monomers (Bis-GMA), (HEMA) are known to induce inflammation. Their aggregation with the cytokines and cellular mediators can induce cytotoxicity. -Leachable substances generated by mechanical or chemical degradation over time. -Clinical picture: Symptoms of pulp inflammation especially appear in very deep cavities -Treatment: Removal and Replacement.",
+     "lecture": "Failure of Restorations, Part 2",
+     "page": "Page 5 of the PDF (printed as page 4)",
+     "lines": "Lines 18 to 24"
+    },
+    {
+     "image": "assets/img/sources/q16-2.webp",
+     "width": 1209,
+     "height": 725,
+     "quote": "▪ According to the conservative approach: it dictates a pulp capping procedure provided that the pulp does not show any clinical manifestation of pulpitis or degeneration. rinsed adequately. If a red stain remains after washing this indicates the presence of diseased tissue which should be removed. If no stains are left after washing this indicates that remaining tissues could be considered as affected dentin that could be remineralized.",
+     "lecture": "Conservative Approach",
+     "page": "Page 16",
+     "lines": "Lines 15 to 17 and 23 to 26"
+    },
+    {
+     "image": "assets/img/sources/q16-3.webp",
+     "width": 1406,
+     "height": 495,
+     "quote": "The adhesive strategy type either Etch and Rinse or Self Etch does not influence the incidence postoperative hypersensitivity in posterior resin composite restorations if each one of them is applied accurately.",
+     "lecture": "Failure of Restorations, Part 2",
+     "page": "Page 4 of the PDF (printed as page 3)",
+     "lines": "Lines 4 to 6"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "lecture": "failure-2",
+   "level": "hard",
+   "topic": "Discoloration of composite",
+   "case": "Two front composites have a brown line at the margin, without caries. You refinish and polish both. In tooth Y the line disappears completely. In tooth Z the stain continues deep along the margin and stays. The patient dislikes it very much.",
+   "ask": "What is the next step for each tooth?",
+   "options": [
+    {
+     "text": "Y: replace it. Z: replace it.",
+     "why": "Z is right. In Y, the stain was superficial and has gone, and there is no caries."
+    },
+    {
+     "text": "Y: monitor it. Z: polish it again.",
+     "why": "Y is right. In Z, polishing has already failed, because the stain is deep."
+    },
+    {
+     "text": "Y: seal it. Z: bleach it.",
+     "why": "Y needs nothing more now. Bleaching does not change a composite or remove a deep stain at its margin."
+    },
+    {
+     "text": "Y: monitor it. Z: replace it.",
+     "why": "Polishing was successful in Y, so it is monitored. A deep, penetrating discoloration is replaced for better esthetics."
+    }
+   ],
+   "parts": [
+    {
+     "q": "What causes marginal discoloration?",
+     "a": "Leakage from poor bonding or moisture contamination, margins that are too thin, and softening of the composite by hydrolysis."
+    },
+    {
+     "q": "How would you treat Z if the stain were not so deep?",
+     "a": "Repair through margin sealing, or repair with the same shade."
+    },
+    {
+     "q": "How is this different from surface discoloration?",
+     "a": "A surface stain comes from roughness, porosity or soft spots, and is treated by finishing and polishing or resurfacing."
+    },
+    {
+     "q": "Another composite shows a white line right after polishing. What is it?",
+     "a": "Thin enamel cracks that trapped polishing debris. They will break and turn brown with time, so finish the margin properly with discs or seal it."
+    },
+    {
+     "q": "And if a composite is dark through its whole thickness?",
+     "a": "Bulk discoloration: replace it."
+    }
+   ],
+   "memory": {
+    "hook": "Polish first. If it goes, watch it. If it is deep, change it.",
+    "also": [
+     [
+      "Stain disappears after polishing",
+      "Monitor"
+     ],
+     [
+      "Deep, penetrating stain",
+      "Replace"
+     ],
+     [
+      "Brown line at the margin",
+      "Leakage or thin margin"
+     ],
+     [
+      "Stain all over the surface",
+      "Rough or porous surface"
+     ]
+    ]
+   },
+   "answer": 3,
+   "related": [
+    24,
+    54
+   ],
+   "sources": [
+    {
+     "image": "assets/img/sources/q17.webp",
+     "width": 1538,
+     "height": 1371,
+     "quote": "2) Marginal discoloration -Brown or deep orange discoloration along the margins. -Causes: 1. Marginal leakage due to e.g. • Poor application of the bonding system. • Moisture contamination. 2. Excessive thinning out of margins 3. Softening of composite due to hydrolytic instability. •Treatment by Repair through margin sealing or Replacement according to severity White line appears at the junction between the resin composite and tooth structure after finishing. Causes Thin enamel cracks which trap polishing debris at the marginal area. These cracks will eventually break and turn brown over time. • Due to: 1.Excessive heat from polishing 2.Polymerization shrinkage stresses of the composite or the adhesive. 3. Very thin margins Treatment by Prevention first or Margin sealing.",
+     "lecture": "Failure of Restorations, Part 2",
+     "page": "Page 6 of the PDF (printed as page 5)",
+     "lines": "Lines 6 to 12 and 14 to 23"
+    },
+    {
+     "image": "assets/img/sources/q17-2.webp",
+     "width": 1462,
+     "height": 972,
+     "quote": "a. Marginal discoloration without recurrent caries →refinishing and polishing (refurbishment) or repair with the same shade. b. In deep penetrating discoloration →replacement for better esthetic results. c. Surface discoloration →refinishing and polishing (refurbishment). d. Bulk discoloration →replacement f. White line around composite may be due to improper finishing procedure →proper finishing & polishing with discs.",
+     "lecture": "Repair versus Replacement, Part 1",
+     "page": "Page 6",
+     "lines": "Lines 9 to 13 and 16 to 17"
+    },
+    {
+     "image": "assets/img/sources/q17-3.webp",
+     "width": 1137,
+     "height": 195,
+     "quote": "Figure 7",
+     "lecture": "Repair versus Replacement, Part 2",
+     "page": "Page 6",
+     "lines": "Figure 7"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "lecture": "failure-2",
+   "level": "hard",
+   "topic": "Recurrent caries around composite",
+   "case": "A man with a high caries risk needs a new posterior composite, because caries came back at the margin of the old one. A dentist chooses a bioactive composite with calcium and phosphate ions and an antimicrobial agent. He says: “With this material I can skip the diet advice, the rubber dam and the reviews.”",
+   "ask": "What is the best reply?",
+   "options": [
+    {
+     "text": "The material is a good choice, and only the rubber dam is still needed for the bonding",
+     "why": "Isolation is necessary, but the cause of the disease is the patient’s caries risk. It must be controlled and monitored."
+    },
+    {
+     "text": "The material is a poor choice, because no composite can have an effect on the bacteria",
+     "why": "New bioactive composites show antimicrobial activity and remineralization capabilities."
+    },
+    {
+     "text": "The material is a poor choice, but any other composite can replace all three measures",
+     "why": "No restorative material replaces the control of the disease."
+    },
+    {
+     "text": "The material is a good choice, but keep the diet advice, the rubber dam and the reviews",
+     "why": "Bioactive composites can support remineralization and act on the biofilm. They are only one strategy, beside education, isolation, bonding and monitoring."
+    }
+   ],
+   "parts": [
+    {
+     "q": "Why is ordinary composite more susceptible to recurrent caries than amalgam?",
+     "a": "Shrinkage and microleakage, more plaque accumulation, release of compounds that stimulate bacterial growth, and no antibacterial or buffering effect."
+    },
+    {
+     "q": "Which agents can be added to a composite?",
+     "a": "Remineralizing agents such as calcium and phosphate ions, and antimicrobial agents such as chlorhexidine or silver nanoparticles."
+    },
+    {
+     "q": "Next time, caries appears only at a small occlusal margin that is easy to reach. What do you do?",
+     "a": "Remove the caries completely and repair that part. If it were cervical proximal caries in a molar, access is difficult, so you would replace the restoration."
+    },
+    {
+     "q": "Which factors make plaque stay around a restoration?",
+     "a": "A surface without proper polishing, more viscous or reduced saliva, poor hygiene, and crowding or abnormal occlusal relationships."
+    },
+    {
+     "q": "Which causes of recurrent caries belong to the operator?",
+     "a": "Marginal gaps, a faulty outline form and incomplete caries removal."
+    }
+   ],
+   "memory": {
+    "hook": "A smart filling cannot treat a mouth that is still sick.",
+    "also": [
+     [
+      "Bioactive composite",
+      "A help, not a replacement for prevention"
+     ],
+     [
+      "Calcium, phosphate",
+      "Remineralize"
+     ],
+     [
+      "Chlorhexidine, silver nanoparticles",
+      "Antimicrobial"
+     ],
+     [
+      "Most detrimental factor in recurrence",
+      "The patient’s caries risk"
+     ]
+    ]
+   },
+   "answer": 3,
+   "related": [
+    1,
+    24
+   ],
+   "sources": [
+    {
+     "image": "assets/img/sources/q18.webp",
+     "width": 1406,
+     "height": 1159,
+     "quote": "Resin-based composites are more susceptible to recurrent caries than amalgam restorations especially in high-caries-risk patients. This is due to material-inherent properties such as a. Polymerization shrinkage and subsequent microleakage, b. Higher plaque accumulation, c. Release of bacterial growth-stimulating compounds. d. Lack of antibacterial and acid-buffering effects. Current Strategies to Control Recurrent caries 1. Patient education on oral hygiene measures and dietary modifications. 2. Minimally invasive techniques to preserve the tooth structure & proper caries management during cavity preparation. 3. Proper isolation using rubber dam & effective bonding techniques. 4. Incorporating of remineralizing agents like calcium & phosphate ions, or antimicrobial agents like chlorhexidine, silver nanoparticles inside the resin composite. -New generations of bioactive resin composite restorative materials are present now based on antimicrobial activity and remineralization capabilities showing active interaction with both the surrounding tissues and biofilms. 5. Regular patient monitoring and restoration maintenance.",
+     "lecture": "Failure of Restorations, Part 2",
+     "page": "Page 4 of the PDF (printed as page 3)",
+     "lines": "Lines 12 to 29"
+    },
+    {
+     "image": "assets/img/sources/q18-2.webp",
      "width": 1462,
      "height": 761,
      "quote": "1) Secondary caries: a. The most common reason for replacement. b. Cervical caries in molars and premolars →difficult access to proximal area →Replace. c. For anterior teeth →buccal or palatal access is possible to proximal area →Replace if extensive. d. Occlusal localized secondary caries →easy access →repair after complete removal of caries.",
      "lecture": "Repair versus Replacement, Part 1",
      "page": "Page 5",
      "lines": "Lines 4 to 8"
+    },
+    {
+     "image": "assets/img/sources/q18-3.webp",
+     "width": 1406,
+     "height": 656,
+     "quote": "• Patient caries risk is the most detrimental factor in caries recurrence around restorations, however there are some factors that favor retention of bacterial plaque will make caries recurrence more likely. e.g.: • The high surface energy of the restoration specially if left without proper polishing. • Increased salivary viscosity and decreased salivary flow. • Poor oral hygiene. •Crowding and abnormal occlusal relationship of teeth.",
+     "lecture": "Failure of Restorations, Part 1",
+     "page": "Page 4 of the PDF (printed as page 3)",
+     "lines": "Lines 3 to 9"
+    },
+    {
+     "image": "assets/img/sources/q18-4.webp",
+     "width": 1209,
+     "height": 566,
+     "quote": "Medical model deals with caries as a disease that should be treated prior to any restorative procedure. It includes the following: 1. Diet and habits modification if required. 2. Salivary flow and buffering capacity adjustment if needed. 3. Mechanical preventive measures (calculus and oral biofilms control) to fit into a dental office preventive program. 4. Use of antimicrobial agents as a part of home-care preventive program as chlorhexidine mouthwash. It could also be used in the form of gel applied in custom-made trays or applied as a varnish. This reduces rapidly mutans streptococci for patients with high counts of bacteria and/or high caries",
+     "lecture": "Conservative Approach",
+     "page": "Page 14",
+     "lines": "Lines 2 to 11"
     }
    ]
   },
   {
-   "id": 29,
-   "lecture": "repair-1",
-   "level": "medium",
-   "topic": "Contact and contour defects",
-   "case": "One week after a Class II composite, a 26-year-old woman complains that food collects beside the tooth and the gum hurts. You find that the contact with the neighboring tooth is open. The margins and the occlusion are good.",
-   "ask": "What should you do?",
+   "id": 19,
+   "lecture": "failure-2",
+   "level": "hard",
+   "topic": "Failure of indirect esthetic restorations",
+   "case": "Y’s ceramic onlay came off in one piece, without a fracture. Z’s indirect composite onlay has secondary caries, and a cusp that it did not cover has broken. A student says: “Y’s case is strange, because ceramics always fail by fracture. Z was unlucky, because indirect composite lasts longer than direct.”",
+   "ask": "Which comment on the student’s two statements is right?",
    "options": [
     {
-     "text": "Polish the proximal surface, and teach her how to clean the area with floss",
-     "why": "Finishing and polishing is for over-contoured restorations. It does not close an open contact."
+     "text": "Only the second is wrong: loss of retention is unusual in Y, and indirect composite does not last longer",
+     "why": "The second part is right, but loss of retention is the predominant risk of partial ceramic restorations."
     },
     {
-     "text": "Monitor it for six months, because both the margins and the occlusion are clinically good",
-     "why": "She already has food impaction and pain. Monitoring is only for very minor flaws."
+     "text": "Both are wrong: loss of retention is typical of Y, and indirect composite does not last longer",
+     "why": "Partial ceramic restorations fail mainly by loss of retention. There is no difference in longevity between direct and indirect composite."
     },
     {
-     "text": "Add composite to the proximal surface by hand, without a matrix or wedge",
-     "why": "The repair needs mechanical retention, with matricing and wedging. This plan has none of them."
+     "text": "Only the first is wrong: loss of retention is typical of Y, but indirect composite does last longer",
+     "why": "The first part is right, but the lecture finds no difference in longevity, whatever the material or tooth."
     },
     {
-     "text": "Repair it now: cut a cavity in the composite, use a matrix and wedge, and rebuild",
-     "why": "An open contact is an immediate cause of failure. It is repaired immediately, with mechanical retention, a matrix and a wedge."
+     "text": "Both are right: loss of retention is unusual in Y, and indirect composite does last longer than direct",
+     "why": "Both statements contradict the lecture."
     }
    ],
    "parts": [
     {
-     "q": "What is the problem, and which signs show it?",
-     "a": "A defective open contact. The patient complains of food accumulation and periodontal pain."
+     "q": "What are the most frequent reasons for failure of indirect partial composite restorations?",
+     "a": "Secondary caries, and fractures of the restorative material and of the non-covered cusps."
     },
     {
-     "q": "When and how do you treat it?",
-     "a": "Immediately. Make a cavity within the restoration with mechanical retention, place a matrix and wedge, and restore with the same type of material."
+     "q": "How do you prevent marginal breakdown of an indirect restoration?",
+     "a": "Good marginal fit, butt joints at all margins and proper cementation. Beveled margins and wear of the resin cement lead to breakdown."
     },
     {
-     "q": "What would you do for an over-contoured or an under-contoured restoration?",
-     "a": "Over-contoured: reduce, finish and polish. Under-contoured: replace, except composite, which can accept additions."
+     "q": "How should Z’s broken cusp influence the next design?",
+     "a": "Weak cusps are reduced and covered, with rounded line angles and enough thickness: at least 2 mm."
+    },
+    {
+     "q": "What is the weak link of a cast metal onlay?",
+     "a": "The cement seal."
     }
    ],
    "memory": {
-    "hook": "Open door, food walks in. Close it now.",
+    "hook": "Ceramic comes off, composite decays or breaks beside.",
     "also": [
      [
-      "Food packing and periodontal pain",
-      "Open contact, repair immediately"
+      "Ceramic onlay lost in one piece",
+      "Its typical failure"
      ],
+     [
+      "Indirect composite",
+      "Caries, fracture, non-covered cusps"
+     ],
+     [
+      "Indirect against direct composite",
+      "Same longevity"
+     ],
+     [
+      "Cast metal",
+      "Cement seal"
+     ]
+    ]
+   },
+   "answer": 1,
+   "related": [
+    14,
+    26
+   ],
+   "sources": [
+    {
+     "image": "assets/img/sources/q19.webp",
+     "width": 1410,
+     "height": 1548,
+     "quote": "There is no difference in the longevity between direct and indirect resin composite restorations regardless of the type of material and the restored tooth. The most frequent reasons for the failure of indirect partial resin composite restorations have been reported to be secondary caries and fractures of the restorative material and the non-covered cusps. However, the partial indirect ceramic restorations showed the predominant risk of loss of retention than fractures. 1. Poor marginal fit. 2. Beveling of occlusal or gingival margin 3. Wear of resin cement. Treatment: I. Create a butt joint in all margins II. Proper cementation. •Proper cavity designs such that all line angles are rounded; to and proper cusp reduction to allow for sufficient thickness of the material a minimum of 2 mm.",
+     "lecture": "Failure of Restorations, Part 2",
+     "page": "Page 7 of the PDF (printed as page 6)",
+     "lines": "Lines 6 to 11 and 15 to 20 and 28 to 29"
+    },
+    {
+     "image": "assets/img/sources/q19-2.webp",
+     "width": 1462,
+     "height": 410,
+     "quote": "1. The weak link of most cast metal inlay and onlay is the cement seal.",
+     "lecture": "Repair versus Replacement, Part 2",
+     "page": "Page 5",
+     "lines": "Line 3"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "lecture": "failure-2",
+   "level": "medium",
+   "topic": "Failure of glass ionomer",
+   "case": "Two glass ionomer fillings are checked after two weeks. Y is in a Class V cavity of an upper canine. It is firm and sealed, but it looks more opaque than the tooth. Z is in a Class I cavity, and its surface is cracked. The notes for Z say: “The patient rinsed his mouth directly after placement.”",
+   "ask": "What explains Y and Z, and what would you do differently next time?",
+   "options": [
+    {
+     "text": "Y: opacity of the material, choose a more esthetic type. Z: high caries risk, use composite.",
+     "why": "Y is right. A crack after rinsing points to moisture, and a high caries risk is a reason to choose glass ionomer."
+    },
+    {
+     "text": "Y: opacity of the material, choose a more esthetic type. Z: early moisture, protect it.",
+     "why": "Some glass ionomers are opaque, and products with enhanced esthetics exist. Moisture changes during initial setting affect the stability."
+    },
+    {
+     "text": "Y: discoloration with age, polish it. Z: early moisture, protect it.",
+     "why": "Z is right. After two weeks, the color of Y comes from the material, not from age."
+    },
+    {
+     "text": "Y: early moisture, protect it. Z: opacity of the material, choose a more esthetic type.",
+     "why": "This is reversed. Y is firm and sealed, and Z was exposed to water directly after placement."
+    }
+   ],
+   "parts": [
+    {
+     "q": "Which more esthetic products does the lecture mention?",
+     "a": "Equa Fill, and resin-modified glass ionomer such as Fuji II LC."
+    },
+    {
+     "q": "What is the main reason for failure of glass ionomer in posterior teeth?",
+     "a": "Bulk and marginal fractures."
+    },
+    {
+     "q": "What do poor anatomic form and secondary caries around glass ionomer depend on?",
+     "a": "Poor form is related to the patient’s functional forces, and secondary caries to the caries risk."
+    },
+    {
+     "q": "Where else can glass ionomer be used as a repair material?",
+     "a": "For small marginal defects of amalgam, and the resin-modified type for small, accessible margins of cast metal restorations."
+    }
+   ],
+   "memory": {
+    "hook": "Glass ionomer fears water on day one, and mirrors from then on.",
+    "also": [
+     [
+      "Too opaque",
+      "Choose an esthetic type"
+     ],
+     [
+      "Cracked after early rinsing",
+      "Moisture during setting"
+     ],
+     [
+      "Loss of form",
+      "Functional forces"
+     ],
+     [
+      "Secondary caries",
+      "The patient’s risk"
+     ]
+    ]
+   },
+   "answer": 1,
+   "related": [
+    27,
+    65
+   ],
+   "sources": [
+    {
+     "image": "assets/img/sources/q20.webp",
+     "width": 1406,
+     "height": 888,
+     "quote": "Glass ionomer restorations have several limitations when used as permanent solutions. They are highly sensitive to moisture changes during the initial setting phase, which can affect their stability.  Bulk and marginal fractures are the main reason for failure of glass ionomer restorations in posterior teeth. Poor anatomic form and secondary caries were observed but to lesser extent than fractures and mainly related to Patients' functional forces and caries risk, respectively.  Poor color matching for recent restorations Causes: • Increased opacity nature of some glass ionomer fillings. However, many products now are with enhanced esthetics e.g., Equa Fill or resin modified GI e.g., Fuji II LC.",
+     "lecture": "Failure of Restorations, Part 2",
+     "page": "Page 8 of the PDF (printed as page 7)",
+     "lines": "Lines 2 to 3 and 9 to 15"
+    },
+    {
+     "image": "assets/img/sources/q20-2.webp",
+     "width": 742,
+     "height": 354,
+     "quote": "4. Small marginal defects of amalgam could be repaired using glass ionomer cement or resin composite.",
+     "lecture": "Repair versus Replacement, Part 2",
+     "page": "Page 2",
+     "lines": "Lines 9 to 11, right side of the table"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "lecture": "repair-1",
+   "level": "medium",
+   "topic": "Repair or replace: patient factors",
+   "case": "Two patients have large amalgams that lost the same small piece, without caries. Y is 76, has a complex medical history and advanced restorative work, and comes every six months. Z is 30 and healthy, but he comes once every four or five years and has poor hygiene. A colleague says: “Give the old patient a new, strong filling, and just repair the young one.”",
+   "ask": "What do you answer?",
+   "options": [
+    {
+     "text": "Do as he says: replace Y’s, and repair Z’s",
+     "why": "This reverses the patient criteria. Repair needs regular visits and good hygiene."
+    },
+    {
+     "text": "Repair both, because the defects are the same",
+     "why": "The defect is the same, but the decision also depends on the patient."
+    },
+    {
+     "text": "Replace both, because amalgam cannot be repaired",
+     "why": "Old amalgam can be repaired with new amalgam, using the old one as a wall."
+    },
+    {
+     "text": "Do the opposite: repair Y’s, and replace Z’s",
+     "why": "A regular attender, a complex medical history and advanced work in an elderly patient favor repair. An irregular attender favors replacement."
+    }
+   ],
+   "parts": [
+    {
+     "q": "Who are the best candidates for repair?",
+     "a": "Patients with good oral hygiene, a low to moderate caries risk and regular attendance."
+    },
+    {
+     "q": "Which four groups of factors guide the decision?",
+     "a": "Patient, restorative material, tooth, and the defect: size, site and, most importantly, etiology."
+    },
+    {
+     "q": "What are the advantages of repair for Y?",
+     "a": "It conserves tooth structure, increases longevity at low cost, saves time and effort, and is simple."
+    },
+    {
+     "q": "Which three groups of factors decide how long any restoration lasts?",
+     "a": "Factors related to the patient, to the operator, and to the restorative material."
+    },
+    {
+     "q": "What are the consequences of replacing a large filling?",
+     "a": "Irritation of the pulp and gingiva, further weakening of the tooth, more display, and more time and cost."
+    }
+   ],
+   "memory": {
+    "hook": "Repair needs a patient who comes back.",
+    "also": [
+     [
+      "Regular, complex medical history",
+      "Repair or refurbish"
+     ],
+     [
+      "Elderly with advanced work",
+      "Repair or refurbish"
+     ],
+     [
+      "Irregular attender",
+      "Replace"
+     ],
+     [
+      "Same defect, different patient",
+      "Different plan"
+     ]
+    ]
+   },
+   "answer": 3,
+   "related": [
+    22,
+    1
+   ],
+   "sources": [
+    {
+     "image": "assets/img/sources/q21.webp",
+     "width": 1020,
+     "height": 341,
+     "quote": "Figure 7",
+     "lecture": "Repair versus Replacement, Part 2",
+     "page": "Page 6",
+     "lines": "Figure 7"
+    },
+    {
+     "image": "assets/img/sources/q21-2.webp",
+     "width": 1462,
+     "height": 1071,
+     "quote": "1. Conservation of tooth structure. 2. Increased longevity of restorations at low cost. 3. Saving of time, money, and effort. 4. Simplicity of the technique. 5. Besides, the previous tooth-specific criteria, there are suggested patient-centered criteria when deciding on repair. Researchers recommend a careful selection of patients who have good oral hygiene, low to moderate caries risk, and attend on a regular basis.",
+     "lecture": "Repair versus Replacement, Part 1",
+     "page": "Page 4",
+     "lines": "Lines 2 to 5 and 11 to 13"
+    },
+    {
+     "image": "assets/img/sources/q21-3.webp",
+     "width": 1363,
+     "height": 673,
+     "quote": "The longevity of restorations refers to how long a dental restoration lasts properly functioning before it fails and needs to be replaced. Several factors influence this longevity: I. Factors related to the patient. II. Factors related to the operator. III. Factors related to the restorative material.",
+     "lecture": "Failure of Restorations, Part 1",
+     "page": "Page 3 of the PDF (printed as page 2)",
+     "lines": "Lines 12 to 16"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "lecture": "repair-1",
+   "level": "hard",
+   "topic": "Contour, contact and margin defects",
+   "case": "Four restorations have the wrong shape or margin, without caries. W is an over-contoured amalgam. X is an under-contoured amalgam. Y is an under-contoured composite. Z is a composite with a large submargin.",
+   "ask": "Which treatments are right for W, X, Y and Z, in this order?",
+   "options": [
+    {
+     "text": "Reduce and polish; replace; replace; add composite",
+     "why": "Y can accept addition, so it is not replaced. A large submargin is replaced."
+    },
+    {
+     "text": "Replace; replace; add composite; smooth and polish",
+     "why": "An over-contoured restoration only needs reduction. Smoothing is for a small submargin."
+    },
+    {
+     "text": "Reduce and polish; add amalgam; add composite; replace",
+     "why": "Composite is the only exception that can accept addition. An under-contoured amalgam is replaced."
+    },
+    {
+     "text": "Reduce and polish; replace; add composite; replace",
+     "why": "Too much is reduced. Too little is replaced, except in composite, which accepts addition. A large submargin is replaced."
+    }
+   ],
+   "parts": [
+    {
+     "q": "What do you do with a small and a moderate submargin?",
+     "a": "Small: smooth and polish. Moderate: repair."
+    },
+    {
+     "q": "What do you do with overhangs?",
+     "a": "Minimal: smooth and polish. Gross gingival overhang: replace."
+    },
+    {
+     "q": "Y is five years old. How do you prepare it for the addition?",
+     "a": "Roughen, rinse and dry; etch for 15 to 30 seconds, wash and dry; silane; bonding agent and cure; then composite in increments."
+    },
+    {
+     "q": "Which wrong shape cannot wait at all?",
+     "a": "An open contact. It is an immediate cause of failure, with food accumulation and periodontal pain."
+    }
+   ],
+   "memory": {
+    "hook": "Too much: cut it down. Too little: replace it, unless it is composite.",
+    "also": [
      [
       "Over-contoured",
-      "Reduce and polish"
+      "Reduce, finish, polish"
      ],
      [
-      "Under-contoured",
-      "Replace (composite can be added to)"
+      "Under-contoured amalgam",
+      "Replace"
+     ],
+     [
+      "Under-contoured composite",
+      "Add"
      ],
      [
       "Submargin: small, moderate, large",
@@ -2416,591 +2222,1605 @@ window.EXAM = {
    },
    "answer": 3,
    "related": [
-    18,
-    32
+    25,
+    57
    ],
    "sources": [
     {
-     "image": "assets/img/sources/q29.webp",
+     "image": "assets/img/sources/q22.webp",
      "width": 1462,
      "height": 652,
      "quote": "5) Defective contact and contour: a. Defective open contact →immediate cause of failure. The patient will complain of food accumulation and periodontal pain. It should be repaired immediately. b. Repair may be done by making cavity within the defective restoration with mechanical means of retention + matricing and wedging →place a new restoration of the same type. c. Over contoured restoration →reduction, finishing and polishing. d. Under contoured restoration →replacement except for composite that can accept addition.",
      "lecture": "Repair versus Replacement, Part 1",
      "page": "Page 5",
      "lines": "Lines 20 to 26"
-    }
-   ]
-  },
-  {
-   "id": 30,
-   "lecture": "repair-1",
-   "level": "hard",
-   "topic": "Esthetic complaints with old restorations",
-   "case": "A 35-year-old teacher dislikes the grey-blue shadow on the buccal side of her upper premolar. The tooth has an old amalgam. The buccal enamel is thin and undermined. The amalgam surface is smooth, the margins are good, and there is no caries.",
-   "ask": "What is the diagnosis, and what is the best management?",
-   "options": [
-    {
-     "text": "Amalgam tattoo: no treatment is needed",
-     "why": "A tattoo is a dark spot in the oral mucosa, not in a tooth."
     },
     {
-     "text": "Tarnish: repolish the amalgam surface",
-     "why": "Tarnish is on the amalgam surface. Here the surface is smooth, and the shadow is seen through the enamel."
-    },
-    {
-     "text": "Amalgam blues: replace the restoration",
-     "why": "The dark amalgam shows through thin, undermined enamel. In an esthetic area such as a premolar, replacement improves the look and prevents fracture of the undermined enamel."
-    },
-    {
-     "text": "Amalgam blues: leave it, as it is harmless",
-     "why": "The diagnosis is right, but this is an esthetic area, and the undermined enamel may fracture."
-    }
-   ],
-   "parts": [
-    {
-     "q": "What is the diagnosis, and why does the tooth look blue?",
-     "a": "Amalgam blues. The dark amalgam discoloration underneath is seen through thin or undermined enamel."
-    },
-    {
-     "q": "Why is replacement justified, although there is no caries?",
-     "a": "The tooth is in an esthetic area and she is unhappy with it. Replacement also prevents fracture of the undermined enamel."
-    },
-    {
-     "q": "How would tarnish and amalgam tattoo look different?",
-     "a": "Tarnish is a dull, dark grey surface of the amalgam itself, treated by repolishing. An amalgam tattoo is a dark grey or blue macule in the oral mucosa beside a restored tooth."
-    }
-   ],
-   "memory": {
-    "hook": "Blue shining through the enamel, in the smile: replace it.",
-    "also": [
-     [
-      "Shadow through thin enamel, old amalgam",
-      "Amalgam blues"
-     ],
-     [
-      "Two reasons to replace",
-      "Esthetics, and risk of enamel fracture"
-     ],
-     [
-      "Dark spot in the mucosa",
-      "Amalgam tattoo"
-     ],
-     [
-      "Deep discoloration of a composite",
-      "Replacement gives better esthetics"
-     ]
-    ]
-   },
-   "answer": 2,
-   "related": [
-    17,
-    26
-   ],
-   "sources": [
-    {
-     "image": "assets/img/sources/q30.webp",
+     "image": "assets/img/sources/q22-2.webp",
      "width": 1462,
-     "height": 518,
-     "quote": "e. Amalgam blues →replacement of the restoration if in esthetic area like premolars to improve the esthetic or prevent fracture of undermine enamel.",
+     "height": 672,
+     "quote": "c. Minimal marginal overhangs →smoothening and polishing. d. Gross gingival overhangs →replacement. e. Small submargin →smoothening and polishing. f. Moderate submargin →Repair. g. Large submargin →Replace.",
      "lecture": "Repair versus Replacement, Part 1",
      "page": "Page 6",
-     "lines": "Lines 14 to 15"
+     "lines": "Lines 4 to 7"
     },
     {
-     "image": "assets/img/sources/q30-2.webp",
-     "width": 1405,
-     "height": 434,
-     "quote": "• Also Amalgam blues could appear through thin or undermined enamel that reflects the underneath dark blue amalgam discoloration.",
-     "lecture": "Failure of Restorations, Part 1",
-     "page": "Page 12 of the PDF (printed as page 11)",
-     "lines": "Lines 5 to 6"
-    }
-   ]
-  },
-  {
-   "id": 31,
-   "lecture": "repair-2",
-   "level": "hard",
-   "topic": "Repair of an old restoration",
-   "case": "A 70-year-old man has a complex medical history, and he attends regularly. Part of the mesial side of his large old amalgam has broken off. The rest of the amalgam is sound, and there is no caries. A colleague refuses to repair it, because “two different amalgams will corrode each other”.",
-   "ask": "What is the best decision?",
-   "options": [
-    {
-     "text": "Replace all of it, because corrosion between the two amalgams is serious.",
-     "why": "The lecture says that corrosion may occur, but its effect is insignificant."
-    },
-    {
-     "text": "Repair it, but place a silane layer between the old and the new amalgam.",
-     "why": "Silane is described for repairing ceramic and composite, not amalgam."
-    },
-    {
-     "text": "Replace all of it, because his medical history is against a repair.",
-     "why": "This is reversed. In the decision tree, complex medical histories favor repair or refurbishment."
-    },
-    {
-     "text": "Repair it, using the old amalgam as one wall. The corrosion is insignificant.",
-     "why": "The two amalgams differ in composition and may corrode, but the effect is insignificant. A regular attender with a complex medical history is also a good candidate for repair."
-    }
-   ],
-   "parts": [
-    {
-     "q": "Repair or replace? Use the tooth and the patient in your answer.",
-     "a": "Repair. The defect is localized and the rest is sound. He attends regularly and has a complex medical history, and both favor repair in the decision tree."
-    },
-    {
-     "q": "How do you answer your colleague?",
-     "a": "The difference in composition may induce corrosion, but the effect is insignificant."
-    },
-    {
-     "q": "Describe the repair.",
-     "a": "Leave the unaffected part, prepare the tooth with the old restoration as one of the external walls, add appropriate depth and retention, place a matrix if necessary, and condense the new amalgam into the defect."
-    }
-   ],
-   "memory": {
-    "hook": "Old and new amalgam make a small spark, but no fire.",
-    "also": [
-     [
-      "Repairing old amalgam",
-      "The old filling becomes one of the walls"
-     ],
-     [
-      "Regular, medically complex, or elderly with advanced work",
-      "Repair or refurbish"
-     ],
-     [
-      "Irregular attender",
-      "Replace"
-     ],
-     [
-      "Small marginal defect in amalgam",
-      "Glass ionomer or composite can repair it"
-     ]
-    ]
-   },
-   "answer": 3,
-   "related": [
-    34,
-    27
-   ],
-   "sources": [
-    {
-     "image": "assets/img/sources/q31.webp",
+     "image": "assets/img/sources/q22-3.webp",
      "width": 742,
-     "height": 675,
-     "quote": "1.Leave the unaffected part and prepare the tooth including part of the restoration as one of its external walls. 3. There will be a difference between the two amalgam compositions, which may induce corrosion, but the effect is insignificant.",
-     "lecture": "Repair versus Replacement, Part 2",
-     "page": "Page 2",
-     "lines": "Lines 2 to 4 and 6 to 8, right side of the table"
-    },
-    {
-     "image": "assets/img/sources/q31-2.webp",
-     "width": 1020,
-     "height": 341,
-     "quote": "Figure 7",
-     "lecture": "Repair versus Replacement, Part 2",
-     "page": "Page 6",
-     "lines": "Figure 7"
-    }
-   ]
-  },
-  {
-   "id": 32,
-   "lecture": "repair-2",
-   "level": "hard",
-   "topic": "Adding to a composite restoration",
-   "case": "While building a Class IV composite, you cure the last layer and shape it with a bur. Then you notice that the incisal corner is short. Saliva has also touched the surface.",
-   "ask": "How should you add more composite?",
-   "options": [
-    {
-     "text": "Apply silane to the surface, then add composite directly",
-     "why": "Silane is described for old composite and for ceramic, and a bonding agent always follows it."
-    },
-    {
-     "text": "Re-etch the surface, apply adhesive, then add composite",
-     "why": "If contouring or contamination occurs, the surface layer must be re-etched and adhesive placed before adding more composite."
-    },
-    {
-     "text": "Add composite directly, because the restoration is fresh",
-     "why": "This works immediately after insertion and before contouring. This surface has been contoured and contaminated."
-    },
-    {
-     "text": "Remove the whole restoration, then build it again",
-     "why": "Only a small part is missing, and composite can accept additions."
-    }
-   ],
-   "parts": [
-    {
-     "q": "When can you add composite directly, without any treatment?",
-     "a": "Immediately after insertion and before contouring, because the oxygen-inhibited surface layer permits additions."
-    },
-    {
-     "q": "Why is that not possible here, and what do you do?",
-     "a": "The surface was contoured and contaminated. Re-etch it, place adhesive, then add more composite."
-    },
-    {
-     "q": "What would you do if this composite were five years old?",
-     "a": "Roughen it with a diamond stone or, better, by air abrasion, rinse and dry. Etch it together with the tooth margins for 15 to 30 seconds, wash and dry. Apply silane, then bonding agent and cure. Add composite in increments, contour, cure and polish."
-    }
-   ],
-   "memory": {
-    "hook": "Fresh and untouched: just add. Touched by a bur or saliva: etch and bond first.",
-    "also": [
-     [
-      "Just placed, not contoured",
-      "Add directly, oxygen-inhibited layer"
-     ],
-     [
-      "Contoured or contaminated",
-      "Re-etch, adhesive, then add"
-     ],
-     [
-      "Old composite",
-      "Roughen, etch, silane, bond, then add"
-     ],
-     [
-      "Best way to roughen",
-      "Air abrasion in the mouth"
-     ]
-    ]
-   },
-   "answer": 1,
-   "related": [
-    33,
-    19
-   ],
-   "sources": [
-    {
-     "image": "assets/img/sources/q32.webp",
-     "width": 747,
-     "height": 546,
-     "quote": "2. Added material will bond because of the oxygen-inhibited surface layer that permits composite additions. 3. If any contouring or contamination occurs, this layer must be re-etched, and adhesive placed before adding more composite.",
+     "height": 957,
+     "quote": "1. Defective area should be roughened with a diamond stone or better to be intraorally sandblasted by air abrasion then rinsed under copious water, and dried. 2. The prepared composite substrate must be acid etched together with the tooth preparation margins for 15–30 seconds and then gently washed and dried. 3. It is preferable to apply one layer of Silane coupling agent then dry it. 4. Bonding agent is applied and photopolymerized 5 . Matrix band is applied if",
      "lecture": "Repair versus Replacement, Part 2",
      "page": "Page 3",
-     "lines": "Lines 5 to 10, left side of the table"
+     "lines": "Lines 2 to 13, right side of the table"
     }
    ]
   },
   {
-   "id": 33,
-   "lecture": "repair-2",
-   "level": "hard",
-   "topic": "Repair of ceramic restorations",
-   "case": "A 30-year-old man chips the edge of a ceramic veneer the day before his wedding. The rest of the veneer is intact. You decide to repair it in the mouth with composite, but you do not want to use hydrofluoric acid close to his gums.",
-   "ask": "How should you treat the ceramic surface?",
+   "id": 23,
+   "lecture": "repair-1",
+   "level": "medium",
+   "topic": "Fracture of the tooth beside a restoration",
+   "case": "In three patients the tooth has broken beside a sound amalgam. In X, a small enamel edge has chipped. In Y, a medium part of the wall is missing. In Z, a whole cusp has gone, beside a filling that is wider than two thirds of the intercuspal distance.",
+   "ask": "What is the right treatment for X, Y and Z?",
    "options": [
     {
-     "text": "Air abrade it, rinse and dry, then apply bonding agent alone",
-     "why": "The roughening is right, but silane is missing. It mediates the chemical bond between ceramic and resin."
+     "text": "X: polish or reseal. Y: bonded composite with mechanical retention. Z: complex bonded or indirect restoration.",
+     "why": "The size of the fracture decides: small, medium, or a whole cusp."
     },
     {
-     "text": "Air abrade it, rinse and dry, then apply silane and bonding agent",
-     "why": "If hydrofluoric acid is not desired in the mouth, the ceramic is air abraded only, washed and dried. Silane then links the ceramic to the resin."
+     "text": "X: replace the sound amalgam. Y: bonded composite with mechanical retention. Z: complex bonded or indirect restoration.",
+     "why": "Y and Z are right, but a small enamel chip does not justify the replacement of a sound restoration."
     },
     {
-     "text": "Etch it with 15% hydrochloric acid for 2 minutes, then apply silane",
-     "why": "Hydrochloric acid is the etchant for resin infiltration (Icon) on enamel, not for ceramic."
+     "text": "X: polish or reseal. Y: bonded composite with mechanical retention. Z: the same treatment as Y.",
+     "why": "X and Y are right, but a lost cusp needs a complex bonded or indirect restoration."
     },
     {
-     "text": "Etch it with phosphoric acid for 30 seconds, then apply silane",
-     "why": "Phosphoric acid is used to clean a roughened composite surface. It is not the etchant for ceramic."
+     "text": "X: polish or reseal. Y: polish or reseal. Z: complex bonded or indirect restoration.",
+     "why": "X and Z are right, but Y has lost a medium part of the wall. It must be rebuilt."
     }
    ],
    "parts": [
     {
-     "q": "What is the standard acid for ceramic, with its concentration and times?",
-     "a": "10% hydrofluoric acid gel for 90 seconds, then rinse for at least 60 seconds and dry."
+     "q": "Why did Z lose a cusp?",
+     "a": "The cavity was wider than two thirds of the intercuspal distance without cusp capping. Amalgam cannot support weak tooth structure."
     },
     {
-     "q": "What will you do instead in this case?",
-     "a": "Air abrade the ceramic surface only, rinse under copious water, and dry."
+     "q": "How is such a fracture prevented?",
+     "a": "Remove undermined enamel and weak cusps during preparation, round the line angles, and reinforce weak cusps with inlays or onlays."
     },
     {
-     "q": "Complete the steps of the repair.",
-     "a": "Apply silane, apply a resin bonding agent and light cure it, then add composite of the right shade, cure, contour, finish and polish."
+     "q": "What does the decision tree say about a fracture of the adjacent tooth?",
+     "a": "If it is small, repair. If it is not small, replace."
+    },
+    {
+     "q": "If Z receives a ceramic onlay, what is the minimum thickness over the cusps?",
+     "a": "2 mm, with rounded line angles."
     }
    ],
    "memory": {
-    "hook": "Match the letter. hydroFluoric for Fired ceramic, hydroChloric for iCon, Phosphoric for Plastic resin.",
+    "hook": "Chip: polish. Wall: bond. Cusp: cover.",
     "also": [
      [
-      "Ceramic, acid allowed",
-      "10% hydrofluoric, 90 seconds, rinse at least 60"
+      "Small enamel chip",
+      "Polish or reseal with composite"
      ],
      [
-      "Ceramic, no acid in the mouth",
-      "Air abrade only"
+      "Medium fracture",
+      "Bonded composite plus mechanical retention"
      ],
      [
-      "Indirect composite",
-      "Roughen, phosphoric acid for 30 seconds"
+      "Whole cusp",
+      "Complex bonded or indirect"
      ],
      [
-      "The bridge between ceramic and resin",
-      "Silane, always"
-     ]
-    ]
-   },
-   "answer": 1,
-   "related": [
-    32,
-    41
-   ],
-   "sources": [
-    {
-     "image": "assets/img/sources/q33.webp",
-     "width": 1462,
-     "height": 803,
-     "quote": "1. Mechanical roughening of the involved surface using diamond stone or air- abrasion should be done. • For ceramic restorations: 90 s application of 10% hydrofluoric acid gel then rinse for at least 60 s and dry, if intraoral use of hydrofluoric acid gel is not desired, air abrade the ceramic surface only, wash and rinse under copious water, and dry. 2. Silane coupling agent (ceramic primer) is then applied to mediate chemical bonding between ceramics and resin and also may improve resin-resin repairs.",
-     "lecture": "Repair versus Replacement, Part 2",
-     "page": "Page 4",
-     "lines": "Lines 3 to 6 and 9 to 10"
-    }
-   ]
-  },
-  {
-   "id": 34,
-   "lecture": "repair-2",
-   "level": "hard",
-   "topic": "Cast metal restorations",
-   "case": "A 64-year-old woman has a cast metal onlay that has served her for 15 years. The onlay is intact and firm. One small part of its margin is open. It is easy to reach, and there is no caries.",
-   "ask": "What is the weak point, and how should you manage it?",
-   "options": [
-    {
-     "text": "The cement seal: repair the margin with composite or resin-modified glass ionomer",
-     "why": "The cement seal is the weak link of cast metal restorations. If the restoration is intact and the defect is small and accessible, a small repair is done."
-    },
-    {
-     "text": "The cement seal: remove the onlay and make a new one for the same tooth",
-     "why": "Replacement is the most common procedure once defects are found, but it is not needed when the onlay is intact and the defect is small and accessible."
-    },
-    {
-     "text": "The metal margin: polish the margin until the opening is no longer visible",
-     "why": "The weak link is the cement seal, and the lecture repairs this defect with composite or resin-modified glass ionomer."
-    },
-    {
-     "text": "The metal margin: repair the margin with amalgam, because both are metals",
-     "why": "The weak link is the cement seal, not the metal. The repair materials are composite or resin-modified glass ionomer."
-    }
-   ],
-   "parts": [
-    {
-     "q": "What is the weak link of cast metal inlays and onlays?",
-     "a": "The cement seal."
-    },
-    {
-     "q": "Which findings allow you to repair instead of replace?",
-     "a": "The restoration is intact, and the defective marginal area is small and accessible. There is also no caries."
-    },
-    {
-     "q": "Which materials do you use, and what is the general rule for all restorations?",
-     "a": "Composite or resin-modified glass ionomer. Priority goes to monitoring, refurbishment and repair, and replacement is the final option."
-    }
-   ],
-   "memory": {
-    "hook": "With cast metal, the cement is the weak link, not the metal.",
-    "also": [
-     [
-      "Intact, small and accessible defect",
-      "Repair with composite or resin-modified glass ionomer"
-     ],
-     [
-      "Large or inaccessible defect",
-      "Remove and replace"
-     ],
-     [
-      "Order of priority for any restoration",
-      "Monitor, refurbish, repair, and replace last"
+      "Wider than 2/3 between the cusps",
+      "Risk of cusp fracture"
      ]
     ]
    },
    "answer": 0,
    "related": [
-    31,
-    24
+    67,
+    48
+   ],
+   "sources": [
+    {
+     "image": "assets/img/sources/q23.webp",
+     "width": 1462,
+     "height": 689,
+     "quote": "4) Fracture of the adjacent tooth structure: a. Small enamel fractures →refurbishing and polishing of enamel or reseal by composite. b. Medium fractures →repair with resin composite using bonding and mechanical means of retention. c. Cusp fracture →complex bonded restoration or indirect restoration.",
+     "lecture": "Repair versus Replacement, Part 1",
+     "page": "Page 5",
+     "lines": "Lines 16 to 19"
+    },
+    {
+     "image": "assets/img/sources/q23-2.webp",
+     "width": 1405,
+     "height": 1266,
+     "quote": "Fractured cusp or ridge under functional forces due to lack of sufficient tooth support and reinforcement. E.g., if the Cavity width exceeds 2/3 the Inter Cuspal Distance without cusp capping. N.b. Tooth fracture and “cracked-tooth syndrome” are more prominent in amalgam than on resin composite restorations. Causes: a. Amalgam Lacks sufficient tensile strength to support remaining weak tooth structure and less able to reinforce these weak cusps and ridges. 1. Eliminate all undermined enamel as well as weak cusps and ridges during cavity preparation. 2. Preserve the integrity and continuity of the remaining tooth substance. Rounding of line angles and ensuring a wide distribution of stresses. 3. Reinforce weak cusps and ridges using inlays, onlays.",
+     "lecture": "Failure of Restorations, Part 1",
+     "page": "Page 9 of the PDF (printed as page 8)",
+     "lines": "Lines 7 to 15 and 18 to 22"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "lecture": "repair-1",
+   "level": "medium",
+   "topic": "Pits, wear and surface defects",
+   "case": "Three old restorations have surface defects, without caries. X is an amalgam with a few small pits. Y is a composite with pits. Z is a large composite with good margins, but its surface has worn down.",
+   "ask": "Which treatments are right?",
+   "options": [
+    {
+     "text": "X: polish. Y: polish. Z: veneer the surface with composite.",
+     "why": "X and Z are right, but a pitted composite is repaired with new composite after the pit is enlarged."
+    },
+    {
+     "text": "X: polish. Y: enlarge the pits, then add composite. Z: polish.",
+     "why": "X and Y are right, but Z has lost material, and polishing would remove even more."
+    },
+    {
+     "text": "X: polish. Y: enlarge the pits, then add composite. Z: veneer the surface with composite.",
+     "why": "Small pits in metal are polished. Pits in composite are enlarged first and then repaired. Worn composite receives a new composite surface."
+    },
+    {
+     "text": "X: enlarge the pits, then add amalgam. Y: enlarge the pits, then add composite. Z: polish.",
+     "why": "Y is right. Small pits in metal are only polished, and polishing cannot give Z its height back."
+    }
+   ],
+   "parts": [
+    {
+     "q": "How do you bond the new layer to Z?",
+     "a": "Roughen, best with air abrasion, rinse and dry; etch for 15 to 30 seconds; silane; bonding agent and cure; then composite in increments."
+    },
+    {
+     "q": "X’s surface is also dull and dark. What is that, and is it dangerous?",
+     "a": "Tarnish. It is not destructive and is treated by repolishing."
+    },
+    {
+     "q": "What do you check in Z before you add a new surface?",
+     "a": "The occlusion and habits, because excessive forces would wear or break the new layer too."
+    },
+    {
+     "q": "What is refurbishment?",
+     "a": "Improving an existing restoration with a minor surface defect by polishing and recontouring."
+    }
+   ],
+   "memory": {
+    "hook": "Metal pit: polish. Composite pit: open and fill. Worn face: new face.",
+    "also": [
+     [
+      "Small pits in metal",
+      "Finish and polish"
+     ],
+     [
+      "Pits in composite",
+      "Enlarge, then repair"
+     ],
+     [
+      "Worn composite",
+      "Veneer the surface"
+     ],
+     [
+      "Large voids or ditching",
+      "Replace"
+     ]
+    ]
+   },
+   "answer": 2,
+   "related": [
+    9,
+    25
+   ],
+   "sources": [
+    {
+     "image": "assets/img/sources/q24.webp",
+     "width": 1462,
+     "height": 604,
+     "quote": "8) Pits: a. Small pits in metallic restoration →finishing and polishing. b. Pitted composite →enlarge the pit first, then repair by a new resin composite.",
+     "lecture": "Repair versus Replacement, Part 1",
+     "page": "Page 6",
+     "lines": "Lines 21 to 23"
+    },
+    {
+     "image": "assets/img/sources/q24-2.webp",
+     "width": 1469,
+     "height": 415,
+     "quote": "10) Wear: Wear of composite →veneering of the worn surface with a new composite restoration.",
+     "lecture": "Repair versus Replacement, Part 1",
+     "page": "Page 7",
+     "lines": "Lines 1 to 2"
+    },
+    {
+     "image": "assets/img/sources/q24-3.webp",
+     "width": 1462,
+     "height": 528,
+     "quote": "2. Refurbishment: is the process of improving an existing restoration with minor surface defect by polishing, recontouring to enhance its function and appearance e.g., smoothing of rough edges, polishing to restore shine, the removal of excess and reshaping of the anatomic form.",
+     "lecture": "Repair versus Replacement, Part 1",
+     "page": "Page 3",
+     "lines": "Lines 21 to 23"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "lecture": "repair-2",
+   "level": "hard",
+   "topic": "Repair of old composite",
+   "case": "A small repair on a six-year-old composite falls off after ten days. The notes say: “Roughened with a diamond, rinsed, dried. Silane, dried. Acid etching for 20 seconds, washed, dried. Bonding agent applied. Composite added in increments, cured and polished.”",
+   "ask": "Which two mistakes do you find?",
+   "options": [
+    {
+     "text": "The silane came before the etching, and the etching time was too short",
+     "why": "The first is right, but 20 seconds lies within the 15 to 30 seconds of the protocol."
+    },
+    {
+     "text": "The composite was added in increments, and the silane was dried after its application",
+     "why": "Both steps are correct in the protocol."
+    },
+    {
+     "text": "The silane came before the etching, and the bonding agent was not light-cured",
+     "why": "The order is roughen, etch, silane, bond. The bonding agent is photopolymerized before the composite is added."
+    },
+    {
+     "text": "The diamond replaced hydrofluoric acid, and the bonding agent was not light-cured",
+     "why": "The second is right, but hydrofluoric acid is for ceramic. A diamond is allowed on composite."
+    }
+   ],
+   "parts": [
+    {
+     "q": "Give the complete protocol.",
+     "a": "Roughen, rinse and dry. Etch the composite and the tooth margins for 15 to 30 seconds, wash and dry. One layer of silane, dry. Bonding agent, cure. Matrix if needed. Composite in increments, contour, cure and polish."
+    },
+    {
+     "q": "Which method of roughening is better than a diamond?",
+     "a": "Intraoral sandblasting with air abrasion."
+    },
+    {
+     "q": "When can new composite be added without any of these steps?",
+     "a": "Immediately after insertion, before contouring or contamination, because the oxygen-inhibited layer permits additions."
+    },
+    {
+     "q": "How else could you manage this defect if the margin were only slightly open and not carious?",
+     "a": "By sealing with a resin-based sealant."
+    }
+   ],
+   "memory": {
+    "hook": "RESB: Roughen, Etch, Silane, Bond. Silane before etching is washed away.",
+    "also": [
+     [
+      "Order on old composite",
+      "Roughen, etch, silane, bond and cure"
+     ],
+     [
+      "Etching time",
+      "15 to 30 seconds"
+     ],
+     [
+      "Better than a diamond",
+      "Air abrasion"
+     ],
+     [
+      "Fresh, untouched composite",
+      "Add directly"
+     ]
+    ]
+   },
+   "answer": 2,
+   "related": [
+    26,
+    50
+   ],
+   "sources": [
+    {
+     "image": "assets/img/sources/q25.webp",
+     "width": 742,
+     "height": 957,
+     "quote": "1. Defective area should be roughened with a diamond stone or better to be intraorally sandblasted by air abrasion then rinsed under copious water, and dried. 2. The prepared composite substrate must be acid etched together with the tooth preparation margins for 15–30 seconds and then gently washed and dried. 3. It is preferable to apply one layer of Silane coupling agent then dry it. 4. Bonding agent is applied and photopolymerized 5 . Matrix band is applied if",
+     "lecture": "Repair versus Replacement, Part 2",
+     "page": "Page 3",
+     "lines": "Lines 2 to 13, right side of the table"
+    },
+    {
+     "image": "assets/img/sources/q25-2.webp",
+     "width": 747,
+     "height": 618,
+     "quote": "1.More resin composite material can be added directly to the defective area. 2. Added material will bond because of the oxygen-inhibited surface layer that permits composite additions. 3. If any contouring or contamination occurs, this layer must be re-etched, and adhesive placed before adding more composite.",
+     "lecture": "Repair versus Replacement, Part 2",
+     "page": "Page 3",
+     "lines": "Lines 3 to 10, left side of the table"
+    },
+    {
+     "image": "assets/img/sources/q25-3.webp",
+     "width": 1462,
+     "height": 478,
+     "quote": "3. Sealing: defined as the application of a resin-based sealant to fill small non-carious marginal gaps or voids.",
+     "lecture": "Repair versus Replacement, Part 1",
+     "page": "Page 3",
+     "lines": "Lines 24 to 25"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "lecture": "repair-2",
+   "level": "hard",
+   "topic": "Repair of ceramic restorations",
+   "case": "A ceramic inlay with a small chip was repaired with composite. The repair was lost after a week. The notes say: “Roughened with a diamond. 10% hydrofluoric acid for 30 seconds. Rinsed for 60 seconds, dried. Bonding agent, light-cured. Composite, cured and polished.”",
+   "ask": "Which two mistakes do you find?",
+   "options": [
+    {
+     "text": "The rinsing time was too short, and the silane is missing",
+     "why": "The silane is missing, but 60 seconds is the correct minimum rinse."
+    },
+    {
+     "text": "The hydrofluoric acid time was too short, and the silane is missing",
+     "why": "The protocol gives 90 seconds of 10% hydrofluoric acid. Silane mediates the chemical bond between ceramic and resin."
+    },
+    {
+     "text": "The diamond should not be used on ceramic, and the silane is missing",
+     "why": "The silane is missing, but roughening with a diamond or air abrasion is the correct first step."
+    },
+    {
+     "text": "The hydrofluoric acid time was too short, and phosphoric acid is missing",
+     "why": "The time was too short, but phosphoric acid is described for cleaning resin composite, not for ceramic."
+    }
+   ],
+   "parts": [
+    {
+     "q": "The patient does not want hydrofluoric acid in his mouth. What is the alternative?",
+     "a": "Air abrade the ceramic surface only, rinse under copious water and dry, then continue with silane."
+    },
+    {
+     "q": "What would change if the inlay were made of composite?",
+     "a": "After roughening, phosphoric acid for 30 seconds may be used to clean the surface. Silane may also improve the bond."
+    },
+    {
+     "q": "When do you choose the shade of the repair composite?",
+     "a": "Before isolation dries the tooth, under good neutral light."
+    },
+    {
+     "q": "What if most of the inlay had broken?",
+     "a": "Diagnose the cause first, correct it, then replace the inlay. A small fracture is repaired."
+    }
+   ],
+   "memory": {
+    "hook": "Ceramic needs 90 and Silane: ninety seconds of acid, then the bridge.",
+    "also": [
+     [
+      "Hydrofluoric acid 10%",
+      "90 seconds"
+     ],
+     [
+      "Rinse after it",
+      "At least 60 seconds"
+     ],
+     [
+      "Bridge between ceramic and resin",
+      "Silane"
+     ],
+     [
+      "No acid in the mouth",
+      "Air abrasion"
+     ]
+    ]
+   },
+   "answer": 1,
+   "related": [
+    46,
+    19
+   ],
+   "sources": [
+    {
+     "image": "assets/img/sources/q26.webp",
+     "width": 1462,
+     "height": 803,
+     "quote": "1. Mechanical roughening of the involved surface using diamond stone or air- abrasion should be done. • For ceramic restorations: 90 s application of 10% hydrofluoric acid gel then rinse for at least 60 s and dry, if intraoral use of hydrofluoric acid gel is not desired, air abrade the ceramic surface only, wash and rinse under copious water, and dry. • For resin composite restorations: phosphoric acid etching for 30 s may be used to clean the resin composite surface after roughening. 2. Silane coupling agent (ceramic primer) is then applied to mediate chemical bonding between ceramics and resin and also may improve resin-resin repairs. 3. Resin-bonding agent is applied and light-cured. 4. The resin composite material of appropriate shade is applied, cured, contoured, finished, and polished (Figures 4, 5, 6).",
+     "lecture": "Repair versus Replacement, Part 2",
+     "page": "Page 4",
+     "lines": "Lines 3 to 13"
+    },
+    {
+     "image": "assets/img/sources/q26-2.webp",
+     "width": 1444,
+     "height": 571,
+     "quote": "Select the shade before prolonged isolation or dehydration alters the appearance of the tooth. Use a suitable shade guide and consider the optical characteristics and layer",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 21",
+     "lines": "Lines 8 to 9"
+    },
+    {
+     "image": "assets/img/sources/q26-3.webp",
+     "width": 1405,
+     "height": 334,
+     "quote": "• Prevented by : 1. Good illumination by a neutral light source must be utilized.",
+     "lecture": "Failure of Restorations, Part 2",
+     "page": "Page 6 of the PDF (printed as page 5)",
+     "lines": "Line 3"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "lecture": "repair-2",
+   "level": "medium",
+   "topic": "Repair of amalgam and cast metal margins",
+   "case": "Two restorations have open margins, without caries. Y is an old amalgam with one small marginal defect. Z is a cast metal onlay that is loose. Its margin is widely open on the distal side, where you cannot reach it.",
+   "ask": "What is the right treatment for Y and Z?",
+   "options": [
+    {
+     "text": "Y: repair with glass ionomer or composite. Z: repair with resin-modified glass ionomer.",
+     "why": "Y is right. A cast margin is repaired only if the restoration is intact and the defect is small and accessible."
+    },
+    {
+     "text": "Y: repair with glass ionomer or composite. Z: remove and replace the onlay.",
+     "why": "Small marginal defects of amalgam can be repaired with these materials. Z is loose, and its defect is large and not accessible."
+    },
+    {
+     "text": "Y: repair with glass ionomer or composite. Z: monitor the onlay at the next visits.",
+     "why": "Y is right. Monitoring is for very minor flaws, not for a loose restoration."
+    },
+    {
+     "text": "Y: remove and replace the amalgam. Z: remove and replace the onlay.",
+     "why": "Z is right. Replacement of Y would be the final option, not the first."
+    }
+   ],
+   "parts": [
+    {
+     "q": "Which three conditions allow the repair of a cast metal margin?",
+     "a": "The restoration is intact, the defective area is small, and it is accessible."
+    },
+    {
+     "q": "Why do cast restorations open at the margin?",
+     "a": "The weak link of most cast inlays and onlays is the cement seal."
+    },
+    {
+     "q": "Which management options have priority over replacement?",
+     "a": "Monitoring, refurbishment and repair."
+    },
+    {
+     "q": "How would you repair Y with new amalgam if a larger piece were missing?",
+     "a": "Leave the sound part, use the old amalgam as one of the walls, add retention, and condense a new mix. The corrosion between the two amalgams is insignificant."
+    }
+   ],
+   "memory": {
+    "hook": "Small, sound and in reach: repair. Loose, large or hidden: replace.",
+    "also": [
+     [
+      "Small defect in amalgam",
+      "Glass ionomer or composite"
+     ],
+     [
+      "Cast metal: intact, small, accessible",
+      "Repair the margin"
+     ],
+     [
+      "Cast metal: loose or not accessible",
+      "Replace"
+     ],
+     [
+      "Weak link of cast metal",
+      "Cement"
+     ]
+    ]
+   },
+   "answer": 1,
+   "related": [
+    20,
+    19
+   ],
+   "sources": [
+    {
+     "image": "assets/img/sources/q27.webp",
+     "width": 742,
+     "height": 354,
+     "quote": "4. Small marginal defects of amalgam could be repaired using glass ionomer cement or resin composite.",
+     "lecture": "Repair versus Replacement, Part 2",
+     "page": "Page 2",
+     "lines": "Lines 9 to 11, right side of the table"
+    },
+    {
+     "image": "assets/img/sources/q27-2.webp",
+     "width": 1462,
+     "height": 699,
+     "quote": "1. The weak link of most cast metal inlay and onlay is the cement seal. 2. If the restoration is intact and the defective marginal area is small and accessible, then small repairs with composite or resin modified glass ionomer are done. 3. The most common procedure, once defects are found, is to remove the defective restoration and replace it. In conclusion, when evaluating defects in existing restorations and deciding on the appropriate course of action after proper tooth examination and diagnosis, priority should be given to monitoring, refurbishment, and repair. Replacing a restoration should only be considered as a final option when no other viable alternatives exist. Figure (7).",
+     "lecture": "Repair versus Replacement, Part 2",
+     "page": "Page 5",
+     "lines": "Lines 3 to 11"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "lecture": "esthetic",
+   "level": "hard",
+   "topic": "Causes of esthetic problems and first treatment",
+   "case": "Four patients dislike their front teeth. Patient W drinks tea all day and has brown stains on the tooth surfaces. Patient X has one dark incisor with a good root filling and a sound crown. Patient Y has a sound, vital, peg-shaped lateral incisor. Patient Z has an old composite with perfect margins, but it is one shade too yellow.",
+   "ask": "What is the least invasive suitable treatment for W, X, Y and Z, in this order?",
+   "options": [
+    {
+     "text": "Scaling and polishing; internal bleaching; composite addition; resurfacing with another shade",
+     "why": "Each treatment matches its cause: an extrinsic stain, loss of pulp vitality, an abnormal shape, and a mismatched restoration."
+    },
+    {
+     "text": "Scaling and polishing; internal bleaching; composite addition; at-home bleaching of the filling",
+     "why": "W, X and Y are right, but bleaching does not whiten an existing composite."
+    },
+    {
+     "text": "Scaling and polishing; internal bleaching; ceramic crown; replacement of the whole filling",
+     "why": "A crown needs a much greater commitment of tooth structure, and a shade mismatch can be managed by resurfacing."
+    },
+    {
+     "text": "At-home bleaching; internal bleaching; composite addition; resurfacing with another shade",
+     "why": "W has surface stains. Scaling and polishing removes them and is less invasive than bleaching."
+    }
+   ],
+   "parts": [
+    {
+     "q": "Name the cause of the problem in each patient.",
+     "a": "W: extrinsic discoloration. X: intrinsic discoloration after loss of pulp vitality. Y: abnormal tooth size and shape. Z: a mismatched restoration."
+    },
+    {
+     "q": "Name the other causes of esthetic derangement.",
+     "a": "Caries; disharmony such as crowding, drifting and diastema; loss of tooth substance by fracture, erosion, attrition or abrasion; missing teeth; enamel structural defects; and developmental anomalies."
+    },
+    {
+     "q": "Which two rules guide the choice of treatment?",
+     "a": "Identify the cause first. Then select the least invasive approach that can meet the patient’s clinical and esthetic needs."
+    }
+   ],
+   "memory": {
+    "hook": "Stain on top: polish. Stain inside: bleach. Wrong shape: add. Wrong filling: resurface.",
+    "also": [
+     [
+      "Brown surface stains",
+      "Scaling and polishing"
+     ],
+     [
+      "One dark, root-filled tooth",
+      "Internal bleaching"
+     ],
+     [
+      "Peg-shaped lateral",
+      "Add composite"
+     ],
+     [
+      "Composite in the wrong shade",
+      "Resurface, it never bleaches"
+     ]
+    ]
+   },
+   "answer": 0,
+   "related": [
+    58,
+    33
+   ],
+   "sources": [
+    {
+     "image": "assets/img/sources/q28.webp",
+     "width": 1452,
+     "height": 1550,
+     "quote": "1. Dental caries may cause discoloration and loss of tooth structure, affecting the 2. Tooth disharmony includes drifting, crowding, malposition and diastema. Changes in 3. Loss of tooth substance may result from traumatic fracture, erosion, attrition or abrasion. The location and extent of tissue loss determine its effect on tooth form and 4. Missing teeth may result from extraction, trauma or congenital absence. Loss of a 5. Tooth discoloration may be intrinsic or extrinsic. Intrinsic examples include tetracycline exposure during tooth development, dental fluorosis and loss of pulp vitality. Discolored or mismatched restorations can also produce an esthetic discrepancy. Extrinsic stains occur on the tooth surface. The cause must be identified before selecting treatment. 6. Minor abnormalities of tooth size and shape include peg-shaped lateral incisors. These may disturb tooth proportions and symmetry.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 2",
+     "lines": "Lines 3 and 5 and 8 to 9 and 11 and 13 to 19"
+    },
+    {
+     "image": "assets/img/sources/q28-2.webp",
+     "width": 1444,
+     "height": 1545,
+     "quote": "Esthetic defects can be corrected by non-restorative or restorative treatment modalities. Select the least invasive approach capable of meeting the patient's clinical and esthetic needs. Restorative options include direct tooth-colored restorations using layering techniques, direct or indirect veneers, and full-coverage crowns when indicated. Layering aims to reproduce dentin and enamel appearance, whereas a crown covers the clinical crown and requires a greater commitment of tooth structure. Scaling, polishing and remineralization Treatment should begin with the least invasive suitable approach. Scaling and polishing can remove deposits and minor extrinsic surface stains. They do not correct intrinsic discoloration within enamel or dentin.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 4",
+     "lines": "Lines 4 to 10 and 16 to 19"
+    },
+    {
+     "image": "assets/img/sources/q28-3.webp",
+     "width": 1462,
+     "height": 585,
+     "quote": "8) Shade Mismatch If there is a color mismatch in a composite restoration, this could be managed by resurfacing using a different shade of the resin composite material.",
+     "lecture": "Repair versus Replacement, Part 1",
+     "page": "Page 6",
+     "lines": "Lines 18 to 20"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "lecture": "esthetic",
+   "level": "medium",
+   "topic": "Developmental defects of enamel and dentin",
+   "case": "Four children have developmental defects. Child W has thin enamel with pits, and the remaining enamel is hard. Child X’s enamel had almost normal thickness at first, but it is soft, is quickly lost and looks less dense on the radiograph. Child Y has weak teeth with an opalescent color, and the defect is in the dentin. Child Z drank water with a very high fluoride level from birth, and the enamel is porous and poorly mineralized, mostly in the permanent teeth.",
+   "ask": "W and X both have amelogenesis imperfecta. Which types are they, and what do Y and Z have?",
+   "options": [
+    {
+     "text": "Hypocalcified; hypoplastic; dentinogenesis imperfecta; dental fluorosis",
+     "why": "W and X are reversed. Too little enamel is hypoplastic, and poorly mineralized enamel is hypocalcified."
+    },
+    {
+     "text": "Hypoplastic; hypocalcified; molar-incisor hypomineralization; dental fluorosis",
+     "why": "MIH is an enamel defect of the first permanent molars. Y’s defect is in the dentin."
+    },
+    {
+     "text": "Hypoplastic; hypocalcified; dentinogenesis imperfecta; enamel hypoplasia",
+     "why": "Z’s enamel is porous and poorly mineralized, not reduced in quantity, and the history points to fluoride."
+    },
+    {
+     "text": "Hypoplastic; hypocalcified; dentinogenesis imperfecta; dental fluorosis",
+     "why": "Thin with pits is hypoplastic. Normal thickness but soft is hypocalcified. An opalescent dentin defect is dentinogenesis imperfecta. Fluoride during enamel formation causes fluorosis."
+    }
+   ],
+   "parts": [
+    {
+     "q": "Which of these enamel defects are quantitative, and which are qualitative?",
+     "a": "Hypoplasia is quantitative: reduced enamel, often with pits or grooves. Hypomineralization and hypocalcification are qualitative."
+    },
+    {
+     "q": "How does fluoride damage the enamel?",
+     "a": "It disturbs the removal of enamel proteins during formation, which increases porosity and hypomineralization."
+    },
+    {
+     "q": "Why do you use descriptive names for amelogenesis imperfecta?",
+     "a": "Numerical classifications vary. The hypoplastic and hypocalcified forms should also not be confused with the hypomaturation category."
+    },
+    {
+     "q": "What does the severity of Z’s defect depend on?",
+     "a": "The timing, duration and amount of fluoride exposure during enamel formation."
+    }
+   ],
+   "memory": {
+    "hook": "hypoPLASTIC lacks enamel, like a pitted plastic cup. hypoCALCified lacks calcium, so it is soft as chalk.",
+    "also": [
+     [
+      "Thin, pitted, but hard",
+      "Hypoplastic"
+     ],
+     [
+      "Normal thickness, but soft",
+      "Hypocalcified"
+     ],
+     [
+      "Opalescent, dentin defect",
+      "Dentinogenesis imperfecta"
+     ],
+     [
+      "High fluoride from birth, porous enamel",
+      "Fluorosis"
+     ]
+    ]
+   },
+   "answer": 3,
+   "related": [
+    30,
+    31
+   ],
+   "sources": [
+    {
+     "image": "assets/img/sources/q29.webp",
+     "width": 1444,
+     "height": 1836,
+     "quote": "inherited dentin disorder associated with opalescent discoloration and structural weakness. Amelogenesis imperfecta Hypoplastic forms primarily involve deficient enamel matrix formation. Enamel is thin and may show pits, while the remaining enamel can be relatively normally mineralized. Hypocalcified forms may initially have near-normal enamel thickness but show poor mineralization, low radiodensity and soft enamel that is readily lost. Descriptive names are used here because numerical classifications vary; the hypoplastic and hypocalcified forms should not be confused with the hypomaturation category. Dental fluorosis results from excessive fluoride ingestion while enamel is developing. Disturbed enamel protein removal is associated with increased porosity and hypomineralization. Both dentitions may be affected, although changes are usually more evident in permanent teeth. Susceptibility depends on the developmental stage of each tooth. For most permanent teeth, the relevant period extends from birth to approximately eight years. Severity",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 3",
+     "lines": "Lines 1 to 9 and 21 to 26"
+    },
+    {
+     "image": "assets/img/sources/q29-2.webp",
+     "width": 1452,
+     "height": 629,
+     "quote": "7. Enamel structural defects may be qualitative, such as hypomineralization or hypocalcification, or quantitative, such as hypoplasia. Hypoplasia produces reduced enamel quantity, often with pits or grooves. Hypomineralization affects the quality of the enamel. 8. Developmental dental anomalies include amelogenesis imperfecta, molar-incisor hypomineralization and dentinogenesis imperfecta. Dentinogenesis imperfecta is an",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 2",
+     "lines": "Lines 20 to 25"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "lecture": "esthetic",
+   "level": "hard",
+   "topic": "Molar-incisor hypomineralization (MIH)",
+   "case": "A 10-year-old boy still has some primary teeth. One first permanent molar and two upper incisors have demarcated yellow-brown opacities, and the molar enamel is breaking down. His mother is sure that one medicine he took as a baby is the only cause. She asks for veneers on the incisors “because this disease needs veneers”, or for bleaching of the whole arch.",
+   "ask": "Which answer to the mother is correct?",
+   "options": [
+    {
+     "text": "The medicine is enough to explain it, veneers need individual assessment, and full-arch bleaching is discouraged",
+     "why": "The last two points are right, but no single cause explains all cases of MIH."
+    },
+    {
+     "text": "No single cause explains it, veneers need individual assessment, and full-arch bleaching is a good first step",
+     "why": "The first two points are right, but he still has primary teeth. Full-arch bleaching is discouraged in the mixed dentition."
+    },
+    {
+     "text": "No single cause explains it, veneers need individual assessment, and full-arch bleaching is discouraged",
+     "why": "MIH is multifactorial. The diagnosis alone does not make veneers the best treatment, and full-arch cosmetic bleaching is discouraged in the mixed dentition."
+    },
+    {
+     "text": "No single cause explains it, veneers are the standard for this diagnosis, and full-arch bleaching is discouraged",
+     "why": "The first and last points are right, but the quality of the enamel and the restorability must be assessed first."
+    }
+   ],
+   "parts": [
+    {
+     "q": "What is the diagnosis, and which tooth proves it?",
+     "a": "Molar-incisor hypomineralization. At least one first permanent molar must be affected."
+    },
+    {
+     "q": "What do you know about the causes?",
+     "a": "Genetic susceptibility, systemic influences and environmental factors may disturb enamel development. Late pregnancy and the first three years of life are the relevant periods."
+    },
+    {
+     "q": "Why do some of his teeth look worse than others?",
+     "a": "The timing, duration and intensity of the disturbance influence the defect, and its expression can vary between teeth."
+    },
+    {
+     "q": "What do you assess before any veneer?",
+     "a": "The quality of the substrate, the restorability, the remaining enamel, the occlusion and the expectations."
+    }
+   ],
+   "memory": {
+    "hook": "MIH: Many causes, Individual plan, Hold the bleaching.",
+    "also": [
+     [
+      "“What caused it?”",
+      "Many factors, no single cause"
+     ],
+     [
+      "“Does MIH mean veneers?”",
+      "No, assess the enamel first"
+     ],
+     [
+      "Bleaching the whole arch in a child",
+      "Discouraged in primary and mixed dentition"
+     ],
+     [
+      "Critical period for MIH",
+      "Late pregnancy to age three"
+     ]
+    ]
+   },
+   "answer": 2,
+   "related": [
+    29,
+    34
+   ],
+   "sources": [
+    {
+     "image": "assets/img/sources/q30.webp",
+     "width": 1444,
+     "height": 1060,
+     "quote": "MIH is a qualitative developmental defect of enamel. At least one first permanent molar must be affected; incisors may also be involved. Affected teeth show demarcated white- cream or yellow-brown opacities. Reduced mineralization makes the enamel weaker, and post-eruptive breakdown may occur under chewing forces. The etiology is multifactorial. Genetic susceptibility, systemic influences and environmental factors may disturb enamel development. Timing, duration and intensity of the disturbance influence the defect, and its expression can vary between teeth. Late pregnancy and the first three years of life are relevant developmental periods highlighted in the lecture; no single cause explains all cases.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 3",
+     "lines": "Lines 11 to 19"
+    },
+    {
+     "image": "assets/img/sources/q30-2.webp",
+     "width": 1444,
+     "height": 350,
+     "quote": "Other indications include significant contour abnormalities and selected fluorosis or developmental enamel defects. Severe defects such as MIH require individual",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 23",
+     "lines": "Lines 24 to 25"
+    },
+    {
+     "image": "assets/img/sources/q30-3.webp",
+     "width": 1452,
+     "height": 685,
+     "quote": "Elective bleaching is generally deferred during pregnancy because safety evidence is insufficient, rather than because fetal harm has been established. Full-arch cosmetic bleaching is discouraged in primary or mixed dentition. Avoid treatment when safe product use cannot be ensured, including circumstances with a risk of tray aspiration.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 9",
+     "lines": "Lines 16 to 19"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "lecture": "esthetic",
+   "level": "hard",
+   "topic": "Dental fluorosis, microabrasion and macroabrasion",
+   "case": "Two cousins, 20 and 21 years old, have the same very superficial brown spots on hard, intact front teeth. The first lived in a high-fluoride area from birth until the age of seven. The second moved to the same area at the age of twelve. Both ask for the most conservative treatment.",
+   "ask": "What do you conclude, and what do you do?",
+   "options": [
+    {
+     "text": "Fluorosis in both: microabrasion for both, because the spots look the same",
+     "why": "At twelve, the enamel of most permanent teeth is already formed. The same look does not mean the same cause."
+    },
+    {
+     "text": "Fluorosis in the second only: microabrasion for him, and find the cause in the first",
+     "why": "This is reversed. The first cousin was exposed during enamel development."
+    },
+    {
+     "text": "Fluorosis in the first only: veneers for him, and find the cause in the second",
+     "why": "The diagnosis is right, but his stains are very superficial. A less invasive treatment comes first."
+    },
+    {
+     "text": "Fluorosis in the first only: microabrasion for him, and find the cause in the second",
+     "why": "Fluoride must act while enamel is developing, from birth to about eight years for most permanent teeth. Mild fluorosis with superficial stains may be treated by microabrasion."
+    }
+   ],
+   "parts": [
+    {
+     "q": "What does excessive fluoride do to developing enamel?",
+     "a": "It disturbs the removal of enamel proteins, which leaves the enamel porous and hypomineralized."
+    },
+    {
+     "q": "Describe microabrasion.",
+     "a": "Clean and isolate. Rub an acid-abrasive slurry on the stained enamel with a rotary cup, with the pressure, speed and time of the product. Rinse and inspect before repeating, then polish."
+    },
+    {
+     "q": "A colleague says: “Always use pumice with 10% hydrochloric acid. Each application removes 11% of the enamel.” Comment.",
+     "a": "Both statements are wrong as general rules. Systems use different acids and abrasives, and the enamel loss depends on the material, pressure, duration and number of applications."
+    },
+    {
+     "q": "When would you use macroabrasion, and when neither?",
+     "a": "Macroabrasion is for a localized superficial defect, with a fine diamond and water cooling. Neither is for deep discoloration."
+    }
+   ],
+   "memory": {
+    "hook": "Fluoride marks teeth only while they are being made: birth to eight.",
+    "also": [
+     [
+      "Exposure after the age of eight",
+      "Look for another cause"
+     ],
+     [
+      "Mild, superficial fluorosis",
+      "Microabrasion"
+     ],
+     [
+      "Localized superficial defect",
+      "Macroabrasion, fine diamond and water"
+     ],
+     [
+      "Deep discoloration",
+      "Not for abrasion"
+     ]
+    ]
+   },
+   "answer": 3,
+   "related": [
+    62,
+    32
+   ],
+   "sources": [
+    {
+     "image": "assets/img/sources/q31.webp",
+     "width": 1444,
+     "height": 643,
+     "quote": "Dental fluorosis results from excessive fluoride ingestion while enamel is developing. Disturbed enamel protein removal is associated with increased porosity and hypomineralization. Both dentitions may be affected, although changes are usually more evident in permanent teeth. Susceptibility depends on the developmental stage of each tooth. For most permanent teeth, the relevant period extends from birth to approximately eight years. Severity",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 3",
+     "lines": "Lines 21 to 26"
+    },
+    {
+     "image": "assets/img/sources/q31-2.webp",
+     "width": 1453,
+     "height": 1194,
+     "quote": "Both approaches may be considered for selected superficial enamel discolorations, including mild fluorosis. Selection depends on defect depth, enamel thickness and the likely esthetic response. Neither should be used indiscriminately for deep discoloration. Microabrasion Microabrasion combines chemical and mechanical removal of a very superficial stained enamel layer. An acid-abrasive slurry is applied with a suitable rotary cup. Different commercial systems use different acid concentrations and abrasives; a single formulation of pumice with 10% hydrochloric acid is not a universal protocol. Clean the teeth and isolate the area to protect soft tissues. Apply the selected paste to the affected enamel. Use the product-specific pressure, speed and application time, then rinse and inspect before repeating. Finish by polishing the surface. The amount of enamel removed depends on the material, pressure, duration and number of applications; the claim that every application removes a minimum of 11% of enamel thickness should not be used.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 15",
+     "lines": "Lines 11 to 24"
+    },
+    {
+     "image": "assets/img/sources/q31-3.webp",
+     "width": 1444,
+     "height": 580,
+     "quote": "Macroabrasion is controlled mechanical removal of localized superficial enamel defects using a fine diamond instrument. Work conservatively under appropriate water cooling and reassess the defect as treatment proceeds. Preserve as much sound enamel as possible and finish and polish the treated area.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 16",
+     "lines": "Lines 2 to 5"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "lecture": "esthetic",
+   "level": "medium",
+   "topic": "How conservative esthetic treatments work",
+   "case": "Four discolored teeth look better after treatment. In W, organic pigments were oxidized, and no enamel was removed. In X, the porosities of a white spot were filled with resin. In Y, a very thin stained layer of enamel was removed. In Z, the dark tooth is hidden behind an opaque layer.",
+   "ask": "Which treatment did W, X, Y and Z receive, in this order?",
+   "options": [
+    {
+     "text": "Bleaching; composite veneer; microabrasion; resin infiltration",
+     "why": "X and Z are reversed. Infiltration reduces the optical contrast of porous enamel. It does not hide a dark tooth."
+    },
+    {
+     "text": "Bleaching; resin infiltration; microabrasion; composite veneer",
+     "why": "Oxidize, fill, remove, cover: each treatment improves the color in a different way."
+    },
+    {
+     "text": "Microabrasion; resin infiltration; bleaching; composite veneer",
+     "why": "W and Y are reversed. Bleaching changes pigments without intentionally removing enamel."
+    },
+    {
+     "text": "Bleaching; resin infiltration; macroabrasion; ceramic crown",
+     "why": "W and X are right. Macroabrasion is for localized defects with a diamond, and a crown is not the usual way to hide one dark facial surface."
+    }
+   ],
+   "parts": [
+    {
+     "q": "Explain how bleaching lightens a tooth.",
+     "a": "Peroxide diffuses through enamel and dentin. Reactive species oxidize the organic colored molecules, so the pigments absorb less visible light."
+    },
+    {
+     "q": "A student writes: “Free radicals donate electrons to the tooth.” Is this right?",
+     "a": "No. It is an oxidation-reduction process, and it should not be explained in this way."
+    },
+    {
+     "q": "Name the non-restorative or minimally invasive options of this lecture.",
+     "a": "Scaling and polishing, remineralization, bleaching, resin infiltration, microabrasion and macroabrasion, and selective grinding or recontouring."
+    },
+    {
+     "q": "Which of the four treatments depends most on the depth of the discoloration?",
+     "a": "Microabrasion. It treats only very superficial stains, never deep discoloration."
+    },
+    {
+     "q": "Which of them would leave an old composite in the wrong color?",
+     "a": "Bleaching. Existing composites, veneers and crowns do not whiten."
+    }
+   ],
+   "memory": {
+    "hook": "Oxidize, Fill, Remove, Cover: from no tooth loss to the most.",
+    "also": [
+     [
+      "Pigments change, enamel stays",
+      "Bleaching"
+     ],
+     [
+      "Pores filled, contrast disappears",
+      "Infiltration"
+     ],
+     [
+      "Thin layer removed",
+      "Microabrasion"
+     ],
+     [
+      "Dark tooth hidden",
+      "Veneer with an opaque layer"
+     ]
+    ]
+   },
+   "answer": 1,
+   "related": [
+    28,
+    46
+   ],
+   "sources": [
+    {
+     "image": "assets/img/sources/q32.webp",
+     "width": 1444,
+     "height": 1059,
+     "quote": "Hydrogen peroxide and peroxide released from carbamide peroxide diffuse through enamel and dentin. Reactive species derived from peroxide oxidize organic colored molecules, or chromogens. These chemical changes reduce the absorption of visible light by the pigments, so the tooth appears lighter. This is an oxidation-reduction process; it should not be explained as free radicals simply donating electrons to the tooth. Bleaching primarily changes pigments rather than intentionally removing or reshaping enamel. It does not whiten existing composite restorations, veneers or crowns, so a mismatch may become apparent after treatment.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 5",
+     "lines": "Lines 7 to 15"
+    },
+    {
+     "image": "assets/img/sources/q32-2.webp",
+     "width": 1444,
+     "height": 759,
+     "quote": "The non-restorative or minimally invasive options considered in this lecture are scaling and polishing, remineralization, bleaching, resin infiltration, microabrasion and macroabrasion, and selective grinding or esthetic recontouring. These methods differ in their invasiveness; resin infiltration introduces resin into enamel, and abrasion or recontouring removes a controlled amount of tissue.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 4",
+     "lines": "Lines 11 to 15"
+    },
+    {
+     "image": "assets/img/sources/q32-3.webp",
+     "width": 1444,
+     "height": 727,
+     "quote": "Resin infiltration is a micro-invasive technique in which a low-viscosity resin penetrates porous enamel. Sealing lesion porosities helps arrest selected early, non-cavitated carious lesions. The resin also reduces the optical contrast between porous and sound enamel, which can mask white spots while preserving tooth structure.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 13",
+     "lines": "Lines 12 to 15"
+    },
+    {
+     "image": "assets/img/sources/q32-4.webp",
+     "width": 1453,
+     "height": 571,
+     "quote": "Microabrasion combines chemical and mechanical removal of a very superficial stained enamel layer. An acid-abrasive slurry is applied with a suitable rotary cup. Different",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 15",
+     "lines": "Lines 15 to 16"
+    },
+    {
+     "image": "assets/img/sources/q32-5.webp",
+     "width": 1444,
+     "height": 477,
+     "quote": "Opaque or masking shades can block dark underlying discoloration before other composite layers are applied. Excessive or poorly positioned opaque material may produce an unnatural appearance. “Extra white” does not universally mean that a",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 21",
+     "lines": "Lines 23 to 25"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "lecture": "esthetic",
+   "level": "medium",
+   "topic": "Classification of bleaching techniques",
+   "case": "Four people describe their whitening. W wore a tray with gel while she sat in the dental clinic. X received a custom tray and gel from his dentist and wears them at home. Y bought strips in a pharmacy. Z uses a whitening toothpaste and says that it works like Y’s strips.",
+   "ask": "How do you classify W, X and Y, and is Z right?",
+   "options": [
+    {
+     "text": "At-home, at-home, over-the-counter; Z is wrong",
+     "why": "W used a tray, but in the clinic. This belongs to an in-office regimen."
+    },
+    {
+     "text": "In-office, at-home, over-the-counter; Z is wrong",
+     "why": "The place and the supervision decide. A tray used in the clinic is in-office. Whitening toothpaste mainly removes surface stains."
+    },
+    {
+     "text": "In-office, at-home, over-the-counter; Z is right",
+     "why": "Whitening toothpastes are not equivalent to tray or strip bleaching."
+    },
+    {
+     "text": "In-office, dentist-provided, over-the-counter; Z is wrong",
+     "why": "“Dentist-provided” describes how a product is supplied. It is not a separate bleaching technique."
+    }
+   ],
+   "parts": [
+    {
+     "q": "What are the two main groups of bleaching?",
+     "a": "Extracoronal (vital): in-office, at-home and over-the-counter. Intracoronal (non-vital): inside the pulp chamber of selected root-filled teeth."
+    },
+    {
+     "q": "Compare in-office with at-home bleaching.",
+     "a": "In-office gives rapid initial whitening under control, but it may cost more, and temporary sensitivity can occur. At-home is prescribed by the dentist and applied by the patient in a custom tray."
+    },
+    {
+     "q": "What should Y check on the box?",
+     "a": "The exact label. Formulation, concentration, exposure time and over-the-counter status vary."
+    },
+    {
+     "q": "What is the dentist’s role in X?",
+     "a": "Assess, select the gel, provide the custom tray and instructions, and arrange follow-up."
+    }
+   ],
+   "memory": {
+    "hook": "Ask WHERE and WHO: in the chair, at home with a dentist, or alone from the shelf.",
+    "also": [
+     [
+      "Tray used in the clinic",
+      "Still in-office"
+     ],
+     [
+      "Dentist-provided",
+      "A way of supply, not a technique"
+     ],
+     [
+      "Strips, pens, ready-made tray kits",
+      "Over-the-counter"
+     ],
+     [
+      "Whitening toothpaste",
+      "Surface stains only"
+     ]
+    ]
+   },
+   "answer": 1,
+   "related": [
+    28,
+    39
+   ],
+   "sources": [
+    {
+     "image": "assets/img/sources/q33.webp",
+     "width": 1444,
+     "height": 912,
+     "quote": "I. Extracoronal or vital bleaching involves external application of a bleaching agent to the tooth. The practical delivery categories are dentist-applied in-office bleaching, dentist-supervised at-home bleaching, and over-the-counter products applied by the patient. II. Intracoronal or non-vital bleaching involves internal application within the coronal pulp chamber of selected discolored, root-filled teeth. “Dentist-provided” describes how a product is supplied and can include in-office and take-home systems. It is not a separate fourth bleaching technique. A tray used while the patient is in the dental office belongs to an in-office regimen, even if the material is delivered in a tray.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 5",
+     "lines": "Lines 17 to 26"
+    },
+    {
+     "image": "assets/img/sources/q33-2.webp",
+     "width": 1444,
+     "height": 549,
+     "quote": "In-office bleaching uses a professionally selected formulation and concentration under controlled conditions. It can provide rapid initial whitening, although additional visits may be required. Cost may be greater than for many home regimens, and temporary sensitivity can occur, particularly with higher peroxide concentrations.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 6",
+     "lines": "Lines 2 to 5"
+    },
+    {
+     "image": "assets/img/sources/q33-3.webp",
+     "width": 1453,
+     "height": 759,
+     "quote": "At-home or nightguard vital bleaching is prescribed by the dentist and administered by the patient. After assessment, the dentist selects the gel and provides a custom-fitting tray and instructions. The patient places the prescribed amount of gel in the tray, seats it, removes excess as instructed, and wears it for the specified period. After removal, the tray and teeth are cleaned and follow-up is arranged.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 8",
+     "lines": "Lines 9 to 13"
+    },
+    {
+     "image": "assets/img/sources/q33-4.webp",
+     "width": 1452,
+     "height": 1006,
+     "quote": "Over-the-counter products are purchased directly and applied by the patient at home. Formats include whitening strips, prefabricated tray kits and paint-on or brush-on gels. Many use hydrogen peroxide or carbamide peroxide, but formulation, concentration and exposure time vary. Examples shown in the lecture include Crest 3D Whitestrips Professional Effects and Colgate Optic White Overnight Whitening Pen. Check the exact label, as formulation and OTC status vary by country. Whitening toothpastes mainly remove surface stains and are not equivalent to tray or strip bleaching.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 9",
+     "lines": "Lines 4 to 11"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "lecture": "esthetic",
+   "level": "hard",
+   "topic": "When to avoid or postpone bleaching",
+   "case": "Four adults want to start at-home bleaching. W is pregnant, with healthy teeth and gums. X has a ceramic crown on one incisor, and healthy teeth and gums. Y has a premolar filling with a small leaking margin, without caries. Z has fine, superficial craze lines on two incisors. His examination shows no deep crack and no sensitivity.",
+   "ask": "Who can start now?",
+   "options": [
+    {
+     "text": "X and Z: defer W, and manage the margin in Y first",
+     "why": "A crown is a limitation to explain, not a contraindication, and craze lines are not a structural crack. Pregnancy is a reason to defer, and a leaking restoration must be managed first."
+    },
+    {
+     "text": "X, Y and Z: defer W, and manage the margin in Y afterwards",
+     "why": "Leaking restorations require assessment and management before bleaching."
+    },
+    {
+     "text": "W, X and Z: harm to the fetus is not proven, and manage Y first",
+     "why": "Harm is not established, but the safety evidence is insufficient, so elective bleaching is generally deferred."
+    },
+    {
+     "text": "Only Z: defer W, manage Y first, and refuse X for the crown",
+     "why": "A crown does not bleach, but it does not prevent whitening of the natural teeth beside it."
+    }
+   ],
+   "parts": [
+    {
+     "q": "What do you explain to X before the first session?",
+     "a": "The crown will not change color, so a mismatch may appear. A new crown may be needed after the shade is stable."
+    },
+    {
+     "q": "How can Y’s small, non-carious gap be managed?",
+     "a": "Sealing: a resin-based sealant fills small non-carious marginal gaps."
+    },
+    {
+     "q": "Why do Z’s lines not stop you?",
+     "a": "Superficial craze lines are evaluated, but they are not automatically equal to a deep structural crack."
+    },
+    {
+     "q": "Name other reasons to avoid or postpone bleaching.",
+     "a": "Allergy to an ingredient, active caries, gingival or periodontal disease, significant sensitivity, exposed dentin, primary or mixed dentition, and a risk of aspirating the tray."
+    }
+   ],
+   "memory": {
+    "hook": "A crown is a talk, a leak is a job, a pregnancy is a wait.",
+    "also": [
+     [
+      "Crown or veneer beside natural teeth",
+      "Explain, then bleach"
+     ],
+     [
+      "Leaking filling or active caries",
+      "Treat first"
+     ],
+     [
+      "Pregnancy",
+      "Defer, evidence is insufficient"
+     ],
+     [
+      "Superficial craze lines",
+      "Evaluate, not an automatic stop"
+     ]
+    ]
+   },
+   "answer": 0,
+   "related": [
+    35,
+    30
    ],
    "sources": [
     {
      "image": "assets/img/sources/q34.webp",
+     "width": 1452,
+     "height": 1149,
+     "quote": "Known allergy to an ingredient requires avoidance of that product. Active caries and gingival or periodontal disease should be treated first. Significant sensitivity, exposed dentin and leaking restorations require assessment and management before bleaching. Elective bleaching is generally deferred during pregnancy because safety evidence is insufficient, rather than because fetal harm has been established. Full-arch cosmetic bleaching is discouraged in primary or mixed dentition. Avoid treatment when safe product use cannot be ensured, including circumstances with a risk of tray aspiration. Crowns, veneers and fillings do not bleach. This is a treatment limitation that must be explained during planning, rather than an absolute contraindication to whitening adjacent natural teeth.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 9",
+     "lines": "Lines 13 to 22"
+    },
+    {
+     "image": "assets/img/sources/q34-2.webp",
+     "width": 1444,
+     "height": 468,
+     "quote": "An untreated or symptomatic cracked tooth requires assessment and management before elective bleaching. Cracks may increase susceptibility to sensitivity. Reassess suitability after treatment. Superficial enamel craze lines should be evaluated but should not automatically be equated with a deep structural crack.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 11",
+     "lines": "Lines 10 to 13"
+    },
+    {
+     "image": "assets/img/sources/q34-3.webp",
      "width": 1462,
-     "height": 635,
-     "quote": "1. The weak link of most cast metal inlay and onlay is the cement seal. 2. If the restoration is intact and the defective marginal area is small and accessible, then small repairs with composite or resin modified glass ionomer are done. 3. The most common procedure, once defects are found, is to remove the defective restoration and replace it.",
-     "lecture": "Repair versus Replacement, Part 2",
-     "page": "Page 5",
-     "lines": "Lines 3 to 7"
+     "height": 478,
+     "quote": "3. Sealing: defined as the application of a resin-based sealant to fill small non-carious marginal gaps or voids.",
+     "lecture": "Repair versus Replacement, Part 1",
+     "page": "Page 3",
+     "lines": "Lines 24 to 25"
     }
    ]
   },
   {
    "id": 35,
    "lecture": "esthetic",
-   "level": "medium",
-   "topic": "Developmental enamel defects",
-   "case": "An 8-year-old girl has yellow-brown patches with clear borders on one lower first permanent molar and two incisors. Part of the molar enamel broke away after the tooth erupted. The other teeth look normal, and she had no excess fluoride.",
-   "ask": "What is the most likely diagnosis, and what type of defect is it?",
+   "level": "hard",
+   "topic": "Cracked teeth before bleaching",
+   "case": "A 44-year-old man wants bleaching. An upper premolar with a wide old amalgam gives sharp pain when he bites, and DIFOTI shows a fracture line through its crown. Two incisors have fine superficial lines in the enamel and no symptoms.",
+   "ask": "What do you do?",
    "options": [
     {
-     "text": "Enamel hypoplasia, a quantitative defect of the enamel",
-     "why": "Hypoplasia means less enamel, often with pits or grooves. Demarcated opacities point to poor quality instead."
+     "text": "Bleach only the incisors now, and polish the premolar amalgam to relieve the pain",
+     "why": "Polishing does not treat a fracture. The symptomatic tooth is managed before bleaching."
     },
     {
-     "text": "Hypoplastic amelogenesis imperfecta, a quantitative defect",
-     "why": "Here the enamel matrix is deficient, so the enamel is thin and may be pitted. Her enamel has patches of poor quality."
+     "text": "Manage the premolar and both incisors first, because every line is a structural crack",
+     "why": "The premolar part is right, but craze lines should not automatically be equated with a deep crack."
     },
     {
-     "text": "Dental fluorosis, a qualitative defect of the enamel",
-     "why": "Fluorosis comes from excessive fluoride during enamel development, which she did not have."
+     "text": "Bleach now, since elective bleaching has no effect on cracks in the premolar or incisors",
+     "why": "Cracks may increase the susceptibility to sensitivity, and the premolar already has symptoms."
     },
     {
-     "text": "Molar-incisor hypomineralization, a qualitative defect",
-     "why": "It affects at least one first permanent molar, and incisors may be involved. The opacities are demarcated, and the weak enamel may break down after eruption."
+     "text": "Manage the premolar first and reassess; the incisor lines alone do not stop bleaching",
+     "why": "A symptomatic cracked tooth is assessed and managed before elective bleaching. Superficial craze lines are not a deep structural crack."
     }
    ],
    "parts": [
     {
-     "q": "What is your diagnosis, and which findings support it?",
-     "a": "Molar-incisor hypomineralization (MIH). A first permanent molar is affected with incisors, the opacities are demarcated, and the enamel broke down after eruption."
+     "q": "Why was DIFOTI a good choice?",
+     "a": "It shines a high-intensity light through the tooth and detects fractures as well as incipient caries, without X-rays."
     },
     {
-     "q": "Why did the enamel break away after eruption?",
-     "a": "Reduced mineralization makes the enamel weaker, so it may break down under chewing forces."
+     "q": "Why did the premolar crack?",
+     "a": "Amalgam cannot support weak cusps. Tooth fracture and cracked-tooth syndrome are more prominent with amalgam than with composite."
     },
     {
-     "q": "How do you separate a qualitative defect from a quantitative one?",
-     "a": "Qualitative: poor enamel quality, such as hypomineralization. Quantitative: a reduced amount of enamel, often with pits or grooves, such as hypoplasia."
+     "q": "How can the weak cusps be reinforced?",
+     "a": "With an inlay or onlay. If it is ceramic and covers the cusps, it needs at least 2 mm of thickness and rounded line angles."
+    },
+    {
+     "q": "What will you record and discuss before the later bleaching?",
+     "a": "The initial shade, his expectations, and that the restorations will not change color."
     }
    ],
    "memory": {
-    "hook": "MIH: the name gives the teeth. Molar first, Incisors may join, Hypomineralized enamel breaks.",
+    "hook": "A crack that hurts comes first. A line that sleeps can stay.",
     "also": [
      [
-      "Patches with clear borders, broken molar enamel",
-      "MIH, qualitative"
+      "Pain on biting and a fracture line",
+      "Treat before bleaching"
      ],
      [
-      "Excess fluoride while the enamel forms",
-      "Fluorosis, qualitative"
+      "Superficial craze lines",
+      "Evaluate, no automatic stop"
      ],
      [
-      "Thin enamel, pits or grooves",
-      "Hypoplasia, quantitative"
+      "Tool that shows fractures",
+      "DIFOTI"
      ],
      [
-      "Normal thickness at first, soft and easily lost",
-      "Hypocalcified amelogenesis imperfecta"
-     ],
-     [
-      "Opalescent color, weak dentin",
-      "Dentinogenesis imperfecta"
+      "Wide amalgam, weak cusps",
+      "Risk of cracked tooth"
      ]
     ]
    },
    "answer": 3,
    "related": [
-    40,
-    42
+    67,
+    34
    ],
    "sources": [
     {
      "image": "assets/img/sources/q35.webp",
      "width": 1444,
-     "height": 696,
-     "quote": "MIH is a qualitative developmental defect of enamel. At least one first permanent molar must be affected; incisors may also be involved. Affected teeth show demarcated white- cream or yellow-brown opacities. Reduced mineralization makes the enamel weaker, and post-eruptive breakdown may occur under chewing forces.",
+     "height": 1598,
+     "quote": "Consultation and professional assessment should confirm healthy teeth and supporting tissues, identify the cause of discoloration and determine suitability for treatment. Discuss caries, gingival or periodontal disease, sensitivity, existing restorations, allergies and patient expectations. Record the initial shade and select the most appropriate method. An untreated or symptomatic cracked tooth requires assessment and management before elective bleaching. Cracks may increase susceptibility to sensitivity. Reassess suitability after treatment. Superficial enamel craze lines should be evaluated but should not automatically be equated with a deep structural crack.",
      "lecture": "Esthetic Considerations",
-     "page": "Page 3",
-     "lines": "Lines 11 to 14"
+     "page": "Page 11",
+     "lines": "Lines 5 to 13"
     },
     {
      "image": "assets/img/sources/q35-2.webp",
-     "width": 1452,
+     "width": 1405,
+     "height": 1043,
+     "quote": "N.b. Tooth fracture and “cracked-tooth syndrome” are more prominent in amalgam than on resin composite restorations. Causes: a. Amalgam Lacks sufficient tensile strength to support remaining weak tooth structure and less able to reinforce these weak cusps and ridges. 3. Reinforce weak cusps and ridges using inlays, onlays.",
+     "lecture": "Failure of Restorations, Part 1",
+     "page": "Page 9 of the PDF (printed as page 8)",
+     "lines": "Lines 10 to 15 and 22"
+    },
+    {
+     "image": "assets/img/sources/q35-3.webp",
+     "width": 1209,
      "height": 629,
-     "quote": "7. Enamel structural defects may be qualitative, such as hypomineralization or hypocalcification, or quantitative, such as hypoplasia. Hypoplasia produces reduced enamel quantity, often with pits or grooves. Hypomineralization affects the quality of the enamel.",
-     "lecture": "Esthetic Considerations",
-     "page": "Page 2",
-     "lines": "Lines 20 to 23"
+     "quote": "computer monitor. It is a handpiece enables dentist to view decay on occlusal surfaces, around restorations, in addition to both facial and lingual surfaces. It detects incipient caries as well as fractures. ▪ A high-intensity light is shone through the tooth and the transilluminated image of the tooth is captured on a charge – coupled device (CDD) intra- oral camera, analyzed by computer software and displayed on a computer screen for diagnosis.",
+     "lecture": "Conservative Approach",
+     "page": "Page 9",
+     "lines": "Lines 9 to 17"
     }
    ]
   },
   {
    "id": 36,
    "lecture": "esthetic",
-   "level": "hard",
-   "topic": "Planning a bleaching case",
-   "case": "A 35-year-old woman wants whiter front teeth. She has a ceramic crown on one central incisor, a leaking composite on the lateral incisor, and bleeding gums.",
-   "ask": "What is the correct order of treatment?",
+   "level": "medium",
+   "topic": "Problems during in-office bleaching",
+   "case": "During in-office bleaching with a lamp, a woman says that her teeth hurt, and some gel has touched her lip. The assistant wants to increase the heat slowly “until she can just tolerate it”, and to finish “the standard three sessions of 15 minutes”.",
+   "ask": "What do you do?",
    "options": [
     {
-     "text": "Refuse to bleach, because a ceramic crown is an absolute contraindication",
-     "why": "A crown is a limitation that must be explained. The adjacent natural teeth can still be whitened."
+     "text": "Switch the lamp off, give potassium iodide, and finish the sessions",
+     "why": "The lecture recommends potassium nitrate or fluoride, not iodide, and the treatment should be paused."
     },
     {
-     "text": "Make a whiter crown and filling first, then bleach the natural teeth to match",
-     "why": "Restorations do not bleach, so a mismatch may appear afterwards. Her gum disease and the leak have also been ignored."
+     "text": "Stop, put vitamin E on the lip, and continue when the pain has gone",
+     "why": "Stopping is right, but vitamin E is not a substitute for removing the gel, rinsing and assessment."
     },
     {
-     "text": "Treat the gums and the leak, bleach, wait two weeks, then match the restorations",
-     "why": "Gum disease and leaking restorations are managed first. Restorations do not bleach, so they are matched later, when the bond and the shade have recovered."
+     "text": "Stop, remove the gel, rinse with water, and assess the cause of the pain",
+     "why": "Pain is a reason to pause and assess. Gel on soft tissue must be removed and rinsed off at once."
     },
     {
-     "text": "Bleach the teeth first, then bond a new composite filling on the same day to finish",
-     "why": "Residual peroxide interferes with resin polymerization and bonding, and disease should be treated first."
+     "text": "Lower the heat a little, wipe the lip, and finish the three sessions",
+     "why": "The pain has not been assessed, and no fixed sequence of 15-minute sessions fits every system."
     }
    ],
    "parts": [
     {
-     "q": "What must be treated before bleaching?",
-     "a": "The gingival disease and the leaking restoration. Active caries, significant sensitivity and exposed dentin would also come first."
+     "q": "Correct the assistant’s two ideas.",
+     "a": "Heat or light must never be increased according to the pain threshold. The number and duration of applications depend on the exact product."
     },
     {
-     "q": "What will you explain to her about the crown?",
-     "a": "Crowns, veneers and fillings do not bleach, so a mismatch may appear. It is a limitation to discuss during planning, not an absolute contraindication."
+     "q": "How should the soft tissues have been protected?",
+     "a": "With a rubber dam or a suitable gingival barrier, checked before the gel is applied, and the gel kept away from the lips."
     },
     {
-     "q": "When will you place the final composite, and why?",
-     "a": "About two weeks after bleaching. This lets the bonding conditions recover and the shade be reassessed, because residual peroxide interferes with polymerization and bonding."
+     "q": "Would a stronger gel save time safely?",
+     "a": "Not necessarily. A higher concentration does not automatically give a safer or better result, and sensitivity can increase."
+    },
+    {
+     "q": "Is the lamp needed at all?",
+     "a": "No. Chemically activated gels work without external light or heat."
     }
    ],
    "memory": {
-    "hook": "Heal, bleach, wait, then match.",
+    "hook": "Pain means pause. Gel on the lip means water.",
     "also": [
      [
-      "Caries, gum disease, leaking filling",
-      "Treat before bleaching"
+      "Pain during bleaching",
+      "Pause and assess"
      ],
      [
-      "Crown, veneer or filling in the smile",
-      "Will not whiten: explain, and match later"
+      "Gel on soft tissue",
+      "Remove, rinse with water"
      ],
      [
-      "Composite after bleaching",
-      "Wait about two weeks"
+      "Vitamin E, potassium iodide",
+      "Trap answers"
      ],
      [
-      "Must bond immediately",
-      "Sodium ascorbate may be considered"
-     ],
-     [
-      "Pregnancy",
-      "Defer: safety evidence is insufficient"
+      "Three sessions of 15 minutes",
+      "Not a universal rule"
      ]
     ]
    },
    "answer": 2,
    "related": [
-    39,
-    45
+    37,
+    40
    ],
    "sources": [
     {
      "image": "assets/img/sources/q36.webp",
-     "width": 1452,
-     "height": 1149,
-     "quote": "Known allergy to an ingredient requires avoidance of that product. Active caries and gingival or periodontal disease should be treated first. Significant sensitivity, exposed dentin and leaking restorations require assessment and management before bleaching. Crowns, veneers and fillings do not bleach. This is a treatment limitation that must be explained during planning, rather than an absolute contraindication to whitening adjacent natural teeth.",
+     "width": 1444,
+     "height": 1028,
+     "quote": "result. The gingiva and surrounding soft tissues are protected according to the system. The gel is applied for the prescribed exposure period, removed carefully and the result reassessed. The number and duration of applications depend on the exact product; a single concentration or fixed sequence of 15-minute sessions does not apply to every system. An external light or heat source is not essential for peroxide bleaching. If a light-assisted system is selected, the compatible gel, lamp and manufacturer's settings must be used. Heat or light energy must not be increased according to the patient's pain threshold. Pain is a reason to pause and assess the procedure.",
      "lecture": "Esthetic Considerations",
-     "page": "Page 9",
-     "lines": "Lines 13 to 15 and 20 to 22"
+     "page": "Page 6",
+     "lines": "Lines 7 to 15"
     },
     {
      "image": "assets/img/sources/q36-2.webp",
+     "width": 1452,
+     "height": 1657,
+     "quote": "Use the prescribed concentration and application time. Avoid excessive gel, prolonged contact and repeated overuse. A higher concentration does not automatically provide a safer or better result. Protect the gingiva with a rubber dam or suitable gingival barrier according to the bleaching system. Keep the gel away from the lips and oral soft tissues and check the isolation before application. Monitor sensitivity and irritation. The patient should report discomfort promptly so treatment can be paused and the cause assessed. Potassium nitrate and/or fluoride desensitizing products may be used when indicated, according to their instructions. Potassium iodide should not be substituted for potassium nitrate in this recommendation. Persistent or severe symptoms require reassessment. If bleaching gel contacts soft tissues, stop treatment, remove the gel and rinse thoroughly with water. Persistent pain or irritation requires dental assessment. Vitamin E is not a substitute for immediate gel removal, rinsing or assessment of a chemical injury.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 12",
+     "lines": "Lines 2 to 12 and 18 to 21"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "lecture": "esthetic",
+   "level": "hard",
+   "topic": "Light, laser, ozone and ultrasonic bleaching",
+   "case": "A salesman offers a lamp, a laser, an ozone unit and an ultrasonic device for bleaching. He says: “The gel needs light to work. The laser guarantees a whiter final result. Ozone is harmless, and your HealOzone unit has already proved this in caries.”",
+   "ask": "Which reply is correct?",
+   "options": [
+    {
+     "text": "The gel works without light, but the laser is the one device with a guaranteed result",
+     "why": "The first part is right, but a laser does not guarantee superior final whitening."
+    },
+    {
+     "text": "The gel works without light, and ozone is the safest choice because it is harmless",
+     "why": "Ozone must not be described as harmless. Inhalation must be prevented."
+    },
+    {
+     "text": "The gel works without light, and none of these devices has a proven better final result",
+     "why": "An external light or heat source is not essential. Superiority is not guaranteed for light or laser, and not established for ozone or ultrasound."
+    },
+    {
+     "text": "The gel needs light or heat to work, but none of the devices has a better final result",
+     "why": "The second part is right, but chemically activated gels work without external light or heat."
+    }
+   ],
+   "parts": [
+    {
+     "q": "Compare the role of ozone in caries and in bleaching.",
+     "a": "In caries it is a biocide: 10 seconds deactivate 99% of the microorganisms. In bleaching it is an oxidizing agent that can react with organic pigments, but its routine superiority is not established."
+    },
+    {
+     "q": "What must be controlled with ozone in both uses?",
+     "a": "The delivery and the remaining gas. HealOzone works through a cup and is followed by suction, and in bleaching inhalation must be prevented."
+    },
+    {
+     "q": "If you still use a lamp or a laser, what are the rules?",
+     "a": "Use the compatible gel, device and settings of that system, protect the tissues, and wear suitable eye protection for the laser."
+    },
+    {
+     "q": "What does ultrasound do to the gel?",
+     "a": "It agitates the gel and may improve mixing. The benefit is uncertain, and it must not be assumed to be heat-free."
+    }
+   ],
+   "memory": {
+    "hook": "Peroxide does the work. Devices only help, and none can promise.",
+    "also": [
+     [
+      "“The gel needs light”",
+      "False"
+     ],
+     [
+      "“Laser guarantees a better result”",
+      "False"
+     ],
+     [
+      "“Ozone is harmless”",
+      "False, prevent inhalation"
+     ],
+     [
+      "Ozone 10 seconds",
+      "That is for caries, not for bleaching"
+     ]
+    ]
+   },
+   "answer": 2,
+   "related": [
+    36,
+    3
+   ],
+   "sources": [
+    {
+     "image": "assets/img/sources/q37.webp",
+     "width": 1444,
+     "height": 1256,
+     "quote": "An external light or heat source is not essential for peroxide bleaching. If a light-assisted system is selected, the compatible gel, lamp and manufacturer's settings must be used. Chemically activated peroxide formulations work without an external light or heat source. Reactive species alter tooth pigments. Concentration and contact time are product-specific. Effective bleaching may still cause sensitivity or soft-tissue irritation, so “harmless” is not an appropriate universal description. A light source interacts with a compatible bleaching formulation and may accelerate reactions within the gel. The added clinical benefit varies between systems. Light activation does not automatically produce better final whitening than an appropriate",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 6",
+     "lines": "Lines 12 to 13 and 17 to 20 and 22 to 24"
+    },
+    {
+     "image": "assets/img/sources/q37-2.webp",
+     "width": 1444,
+     "height": 1369,
+     "quote": "Laser energy is applied to a compatible bleaching gel. Its effect depends on wavelength, gel formulation and exposure settings. A laser does not guarantee superior final whitening. Device-specific operating instructions and appropriate laser eye protection are essential. Broad claims of success or regulatory clearance should not be generalized to every laser or whitening application. Ozone is an oxidizing agent that can react with organic pigments. It has been investigated alone and in combination with peroxide, but routine clinical superiority is not established. Controlled delivery and prevention of inhalation are essential; ozone must not be described as harmless. Ultrasonic vibration supplies mechanical energy and agitates the bleaching medium. Under suitable conditions, it may improve mixing and promote cavitation. Clinical benefit and optimal protocols remain uncertain. Ultrasonic use must not be assumed to be heat-free or superior to conventional bleaching.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 7",
+     "lines": "Lines 2 to 6 and 8 to 11 and 13 to 16"
+    },
+    {
+     "image": "assets/img/sources/q37-3.webp",
+     "width": 1208,
+     "height": 328,
+     "quote": "the lesion via a handpiece covered by a cup that is placed on the lesion for a period of 10 seconds. This results in deactivation of 99% of bacteria, fungi and viruses. ▪ This is followed by suction to eliminate any",
+     "lecture": "Conservative Approach",
+     "page": "Page 11",
+     "lines": "Lines 36 to 40"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "lecture": "esthetic",
+   "level": "hard",
+   "topic": "Non-peroxide whitening and allergy",
+   "case": "A woman had an allergic reaction to a hydrogen peroxide gel. She finds PAP strips online: “Peroxide-free, safe for allergies, zero sensitivity, and you can have fillings bonded on the same day.” She also needs a new composite on a front tooth.",
+   "ask": "What do you tell her?",
+   "options": [
+    {
+     "text": "Use a sodium chlorite product, because its chemistry is completely different",
+     "why": "It is an example of another chemistry, but its safety for her also depends on the ingredients and on her history."
+    },
+    {
+     "text": "Check all the ingredients first, because none of these promises can be assumed",
+     "why": "PAP uses an organic peroxyacid, and an allergy to one ingredient does not prove that another product is safe."
+    },
+    {
+     "text": "Use a weaker hydrogen peroxide gel, because the dose causes the allergy",
+     "why": "A known allergy to an ingredient requires avoidance of that product."
+    },
+    {
+     "text": "Use the PAP strips, because the allergy concerns only hydrogen peroxide",
+     "why": "A product without hydrogen peroxide is not automatically safe. Its complete composition matters."
+    }
+   ],
+   "parts": [
+    {
+     "q": "Is “peroxide-free” correct for PAP?",
+     "a": "Not strictly. It lacks hydrogen peroxide, but it is an organic peroxyacid."
+    },
+    {
+     "q": "Name other chemistry without hydrogen peroxide, and the wrong name often used for it.",
+     "a": "Sodium chlorite and chlorine dioxide. The general term “chlorides” is inaccurate."
+    },
+    {
+     "q": "Can the composite be bonded on the same day?",
+     "a": "It cannot be assumed that these products have no effect on bonding. Delayed bonding, commonly about two weeks, also lets you reassess the shade."
+    },
+    {
+     "q": "Which products were shown in the lecture, and what do they prove?",
+     "a": "Rapid White strips, iWhite Instant and Hismile PAP+ strips. They are only examples, not proof of safety or bonding compatibility."
+    }
+   ],
+   "memory": {
+    "hook": "PAP has Peroxy hidden in its name. Read the label, not the advertisement.",
+    "also": [
+     [
+      "PAP",
+      "An organic peroxyacid"
+     ],
+     [
+      "“Zero sensitivity”",
+      "Cannot be assumed"
+     ],
+     [
+      "Known allergy to an ingredient",
+      "Avoid that product"
+     ],
+     [
+      "Sodium chlorite",
+      "Not “chlorides”"
+     ]
+    ]
+   },
+   "answer": 1,
+   "related": [
+    33,
+    43
+   ],
+   "sources": [
+    {
+     "image": "assets/img/sources/q38.webp",
+     "width": 1444,
+     "height": 768,
+     "quote": "Some whitening formulations do not contain hydrogen peroxide or carbamide peroxide. Their potential advantages and limitations depend on their complete composition. Some may be well tolerated, but zero sensitivity and no effect on bonding cannot be assumed. When peroxide is unsuitable, an alternative may be considered after checking ingredients and the patient's history; an allergy to one ingredient does not establish the safety of another product. Sodium chlorite and chlorine dioxide are examples of alternative chemistry. The general term “chlorides” is inaccurate in this context. Products containing PAP use an organic",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 7",
+     "lines": "Lines 18 to 25"
+    },
+    {
+     "image": "assets/img/sources/q38-2.webp",
+     "width": 1453,
+     "height": 705,
+     "quote": "peroxyacid and should not be described as strictly peroxide-free solely because they lack hydrogen peroxide. Selected examples shown in the lecture are Rapid White Whitening Strips, iWhite Instant and Hismile PAP+ Whitening Strips. Rapid White is presented as a sodium- chlorite-accelerated example. These examples are not an exhaustive market list or proof of universal safety, bonding compatibility or local availability. Check the current formulation and instructions for the exact product.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 8",
+     "lines": "Lines 1 to 7"
+    },
+    {
+     "image": "assets/img/sources/q38-3.webp",
      "width": 1444,
      "height": 626,
      "quote": "Prefer delayed composite bonding, commonly about two weeks after bleaching, to allow recovery of bonding conditions and reassessment of shade. Residual peroxide can interfere with resin polymerization and bonding. If immediate bonding is unavoidable, a",
@@ -3011,326 +3831,558 @@ window.EXAM = {
    ]
   },
   {
-   "id": 37,
-   "lecture": "esthetic",
-   "level": "hard",
-   "topic": "Bleaching a non-vital tooth",
-   "case": "A 24-year-old man has a dark upper central incisor after an old injury. The root canal treatment is good and the crown is sound. You plan the walking bleach technique.",
-   "ask": "Which step is essential, and which complication does it help to prevent?",
-   "options": [
-    {
-     "text": "A cervical barrier over the root filling, against internal root resorption",
-     "why": "The step is right, but the complication is not. The lecture states that it is external, not internal."
-    },
-    {
-     "text": "Placing the bleaching agent inside the root canal, against internal root resorption",
-     "why": "The agent goes in the coronal pulp chamber, above the barrier. It is never placed in the root canal."
-    },
-    {
-     "text": "A cervical barrier over the root filling, against external cervical resorption",
-     "why": "The barrier separates the pulp chamber from the root filling and reduces exposure of the root and cervical tissues. The key complication is external cervical root resorption."
-    },
-    {
-     "text": "Heat activation of the bleaching agent, against external cervical resorption",
-     "why": "Heat activation should be avoided in intracoronal bleaching. It does not prevent resorption."
-    }
-   ],
-   "parts": [
-    {
-     "q": "What do you check before starting?",
-     "a": "The cause of the discoloration, the quality of the root canal treatment, the restorability of the tooth, and the condition of the surrounding tissues."
-    },
-    {
-     "q": "Describe the walking bleach technique.",
-     "a": "Place a sound cervical barrier, put the bleaching agent in the coronal pulp chamber above it, seal the access temporarily, and review after the prescribed interval."
-    },
-    {
-     "q": "What is the key complication, and how do you reduce the risk?",
-     "a": "External cervical root resorption. Use a cervical barrier, avoid heat and unnecessarily high concentrations, select the case carefully, and monitor it."
-    }
-   ],
-   "memory": {
-    "hook": "The bleach goes inside, the damage shows outside. The barrier stands between them.",
-    "also": [
-     [
-      "Resorption after internal bleaching",
-      "External and cervical, never internal"
-     ],
-     [
-      "Where the agent goes",
-      "Pulp chamber, above the barrier"
-     ],
-     [
-      "What to avoid",
-      "Heat and unnecessarily high concentration"
-     ],
-     [
-      "Established agent for walking bleach",
-      "Sodium perborate mixed with water"
-     ]
-    ]
-   },
-   "answer": 2,
-   "related": [
-    38,
-    36
-   ],
-   "sources": [
-    {
-     "image": "assets/img/sources/q37.webp",
-     "width": 1444,
-     "height": 1025,
-     "quote": "surrounding tissues before starting. A sound cervical barrier must separate the pulp chamber from the root filling. The bleaching agent is placed inside the coronal pulp chamber above the protective barrier. In the walking-bleach technique, it is sealed temporarily within the crown and reviewed after the prescribed interval. It is not placed within the root canal itself. A key complication is external cervical root resorption, not internal root resorption. A protective barrier reduces exposure of the root and cervical tissues but does not remove the need for careful case selection and monitoring.",
-     "lecture": "Esthetic Considerations",
-     "page": "Page 10",
-     "lines": "Lines 1 to 5 and 10 to 12"
-    }
-   ]
-  },
-  {
-   "id": 38,
-   "lecture": "esthetic",
-   "level": "hard",
-   "topic": "Bleaching a non-vital tooth",
-   "case": "A 29-year-old man needs bleaching of a dark, root-filled canine. He travels for work and cannot come for frequent reviews. He also admits that he often forgets to clean his teeth. You are choosing between walking bleach and inside-outside bleaching.",
-   "ask": "Which technique is safer for him, and why?",
-   "options": [
-    {
-     "text": "Walking bleach, because it does not need a cervical barrier",
-     "why": "The choice is right, but the reason is wrong. Both techniques need a cervical barrier to protect the root filling."
-    },
-    {
-     "text": "Walking bleach, because the chamber is sealed between visits",
-     "why": "The access is closed temporarily, so there is less risk of contamination. Inside-outside bleaching needs careful cleaning and close review, which he cannot offer."
-    },
-    {
-     "text": "Inside-outside, because the gel is used on the outside only",
-     "why": "The gel is placed both in the pulp chamber and in the tray against the outer surface."
-    },
-    {
-     "text": "Inside-outside, because the tray keeps the open access clean",
-     "why": "The palatal access stays open and can be contaminated. The tray holds the gel, but it does not seal the tooth."
-    }
-   ],
-   "parts": [
-    {
-     "q": "What is the main difference between the two techniques?",
-     "a": "In walking bleach the agent is sealed in the chamber between visits. In inside-outside bleaching, gel is placed in the chamber and in a custom tray, and the palatal access stays open."
-    },
-    {
-     "q": "Why is inside-outside bleaching risky for this patient?",
-     "a": "The open access can be contaminated. It needs careful cleaning, close review and definitive closure afterwards, and he cannot provide this."
-    },
-    {
-     "q": "What do both techniques have in common?",
-     "a": "Both are for selected root-filled teeth, and both need a well-sealed cervical barrier."
-    }
-   ],
-   "memory": {
-    "hook": "Inside-outside leaves the door open. Walking bleach closes the door and walks away.",
-    "also": [
-     [
-      "Careless patient, few visits",
-      "Do not leave the access open"
-     ],
-     [
-      "Gel in the chamber and in a tray",
-      "Inside-outside, commonly 10% carbamide peroxide"
-     ],
-     [
-      "Agent sealed inside between visits",
-      "Walking bleach"
-     ],
-     [
-      "Needed in both",
-      "Cervical barrier"
-     ]
-    ]
-   },
-   "answer": 1,
-   "related": [
-    37,
-    39
-   ],
-   "sources": [
-    {
-     "image": "assets/img/sources/q38.webp",
-     "width": 1444,
-     "height": 768,
-     "quote": "Inside-outside bleaching combines internal and external bleaching of a selected root- filled tooth. In the protocol illustrated in the lecture, prescribed gel is placed in the pulp chamber and in a custom tray against the external tooth surface. It should not be explained as relying only on gel in the tray to enter the chamber passively. A well-sealed cervical barrier protects the root filling. Commonly described protocols use 10% carbamide peroxide, with concentration and exposure prescribed by the dentist. The palatal access is temporarily left open during this technique, creating a risk of contamination. Careful cleaning, close review and subsequent definitive closure are",
-     "lecture": "Esthetic Considerations",
-     "page": "Page 10",
-     "lines": "Lines 19 to 26"
-    },
-    {
-     "image": "assets/img/sources/q38-2.webp",
-     "width": 1444,
-     "height": 1140,
-     "quote": "necessary. This differs from walking bleach, where the chamber is temporarily sealed between visits.",
-     "lecture": "Esthetic Considerations",
-     "page": "Page 11",
-     "lines": "Lines 1 to 2"
-    }
-   ]
-  },
-  {
    "id": 39,
    "lecture": "esthetic",
    "level": "hard",
-   "topic": "Problems during bleaching",
-   "case": "A 26-year-old woman is bleaching at home with a custom tray and 20% carbamide peroxide that you gave her. The instructions say 2 to 4 hours a day. To finish faster, she has worn it all night for a week. Her teeth are now very sensitive and her gums are sore.",
-   "ask": "What is the right advice?",
+   "topic": "At-home bleaching and the tray",
+   "case": "A patient bleaches at home with 10% carbamide peroxide for 8 hours at night, exactly as prescribed. His teeth are comfortable. But the gum is sore along the edge of the tray, and gel leaks out when he closes.",
+   "ask": "What do you change?",
    "options": [
     {
-     "text": "Pause, let me assess the cause, and use potassium nitrate or fluoride",
-     "why": "She exceeded the prescribed time. Treatment is paused and the cause assessed, and potassium nitrate or fluoride products may be used for sensitivity."
+     "text": "The tray: trim the edge away from the gum, and improve the fit",
+     "why": "The margin must not press on the gingiva. Close adaptation and smooth edges limit gel leakage and irritation."
     },
     {
-     "text": "Continue, but drink only cold water, because heat reverses bleaching",
-     "why": "Cold may provoke more pain, and the lecture rejects the claim that heat reverses bleaching."
+     "text": "Nothing: sore gums at the edge are a normal part of home bleaching",
+     "why": "The tray should not injure the gingiva, and irritation must be assessed."
     },
     {
-     "text": "Change to a 35% gel overnight, so the treatment ends more quickly",
-     "why": "In the lecture’s example, 35% is used for only 30 to 60 minutes a day. Higher concentration is not safer or better."
+     "text": "The tray: add facial reservoirs to every tooth, whatever the system is",
+     "why": "Reservoirs give space for gel only when the selected system requires them."
     },
     {
-     "text": "Continue at the same rate, and use a potassium iodide gel for the pain",
-     "why": "She should pause, not continue. The lecture also warns against using potassium iodide instead of potassium nitrate."
+     "text": "The gel: use 35% for the same 8 hours, so that he finishes sooner",
+     "why": "The example for 35% is 30 to 60 minutes a day, and more concentration would irritate more."
     }
    ],
    "parts": [
     {
-     "q": "What was her mistake?",
-     "a": "She wore a 20% gel overnight. Not every concentration is suitable for overnight use, and overuse causes sensitivity and irritation."
+     "q": "List the four criteria of a good bleaching tray.",
+     "a": "Easy to load, insert and remove; suitable margins without gingival impingement; facial reservoirs when indicated; close adaptation with smooth edges."
     },
     {
-     "q": "What will you do now?",
-     "a": "Pause treatment, assess the cause, and use potassium nitrate and/or fluoride desensitizing products. Persistent or severe symptoms need reassessment."
+     "q": "What are the three Opalescence examples for daily wear?",
+     "a": "10% for 8 to 10 hours or overnight, 20% for 2 to 4 hours, and 35% for 30 to 60 minutes."
     },
     {
-     "q": "What wear times does the lecture give for 10%, 20% and 35%?",
-     "a": "For the Opalescence examples: 10% for 8 to 10 hours or overnight, 20% for 2 to 4 hours daily, and 35% for 30 to 60 minutes daily. These are product-specific."
+     "q": "Can these times be used for every carbamide peroxide gel?",
+     "a": "No. They are product-specific examples."
     },
     {
-     "q": "What if the gel touches the gums?",
-     "a": "Stop, remove the gel and rinse thoroughly with water. Vitamin E is not a substitute."
+     "q": "What does the patient do at once if gel touches the gum?",
+     "a": "Stop, remove the gel and rinse thoroughly with water. If the irritation persists, he comes for an assessment."
     }
    ],
    "memory": {
-    "hook": "The stronger the gel, the shorter the time: 10 all night, 20 a few hours, 35 under an hour.",
+    "hook": "Teeth hurt: think of the gel. Gum hurts along a line: think of the tray.",
     "also": [
      [
-      "Sensitivity during bleaching",
-      "Pause, then potassium NITRATE or fluoride"
+      "Sore line at the tray edge",
+      "Trim the margin"
      ],
      [
-      "Potassium iodide",
-      "The trap answer, never use it here"
+      "Gel leaks",
+      "Poor adaptation"
      ],
      [
-      "Gel on the gums",
-      "Stop, remove, rinse with water"
+      "Reservoirs",
+      "Only if the system needs them"
      ],
      [
-      "Higher concentration",
-      "Not safer and not better"
+      "Stronger gel",
+      "Shorter wear"
      ]
     ]
    },
    "answer": 0,
    "related": [
-    36,
-    38
+    33,
+    40
    ],
    "sources": [
     {
      "image": "assets/img/sources/q39.webp",
      "width": 1453,
-     "height": 787,
-     "quote": "Concentration, wear time and total treatment duration depend on the product and patient. Not every concentration is appropriate for overnight use. The Opalescence Custom examples in the lecture are 10% carbamide peroxide for 8-10 hours or overnight, 20% for 2-4 hours daily, and 35% for 30-60 minutes daily. These are product-specific examples, not interchangeable schedules for all carbamide peroxide gels.",
+     "height": 1074,
+     "quote": "Concentration, wear time and total treatment duration depend on the product and patient. Not every concentration is appropriate for overnight use. The Opalescence Custom examples in the lecture are 10% carbamide peroxide for 8-10 hours or overnight, 20% for 2-4 hours daily, and 35% for 30-60 minutes daily. These are product-specific examples, not interchangeable schedules for all carbamide peroxide gels. Criteria of the bleaching tray 1. Easy application: the tray should be easy to load, insert and remove. 2. Appropriate margins: trim according to the system and avoid gingival impingement. 3. Facial reservoirs, when indicated: provide space for gel only when required by the selected bleaching system. 4. Close adaptation and smooth edges: stable seating helps limit gel leakage and irritation.",
      "lecture": "Esthetic Considerations",
      "page": "Page 8",
-     "lines": "Lines 14 to 18"
+     "lines": "Lines 14 to 25"
     },
     {
      "image": "assets/img/sources/q39-2.webp",
      "width": 1452,
-     "height": 769,
-     "quote": "Monitor sensitivity and irritation. The patient should report discomfort promptly so treatment can be paused and the cause assessed. Potassium nitrate and/or fluoride desensitizing products may be used when indicated, according to their instructions. Potassium iodide should not be substituted for potassium nitrate in this recommendation. Persistent or severe symptoms require reassessment.",
+     "height": 373,
+     "quote": "Reservoirs and margin design are system-specific. The tray should not injure the gingiva, and the manufacturer’s fabrication instructions should be followed.",
      "lecture": "Esthetic Considerations",
-     "page": "Page 12",
-     "lines": "Lines 8 to 12"
+     "page": "Page 9",
+     "lines": "Lines 1 to 2"
     }
    ]
   },
   {
    "id": 40,
    "lecture": "esthetic",
-   "level": "hard",
-   "topic": "White spots after orthodontics",
-   "case": "An 18-year-old man has just finished orthodontic treatment. Four front teeth have white spots with an intact surface. One lower premolar has a brown spot with a small cavity in it. He wants the least invasive treatment.",
-   "ask": "What is the best plan?",
+   "level": "medium",
+   "topic": "Care after bleaching",
+   "case": "The day after bleaching, a patient sends four messages. 1: “I drank hot tea. Did the heat reverse my whitening?” 2: “Must I eat only white food for 48 hours?” 3: “Cold water hurts a little. What can I use?” 4: “Can I continue smoking?”",
+   "ask": "Which answers are correct?",
    "options": [
     {
-     "text": "Resin infiltration for the white spots, and a restoration for the cavity",
-     "why": "Infiltration is for non-cavitated lesions, including white spots after orthodontics. A cavitated lesion needs other management."
+     "text": "No. Not a universal rule. A desensitizing toothpaste. Avoid smoking.",
+     "why": "Hot drinks are avoided only if they cause discomfort. A strict white diet is not a universal requirement. Tobacco stains the teeth."
     },
     {
-     "text": "Microabrasion for all five teeth, because it removes the discolored layer",
-     "why": "It removes a superficial enamel layer, while infiltration preserves tooth structure. A cavitated lesion also needs other management."
+     "text": "No. Yes, for every patient. A desensitizing toothpaste. Avoid smoking.",
+     "why": "A strict 24 to 48 hour white diet is not a universal requirement. The product instructions decide."
     },
     {
-     "text": "Ceramic veneers for the front teeth, and infiltration for the premolar",
-     "why": "The least invasive suitable approach comes first, and the premolar lesion is already cavitated."
+     "text": "No. Not a universal rule. Potassium iodide gel. Avoid smoking.",
+     "why": "Potassium iodide should not replace potassium nitrate."
     },
     {
-     "text": "Resin infiltration for all five teeth, because all the lesions are small",
-     "why": "Infiltration is for non-cavitated lesions. The premolar lesion is already cavitated."
+     "text": "Yes. Not a universal rule. A desensitizing toothpaste. Avoid smoking.",
+     "why": "Heat does not reverse bleaching. The advice about hot drinks concerns sensitivity."
     }
    ],
    "parts": [
     {
-     "q": "Why are the front teeth suitable for resin infiltration?",
-     "a": "The lesions are non-cavitated white spots after orthodontics. A low-viscosity resin fills the porous enamel, helps arrest the lesion, and reduces the optical contrast with sound enamel."
+     "q": "Why might you still tell her to avoid very hot, cold or acidic drinks?",
+     "a": "Because they may provoke discomfort while the teeth are sensitive."
     },
     {
-     "q": "Why is the premolar not suitable?",
-     "a": "It is cavitated. Cavitated lesions and deep dentinal caries need other management."
+     "q": "What stains teeth again over time?",
+     "a": "Coffee, tea, red wine and tobacco contribute to surface staining."
     },
     {
-     "q": "What will you tell him about the result and the follow-up?",
-     "a": "White spots after orthodontics may respond well, but not every opacity is completely masked. He still needs good oral hygiene, prevention and regular reviews, because infiltration does not remove his caries risk."
+     "q": "What can whitening toothpaste do for her now?",
+     "a": "It removes surface stains. It is chosen according to her needs. The lecture shows Sensodyne Pronamel Gentle Whitening toothpaste and Listerine Advanced White mouthwash. She still needs fluoride toothpaste twice a day and daily cleaning between the teeth."
+    },
+    {
+     "q": "When should she come back before the follow-up?",
+     "a": "If the symptoms are persistent or severe."
     }
    ],
    "memory": {
-    "hook": "Infiltration fills pores, not holes.",
+    "hook": "Heat hurts, it does not reverse. White food is optional, not smoking is not.",
     "also": [
      [
-      "White spot, surface intact, after braces",
-      "Resin infiltration"
+      "Hot drink after bleaching",
+      "A sensitivity problem, not a color problem"
      ],
      [
-      "Cavity, or deep dentin caries",
-      "Not suitable for infiltration"
+      "White diet for 48 hours",
+      "Not universal"
      ],
      [
-      "Proximal lesion, not cavitated, outer third of dentin (D1)",
-      "May still qualify"
+      "Sensitivity",
+      "Potassium nitrate or fluoride"
      ],
      [
-      "Removes a thin enamel layer with acid and abrasive",
-      "Microabrasion"
+      "Tea, coffee, red wine, tobacco",
+      "Surface stains over time"
      ]
     ]
    },
    "answer": 0,
    "related": [
-    41,
-    1
+    36,
+    39
    ],
    "sources": [
     {
      "image": "assets/img/sources/q40.webp",
+     "width": 1452,
+     "height": 1181,
+     "quote": "Follow the dentist's aftercare instructions and use a desensitizing toothpaste or gel when advised. Very hot, cold or acidic foods and drinks may be avoided temporarily if they provoke discomfort; this advice concerns sensitivity rather than a claim that heat reverses bleaching. Coffee, tea and red wine can contribute to surface staining over time. Avoid smoking and tobacco use to reduce staining and protect oral health. A strict 24-48-hour “white diet” is not a universal requirement; follow the dentist’s and product-specific instructions. Brush twice daily with fluoride toothpaste and clean between the teeth daily using floss or an appropriate interdental aid. Whitening toothpaste and mouthwash should be",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 12",
+     "lines": "Lines 14 to 17 and 22 to 27"
+    },
+    {
+     "image": "assets/img/sources/q40-2.webp",
+     "width": 1452,
+     "height": 769,
+     "quote": "Monitor sensitivity and irritation. The patient should report discomfort promptly so treatment can be paused and the cause assessed. Potassium nitrate and/or fluoride desensitizing products may be used when indicated, according to their instructions. Potassium iodide should not be substituted for potassium nitrate in this recommendation. Persistent or severe symptoms require reassessment.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 12",
+     "lines": "Lines 8 to 12"
+    },
+    {
+     "image": "assets/img/sources/q40-3.webp",
+     "width": 1444,
+     "height": 436,
+     "quote": "selected according to individual needs. The lecture illustrates Sensodyne Pronamel Gentle Whitening as a surface-stain-removal toothpaste and Listerine Advanced White Milder Taste as a mouthwash to use when recommended by the dentist.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 13",
+     "lines": "Lines 1 to 3"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "lecture": "esthetic",
+   "level": "medium",
+   "topic": "Case selection for internal bleaching",
+   "case": "Three patients have one dark upper incisor. X’s tooth is root-filled, the root filling is good and the crown is sound. Y’s tooth is vital. Z’s tooth is root-filled, but the root filling is poor and the surrounding tissues are inflamed.",
+   "ask": "Who is suitable for internal bleaching now?",
+   "options": [
+    {
+     "text": "X and Z",
+     "why": "Z needs treatment of the root filling and the tissues before any bleaching is considered."
+    },
+    {
+     "text": "X and Y",
+     "why": "Y’s tooth is vital. Intracoronal bleaching is placed inside the pulp chamber of root-filled teeth."
+    },
+    {
+     "text": "Only X",
+     "why": "Internal bleaching is for selected root-filled teeth, after the root filling, restorability and surrounding tissues are assessed."
+    },
+    {
+     "text": "X, Y and Z",
+     "why": "Only X has both conditions: a non-vital tooth, and a healthy, well-filled root."
+    }
+   ],
+   "parts": [
+    {
+     "q": "What do you do first for Y?",
+     "a": "Identify the cause of the discoloration, then choose. External bleaching is possible for a vital tooth."
+    },
+    {
+     "q": "Compare the two internal techniques for X.",
+     "a": "Walking bleach: gel in the chamber, access sealed between visits. Inside-outside: gel in the chamber and in a custom tray, access temporarily open."
+    },
+    {
+     "q": "What is the special risk of the open access?",
+     "a": "Contamination. It needs careful cleaning, close review and a definitive closure later."
+    },
+    {
+     "q": "Which step do both techniques share?",
+     "a": "A well-sealed cervical barrier over the root filling."
+    }
+   ],
+   "memory": {
+    "hook": "Inside bleaching needs an empty room and a healthy house: no pulp, good root.",
+    "also": [
+     [
+      "Vital dark tooth",
+      "External treatment"
+     ],
+     [
+      "Good root filling, sound crown",
+      "Internal bleaching"
+     ],
+     [
+      "Poor root filling or inflamed tissues",
+      "Treat first"
+     ],
+     [
+      "Open access",
+      "Inside-outside, risk of contamination"
+     ]
+    ]
+   },
+   "answer": 2,
+   "related": [
+    42,
+    28
+   ],
+   "sources": [
+    {
+     "image": "assets/img/sources/q41.webp",
+     "width": 1452,
+     "height": 445,
+     "quote": "Intracoronal bleaching of non-vital teeth Intracoronal bleaching is used for selected discolored, root-filled teeth. Assess the cause of discoloration, quality of root-canal treatment, restorability and condition of the",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 9",
+     "lines": "Lines 23 to 25"
+    },
+    {
+     "image": "assets/img/sources/q41-2.webp",
+     "width": 1444,
+     "height": 1792,
+     "quote": "surrounding tissues before starting. A sound cervical barrier must separate the pulp chamber from the root filling. Inside-outside bleaching combines internal and external bleaching of a selected root- filled tooth. In the protocol illustrated in the lecture, prescribed gel is placed in the pulp chamber and in a custom tray against the external tooth surface. It should not be explained as relying only on gel in the tray to enter the chamber passively. A well-sealed cervical barrier protects the root filling. Commonly described protocols use 10% carbamide peroxide, with concentration and exposure prescribed by the dentist. The palatal access is temporarily left open during this technique, creating a risk of contamination. Careful cleaning, close review and subsequent definitive closure are",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 10",
+     "lines": "Lines 1 to 2 and 19 to 26"
+    },
+    {
+     "image": "assets/img/sources/q41-3.webp",
+     "width": 1444,
+     "height": 540,
+     "quote": "II. Intracoronal or non-vital bleaching involves internal application within the coronal pulp chamber of selected discolored, root-filled teeth.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 5",
+     "lines": "Lines 21 to 22"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "lecture": "esthetic",
+   "level": "hard",
+   "topic": "Agents and complications of internal bleaching",
+   "case": "A dentist has used Opalescence Endo (35% hydrogen peroxide) inside root-filled teeth, with a review after 1 to 5 days. Now he receives Whiteness Super-endo (37% carbamide peroxide). He says: “37 is a little stronger than 35. I will use less gel and keep the same interval.”",
+   "ask": "What is the best comment?",
+   "options": [
+    {
+     "text": "37% is stronger, so less gel is right, and the interval must come from the new product",
+     "why": "The second part is right, but 37% carbamide peroxide cannot be compared directly with 35% hydrogen peroxide."
+    },
+    {
+     "text": "The numbers belong to different agents, and the interval must come from the new product",
+     "why": "Hydrogen peroxide and carbamide peroxide percentages are not directly equivalent. The 1 to 5 day interval is specific to Opalescence Endo."
+    },
+    {
+     "text": "The two gels are practically equal, so he can keep both the amount and the interval",
+     "why": "They are different agents, and both the protocol and the interval are product-specific."
+    },
+    {
+     "text": "The numbers belong to different agents, but 1 to 5 days is right for every internal gel",
+     "why": "The first part is right, but the interval must not be applied automatically to other systems."
+    }
+   ],
+   "parts": [
+    {
+     "q": "Where exactly is the gel placed, and what lies below it?",
+     "a": "In the coronal pulp chamber, never in the root canal. A sound cervical barrier separates it from the root filling."
+    },
+    {
+     "q": "He wants to warm the gel to work faster. What do you say?",
+     "a": "Avoid heat activation and unnecessary high concentrations."
+    },
+    {
+     "q": "Which late complication do you explain to the patient, and how do you reduce the risk?",
+     "a": "External cervical root resorption. A barrier, careful case selection and monitoring reduce the risk."
+    },
+    {
+     "q": "Which established agent can he use if neither product is available?",
+     "a": "Sodium perborate mixed with water, where it is available and permitted."
+    }
+   ],
+   "memory": {
+    "hook": "Compare names before numbers: hydrogen is not carbamide.",
+    "also": [
+     [
+      "35% and 37%",
+      "Different agents, not comparable"
+     ],
+     [
+      "1 to 5 days",
+      "Only Opalescence Endo"
+     ],
+     [
+      "Heat inside the chamber",
+      "Avoid"
+     ],
+     [
+      "Sodium perborate",
+      "Mixed with water"
+     ]
+    ]
+   },
+   "answer": 1,
+   "related": [
+    41,
+    43
+   ],
+   "sources": [
+    {
+     "image": "assets/img/sources/q42.webp",
+     "width": 1444,
+     "height": 1388,
+     "quote": "The bleaching agent is placed inside the coronal pulp chamber above the protective barrier. In the walking-bleach technique, it is sealed temporarily within the crown and reviewed after the prescribed interval. It is not placed within the root canal itself. Hydrogen peroxide or carbamide peroxide may be used in product-specific intracoronal protocols. Sodium perborate mixed with water is an established option where available and permitted. Avoid heat activation and unnecessary high-concentration exposure. Maintain a secure temporary seal and arrange follow-up. A key complication is external cervical root resorption, not internal root resorption. A protective barrier reduces exposure of the root and cervical tissues but does not remove the need for careful case selection and monitoring. Examples shown in the lecture include Opalescence Endo, a 35% hydrogen peroxide product, and Whiteness Super-endo, a 37% carbamide peroxide product. Their percentages refer to different agents and are not directly equivalent. Opalescence Endo has a product-specific 1-5-day treatment interval; do not apply that interval automatically to other systems.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 10",
+     "lines": "Lines 3 to 17"
+    },
+    {
+     "image": "assets/img/sources/q42-2.webp",
+     "width": 1444,
+     "height": 351,
+     "quote": "surrounding tissues before starting. A sound cervical barrier must separate the pulp chamber from the root filling.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 10",
+     "lines": "Lines 1 to 2"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "lecture": "esthetic",
+   "level": "hard",
+   "topic": "Bonding after bleaching",
+   "case": "A root-filled incisor is bleached internally. When the color is right, the dentist removes the gel and closes the access with bonded composite at the same visit. The filling falls out in one piece after four days. The rubber dam was dry, the adhesive was applied and cured correctly, and the bite is normal.",
+   "ask": "What is the most likely cause, and what is the right way?",
+   "options": [
+    {
+     "text": "Residual peroxide: close it temporarily, and bond after about two weeks",
+     "why": "Early loss points to a bonding problem, and the usual errors are excluded. Residual peroxide can interfere with polymerization and bonding, so bonding is delayed."
+    },
+    {
+     "text": "Residual peroxide: bond again today, and use a longer curing time",
+     "why": "The cause is right, but the peroxide is still there today. The lecture prefers to delay bonding."
+    },
+    {
+     "text": "Moisture contamination: bond again today, under a new rubber dam",
+     "why": "Moisture is a common cause of early loss, but the case tells you that the field was dry."
+    },
+    {
+     "text": "Secondary caries: remove it, and bond again after about two weeks",
+     "why": "Caries needs time. It does not explain a loss after four days."
+    }
+   ],
+   "parts": [
+    {
+     "q": "Which errors usually cause early dislodgement of a composite?",
+     "a": "Moisture contamination during bonding, and improper application or curing of the adhesive."
+    },
+    {
+     "q": "What else do you gain from the two weeks?",
+     "a": "The shade can be reassessed before you choose the final composite."
+    },
+    {
+     "q": "The patient travels tomorrow and wants the final filling today. What can you consider?",
+     "a": "A sodium ascorbate antioxidant protocol. The evidence is mainly from the laboratory, and it is not a guaranteed equivalent to waiting."
+    },
+    {
+     "q": "How is a dislodged composite treated?",
+     "a": "Total replacement, with reassessment and better retention, and the occlusion is checked."
+    }
+   ],
+   "memory": {
+    "hook": "Peroxide in the tooth, no glue on the tooth. Give it two weeks.",
+    "also": [
+     [
+      "Composite lost within days",
+      "A bonding problem"
+     ],
+     [
+      "Bonding right after bleaching",
+      "Residual peroxide"
+     ],
+     [
+      "Cannot wait",
+      "Sodium ascorbate, weaker evidence"
+     ],
+     [
+      "Lost after years",
+      "Think of caries or fracture"
+     ]
+    ]
+   },
+   "answer": 0,
+   "related": [
+    42,
+    60
+   ],
+   "sources": [
+    {
+     "image": "assets/img/sources/q43.webp",
+     "width": 1444,
+     "height": 853,
+     "quote": "Prefer delayed composite bonding, commonly about two weeks after bleaching, to allow recovery of bonding conditions and reassessment of shade. Residual peroxide can interfere with resin polymerization and bonding. If immediate bonding is unavoidable, a sodium ascorbate antioxidant protocol may be considered. Supporting evidence is mainly laboratory-based, and protocols vary; it should not be presented as a guaranteed equivalent to delayed bonding.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 13",
+     "lines": "Lines 5 to 10"
+    },
+    {
+     "image": "assets/img/sources/q43-2.webp",
+     "width": 1406,
+     "height": 818,
+     "quote": "3) Dislodgement of restoration Causes: 1. Moisture contamination during bonding. 2. Deficient bonding to tooth due to improper adhesive application and/or curing. n.b. These procedural errors during bonding will lead to early dislodgement of the restoration within a short time. 3. Excessive tipping by functional or para- functional forces. Treatment: • Total replacement with re-assessment and improving retention • Occlusion must be readjusted.",
+     "lecture": "Failure of Restorations, Part 2",
+     "page": "Page 3 of the PDF (printed as page 2)",
+     "lines": "Lines 4 to 11"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "lecture": "esthetic",
+   "level": "hard",
+   "topic": "Resin infiltration: indications",
+   "case": "The bitewings of a 22-year-old man show three proximal lesions, all without a cavity. X is limited to enamel. Y reaches the outer third of dentin. Z reaches deep into dentin. He hates drilling and asks for resin infiltration of all three.",
+   "ask": "Which lesions may be suitable?",
+   "options": [
+    {
+     "text": "X, Y and Z",
+     "why": "Deep dentinal caries requires other management."
+    },
+    {
+     "text": "None of them",
+     "why": "Infiltration is not only for white spots on smooth surfaces. Selected proximal lesions are an indication."
+    },
+    {
+     "text": "X and Y",
+     "why": "Selected non-cavitated proximal lesions in enamel, and in the outer third of dentin (D1), may qualify."
+    },
+    {
+     "text": "Only X",
+     "why": "Enamel lesions are emphasized, but selected D1 lesions may also qualify for a proximal protocol."
+    }
+   ],
+   "parts": [
+    {
+     "q": "What does the X-ray hide from you in Y?",
+     "a": "Radiography underestimates the size of a lesion considerably, so Y may be deeper than it looks. Assess it carefully."
+    },
+    {
+     "q": "How does infiltration work in caries?",
+     "a": "The low-viscosity resin fills the porosities of the enamel. This helps to arrest selected early lesions."
+    },
+    {
+     "q": "Is his treatment finished after the infiltration?",
+     "a": "No. He needs caries risk control and regular review, because infiltration does not remove either need."
+    },
+    {
+     "q": "Which errors can ruin the infiltration?",
+     "a": "Saliva contamination, inadequate drying, wrong application times, or ordinary flowable composite instead of the dedicated low-viscosity infiltrant."
+    },
+    {
+     "q": "Why did you choose bitewings and not a panoramic radiograph?",
+     "a": "Bitewings are more effective for the detection of caries."
+    }
+   ],
+   "memory": {
+    "hook": "Icon goes to the first floor of dentin, never to the basement.",
+    "also": [
+     [
+      "Enamel, no cavity",
+      "May be infiltrated"
+     ],
+     [
+      "Outer third of dentin (D1), no cavity",
+      "May be infiltrated"
+     ],
+     [
+      "Deep dentin or a cavity",
+      "Other management"
+     ],
+     [
+      "Size on the radiograph",
+      "Smaller than the real lesion"
+     ]
+    ]
+   },
+   "answer": 2,
+   "related": [
+    45,
+    7
+   ],
+   "sources": [
+    {
+     "image": "assets/img/sources/q44.webp",
+     "width": 1444,
+     "height": 1071,
+     "quote": "Resin infiltration is a micro-invasive technique in which a low-viscosity resin penetrates porous enamel. Sealing lesion porosities helps arrest selected early, non-cavitated carious lesions. The resin also reduces the optical contrast between porous and sound enamel, which can mask white spots while preserving tooth structure. Indications Early caries: selected non-cavitated smooth-surface and proximal lesions are suitable. Although enamel lesions are emphasized in the lecture, selected non-cavitated proximal lesions extending into the outer third of dentin (D1) may also qualify for a proximal infiltration protocol.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 13",
+     "lines": "Lines 12 to 20"
+    },
+    {
+     "image": "assets/img/sources/q44-2.webp",
      "width": 1444,
      "height": 436,
      "quote": "Patient selection: choose early non-cavitated lesions and suitable white spots. Cavitated lesions and deep dentinal caries require other management. The selected proximal D1 indication is distinct from deeper dentinal disease.",
@@ -3339,360 +4391,31 @@ window.EXAM = {
      "lines": "Lines 22 to 24"
     },
     {
-     "image": "assets/img/sources/q40-2.webp",
-     "width": 1444,
-     "height": 1243,
-     "quote": "Resin infiltration is a micro-invasive technique in which a low-viscosity resin penetrates porous enamel. Sealing lesion porosities helps arrest selected early, non-cavitated carious lesions. The resin also reduces the optical contrast between porous and sound enamel, which can mask white spots while preserving tooth structure. White-spot lesions: post-orthodontic demineralization and selected hypocalcified enamel spots may respond. Assess the cause, activity and depth of each lesion. Not every developmental opacity will be completely masked.",
-     "lecture": "Esthetic Considerations",
-     "page": "Page 13",
-     "lines": "Lines 12 to 15 and 21 to 23"
-    }
-   ]
-  },
-  {
-   "id": 41,
-   "lecture": "esthetic",
-   "level": "hard",
-   "topic": "White spots after orthodontics",
-   "case": "A dentist treats white spots with Icon, but they are still clearly visible. The notes say: rubber dam, phosphoric acid for 30 seconds, rinse, Icon Dry for 30 seconds, infiltrant for 3 minutes, light cure for 40 seconds, polish.",
-   "ask": "Which two steps were wrong?",
-   "options": [
-    {
-     "text": "The first infiltration time, and the light-curing time",
-     "why": "Both were correct: 3 minutes for the first infiltration, and at least 40 seconds of curing."
-    },
-    {
-     "text": "The etching step, and the drying step with Icon Dry",
-     "why": "The etching was wrong, but Icon Dry for 30 seconds is correct. It also gives a preview of the result."
-    },
-    {
-     "text": "The etching step, and the missing second infiltration",
-     "why": "Icon needs 15% hydrochloric acid for 2 minutes. A second infiltration of 1 minute, with another light cure, is part of the standard protocol."
-    },
-    {
-     "text": "The missing second infiltration, and the rubber dam",
-     "why": "The second infiltration was missing, but the rubber dam is correct. Isolation keeps the field dry."
-    }
-   ],
-   "parts": [
-    {
-     "q": "Correct the etching step.",
-     "a": "15% hydrochloric acid gel for 2 minutes, then rinse for at least 30 seconds."
-    },
-    {
-     "q": "Which step is missing after the first light cure?",
-     "a": "The second infiltration: reapply the infiltrant for 1 minute, remove the excess, and cure again for at least 40 seconds."
-    },
-    {
-     "q": "What is the purpose of Icon Dry?",
-     "a": "It is an ethanol-based drying agent. Its wetting effect previews whether the opacity is reduced enough."
-    },
-    {
-     "q": "What else can make infiltration fail?",
-     "a": "Salivary contamination, inadequate drying, wrong timing, or using ordinary flowable composite instead of the dedicated infiltrant."
-    }
-   ],
-   "memory": {
-    "hook": "Icon counts 2, 3, 1: etch two minutes, infiltrate three, infiltrate again one.",
-    "also": [
-     [
-      "Acid for Icon",
-      "15% hydroChloric for iCon"
-     ],
-     [
-      "Icon Dry",
-      "Ethanol, 30 seconds, previews the result"
-     ],
-     [
-      "Second infiltration",
-      "1 minute, part of the protocol and not optional"
-     ],
-     [
-      "Each light cure",
-      "At least 40 seconds"
-     ]
-    ]
-   },
-   "answer": 2,
-   "related": [
-    40,
-    33
-   ],
-   "sources": [
-    {
-     "image": "assets/img/sources/q41.webp",
-     "width": 1444,
-     "height": 549,
-     "quote": "3. Etching: apply the 15% hydrochloric acid gel for two minutes. Rinse thoroughly for at least 30 seconds. Protect adjacent tissues and follow the instructions for the exact Icon system.",
-     "lecture": "Esthetic Considerations",
-     "page": "Page 14",
-     "lines": "Lines 3 to 5"
-    },
-    {
-     "image": "assets/img/sources/q41-2.webp",
-     "width": 1444,
-     "height": 632,
-     "quote": "7. Second infiltration: reapply the infiltrant for one minute. Remove excess and light- cure again for at least 40 seconds. This second application is part of the standard Icon protocol, not merely an optional final surface coat.",
-     "lecture": "Esthetic Considerations",
-     "page": "Page 14",
-     "lines": "Lines 15 to 17"
-    }
-   ]
-  },
-  {
-   "id": 42,
-   "lecture": "esthetic",
-   "level": "medium",
-   "topic": "Deep and superficial discoloration",
-   "case": "A 33-year-old woman took tetracycline as a child. Her front teeth have deep grey bands. Bleaching gave little improvement. She asks for microabrasion, because “it saves the enamel”. Her bite is normal, and she has enough enamel.",
-   "ask": "What is the best advice?",
-   "options": [
-    {
-     "text": "Macroabrasion is better, because a diamond can reach the deep stain.",
-     "why": "Macroabrasion is also limited to localized superficial enamel defects."
-    },
-    {
-     "text": "Microabrasion is not suitable. Consider veneers for this deep stain.",
-     "why": "Abrasion methods are for superficial enamel stains. Substantial intrinsic discoloration from tetracycline may need a veneer when conservative methods fail."
-    },
-    {
-     "text": "Scaling and polishing is enough, because the stain is extrinsic.",
-     "why": "Scaling and polishing removes only deposits and minor extrinsic stains."
-    },
-    {
-     "text": "Microabrasion is suitable, because the stain is in surface enamel.",
-     "why": "Tetracycline discoloration is intrinsic, from exposure during tooth development. Her bands are deep."
-    }
-   ],
-   "parts": [
-    {
-     "q": "What type of stain is this?",
-     "a": "An intrinsic stain, from tetracycline exposure during tooth development."
-    },
-    {
-     "q": "Why will microabrasion not help her?",
-     "a": "It removes only a very superficial stained enamel layer. It should not be used for deep discoloration."
-    },
-    {
-     "q": "What do you suggest, and what must you check first?",
-     "a": "Veneers, because conservative methods did not achieve the result. Check the remaining enamel, bruxism, occlusal interference, periodontal health and her expectations."
-    }
-   ],
-   "memory": {
-    "hook": "Shallow stain, rub it off. Deep stain, cover it up.",
-    "also": [
-     [
-      "Tetracycline, bleaching failed",
-      "Consider a veneer"
-     ],
-     [
-      "Mild fluorosis, superficial stain",
-      "Microabrasion or macroabrasion"
-     ],
-     [
-      "Coffee or tea stain on the surface",
-      "Scaling and polishing"
-     ],
-     [
-      "Acid-abrasive slurry in a rotary cup",
-      "Microabrasion"
-     ],
-     [
-      "Fine diamond with water cooling",
-      "Macroabrasion"
-     ]
-    ]
-   },
-   "answer": 1,
-   "related": [
-    45,
-    35
-   ],
-   "sources": [
-    {
-     "image": "assets/img/sources/q42.webp",
-     "width": 1444,
-     "height": 579,
-     "quote": "Selected substantial intrinsic discoloration, including tetracycline-related discoloration or discoloration associated with dentin defects, may require a veneer when conservative methods cannot achieve the intended result.",
-     "lecture": "Esthetic Considerations",
-     "page": "Page 23",
-     "lines": "Lines 21 to 23"
-    },
-    {
-     "image": "assets/img/sources/q42-2.webp",
+     "image": "assets/img/sources/q44-3.webp",
      "width": 1453,
-     "height": 665,
-     "quote": "Both approaches may be considered for selected superficial enamel discolorations, including mild fluorosis. Selection depends on defect depth, enamel thickness and the likely esthetic response. Neither should be used indiscriminately for deep discoloration.",
+     "height": 849,
+     "quote": "Technique sensitivity: meticulous isolation, drying, surface conditioning and application timing are essential. Salivary contamination and inadequate drying can compromise penetration of the resin. Material handling: use a dedicated low-viscosity infiltrant rather than assuming that any flowable restorative composite is interchangeable. Follow the manufacturer's handling and curing instructions. Post-treatment care: maintain good oral hygiene, continue prevention and review the treated areas at regular dental visits. Infiltration does not remove the need to control caries risk or monitor lesions.",
      "lecture": "Esthetic Considerations",
      "page": "Page 15",
-     "lines": "Lines 11 to 13"
-    }
-   ]
-  },
-  {
-   "id": 43,
-   "lecture": "esthetic",
-   "level": "hard",
-   "topic": "Principles of illusion",
-   "case": "You close a gap between two upper central incisors with composite. The contact is good, but the teeth now look too wide. The gap must stay closed, so you cannot make the teeth narrower.",
-   "ask": "How can you make them look narrower?",
-   "options": [
-    {
-     "text": "Bring the line angles closer together, and add subtle vertical texture",
-     "why": "Closer line angles narrow the surface that reflects light. Vertical features emphasize height and reduce the apparent width."
+     "lines": "Lines 1 to 9"
     },
     {
-     "text": "Bring the line angles closer together, and add horizontal grooves",
-     "why": "The first step helps, but horizontal grooves emphasize width and work against it."
+     "image": "assets/img/sources/q44-4.webp",
+     "width": 1209,
+     "height": 384,
+     "quote": "▪ The main disadvantage lies in that radiography underestimates the size of the lesion considerably and provides high false positive results when used for occlusal caries detection.",
+     "lecture": "Conservative Approach",
+     "page": "Page 8",
+     "lines": "Lines 27 to 29"
     },
     {
-     "text": "Move the line angles farther apart, and add subtle vertical texture",
-     "why": "The texture helps, but moving the line angles apart widens the reflective area."
-    },
-    {
-     "text": "Keep the line angles as they are, and make the contact area longer vertically",
-     "why": "A longer vertical contact area is described for making a long tooth look shorter, not narrower."
-    }
-   ],
-   "parts": [
-    {
-     "q": "How do line angles change the apparent width?",
-     "a": "They set the width of the visible reflective facial surface. Closer together looks narrower, and farther apart looks wider. The real mesiodistal width does not change."
-    },
-    {
-     "q": "What does surface texture add?",
-     "a": "Vertical lines and grooves accentuate height and give a taller, narrower look. Horizontal ones give a wider, shorter look."
-    },
-    {
-     "q": "How would you make a long tooth look shorter?",
-     "a": "Increase the vertical contact area, keep the incisal embrasures narrow, and incline the cervical and incisal fifths lingually."
-    }
-   ],
-   "memory": {
-    "hook": "Dress the tooth in vertical stripes, and pull its edges in.",
-    "also": [
-     [
-      "Too wide",
-      "Line angles closer, vertical texture"
-     ],
-     [
-      "Too narrow",
-      "Line angles farther apart, horizontal features"
-     ],
-     [
-      "Too long",
-      "Longer contact area, narrow embrasures"
-     ],
-     [
-      "Too short",
-      "Vertical grooves and ridges"
-     ],
-     [
-      "What really changes",
-      "The reflected light, not the size"
-     ]
-    ]
-   },
-   "answer": 0,
-   "related": [
-    44,
-    45
-   ],
-   "sources": [
-    {
-     "image": "assets/img/sources/q43.webp",
-     "width": 1444,
-     "height": 499,
-     "quote": "The position of the proximal line angles influences the width of the visible reflective facial surface. Moving the line angles closer together creates a narrower appearance; moving them farther apart creates a wider appearance. This modifies perceived width without necessarily changing the tooth's overall mesiodistal dimension.",
-     "lecture": "Esthetic Considerations",
-     "page": "Page 17",
-     "lines": "Lines 11 to 14"
-    },
-    {
-     "image": "assets/img/sources/q43-2.webp",
-     "width": 1444,
-     "height": 522,
-     "quote": "1. Vertical lines accentuate height and de-emphasize width. Vertical emphasis creates a taller, narrower impression. 2. Horizontal lines accentuate width and de-emphasize height. Horizontal emphasis produces a wider, shorter impression.",
-     "lecture": "Esthetic Considerations",
-     "page": "Page 17",
-     "lines": "Lines 1 to 4"
-    }
-   ]
-  },
-  {
-   "id": 44,
-   "lecture": "esthetic",
-   "level": "hard",
-   "topic": "Esthetic recontouring",
-   "case": "A 20-year-old man wants his front teeth “filed straight” before his graduation next month. One lateral incisor is rotated and clearly behind the others. His teeth are sensitive to cold, and the radiograph shows large pulp chambers.",
-   "ask": "What is the best decision?",
-   "options": [
-    {
-     "text": "Grind only the lateral incisor, because it is the only one out of line.",
-     "why": "Grinding changes the shape of a tooth, not its position. The rotation would remain."
-    },
-    {
-     "text": "Grind the neighboring teeth to match, because they are easier to reach.",
-     "why": "Large pulp chambers make the reduction inappropriate, and the lateral incisor would stay rotated."
-    },
-    {
-     "text": "Do not grind. Investigate the sensitivity, and refer him for orthodontics.",
-     "why": "He has three contraindications: a positional problem that needs orthodontics, significant sensitivity, and large pulp chambers."
-    },
-    {
-     "text": "Desensitize the teeth first, then grind them until they look straight.",
-     "why": "Treating the sensitivity does not change the large pulp or the position of the tooth."
-    }
-   ],
-   "parts": [
-    {
-     "q": "Which findings are against selective grinding?",
-     "a": "A positional problem that needs substantial orthodontic treatment, significant hypersensitivity, and large pulp chambers."
-    },
-    {
-     "q": "When is selective grinding a good choice?",
-     "a": "For minor crowding or malposition, minor supra-eruption, small mismatches or asymmetry, when only minimal reduction within enamel is needed."
-    },
-    {
-     "q": "What do you tell him?",
-     "a": "Grinding refines the contour but cannot move a tooth. It also carries a risk of pulpal injury here. The sensitivity needs investigation, and the position needs orthodontics."
-    }
-   ],
-   "memory": {
-    "hook": "You can file a tooth, but you cannot file it into place.",
-    "also": [
-     [
-      "Rotated or clearly out of line",
-      "Orthodontics"
-     ],
-     [
-      "Large pulp, thin enamel, sensitivity",
-      "Do not grind"
-     ],
-     [
-      "Minor, small, within enamel",
-      "Grinding is suitable"
-     ],
-     [
-      "Deep stain or large anterior fillings",
-      "Grinding will not solve it"
-     ]
-    ]
-   },
-   "answer": 2,
-   "related": [
-    43,
-    42
-   ],
-   "sources": [
-    {
-     "image": "assets/img/sources/q44.webp",
-     "width": 1443,
-     "height": 957,
-     "quote": "3. Insufficient enamel thickness for the planned reduction. 4. Reduction that would compromise resistance to fracture or wear. 5. A risk of pulpal or periodontal injury. 6. A positional problem requiring substantial orthodontic treatment. 7. Significant tooth hypersensitivity requiring investigation or management. 8. A large pulp chamber that makes the proposed reduction inappropriate.",
-     "lecture": "Esthetic Considerations",
-     "page": "Page 20",
-     "lines": "Lines 15 to 20"
+     "image": "assets/img/sources/q44-5.webp",
+     "width": 1178,
+     "height": 483,
+     "quote": "making. Among these modalities, bitewing radiographs are considered more effective than panoramic radiographs for caries detection.",
+     "lecture": "Artificial Intelligence in Restorative Dentistry",
+     "page": "Page 4",
+     "lines": "Lines 19 to 20"
     }
    ]
   },
@@ -3700,329 +4423,382 @@ window.EXAM = {
    "id": 45,
    "lecture": "esthetic",
    "level": "hard",
-   "topic": "Veneers and composite layering",
-   "case": "A 22-year-old student has one upper central incisor with a dark intrinsic stain. Bleaching did not help. The enamel is adequate and the bite is normal. She wants one visit, the lowest starting cost, and something that can be fixed easily if it chips.",
-   "ask": "What is the best treatment plan?",
+   "topic": "Resin infiltration: clinical steps",
+   "case": "You treat three white spots with Icon. After the first etching and rinsing, you apply Icon Dry. While the teeth are wet with it, two spots disappear, but the third is still clearly visible. Its surface is intact.",
+   "ask": "What do you do with the third spot?",
    "options": [
     {
-     "text": "Direct composite veneer, starting with a translucent shade",
-     "why": "The treatment is right, but a translucent shade would let the dark color show through."
+     "text": "Apply the infiltrant now, because the resin will hide more than Icon Dry can show",
+     "why": "Icon Dry previews the result. If the spot is still visible, the resin will probably not mask it either."
     },
     {
-     "text": "Direct composite veneer, starting with an opaque shade",
-     "why": "It is often done in one visit, costs less at the start, and can be repaired in the mouth. An opaque shade blocks the dark color before the other layers."
+     "text": "Repeat the etching within the permitted limits, then check it with Icon Dry again",
+     "why": "The wetting preview shows that the opacity is not reduced enough. Etching may be repeated when indicated, within the manufacturer’s limits."
     },
     {
-     "text": "Indirect ceramic veneer, made from an impression or scan",
-     "why": "A laboratory ceramic veneer generally has a higher initial cost, and it needs an impression, a try-in and cementation."
+     "text": "Repeat the etching until the spot disappears, because enamel tolerates this acid well",
+     "why": "It is not an unlimited sequence. The permitted limits must be respected."
     },
     {
-     "text": "Full ceramic crown, to cover the whole clinical crown",
-     "why": "A crown is generally more invasive than a veneer. Full coverage is not chosen when a more conservative option is suitable."
+     "text": "Prepare the tooth for a veneer, because the preview shows that the spot is a cavity",
+     "why": "The surface is intact. A visible spot means insufficient optical effect, not a cavity."
     }
    ],
    "parts": [
     {
-     "q": "Why does a direct composite veneer suit her?",
-     "a": "Often one chairside visit, immediate esthetic improvement, generally lower initial cost, minimal preparation, and the possibility of intraoral repair."
+     "q": "What is Icon Dry, and how long is it applied?",
+     "a": "An ethanol-based agent, applied for 30 seconds and dried with oil-free and water-free air."
     },
     {
-     "q": "Describe the role of each shade in the layering.",
-     "a": "Opaque blocks the dark background. Dentin shade gives the main color. Enamel shade modifies the final value and shade. Translucent shade creates incisal and proximal effects."
+     "q": "What do you do with the two spots that disappeared?",
+     "a": "Dry them and apply the infiltrant for 3 minutes, away from the direct operating light. Cure for at least 40 seconds, apply it again for 1 minute, cure again, and polish."
     },
     {
-     "q": "What limitations must you explain to her?",
-     "a": "Staining and surface changes over time, possible chipping or wear, and long-term maintenance costs."
+     "q": "What must the patient know before the treatment?",
+     "a": "Not every opacity is completely masked, especially developmental ones."
     },
     {
-     "q": "When do you select the shade?",
-     "a": "Before prolonged isolation or dehydration changes the appearance of the tooth."
+     "q": "What could you offer a patient who refuses acid on his teeth?",
+     "a": "Remineralization of a superficial, non-cavitated spot. It takes time, and the improvement may be incomplete."
+    },
+    {
+     "q": "The spots came from plaque. What else does this patient need?",
+     "a": "Control of the disease: diet and plaque control, antimicrobials if needed, fluoride and regular review. Infiltration does not replace prevention."
     }
    ],
    "memory": {
-    "hook": "Direct means same chair, same day, same-mouth repair. Dark tooth? Close the curtain first: opaque.",
+    "hook": "Icon Dry is the mirror of the final result: if you still see the spot now, you will see it later.",
     "also": [
      [
-      "One visit, low initial cost, easy repair",
-      "Direct composite veneer"
+      "Spot vanishes with Icon Dry",
+      "Go on to the resin"
      ],
      [
-      "Impression or scan, try-in, resin cement",
-      "Indirect veneer"
+      "Spot stays with Icon Dry",
+      "Etch again, within the limits"
      ],
      [
-      "Layering order from dark to clear",
-      "Opaque, Dentin, Enamel, Translucent"
+      "Etching gel",
+      "15% hydrochloric acid, 2 minutes"
      ],
      [
-      "Bruxism or excessive incisal wear",
-      "Higher risk for veneers"
-     ],
-     [
-      "Transparent index from a wax-up",
-      "Injection molding technique"
+      "Infiltrant",
+      "3 minutes, cure, 1 minute, cure"
      ]
     ]
    },
    "answer": 1,
    "related": [
-    42,
-    23
+    44,
+    46
    ],
    "sources": [
     {
      "image": "assets/img/sources/q45.webp",
      "width": 1444,
-     "height": 1181,
-     "quote": "Direct veneers are formed by applying a suitable light-cured resin composite directly to the tooth, often in one chairside visit. They can be appropriate for selected esthetic defects with adequate substrate for bonding. Advantages include immediate esthetic improvement, control of shade and translucency, potential for minimal preparation, generally lower initial cost than laboratory ceramic veneers, and the possibility of intraoral repair.",
+     "height": 1386,
+     "quote": "3. Etching: apply the 15% hydrochloric acid gel for two minutes. Rinse thoroughly for at least 30 seconds. Protect adjacent tissues and follow the instructions for the exact Icon system. 4. Drying and preview: apply Icon Dry, an ethanol-based agent, for 30 seconds and dry thoroughly with oil- and water-free air. The wetting preview helps assess whether the opacity is adequately reduced. Repeat etching only when indicated and within the manufacturer’s permitted limits; it is not an unlimited sequence. 5. First infiltration: apply the dedicated low-viscosity infiltrant for three minutes while avoiding direct operating-light exposure. Remove excess material and floss contacts where required. 6. First light cure: light-cure for at least 40 seconds, ensuring adequate access and exposure according to the product instructions. 7. Second infiltration: reapply the infiltrant for one minute. Remove excess and light- cure again for at least 40 seconds. This second application is part of the standard Icon protocol, not merely an optional final surface coat.",
      "lecture": "Esthetic Considerations",
-     "page": "Page 24",
-     "lines": "Lines 12 to 14 and 23 to 25"
+     "page": "Page 14",
+     "lines": "Lines 3 to 17"
     },
     {
      "image": "assets/img/sources/q45-2.webp",
      "width": 1444,
-     "height": 477,
-     "quote": "Opaque or masking shades can block dark underlying discoloration before other composite layers are applied. Excessive or poorly positioned opaque material may",
+     "height": 517,
+     "quote": "enamel spots may respond. Assess the cause, activity and depth of each lesion. Not every developmental opacity will be completely masked.",
      "lecture": "Esthetic Considerations",
-     "page": "Page 21",
-     "lines": "Lines 23 to 24"
+     "page": "Page 13",
+     "lines": "Lines 22 to 23"
+    },
+    {
+     "image": "assets/img/sources/q45-3.webp",
+     "width": 1453,
+     "height": 643,
+     "quote": "Post-treatment care: maintain good oral hygiene, continue prevention and review the treated areas at regular dental visits. Infiltration does not remove the need to control caries risk or monitor lesions.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 15",
+     "lines": "Lines 7 to 9"
+    },
+    {
+     "image": "assets/img/sources/q45-4.webp",
+     "width": 1444,
+     "height": 642,
+     "quote": "Remineralization may be considered for suitable superficial, non-cavitated white-spot lesions. Esthetic improvement takes time and may be incomplete. The activity, cause and depth of the lesion must be assessed, and preventive measures remain necessary.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 4",
+     "lines": "Lines 20 to 22"
+    },
+    {
+     "image": "assets/img/sources/q45-5.webp",
+     "width": 1209,
+     "height": 763,
+     "quote": "Medical model deals with caries as a disease that should be treated prior to any restorative procedure. It includes the following: 1. Diet and habits modification if required. 2. Salivary flow and buffering capacity adjustment if needed. 3. Mechanical preventive measures (calculus and oral biofilms control) to fit into a dental office preventive program. 4. Use of antimicrobial agents as a part of home-care preventive program as chlorhexidine mouthwash. It could also be used in the form of gel applied in custom-made trays or applied as a varnish. This reduces rapidly mutans 5. Remineralization of initial lesions. This is a procedure that could be referred to healing of demineralized tissues. It could be performed using fluorides in the form of solutions or gels, hydroxyapatites, calcium phosphates and triclosan/ copolymer / sodium fluoride.",
+     "lecture": "Conservative Approach",
+     "page": "Page 14",
+     "lines": "Lines 2 to 10 and 13 to 16"
     }
    ]
   },
   {
    "id": 46,
-   "lecture": "ai",
-   "level": "medium",
-   "topic": "AI in caries detection",
-   "case": "A new graduate uploads a panoramic radiograph to an AI program. The program finds no caries. The patient has food packing between two lower molars, and the contact area is not clear on the image. The graduate wants to write “no caries” in the file.",
-   "ask": "What is the best advice?",
+   "lecture": "esthetic",
+   "level": "hard",
+   "topic": "Acids and pastes for different surfaces",
+   "case": "Your assistant asks what to prepare for four jobs. W: a white spot that will be infiltrated with Icon. X: a chipped ceramic veneer that will be repaired with composite, and hydrofluoric acid is acceptable. Y: a chipped indirect composite onlay that will be repaired with composite. Z: a mild fluorosis stain that will be treated by microabrasion.",
+   "ask": "Which list is correct for W, X, Y and Z?",
    "options": [
     {
-     "text": "Take bitewing radiographs, examine the teeth, and then decide",
-     "why": "Bitewings are more effective than panoramic radiographs for caries detection. AI assists the dentist, but the decision stays with the dentist."
+     "text": "Hydrochloric 15%, 2 min; hydrofluoric 10%, 90 s; phosphoric, 30 s; acid-abrasive paste",
+     "why": "Each product matches its surface: porous enamel, ceramic, resin composite, and superficially stained enamel."
     },
     {
-     "text": "Repeat the panoramic radiograph, and run the program again",
-     "why": "The type of image is the problem. A second panoramic has the same weakness."
+     "text": "Hydrochloric 15%, 2 min; phosphoric, 30 s; hydrofluoric 10%, 90 s; acid-abrasive paste",
+     "why": "X and Y are reversed. Phosphoric acid cleans the composite, and hydrofluoric acid is for ceramic."
     },
     {
-     "text": "Accept the result, because AI is more accurate than a dentist",
-     "why": "AI supports diagnosis and does not replace the dentist. The image used here was also not the best one."
+     "text": "Hydrofluoric 10%, 90 s; hydrochloric 15%, 2 min; phosphoric, 30 s; acid-abrasive paste",
+     "why": "W and X are reversed. Icon uses hydrochloric acid, and ceramic is treated with hydrofluoric acid."
     },
     {
-     "text": "Open the contact area, because AI often misses early caries",
-     "why": "AI is described as highly accurate for caries, but the image was not the best one. Early detection aims to avoid or delay restorative treatment."
+     "text": "Phosphoric, 30 s; hydrofluoric 10%, 90 s; hydrochloric 15%, 2 min; acid-abrasive paste",
+     "why": "W and Y are reversed. The Icon protocol uses 15% hydrochloric acid gel."
     }
    ],
    "parts": [
     {
-     "q": "What is wrong with the image that was used?",
-     "a": "Panoramic radiographs are less effective than bitewings for caries detection, and the contact area is not clear."
+     "q": "What follows the acid in W?",
+     "a": "Rinse for at least 30 seconds, Icon Dry for 30 seconds, dry, then the infiltrant for 3 minutes."
     },
     {
-     "q": "What is the role of AI in this decision?",
-     "a": "It supports diagnosis and makes it more consistent. It does not replace the dentist, who combines the result with the clinical examination."
+     "q": "What follows the acid in X and Y?",
+     "a": "X: rinse for at least 60 seconds and dry. In both: silane, bonding agent and light cure, then composite."
     },
     {
-     "q": "How was the program trained to find caries?",
-     "a": "A neural network was trained on large sets of dental images labeled by experienced dentists, so it learned to recognize patterns of caries."
+     "q": "What if the patient in X does not want hydrofluoric acid in the mouth?",
+     "a": "Air abrade the ceramic surface only, wash, rinse and dry, then continue with silane."
+    },
+    {
+     "q": "Is there one formula for the paste in Z?",
+     "a": "No. Commercial systems use different acid concentrations and abrasives."
     }
    ],
    "memory": {
-    "hook": "AI gives a second opinion, not the final word. For caries, give it a bitewing.",
+    "hook": "Chloric for Chalky spots. Fluoric for Fine china. Phosphoric for Plastic.",
     "also": [
      [
-      "Bitewing or panoramic for caries",
-      "Bitewing"
+      "White spot, Icon",
+      "15% hydrochloric, 2 minutes"
      ],
      [
-      "Who makes the final decision",
-      "The dentist"
+      "Ceramic",
+      "10% hydrofluoric, 90 seconds"
      ],
      [
-      "How it learned",
-      "Many images labeled by experienced dentists"
+      "Resin composite",
+      "Phosphoric, 30 seconds"
      ],
      [
-      "Reported accuracy in caries detection",
-      "83.6% to 97.1%"
+      "After ceramic etching",
+      "Silane"
      ]
     ]
    },
    "answer": 0,
    "related": [
-    47,
-    3
+    45,
+    26
    ],
    "sources": [
     {
      "image": "assets/img/sources/q46.webp",
-     "width": 1178,
-     "height": 669,
-     "quote": "improve the accuracy and consistency of caries detection. AI models can analyze intraoral digital images, bitewing radiographs, and panoramic radiographs to identify caries lesions and support clinical decision- making. Among these modalities, bitewing radiographs are considered more effective than panoramic radiographs for caries detection.",
-     "lecture": "Artificial Intelligence in Restorative Dentistry",
-     "page": "Page 4",
-     "lines": "Lines 16 to 20"
+     "width": 1444,
+     "height": 692,
+     "quote": "3. Etching: apply the 15% hydrochloric acid gel for two minutes. Rinse thoroughly for at least 30 seconds. Protect adjacent tissues and follow the instructions for the exact Icon system. 4. Drying and preview: apply Icon Dry, an ethanol-based agent, for 30 seconds and dry thoroughly with oil- and water-free air. The wetting preview helps assess whether the",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 14",
+     "lines": "Lines 3 to 7"
     },
     {
      "image": "assets/img/sources/q46-2.webp",
-     "width": 1178,
-     "height": 601,
-     "quote": "In dentistry, AI helps dentists by supporting diagnosis, treatment planning, and prediction of treatment results. AI systems do not replace dentists, but they assist dentists in making more accurate and consistent clinical decisions.",
-     "lecture": "Artificial Intelligence in Restorative Dentistry",
-     "page": "Page 2",
-     "lines": "Lines 7 to 10"
+     "width": 1462,
+     "height": 803,
+     "quote": "1. Mechanical roughening of the involved surface using diamond stone or air- abrasion should be done. • For ceramic restorations: 90 s application of 10% hydrofluoric acid gel then rinse for at least 60 s and dry, if intraoral use of hydrofluoric acid gel is not desired, air abrade the ceramic surface only, wash and rinse under copious water, and dry. • For resin composite restorations: phosphoric acid etching for 30 s may be used to clean the resin composite surface after roughening. 2. Silane coupling agent (ceramic primer) is then applied to mediate chemical bonding between ceramics and resin and also may improve resin-resin repairs. 3. Resin-bonding agent is applied and light-cured.",
+     "lecture": "Repair versus Replacement, Part 2",
+     "page": "Page 4",
+     "lines": "Lines 3 to 11"
+    },
+    {
+     "image": "assets/img/sources/q46-3.webp",
+     "width": 1453,
+     "height": 697,
+     "quote": "Microabrasion combines chemical and mechanical removal of a very superficial stained enamel layer. An acid-abrasive slurry is applied with a suitable rotary cup. Different commercial systems use different acid concentrations and abrasives; a single formulation of pumice with 10% hydrochloric acid is not a universal protocol.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 15",
+     "lines": "Lines 15 to 18"
     }
    ]
   },
   {
    "id": 47,
-   "lecture": "ai",
+   "lecture": "esthetic",
    "level": "hard",
-   "topic": "Limitations of AI",
-   "case": "A faculty trains an AI program on its own patients. The training set has 9,000 images of sound teeth, 800 of enamel caries, and only 40 of root caries. In the same clinic, with the same X-ray machine, the program works well on new patients but keeps missing root caries.",
-   "ask": "Which limitation of AI explains this best?",
+   "topic": "Selective grinding: indications and limits",
+   "case": "Five patients ask you to “just file the teeth”. V has a minor over-erupted incisor with thick enamel, and the reduction would not disturb the bite. W has a prominent incisor, but its enamel is very thin. X wants a shorter canine, but the reduction would create occlusal disharmony. Y has an incisor that is mostly a large composite. Z has sharp incisal edges after attrition, with enough enamel left.",
+   "ask": "Who is suitable for selective grinding alone?",
    "options": [
     {
-     "text": "Overfitting of the model to its data",
-     "why": "An overfitted model performs poorly on new cases in general. This one works well on new patients, except for one rare condition."
+     "text": "V, X and Z",
+     "why": "In X, a contour change that creates occlusal disharmony is contraindicated."
     },
     {
-     "text": "Limited generalizability of the model",
-     "why": "This appears when the program is used in a different population or setting. Here the clinic and the machine are the same."
+     "text": "V, W and Z",
+     "why": "W does not have enough enamel for the planned reduction."
     },
     {
-     "text": "High computational requirements of AI",
-     "why": "This is about hardware such as RAM and GPUs. The program runs well here."
+     "text": "V, Y and Z",
+     "why": "Y has a large restoration. It limits an enamel-based correction and needs a restorative plan."
     },
     {
-     "text": "Class imbalance in the training data",
-     "why": "Root caries is badly under-represented. Unequal representation lowers accuracy for the less common conditions."
+     "text": "V and Z",
+     "why": "V needs a small, planned reduction within enamel. In Z, rounding the sharp enamel edges improves the contour."
     }
    ],
    "parts": [
     {
-     "q": "Name the limitation, and show it from the numbers.",
-     "a": "Class imbalance. There are only 40 images of root caries against 9,000 of sound teeth, so the program learned very little about root caries."
+     "q": "What do you tell Z about the lost tooth structure?",
+     "a": "Smoothing improves the contour, but it does not replace the lost structure."
     },
     {
-     "q": "How would limited generalizability look different?",
-     "a": "The program would work well in its own clinic, and poorly in another population or clinical setting."
+     "q": "Which other findings would stop you from grinding?",
+     "a": "A large pulp chamber, risk to the pulp or periodontium, lower resistance to fracture or wear, significant sensitivity, deep discoloration, a real orthodontic problem, or a result that the patient does not accept."
     },
     {
-     "q": "How would overfitting look different?",
-     "a": "It would perform very well on the training images, and poorly on new cases in general."
+     "q": "Which instruments do you use, and in which order?",
+     "a": "Fine diamond instruments, then fine abrasive discs, then polishing."
     },
     {
-     "q": "What should the faculty do?",
-     "a": "Add many more well-labeled images of root caries. AI depends on large volumes of high-quality, labeled data."
+     "q": "Does recontouring correct a malposition?",
+     "a": "No. It changes the contour. In selected minor crowding it only improves the appearance."
     }
    ],
    "memory": {
-    "hook": "Rare in the training, missed in the clinic.",
+    "hook": "File only what is enamel, small and quiet: enough enamel, a small change, a calm bite.",
     "also": [
      [
-      "One rare condition is missed",
-      "Class imbalance"
+      "Minor change, thick enamel",
+      "Suitable"
      ],
      [
-      "Good at home, poor in another clinic or population",
-      "Limited generalizability"
+      "Thin enamel",
+      "Not suitable"
      ],
      [
-      "Good on training images, poor on all new cases",
-      "Overfitting"
+      "Disturbs the bite",
+      "Not suitable"
      ],
      [
-      "Wrong results from incomplete or biased data",
-      "Subjective outcomes due to biased data"
+      "Large anterior filling",
+      "Restorative plan"
      ]
     ]
    },
    "answer": 3,
    "related": [
     48,
-    46
+    55
    ],
    "sources": [
     {
      "image": "assets/img/sources/q47.webp",
-     "width": 1169,
-     "height": 306,
-     "quote": "IV. Class imbalance in data: Unequal representation of different conditions within training datasets",
-     "lecture": "Artificial Intelligence in Restorative Dentistry",
-     "page": "Page 12",
-     "lines": "Lines 25 to 26"
+     "width": 1444,
+     "height": 1396,
+     "quote": "Selective grinding, or enameloplasty, reshapes natural teeth using fine diamond instruments followed by fine abrasive discs and polishing. It is suitable for minor shape corrections that can remain within an adequate thickness of enamel. It changes the tooth contour rather than orthodontically repositioning the tooth. Indications 1. Selected minor crowding or malposition, where limited contour refinement improves appearance without attempting to correct the underlying tooth position. 2. Minor supra-eruption when a small, carefully planned reduction is possible within enamel and does not compromise occlusion. 3. Minor mismatch in tooth form, small contour irregularities and asymmetry between corresponding teeth. 4. Conservative esthetic correction requiring minimal enamel removal and no addition of restorative material.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 16",
+     "lines": "Lines 7 to 19"
     },
     {
      "image": "assets/img/sources/q47-2.webp",
-     "width": 1169,
-     "height": 483,
-     "quote": "can reduce the accuracy and reliability of AI models, especially for less common clinical scenarios. V. Overfitting of AI models: Complex deep learning models may overfit the training data, resulting in poor performance when applied to new or unseen cases.",
-     "lecture": "Artificial Intelligence in Restorative Dentistry",
-     "page": "Page 13",
-     "lines": "Lines 1 to 5"
+     "width": 1443,
+     "height": 1102,
+     "quote": "1. A contour change that would be ineffective or create occlusal disharmony. 2. A proposed result that is unacceptable to the patient. 3. Insufficient enamel thickness for the planned reduction. 4. Reduction that would compromise resistance to fracture or wear. 5. A risk of pulpal or periodontal injury. 6. A positional problem requiring substantial orthodontic treatment. 7. Significant tooth hypersensitivity requiring investigation or management. 8. A large pulp chamber that makes the proposed reduction inappropriate. 9. Deep discoloration that cannot be corrected by superficial recontouring. 10. Large anterior restorations that limit a purely enamel-based correction and require a different restorative plan.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 20",
+     "lines": "Lines 13 to 23"
+    },
+    {
+     "image": "assets/img/sources/q47-3.webp",
+     "width": 1444,
+     "height": 432,
+     "quote": "1. Round sharp incisal enamel edges associated with attrition. Smoothing improves contour but does not replace lost tooth structure.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 18",
+     "lines": "Lines 2 to 3"
     }
    ]
   },
   {
    "id": 48,
-   "lecture": "ai",
+   "lecture": "esthetic",
    "level": "hard",
-   "topic": "AI in restoration design",
-   "case": "A 63-year-old man has severe tooth wear and several old restorations. The laboratory wants to mill his onlays directly from the design of an AI program. The technician says: “Studies show a deviation of only 150 micrometers, so nobody needs to check it.”",
-   "ask": "What is the best answer to the technician?",
+   "topic": "Esthetic recontouring and canine substitution",
+   "case": "A 26-year-old woman was born without an upper lateral incisor, and the canine stands in its place. One central incisor has a minor chip at its edge. She asks you to file the canine “so that it becomes a lateral”, and to shorten the sound central to match the chipped one.",
+   "ask": "What is the best advice?",
    "options": [
     {
-     "text": "Mill the design now, as AI is able to work with minimal human input in every case",
-     "why": "AI needs only minimal human intervention, but for worn teeth its accuracy is still uncertain."
+     "text": "Leave the canine tip, because grinding is forbidden here, and consider composite for the chip before any cutting",
+     "why": "The second part is right, but rounding the cusp tip of a canine in this position is a described example."
     },
     {
-     "text": "Design it by hand, as manual designs are generally more precise than AI",
-     "why": "Research found the opposite when natural tooth morphology was the reference: automated designs were generally more precise."
+     "text": "Round the canine tip within a wider plan, and shorten the sound tooth now, because symmetry is the first priority",
+     "why": "The first part is right, but enamel thickness, occlusion and additive options must be evaluated first."
     },
     {
-     "text": "Check and adjust the design, as the program learned from young, healthy teeth",
-     "why": "Most AI design systems were trained on young, healthy teeth. Their accuracy and reliability for worn dentition remain uncertain."
+     "text": "Round the canine tip within a wider plan, and consider composite for the chip before cutting the sound tooth",
+     "why": "Cusp-tip reshaping is only one part of canine substitution. Additive alternatives are evaluated before a sound tooth is shortened."
     },
     {
-     "text": "Mill the design now, as the 150 micrometer result covers worn teeth as well",
-     "why": "The number is right and is considered clinically acceptable, but it does not prove accuracy in a worn dentition."
+     "text": "Round the canine tip, which completes the change, and consider composite for the chip before cutting the sound tooth",
+     "why": "The second part is right, but the canine may also need contour, color and gingival work."
     }
    ],
    "parts": [
     {
-     "q": "What does the 150 micrometer figure mean?",
-     "a": "It is the mean deviation between the AI-designed restoration and the original tooth surface. It is considered clinically acceptable."
+     "q": "Which other changes may the canine need?",
+     "a": "Additional contour, color and gingival considerations."
     },
     {
-     "q": "Why can you not rely on it for this patient?",
-     "a": "Most systems were trained on young, healthy teeth. Their accuracy for worn or heavily restored teeth is uncertain."
+     "q": "How would you treat a small enamel fracture?",
+     "a": "Refurbish and polish the enamel, or reseal it with composite."
     },
     {
-     "q": "How does AI design a restoration?",
-     "a": "It analyzes scans of the damaged, adjacent and opposing teeth and the occlusion, uses anatomical landmarks, and generates a biogeneric tooth reconstruction."
+     "q": "She wants a “softer” smile. What creates it?",
+     "a": "Rounded angles, open incisal embrasures and, where appropriate, slightly shorter lateral incisors."
+    },
+    {
+     "q": "Is a rounded smile for women and an angular one for men a rule?",
+     "a": "No. These are traditional associations. The patient’s preference guides the design."
     }
    ],
    "memory": {
-    "hook": "Trained on the young, lost with the old.",
+    "hook": "Add before you cut, and one round tip does not make a lateral.",
     "also": [
      [
-      "Worn or heavily restored teeth",
-      "AI design is uncertain, check it"
+      "Canine in the lateral position",
+      "Tip, contour, color, gingiva"
      ],
      [
-      "150 micrometers",
-      "Mean deviation, clinically acceptable"
+      "One incisor with a small chip",
+      "Think of adding first"
      ],
      [
-      "Automated or manual design, natural tooth as reference",
-      "Automated was generally more precise"
+      "Softer look",
+      "Round angles, open embrasures"
      ],
      [
-      "Biogeneric reconstruction",
-      "Built from scans of healthy teeth"
+      "Square look",
+      "Straight edges, defined angles"
      ]
     ]
    },
@@ -4034,255 +4810,1747 @@ window.EXAM = {
    "sources": [
     {
      "image": "assets/img/sources/q48.webp",
-     "width": 1169,
-     "height": 1583,
-     "quote": "closely resemble the original natural tooth anatomy. The reported mean deviation between the AI-designed restoration and the original tooth surface is approximately 150 μm, which is considered clinically acceptable. However, it is important to note that most AI systems used for restoration design have been trained using data from young, healthy teeth. In clinical practice, restorative dentistry often involves worn, damaged, or heavily",
-     "lecture": "Artificial Intelligence in Restorative Dentistry",
-     "page": "Page 11",
-     "lines": "Lines 6 to 9 and 15 to 17"
+     "width": 1444,
+     "height": 1280,
+     "quote": "2. Straighten incisal edges and define angles when a more square appearance is desired. This has traditionally been described as masculine characterization, but treatment should follow individual preferences. 3. Round angles, open incisal embrasures and, where appropriate, slightly shorten lateral incisors to create a softer appearance. These features have traditionally been described as feminine characterization; preferences vary. 4. Consider a small adjustment to improve symmetry when one incisor has a minor edge fracture. Evaluate enamel thickness, occlusion and additive restorative alternatives before shortening an otherwise sound adjacent tooth. 5. Round the cusp tip of a canine occupying the position of a missing lateral incisor. Cusp-tip reshaping is only one component of planned canine substitution, which may require additional contour, color and gingival considerations.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 18",
+     "lines": "Lines 4 to 15"
     },
     {
      "image": "assets/img/sources/q48-2.webp",
-     "width": 1169,
-     "height": 377,
-     "quote": "restored teeth. Therefore, the accuracy and reliability of current AI-based CAD software in designing restorations for worn dentition remain uncertain.",
-     "lecture": "Artificial Intelligence in Restorative Dentistry",
-     "page": "Page 12",
-     "lines": "Lines 1 to 3"
+     "width": 1444,
+     "height": 670,
+     "quote": "5. Curved lines and rounded surfaces tend to produce a softer appearance than sharp angles. Traditional associations of rounded or angular forms with feminine or masculine appearance are not fixed rules; patient preference should guide the design.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 17",
+     "lines": "Lines 7 to 9"
+    },
+    {
+     "image": "assets/img/sources/q48-3.webp",
+     "width": 1462,
+     "height": 630,
+     "quote": "4) Fracture of the adjacent tooth structure: a. Small enamel fractures →refurbishing and polishing of enamel or reseal by composite. b. Medium fractures →repair with resin composite using bonding and mechanical means of retention.",
+     "lecture": "Repair versus Replacement, Part 1",
+     "page": "Page 5",
+     "lines": "Lines 16 to 18"
     }
    ]
   },
   {
    "id": 49,
-   "lecture": "ai",
+   "lecture": "esthetic",
    "level": "hard",
-   "topic": "AI in restoration detection",
-   "case": "An AI program reads the intraoral photographs of a new patient. It lists three amalgams correctly, but reports that two premolars have no restorations. You can see old composites in both premolars. The clinic manager says that the program is broken.",
-   "ask": "What is the best explanation?",
+   "topic": "Illusion in length",
+   "case": "One upper central incisor needs a new ceramic veneer. After gingival recession, it looks longer than its neighbor. The real length cannot be changed. The technician asks how to make the tooth look shorter.",
+   "ask": "Which instructions are right?",
    "options": [
     {
-     "text": "This is a known weakness: AI finds tooth-colored fillings better than metal on photographs",
-     "why": "This is reversed. Tooth-colored restorations are the difficult ones, even for experienced dentists."
+     "text": "A longer vertical contact, narrow incisal embrasures, and fine vertical grooves on the facial surface",
+     "why": "The first two are right, but vertical texture emphasizes height, so the tooth looks longer."
     },
     {
-     "text": "The program is broken: AI reaches 93.6% accuracy for all fillings on photographs",
-     "why": "The figure of 93.6% was reported for panoramic radiographs, not for photographs."
+     "text": "A shorter vertical contact, narrow incisal embrasures, and line angles moved closer to each other",
+     "why": "The contact should be longer, and closer line angles only make the tooth look narrower."
     },
     {
-     "text": "The program is broken: AI finds metal and tooth-colored fillings equally well on photographs",
-     "why": "The reported accuracies are clearly different, about 80% against 60%."
+     "text": "A longer vertical contact, wide open incisal embrasures, and the cervical and incisal fifths inclined lingually",
+     "why": "Two features are right, but the incisal embrasures should be kept narrow."
     },
     {
-     "text": "This is a known weakness: on photographs, AI finds metal better than tooth-colored fillings",
-     "why": "Accuracy on intraoral photographs is about 80% for metallic restorations, and around 60% for tooth-colored ones."
+     "text": "A longer vertical contact, narrow incisal embrasures, and the cervical and incisal fifths inclined lingually",
+     "why": "These are the lecture’s three features for a long tooth. They reduce the apparent length, not the real one."
     }
    ],
    "parts": [
     {
-     "q": "Is the program broken? Support your answer with numbers.",
-     "a": "No. On intraoral photographs, accuracy is about 80% for metallic restorations and around 60% for tooth-colored ones."
+     "q": "Which surface lines could help here, and what is their risk?",
+     "a": "Horizontal lines accentuate width and de-emphasize height. They must stay smooth and cleanable, because of plaque control."
     },
     {
-     "q": "Which images gave a better result, and what did AI achieve?",
-     "a": "Panoramic radiographs. AI classified up to eleven types of restorations with an overall accuracy of 93.6%."
+     "q": "How do you make two adjacent long teeth look shorter?",
+     "a": "Let their incisal edges converge gingivally towards the shared contact."
     },
     {
-     "q": "How should the clinic use the program?",
-     "a": "As a supportive tool during the initial examination. The dentist must confirm the findings, especially for tooth-colored restorations."
+     "q": "How do you make two adjacent short teeth look longer?",
+     "a": "Slope each incisal edge gingivally away from the common incisal angle."
+    },
+    {
+     "q": "What is the central incisal notch, and should you cut it in sound enamel?",
+     "a": "A shallow notch that interrupts the incisal outline and gives an impression of reduced length. It is an optical concept, not a routine reason to remove sound enamel."
     }
    ],
    "memory": {
-    "hook": "Metal shines, composite hides: 80 against 60.",
+    "hook": "To shorten: long contact, closed embrasures, ends tucked in.",
     "also": [
      [
-      "Metallic, on a photograph",
-      "About 80%"
+      "Vertical grooves",
+      "Taller and narrower"
      ],
      [
-      "Tooth-colored, on a photograph",
-      "About 60%"
+      "Horizontal lines",
+      "Wider and shorter"
      ],
      [
-      "Eleven types, on a panoramic",
-      "93.6%"
+      "Two long teeth",
+      "Edges rise towards the contact between them"
      ],
      [
-      "Technique that separates a filling from the tooth on X-ray",
-      "Gray-level thresholding"
+      "Two short teeth",
+      "Edges rise away from the middle"
      ]
     ]
    },
    "answer": 3,
    "related": [
-    48,
-    46
+    50,
+    48
    ],
    "sources": [
     {
      "image": "assets/img/sources/q49.webp",
+     "width": 1444,
+     "height": 1002,
+     "quote": "Illusion in length Central incisal notch: a shallow central notch interrupts a continuous incisal outline and can produce a classical impression of reduced length. It is an optical-design concept, not a routine reason to remove sound enamel. Shorter appearance of a long tooth: increase the vertical contact area, keep incisal embrasures narrow and incline the cervical and incisal fifths lingually. Contact and contour design can reduce apparent length. Shorter appearance of two adjacent teeth: incisal edges may converge gingivally towards their shared contact, producing a classical shorter appearance. Longer appearance of two adjacent teeth: slope each incisal edge gingivally away from the common incisal angle to emphasize the central incisal region and suggest length.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 18",
+     "lines": "Lines 16 to 26"
+    },
+    {
+     "image": "assets/img/sources/q49-2.webp",
+     "width": 1444,
+     "height": 413,
+     "quote": "Vertical surface texture: subtle vertical grooves and ridges emphasize height. Use surface characterization conservatively, especially when designing restorations, rather than indiscriminately carving sound enamel. Contact area, facial contour, incisal edge direction and surface texture interact to influence apparent length. The actual dimensions of the tooth and the optical impression must be distinguished.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 19",
+     "lines": "Lines 1 to 6"
+    },
+    {
+     "image": "assets/img/sources/q49-3.webp",
+     "width": 1444,
+     "height": 522,
+     "quote": "1. Vertical lines accentuate height and de-emphasize width. Vertical emphasis creates a taller, narrower impression. 2. Horizontal lines accentuate width and de-emphasize height. Horizontal emphasis produces a wider, shorter impression.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 17",
+     "lines": "Lines 1 to 4"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "lecture": "esthetic",
+   "level": "hard",
+   "topic": "Illusion in width",
+   "case": "Two years ago, a peg-shaped lateral incisor was built up with composite. The composite is sound and both contacts are correct, so the real width cannot increase. The patient still finds the tooth too narrow and too tall. You decide to change its shape by adding a little composite.",
+   "ask": "What do you change, and how do you prepare the old composite?",
+   "options": [
+    {
+     "text": "Line angles closer together, soft vertical features; roughen, etch, silane and bond first",
+     "why": "The protocol is right, but these changes make the tooth look even narrower and taller."
+    },
+    {
+     "text": "Line angles farther apart, soft vertical features; roughen, etch, silane and bond first",
+     "why": "The line angles are right, but vertical features emphasize height."
+    },
+    {
+     "text": "Line angles farther apart, soft horizontal features; roughen, etch, silane and bond first",
+     "why": "A wider reflective surface and horizontal emphasis make the tooth look wider and shorter. An old composite needs the full protocol."
+    },
+    {
+     "text": "Line angles farther apart, soft horizontal features; add directly on the old composite",
+     "why": "The shape is right, but direct addition works only on fresh composite that is not contoured or contaminated."
+    }
+   ],
+   "parts": [
+    {
+     "q": "Why does the tooth look wider if its real width is the same?",
+     "a": "The line angles border the visible reflective facial surface. A larger reflective area looks wider."
+    },
+    {
+     "q": "What is the limit of horizontal grooves?",
+     "a": "Use them conservatively. The surface must stay smooth and cleanable, and sound enamel is preserved."
+    },
+    {
+     "q": "Why is a rough surface a problem for composite?",
+     "a": "It collects more plaque and discolors, so it must be finished and polished."
+    },
+    {
+     "q": "What is the best method to roughen the old composite?",
+     "a": "Intraoral sandblasting with air abrasion, then rinse and dry."
+    }
+   ],
+   "memory": {
+    "hook": "Wide apart looks wide. Lines lying down make a tooth lie down.",
+    "also": [
+     [
+      "Look wider and shorter",
+      "Line angles apart, horizontal features"
+     ],
+     [
+      "Look narrower and taller",
+      "Line angles closer, vertical features"
+     ],
+     [
+      "Old composite",
+      "Roughen, etch, silane, bond"
+     ],
+     [
+      "Real width",
+      "Does not change"
+     ]
+    ]
+   },
+   "answer": 2,
+   "related": [
+    49,
+    25
+   ],
+   "sources": [
+    {
+     "image": "assets/img/sources/q50.webp",
+     "width": 1443,
+     "height": 970,
+     "quote": "The location of the proximal line angles plays an important role in width illusion. Placing the line angles farther apart broadens the facial reflective area and produces a wider appearance. Bringing them closer together narrows that area and produces a narrower appearance. Horizontal grooves and surface features may emphasize width. Such features should be used conservatively in restorative design, with attention to surface smoothness, plaque control and the preservation of sound enamel.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 20",
+     "lines": "Lines 5 to 11"
+    },
+    {
+     "image": "assets/img/sources/q50-2.webp",
+     "width": 1444,
+     "height": 1020,
+     "quote": "1. Vertical lines accentuate height and de-emphasize width. Vertical emphasis creates a taller, narrower impression. 2. Horizontal lines accentuate width and de-emphasize height. Horizontal emphasis produces a wider, shorter impression. Line angles and apparent tooth width The position of the proximal line angles influences the width of the visible reflective facial surface. Moving the line angles closer together creates a narrower appearance; moving them farther apart creates a wider appearance. This modifies perceived width without necessarily changing the tooth's overall mesiodistal dimension.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 17",
+     "lines": "Lines 1 to 4 and 10 to 14"
+    },
+    {
+     "image": "assets/img/sources/q50-3.webp",
+     "width": 742,
+     "height": 957,
+     "quote": "1. Defective area should be roughened with a diamond stone or better to be intraorally sandblasted by air abrasion then rinsed under copious water, and dried. 2. The prepared composite substrate must be acid etched together with the tooth preparation margins for 15–30 seconds and then gently washed and dried. 3. It is preferable to apply one layer of Silane coupling agent then dry it. 4. Bonding agent is applied and photopolymerized 5 . Matrix band is applied if",
+     "lecture": "Repair versus Replacement, Part 2",
+     "page": "Page 3",
+     "lines": "Lines 2 to 13, right side of the table"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "lecture": "esthetic",
+   "level": "hard",
+   "topic": "Principles of illusion: light and shadow",
+   "case": "A technician rejects two new veneers because of a photograph: “They look flat, without any shape.” The photo was taken with a strong flash directly from the front. In the mouth, under normal light, you can see the lobes, the line angles and the fine texture, and the shade matches.",
+   "ask": "What explains the photo, and what do you do?",
+   "options": [
+    {
+     "text": "The line angles are too close: move them farther apart to catch more of the light",
+     "why": "This would make the teeth look wider. The line angles are correct in the mouth."
+    },
+    {
+     "text": "Too much light washed out the detail: take a new photo with balanced light and shadow",
+     "why": "Form is seen through light, reflection and shadow. Excessive light washes out surface detail."
+    },
+    {
+     "text": "The shade is too light: remake the two veneers with a darker and more opaque body",
+     "why": "The shade matches under normal light. Remaking correct veneers helps nobody."
+    },
+    {
+     "text": "The secondary anatomy is missing: add lobes and ridges to the facial surfaces",
+     "why": "The lobes and ridges are visible in the mouth. The restoration is not the problem."
+    }
+   ],
+   "parts": [
+    {
+     "q": "What do shadows show?",
+     "a": "Depth, surface shape and the relationship between contours."
+    },
+    {
+     "q": "Which light is needed when you select a shade?",
+     "a": "Good illumination from a neutral light source. A wrong source leads to a wrong shade."
+    },
+    {
+     "q": "What do vertical and horizontal lines do?",
+     "a": "Vertical lines accentuate height, and horizontal lines accentuate width."
+    },
+    {
+     "q": "Does a rounded shape always suit women and an angular shape men?",
+     "a": "No. These are traditional associations. The patient’s preference guides the design."
+    }
+   ],
+   "memory": {
+    "hook": "No light, no form. Too much light, no form. Balance shows the tooth.",
+    "also": [
+     [
+      "Flat in a flash photo, good in the mouth",
+      "Change the light, not the veneer"
+     ],
+     [
+      "Flat in every light",
+      "Add anatomy and texture"
+     ],
+     [
+      "Shadow",
+      "Shows depth"
+     ],
+     [
+      "Shade selection",
+      "Neutral light"
+     ]
+    ]
+   },
+   "answer": 1,
+   "related": [
+    54,
+    52
+   ],
+   "sources": [
+    {
+     "image": "assets/img/sources/q51.webp",
+     "width": 1444,
+     "height": 580,
+     "quote": "Principles of illusion Tooth form is perceived through the interaction of light, reflective surfaces and shadow. Excessive light can wash out surface detail, while the absence of light prevents form from being seen. Balanced lighting and shadow make contour, curvature and depth visible.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 16",
+     "lines": "Lines 20 to 24"
+    },
+    {
+     "image": "assets/img/sources/q51-2.webp",
+     "width": 1444,
+     "height": 814,
+     "quote": "3. Shadows help reveal depth, surface shape and the relationship between contours. 4. Angles influence the perception of intersecting lines and the outline form. 5. Curved lines and rounded surfaces tend to produce a softer appearance than sharp angles. Traditional associations of rounded or angular forms with feminine or masculine appearance are not fixed rules; patient preference should guide the design.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 17",
+     "lines": "Lines 5 to 9"
+    },
+    {
+     "image": "assets/img/sources/q51-3.webp",
+     "width": 1405,
+     "height": 326,
+     "quote": "1) Improper color matching for recent restorations (Incorrect shade selection) Causes: • Poor illumination, wrong light source.",
+     "lecture": "Failure of Restorations, Part 2",
+     "page": "Page 5 of the PDF (printed as page 4)",
+     "lines": "Lines 29 to 31"
+    },
+    {
+     "image": "assets/img/sources/q51-4.webp",
+     "width": 1405,
+     "height": 334,
+     "quote": "• Prevented by : 1. Good illumination by a neutral light source must be utilized.",
+     "lecture": "Failure of Restorations, Part 2",
+     "page": "Page 6 of the PDF (printed as page 5)",
+     "lines": "Line 3"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "lecture": "esthetic",
+   "level": "hard",
+   "topic": "Shade selection and shade mismatch",
+   "case": "A dentist isolates a chipped incisor with a rubber dam and works for an hour. Then he selects the shade under a yellow desk lamp and places the composite. At the review the color does not match. The contour, the margins and the contact are perfect.",
+   "ask": "What is the most conservative treatment, and what should he do next time?",
+   "options": [
+    {
+     "text": "Resurface it; select the shade before isolation, with a mock-up on etched tooth",
+     "why": "The treatment and the time are right, but the mock-up is cured on the unetched tooth surface."
+    },
+    {
+     "text": "Resurface it; select the shade before isolation, with a mock-up on unetched tooth",
+     "why": "A mismatch in a sound composite can be managed by resurfacing. The shade is selected before the tooth dries, and a mock-up cured on unetched tooth can be removed again."
+    },
+    {
+     "text": "Replace it; select the shade before isolation, with a mock-up on unetched tooth",
+     "why": "The prevention is right, but the contour and margins are perfect, so complete removal is not the most conservative choice."
+    },
+    {
+     "text": "Resurface it; select the shade after isolation, with a mock-up on unetched tooth",
+     "why": "The treatment is right, but prolonged isolation dehydrates the tooth and alters its appearance."
+    }
+   ],
+   "parts": [
+    {
+     "q": "Which two mistakes led to the wrong shade?",
+     "a": "The shade was selected after dehydration, and under a wrong light source."
+    },
+    {
+     "q": "Which other factor can cause a wrong shade?",
+     "a": "Problems with the operator’s eye, or lack of skill in reproducing the color."
+    },
+    {
+     "q": "How is the old composite surface prepared for resurfacing?",
+     "a": "Roughen, rinse and dry; etch for 15 to 30 seconds; silane; bonding agent and cure; then the composite in the right shade."
+    },
+    {
+     "q": "Would an AI shade system have saved this case?",
+     "a": "Not alone. It measures more objectively than the eye, but it would still have measured a dry tooth."
+    }
+   ],
+   "memory": {
+    "hook": "Shade first, dam second. Neutral light, unetched mock-up.",
+    "also": [
+     [
+      "Shade after an hour of isolation",
+      "Too late, the tooth is dry"
+     ],
+     [
+      "Yellow lamp",
+      "Wrong light source"
+     ],
+     [
+      "Mock-up",
+      "On unetched tooth"
+     ],
+     [
+      "Wrong shade, sound filling",
+      "Resurface"
+     ]
+    ]
+   },
+   "answer": 1,
+   "related": [
+    60,
+    51
+   ],
+   "sources": [
+    {
+     "image": "assets/img/sources/q52.webp",
+     "width": 1444,
+     "height": 643,
+     "quote": "Select the shade before prolonged isolation or dehydration alters the appearance of the tooth. Use a suitable shade guide and consider the optical characteristics and layer thicknesses of the selected composite system.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 21",
+     "lines": "Lines 8 to 10"
+    },
+    {
+     "image": "assets/img/sources/q52-2.webp",
+     "width": 1405,
+     "height": 326,
+     "quote": "1) Improper color matching for recent restorations (Incorrect shade selection) Causes: • Poor illumination, wrong light source.",
+     "lecture": "Failure of Restorations, Part 2",
+     "page": "Page 5 of the PDF (printed as page 4)",
+     "lines": "Lines 29 to 31"
+    },
+    {
+     "image": "assets/img/sources/q52-3.webp",
+     "width": 1405,
+     "height": 441,
+     "quote": "• Operator's eye problems & skills to accurately reproduce the color. Treatment • Prevented by : 1. Good illumination by a neutral light source must be utilized. 2. Use of composite mockups (cured to unetched tooth surface). •Treatment by Surface repair or Replacement",
+     "lecture": "Failure of Restorations, Part 2",
+     "page": "Page 6 of the PDF (printed as page 5)",
+     "lines": "Lines 1 to 5"
+    },
+    {
+     "image": "assets/img/sources/q52-4.webp",
+     "width": 1462,
+     "height": 585,
+     "quote": "8) Shade Mismatch If there is a color mismatch in a composite restoration, this could be managed by resurfacing using a different shade of the resin composite material.",
+     "lecture": "Repair versus Replacement, Part 1",
+     "page": "Page 6",
+     "lines": "Lines 18 to 20"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "lecture": "esthetic",
+   "level": "hard",
+   "topic": "Composite shades and layering",
+   "case": "A vital incisor with a normal color loses its incisal corner. In the first attempt, the dentist rebuilds it with enamel and translucent shades only, and it looks see-through. In the second, he builds the whole corner from an opaque masking shade, and it looks unnatural.",
+   "ask": "Which layering is right for this tooth?",
+   "options": [
+    {
+     "text": "Translucent shade as the body, dentin shade over it, enamel shade at the incisal edge",
+     "why": "The translucent body is the first mistake again. Translucent shades are relatively clear."
+    },
+    {
+     "text": "Dentin shade as the body, opaque shade over it, translucent shade at the incisal edge",
+     "why": "The body is right, but opaque material near the surface looks unnatural, and nothing dark needs to be hidden."
+    },
+    {
+     "text": "Opaque shade as the body, enamel shade over it, translucent shade at the incisal edge",
+     "why": "Opaque shades are for dark underlying discoloration. This tooth has a normal color."
+    },
+    {
+     "text": "Dentin shade as the body, enamel shade over it, translucent shade at the incisal edge",
+     "why": "Dentin shades give the main color and reduce light transmission. Enamel shades modify it, and translucent shades imitate the edge."
+    }
+   ],
+   "parts": [
+    {
+     "q": "When do you need an opaque shade?",
+     "a": "To block dark underlying discoloration before the other layers are applied, in a controlled amount."
+    },
+    {
+     "q": "The box says “extra white”. Is it an opaque shade?",
+     "a": "Not necessarily. The term does not universally mean an opaque masking agent."
+    },
+    {
+     "q": "The neighbor has a faint white mark inside the enamel. How do you copy it?",
+     "a": "Place a small amount of internal tint between the composite layers with a fine brush. External characterization is for surface effects, such as fissure staining. Use stains sparingly."
+    },
+    {
+     "q": "An AI shade program gives you a recipe. Which layers can it include, and how long do you cure each one?",
+     "a": "Dentin, enamel and body layers. The curing depends on the material, shade, thickness and light. There is no universal time."
+    }
+   ],
+   "memory": {
+    "hook": "Build a tooth like nature: dentin inside, enamel outside, glass at the edge.",
+    "also": [
+     [
+      "Looks see-through",
+      "No dentin body"
+     ],
+     [
+      "Looks unnatural, too solid",
+      "Too much opaque"
+     ],
+     [
+      "Dark tooth below",
+      "Now you need opaque"
+     ],
+     [
+      "Incisal edge",
+      "Translucent"
+     ]
+    ]
+   },
+   "answer": 3,
+   "related": [
+    54,
+    52
+   ],
+   "sources": [
+    {
+     "image": "assets/img/sources/q53.webp",
+     "width": 1444,
+     "height": 1302,
+     "quote": "Translucent shades are relatively clear and may be used to reproduce selected incisal and proximal optical effects. Their use depends on the amount of underlying dentin and the desired translucency. Enamel shades reproduce the optical contribution of enamel and modify the appearance of the underlying dentin-colored material. Their translucency and thickness influence the final value and shade. Dentin shades are relatively opaque and provide the main chromatic body of a layered restoration. They can reduce light transmission but are not necessarily as opaque as dedicated masking agents. Body or universal shades are intended to simplify shade reproduction, including selected single-shade restorations. Their opacity and translucency vary by manufacturer and should not be assumed to occupy the same position in every material system. Opaque or masking shades can block dark underlying discoloration before other composite layers are applied. Excessive or poorly positioned opaque material may produce an unnatural appearance. “Extra white” does not universally mean that a material is an opaque masking agent; follow the selected system's shade terminology.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 21",
+     "lines": "Lines 11 to 26"
+    },
+    {
+     "image": "assets/img/sources/q53-2.webp",
+     "width": 1444,
+     "height": 436,
+     "quote": "Stains are available in colors such as white, brown, yellow, blue and violet. Use them sparingly and intentionally to reproduce appropriate characterization rather than creating unnecessary discoloration.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 22",
+     "lines": "Lines 1 to 3"
+    },
+    {
+     "image": "assets/img/sources/q53-3.webp",
+     "width": 1444,
+     "height": 1004,
+     "quote": "Internal stains or tints may be placed between composite layers to reproduce selected intrinsic color variations. External characterization may be used with a suitable system to reproduce specific surface effects, such as subtle white markings or fissure staining. Fine brushes permit precise placement. Apply small controlled quantities and cure or protect the characterization according to the system's instructions. The characterization should blend with the restoration rather than appear as an isolated artificial mark. Cure each increment according to the selected material, shade, thickness and curing- light requirements. Adequate light access and correct exposure are necessary; a universal curing time should not be assumed for all materials.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 23",
+     "lines": "Lines 2 to 7 and 9 to 11"
+    },
+    {
+     "image": "assets/img/sources/q53-4.webp",
+     "width": 1169,
+     "height": 532,
+     "quote": "During training, the input data may include color coordinates of tooth samples, while the output represents corresponding porcelain or composite shade recipes, including dentin, enamel, and body layers. In",
+     "lecture": "Artificial Intelligence in Restorative Dentistry",
+     "page": "Page 9",
+     "lines": "Lines 7 to 9"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "lecture": "esthetic",
+   "level": "hard",
+   "topic": "Surface anatomy, texture and polishing",
+   "case": "Two new composite veneers have the correct shade and outline. The patient still says that they “look like plastic”. They are perfectly smooth, while the natural teeth beside them have lobes and fine surface lines. The bite of the left veneer was adjusted with a bur and not touched again. Three months later, only that area is stained.",
+   "ask": "What explains the two problems, and how do you treat them?",
+   "options": [
+    {
+     "text": "No primary anatomy, and a rough area: rebuild the outline, then texture and polish",
+     "why": "The outline is already correct. Primary anatomy is the basic shape and height of contour."
+    },
+    {
+     "text": "No secondary anatomy or texture, and bulk discoloration: replace both the veneers",
+     "why": "The stain is only on the adjusted surface. Bulk discoloration goes through the whole material."
+    },
+    {
+     "text": "Wrong opacity, and marginal leakage: replace both veneers and seal their margins",
+     "why": "The shade is correct, and the stain is on the adjusted surface, not at the margin."
+    },
+    {
+     "text": "No secondary anatomy or texture, and a rough area: recontour, texture and polish",
+     "why": "Lobes, ridges and microtexture are missing. The adjusted area was left rough, and rough surfaces discolor. Finishing and polishing treats this."
+    }
+   ],
+   "parts": [
+    {
+     "q": "Define primary and secondary anatomy.",
+     "a": "Primary: basic tooth shape, height of contour, emergence profile, line angles, contact and incisal form. Secondary: grooves, ridges and developmental lobes."
+    },
+    {
+     "q": "What is the difference between macrotexture and microtexture?",
+     "a": "Macrotexture is the larger contours and developmental features. Microtexture is the finer features that influence reflected light."
+    },
+    {
+     "q": "What should follow every occlusal adjustment?",
+     "a": "Repolishing, after checking the static and excursive contacts."
+    },
+    {
+     "q": "Name other causes of surface discoloration of composite.",
+     "a": "Porosity, moisture contamination, soft spots from air-inhibited polymerization, and biodegradation."
+    }
+   ],
+   "memory": {
+    "hook": "Color is not enough: shape, lobes, lines, then gloss. And every bur mark needs a polish.",
+    "also": [
+     [
+      "Right shade, but looks like plastic",
+      "Texture is missing"
+     ],
+     [
+      "Stain only where the bur touched",
+      "Rough surface, repolish"
+     ],
+     [
+      "Lobes and ridges",
+      "Secondary anatomy"
+     ],
+     [
+      "Outline and line angles",
+      "Primary anatomy"
+     ]
+    ]
+   },
+   "answer": 3,
+   "related": [
+    17,
+    53
+   ],
+   "sources": [
+    {
+     "image": "assets/img/sources/q54.webp",
+     "width": 1444,
+     "height": 1544,
+     "quote": "Primary anatomy establishes the basic tooth shape and height of contour in relation to adjacent teeth. Reproduce the required emergence profile, line angles, proximal contact and incisal form without creating excessive bulk. Secondary anatomy includes grooves, ridges and developmental lobes. Controlled variations may be created with appropriate instruments to reproduce natural surface form. The design should be consistent with the patient's tooth anatomy and esthetic preferences. 3. Surface texture and polishing Macrotexture includes the larger surface contours and developmental features. Fine finishing burs and discs can refine the overall shape and transitions. Microtexture consists of finer surface features that influence reflected light and perceived naturalness. Use suitable fine instruments to create or refine texture, then polish without indiscriminately removing the intended anatomy. Finishing strips, discs, brushes and polishing pastes serve different functions and should be used according to the Sequential polishing generally progresses through the recommended abrasive stages to produce a smooth, lustrous surface. A polishing paste with a suitable soft cup or brush may enhance the final gloss. The final finish should support comfort, cleanability and an",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 22",
+     "lines": "Lines 5 to 18 and 20 to 22"
+    },
+    {
+     "image": "assets/img/sources/q54-2.webp",
+     "width": 1444,
+     "height": 643,
+     "quote": "Check static and excursive occlusal contacts after restoration. Adjust interferences conservatively, then repolish any adjusted surfaces to obtain a smooth finish and appropriate integration with the adjacent teeth.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 23",
+     "lines": "Lines 12 to 14"
+    },
+    {
+     "image": "assets/img/sources/q54-3.webp",
+     "width": 1538,
+     "height": 612,
+     "quote": "3) Surface discoloration Causes 1. Surface roughness due to Surface and subsurface porosity 2. Moisture contamination 3. Soft spots due to air-inhibited polymerization. 4. Biodegradation. •Treatment by Finishing and polishing or Resurfacing.",
+     "lecture": "Failure of Restorations, Part 2",
+     "page": "Page 6 of the PDF (printed as page 5)",
+     "lines": "Lines 24 to 28"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "lecture": "esthetic",
+   "level": "hard",
+   "topic": "Veneers: contraindications and risk factors",
+   "case": "A 38-year-old man grinds his teeth. His incisal edges are very worn, and he has a mild Class III bite. He asks for six veneers. Colleague 1 says: “Class III can never have veneers.” Colleague 2 says: “Do them in composite today. If they chip, we repair them.”",
+   "ask": "What is the best decision?",
+   "options": [
+    {
+     "text": "Evaluate the loading, manage the occlusion and grinding, and only then decide on veneers",
+     "why": "Bruxism and excessive incisal wear increase the risk of complications. Treatment may need occlusal management or another approach first."
+    },
+    {
+     "text": "Make ceramic veneers today, because ceramic resists the grinding better than enamel",
+     "why": "The lecture lists bruxism as a risk factor for veneers in general, whatever the material."
+    },
+    {
+     "text": "Make direct composite veneers today, because chips can be repaired inside the mouth",
+     "why": "Repair is possible, but the excessive load would remain, and the chipping would continue."
+    },
+    {
+     "text": "Refuse the veneers, because a Class III relationship is an absolute contraindication",
+     "why": "It matters when it creates unfavorable loading, but it is not an automatic contraindication."
+    }
+   ],
+   "parts": [
+    {
+     "q": "What do you evaluate before any veneer?",
+     "a": "Remaining enamel, restorative space, loading, periodontal health and the patient’s expectations."
+    },
+    {
+     "q": "What do you know about chipping of composite veneers?",
+     "a": "It is very common in large composite restorations under excessive load, such as veneers. Treatment is repair where possible."
+    },
+    {
+     "q": "How is a worn composite restored?",
+     "a": "By veneering the worn surface with new composite."
+    },
+    {
+     "q": "How do these forces harm restorations in general?",
+     "a": "Most restorative materials are brittle, with low tensile and shear strength, so they fail by crack propagation."
+    }
+   ],
+   "memory": {
+    "hook": "Fix the force before you fix the face.",
+    "also": [
+     [
+      "Bruxism, worn edges",
+      "Manage first, then decide"
+     ],
+     [
+      "Class III",
+      "A risk if the loading is unfavorable, not automatic"
+     ],
+     [
+      "Composite veneer chips",
+      "Repair, and find the load"
+     ],
+     [
+      "Worn composite",
+      "Veneer it with new composite"
+     ]
+    ]
+   },
+   "answer": 0,
+   "related": [
+    68,
+    56
+   ],
+   "sources": [
+    {
+     "image": "assets/img/sources/q55.webp",
+     "width": 1444,
+     "height": 943,
+     "quote": "Contraindications and risk factors Bruxism, occlusal interference, excessive incisal wear and unfavorable occlusal relationships may increase complication risk. A Class III relationship is relevant when it creates unfavorable loading, but it should not be treated as an automatic contraindication in every case. Evaluate remaining enamel, restorative space, loading, periodontal health and patient expectations. Treatment may require occlusal management or another restorative approach before a veneer is considered.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 24",
+     "lines": "Lines 3 to 10"
+    },
+    {
+     "image": "assets/img/sources/q55-2.webp",
+     "width": 1462,
+     "height": 405,
+     "quote": "9) Chipping: Very common with large composite restorations as veneers that are subjected to excessive load. Treatment is by repair as possible.",
+     "lecture": "Repair versus Replacement, Part 1",
+     "page": "Page 6",
+     "lines": "Lines 24 to 26"
+    },
+    {
+     "image": "assets/img/sources/q55-3.webp",
+     "width": 1406,
+     "height": 593,
+     "quote": "7. Type of forces Restorations are subjected to complex mastication forces with different magnitude from one individual to another also at different areas of the same mouth. Most of the restorative materials are brittle as they have low tensile and shear strength values, so they fail by crack propagation which eventually leads to fracture. Response to forces could be favorable or unfavorable:",
+     "lecture": "Failure of Restorations, Part 1",
+     "page": "Page 4 of the PDF (printed as page 3)",
+     "lines": "Lines 10 to 14"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "lecture": "esthetic",
+   "level": "hard",
+   "topic": "Veneer, crown or recontouring",
+   "case": "A patient has three upper incisors that bother her. Tooth X is badly shaped over its whole facial surface, and it has plenty of sound enamel. Tooth Y has two large failing restorations and little sound tooth structure left. Tooth Z is sound, and only its edge is slightly irregular.",
+   "ask": "Which treatment is the least invasive that can work for X, Y and Z?",
+   "options": [
+    {
+     "text": "X: full crown. Y: full crown. Z: recontouring.",
+     "why": "Y and Z are right, but X has plenty of enamel. A veneer covers mainly the facial surface."
+    },
+    {
+     "text": "X: veneer. Y: veneer. Z: recontouring.",
+     "why": "X and Z are right, but Y has too little sound tooth structure and large failing restorations."
+    },
+    {
+     "text": "X: veneer. Y: full crown. Z: recontouring.",
+     "why": "A significant contour abnormality is an indication for a veneer. In Y, the remaining structure does not support a conservative option. Z needs only a minor correction in enamel."
+    },
+    {
+     "text": "X: veneer. Y: full crown. Z: veneer.",
+     "why": "X and Y are right, but Z has only a minor contour problem."
+    }
+   ],
+   "parts": [
+    {
+     "q": "Give the advantages and limitations of a direct composite veneer for X.",
+     "a": "Often one visit, control of shade, minimal preparation, lower initial cost and intraoral repair. Limitations: staining, chipping or wear, maintenance, and eventual repair or replacement."
+    },
+    {
+     "q": "Describe the steps of the direct veneer.",
+     "a": "Condition the enamel and any exposed dentin, apply and cure the bonding agent, add and contour the composite in increments, light-cure, finish, polish and check the occlusion."
+    },
+    {
+     "q": "How is an indirect veneer made and bonded?",
+     "a": "From an impression or a digital record. After try-in, the tooth and the veneer are conditioned according to the material, then bonded with a resin-luting system."
+    },
+    {
+     "q": "Is it a rule to bevel every margin by 1 mm and to stop short of the incisal edge?",
+     "a": "No. Incisal coverage and bevel design depend on the case. Preserve as much enamel as possible."
+    },
+    {
+     "q": "Which discolorations may also need a veneer?",
+     "a": "Substantial intrinsic discoloration, such as from tetracycline or a dentin defect, when conservative methods cannot give the result."
+    },
+    {
+     "q": "Does every veneer receive the same surface treatment before bonding?",
+     "a": "No. Ceramic and composite need different pretreatment. For example, hydrofluoric acid and silane are described for ceramic."
+    }
+   ],
+   "memory": {
+    "hook": "Edge: polish it. Face: veneer it. Nothing left: crown it.",
+    "also": [
+     [
+      "Whole facial surface wrong, good enamel",
+      "Veneer"
+     ],
+     [
+      "Little tooth left, large restorations",
+      "Crown"
+     ],
+     [
+      "Minor contour problem",
+      "Recontour, never a crown"
+     ],
+     [
+      "Direct veneer",
+      "One visit, but more maintenance"
+     ]
+    ]
+   },
+   "answer": 2,
+   "related": [
+    55,
+    58
+   ],
+   "sources": [
+    {
+     "image": "assets/img/sources/q56.webp",
+     "width": 1444,
+     "height": 943,
+     "quote": "Veneers are thin tooth-colored coverings made from resin composite or ceramic. They can modify tooth color and form while covering mainly the facial surface. Their preparation and design depend on the defect, material, available enamel, occlusion and required esthetic change. Selected substantial intrinsic discoloration, including tetracycline-related discoloration or discoloration associated with dentin defects, may require a veneer when conservative methods cannot achieve the intended result. Other indications include significant contour abnormalities and selected fluorosis or developmental enamel defects. Severe defects such as MIH require individual",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 23",
+     "lines": "Lines 16 to 19 and 21 to 25"
+    },
+    {
+     "image": "assets/img/sources/q56-2.webp",
+     "width": 1444,
+     "height": 1836,
+     "quote": "Limitations include staining and surface changes over time, maintenance needs, possible chipping or wear, and eventual repair or replacement. Suitability depends on the defect and functional demands. Initial affordability does not eliminate long-term maintenance costs. Indirect veneers may be custom-made or prefabricated and may use ceramic or resin composite. Custom veneers are fabricated from an accurate impression or digital record and an appropriate design. After try-in, the restoration and tooth surfaces receive material-specific conditioning and the veneer is bonded with a suitable resin-luting system. Surface treatment differs between restorative materials. Follow the relevant ceramic or composite pretreatment and adhesive instructions rather than assuming that every veneer receives the same conditioning procedure. Ceramic crowns cover the clinical crown and are generally more invasive than conservative recontouring, direct additions or veneers. They may be indicated when",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 25",
+     "lines": "Lines 1 to 4 and 16 to 23 and 25 to 26"
+    },
+    {
+     "image": "assets/img/sources/q56-3.webp",
+     "width": 1444,
+     "height": 365,
+     "quote": "remaining tooth structure, existing restorations, functional requirements or the extent of the defect makes a more conservative option unsuitable. Preserve sound tissue and select full coverage on clinical grounds rather than solely for a minor esthetic discrepancy.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 26",
+     "lines": "Lines 1 to 4"
+    },
+    {
+     "image": "assets/img/sources/q56-4.webp",
+     "width": 1444,
+     "height": 1181,
+     "quote": "Direct veneers are formed by applying a suitable light-cured resin composite directly to the tooth, often in one chairside visit. They can be appropriate for selected esthetic defects with adequate substrate for bonding. Preparation may be additive, minimally reductive or more extensive according to the clinical problem. Where enamel reduction is necessary, preserve as much enamel as possible. Incisal coverage and bevel design are case-dependent; a fixed rule to stop short of every incisal edge or bevel every margin by 1 mm does not apply universally. Condition the enamel and any exposed dentin using the prescribed adhesive protocol. Apply and cure the bonding agent, place and contour the composite in appropriate increments, and light-cure according to the material instructions. Finish, polish and check occlusion. Advantages include immediate esthetic improvement, control of shade and translucency, potential for minimal preparation, generally lower initial cost than laboratory ceramic veneers, and the possibility of intraoral repair.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 24",
+     "lines": "Lines 12 to 25"
+    },
+    {
+     "image": "assets/img/sources/q56-5.webp",
+     "width": 1462,
+     "height": 803,
+     "quote": "1. Mechanical roughening of the involved surface using diamond stone or air- abrasion should be done. • For ceramic restorations: 90 s application of 10% hydrofluoric acid gel then rinse for at least 60 s and dry, if intraoral use of hydrofluoric acid gel is not desired, air abrade the ceramic surface only, wash and 2. Silane coupling agent (ceramic primer) is then applied to mediate chemical bonding between ceramics and resin and also may improve resin-resin repairs.",
+     "lecture": "Repair versus Replacement, Part 2",
+     "page": "Page 4",
+     "lines": "Lines 3 to 5 and 9 to 10"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "lecture": "esthetic",
+   "level": "hard",
+   "topic": "Injection-molded composite veneers",
+   "case": "You build four upper incisors by injecting composite through a clear silicone index. Two weeks later the gums bleed, and you feel a thin ledge of composite at the gingival margins. One tooth has a small fracture at the edge, and the composite there is soft.",
+   "ask": "Which two steps were not controlled, and how do you treat the teeth now?",
+   "options": [
+    {
+     "text": "The matrix choice and curing: repeat all four with Bioclear, the brand of this silicone",
+     "why": "Bioclear is a specific matrix-based approach. It is not the name of a silicone material."
+    },
+    {
+     "text": "Excess removal and curing: smooth the minimal overhangs, and repair the small fracture",
+     "why": "The ledge is excess composite, and soft composite points to inadequate curing. Minimal overhangs are smoothed and polished, and a small fracture is repaired."
+    },
+    {
+     "text": "Excess removal and curing: replace all four restorations, because overhangs always need it",
+     "why": "The causes are right, but only gross gingival overhangs need replacement."
+    },
+    {
+     "text": "The wax-up and the bonding: smooth the minimal overhangs, and repair the small fracture",
+     "why": "The treatment is right, but the shape and the bond are not the problem in this case."
+    }
+   ],
+   "parts": [
+    {
+     "q": "Describe the injection-molding technique.",
+     "a": "A wax-up of the planned form is made, then a transparent silicone index from it. Injectable composite is delivered through the index, with isolation, bonding, removal of excess and curing."
+    },
+    {
+     "q": "Why is poorly cured composite weak?",
+     "a": "The degree of conversion is inadequate, so the flexure strength is low."
+    },
+    {
+     "q": "How can overhangs be diagnosed, and why do they matter?",
+     "a": "Visually, by touch and by radiographs. They can lead to periodontal problems and secondary caries."
+    },
+    {
+     "q": "What must any of these methods allow?",
+     "a": "Access for curing, proximal finishing and removal of excess composite."
+    }
+   ],
+   "memory": {
+    "hook": "Inject, then inspect: light in, excess out.",
+    "also": [
+     [
+      "Ledge at the gum, bleeding",
+      "Excess was not removed"
+     ],
+     [
+      "Soft, broken composite",
+      "Poor curing"
+     ],
+     [
+      "Minimal overhang",
+      "Smooth and polish"
+     ],
+     [
+      "Bioclear",
+      "A matrix system, not silicone"
+     ]
+    ]
+   },
+   "answer": 1,
+   "related": [
+    14,
+    22
+   ],
+   "sources": [
+    {
+     "image": "assets/img/sources/q57.webp",
+     "width": 1444,
+     "height": 1122,
+     "quote": "Direct composite veneers using injection molding In an injection-molding approach, a transparent silicone index can be made from a diagnostic wax-up of the planned tooth form. A suitable injectable composite is delivered through the index, with isolation, bonding, excess removal and curing controlled according to the technique and material instructions. A clear silicone index and a prefabricated anatomical matrix system are not interchangeable terms. Bioclear uses a specific matrix-based approach and should not be described simply as the name of a silicone impression material. The selected method must provide adequate access for curing, proximal finishing and removal of excess composite.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 25",
+     "lines": "Lines 5 to 14"
+    },
+    {
+     "image": "assets/img/sources/q57-2.webp",
+     "width": 1413,
+     "height": 539,
+     "quote": "3. Low flexure strength (inadequate degree of conversion from improper light curing- moisture contamination-internal voids- low filler content) Treatment: 1. Repair small fractures or replace the restoration if extensive. 2. Fiber reinforcement may be used in high stress-bearing areas.",
+     "lecture": "Failure of Restorations, Part 2",
+     "page": "Page 2 of the PDF (printed as page 1)",
+     "lines": "Lines 22 to 25"
+    },
+    {
+     "image": "assets/img/sources/q57-3.webp",
+     "width": 1462,
+     "height": 553,
+     "quote": "a. Overhangs may lead to periodontal problems if present gingivally and secondary caries. b. Overhangs can be diagnosed visually, tactile, and radiographically. c. Minimal marginal overhangs →smoothening and polishing. d. Gross gingival overhangs →replacement.",
+     "lecture": "Repair versus Replacement, Part 1",
+     "page": "Page 6",
+     "lines": "Lines 2 to 5"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "lecture": "esthetic",
+   "level": "hard",
+   "topic": "Full esthetic treatment plan",
+   "case": "A 30-year-old woman asks for six crowns. Her teeth are vital and generally yellow, with healthy gums and no caries. One lateral incisor is peg-shaped. One canine has a sound composite with a brown line along its margin. One central has a tiny irregular edge in thick enamel.",
+   "ask": "Which plan meets her wishes with the least loss of tooth structure?",
+   "options": [
+    {
+     "text": "Bleach, add composite to the lateral on the same day, refurbish the canine margin, recontour the edge",
+     "why": "The treatments are right, but bonding straight after bleaching is not preferred, and the shade must be reassessed."
+    },
+    {
+     "text": "Add composite to the lateral, refurbish the canine margin, recontour the edge, wait about two weeks, bleach",
+     "why": "The treatments are right, but the order is wrong. The composite will not bleach with the teeth."
+    },
+    {
+     "text": "Bleach, wait about two weeks, crown the lateral, replace the canine composite, recontour the edge",
+     "why": "The order is right, but a crown is too invasive, and marginal discoloration without caries can be refurbished or repaired."
+    },
+    {
+     "text": "Bleach, wait about two weeks, add composite to the lateral, refurbish the canine margin, recontour the edge",
+     "why": "The least invasive treatments come together in the right order, and the new composite matches the final shade."
+    }
+   ],
+   "parts": [
+    {
+     "q": "How do you explain to her that six crowns are not a good idea?",
+     "a": "Crowns are generally more invasive. They are selected on clinical grounds, not only for a minor esthetic discrepancy."
+    },
+    {
+     "q": "How do you treat the brown line, and when would you replace the filling?",
+     "a": "Refinishing and polishing, or repair with the same shade. Replace it if the discoloration is deep and penetrating, or if there is caries."
+    },
+    {
+     "q": "After bleaching, the old canine composite looks darker than the tooth. What can you do?",
+     "a": "Resurface it with a composite of a different shade."
+    },
+    {
+     "q": "Which tool could make the final shade selection more objective?",
+     "a": "AI-based shade matching with instrumental measurements, used after the shade is stable and before isolation."
+    }
+   ],
+   "memory": {
+    "hook": "Bleach, wait, add, polish. Crowns are the last page, not the first.",
+    "also": [
+     [
+      "Request for many crowns, sound teeth",
+      "Start with the least invasive"
+     ],
+     [
+      "Order",
+      "Bleach before you match"
+     ],
+     [
+      "Brown margin, no caries",
+      "Refurbish or repair"
+     ],
+     [
+      "Peg lateral",
+      "Add composite"
+     ]
+    ]
+   },
+   "answer": 3,
+   "related": [
+    28,
+    56
+   ],
+   "sources": [
+    {
+     "image": "assets/img/sources/q58.webp",
+     "width": 1444,
+     "height": 912,
+     "quote": "Esthetic defects can be corrected by non-restorative or restorative treatment modalities. Select the least invasive approach capable of meeting the patient's clinical and esthetic needs. Restorative options include direct tooth-colored restorations using layering techniques, direct or indirect veneers, and full-coverage crowns when indicated. Layering aims to reproduce dentin and enamel appearance, whereas a crown covers the clinical crown and requires a greater commitment of tooth structure.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 4",
+     "lines": "Lines 4 to 10"
+    },
+    {
+     "image": "assets/img/sources/q58-2.webp",
+     "width": 1444,
+     "height": 365,
+     "quote": "the defect makes a more conservative option unsuitable. Preserve sound tissue and select full coverage on clinical grounds rather than solely for a minor esthetic discrepancy.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 26",
+     "lines": "Lines 2 to 4"
+    },
+    {
+     "image": "assets/img/sources/q58-3.webp",
+     "width": 1444,
+     "height": 626,
+     "quote": "Prefer delayed composite bonding, commonly about two weeks after bleaching, to allow recovery of bonding conditions and reassessment of shade. Residual peroxide can interfere with resin polymerization and bonding. If immediate bonding is unavoidable, a",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 13",
+     "lines": "Lines 5 to 7"
+    },
+    {
+     "image": "assets/img/sources/q58-4.webp",
+     "width": 1462,
+     "height": 706,
+     "quote": "a. Marginal discoloration without recurrent caries →refinishing and polishing (refurbishment) or repair with the same shade. b. In deep penetrating discoloration →replacement for better esthetic results. c. Surface discoloration →refinishing and polishing (refurbishment). d. Bulk discoloration →replacement",
+     "lecture": "Repair versus Replacement, Part 1",
+     "page": "Page 6",
+     "lines": "Lines 9 to 13"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "lecture": "ai",
+   "level": "hard",
+   "topic": "AI in caries and restoration detection",
+   "case": "A clinic manager wants an AI program to read one panoramic radiograph for each new patient. The program should do two jobs: list all restorations and find early caries. He says that this saves time and that “the accuracy is above 90%”.",
+   "ask": "What is the best reply?",
+   "options": [
+    {
+     "text": "Good for listing restorations, but take bitewings and examine the teeth for early caries",
+     "why": "On panoramic radiographs, AI classified up to eleven types of restorations with 93.6% accuracy. For caries, bitewings are more effective."
+    },
+    {
+     "text": "Good for both jobs, because an accuracy above 90% applies to every use of the image",
+     "why": "The 93.6% belongs to the classification of restorations. It says nothing about early caries on this image."
+    },
+    {
+     "text": "Good for finding early caries, but take photographs for the list of restorations",
+     "why": "This is reversed. On photographs, the accuracy was only about 80% for metal and 60% for tooth-colored restorations."
+    },
+    {
+     "text": "Good for neither job, because AI programs are trained to read only photographs",
+     "why": "AI models can analyze photographs, bitewings and panoramic radiographs."
+    }
+   ],
+   "parts": [
+    {
+     "q": "How does AI recognize a restoration on a radiograph?",
+     "a": "Gray-level thresholding separates it from the tooth. Shape, size, density, borders, location and surface area help to classify it."
+    },
+    {
+     "q": "Which early lesions will even a bitewing miss?",
+     "a": "Occlusal enamel caries and superficial dentinal caries. Radiographs have minimal value there."
+    },
+    {
+     "q": "Which tools can help on the occlusal surface?",
+     "a": "DIAGNOdent, DIFOTI and the electrical caries monitor."
+    },
+    {
+     "q": "Who prepared the images that the program learned from?",
+     "a": "Experienced specialists, who first labeled and classified the restorations by hand."
+    }
+   ],
+   "memory": {
+    "hook": "Panorama for the fillings, bitewing for the decay.",
+    "also": [
+     [
+      "Restorations on a panoramic radiograph",
+      "93.6%, up to eleven types"
+     ],
+     [
+      "Caries",
+      "Bitewing is better than panoramic"
+     ],
+     [
+      "Occlusal enamel caries",
+      "Radiographs are weak"
+     ],
+     [
+      "An accuracy number",
+      "Ask: for which job, on which image?"
+     ]
+    ]
+   },
+   "answer": 0,
+   "related": [
+    6,
+    63
+   ],
+   "sources": [
+    {
+     "image": "assets/img/sources/q59.webp",
      "width": 1169,
      "height": 1080,
      "quote": "Deep learning models have demonstrated promising accuracy in identifying dental restorations. Studies reported approximately 80% accuracy in detecting metallic restorations and around 60% accuracy for tooth-colored restorations using intraoral photographs. When panoramic radiographs were used, AI systems successfully classified up to eleven different types of restorations with an overall accuracy of 93.6%.",
      "lecture": "Artificial Intelligence in Restorative Dentistry",
      "page": "Page 7",
      "lines": "Lines 13 to 18"
+    },
+    {
+     "image": "assets/img/sources/q59-2.webp",
+     "width": 1178,
+     "height": 483,
+     "quote": "making. Among these modalities, bitewing radiographs are considered more effective than panoramic radiographs for caries detection.",
+     "lecture": "Artificial Intelligence in Restorative Dentistry",
+     "page": "Page 4",
+     "lines": "Lines 19 to 20"
+    },
+    {
+     "image": "assets/img/sources/q59-3.webp",
+     "width": 1209,
+     "height": 541,
+     "quote": "▪ It was found to diagnose initial approximal caries lesions adequately while it possesses minimal diagnostic value for detection of occlusal enamel caries and superficial dentinal caries ▪ The main disadvantage lies in that radiography underestimates the size of the lesion considerably and provides high false positive results when used for occlusal caries detection.",
+     "lecture": "Conservative Approach",
+     "page": "Page 8",
+     "lines": "Lines 23 to 29"
     }
    ]
   },
   {
-   "id": 50,
+   "id": 60,
    "lecture": "ai",
-   "level": "medium",
-   "topic": "AI in shade selection",
-   "case": "A dentist and a technician disagree about the shade of a crown. One says A2 and the other says A3. The clinic lighting is poor. They decide to use an AI shade-matching system.",
-   "ask": "How does the system help them to agree?",
+   "level": "hard",
+   "topic": "AI in shade determination",
+   "case": "A patient finishes bleaching in the morning. In the afternoon, after an hour under a rubber dam, the dentist records the shade with an AI system for a new ceramic crown. The crown matches the recorded CIELab values exactly. Three weeks later it no longer matches the neighboring teeth.",
+   "ask": "What is the best explanation?",
    "options": [
     {
-     "text": "It shows the tooth to more observers and takes the average answer",
-     "why": "This would still be visual and subjective. The system uses instrumental measurements."
+     "text": "The system is subjective, because its result depends on the eye of the dentist",
+     "why": "These systems rely on instrumental measurements. Visual matching is the subjective method."
     },
     {
-     "text": "It separates the tooth from the filling by gray-level thresholding",
-     "why": "This is used to detect restorations on radiographs, not to match color."
+     "text": "The crown has become lighter, because ceramic continues to bleach by itself",
+     "why": "Ceramic does not bleach. The natural teeth changed, not the crown."
     },
     {
-     "text": "It turns the shade into CIELab values and measures the difference",
-     "why": "Shades from the Vita Classical guide are converted into objective CIELab values (L*, a*, b*), so matching no longer depends on human perception."
+     "text": "The numbers are the problem, because CIELab cannot describe tooth color",
+     "why": "CIELab values are objective, and they allow accurate classification and prediction."
     },
     {
-     "text": "It rebuilds the tooth from landmarks and copies the shade as well",
-     "why": "Landmarks are used for restoration design. They describe shape, not color."
+     "text": "The shade was recorded too early, on teeth that were just bleached and dried out",
+     "why": "After bleaching, the shade is reassessed after about two weeks. It should also be selected before isolation dries the tooth."
     }
    ],
    "parts": [
     {
-     "q": "Why did they disagree in the first place?",
-     "a": "Visual shade matching is subjective and prone to error. It is affected by lighting, translucency, surface texture and the surrounding structures."
+     "q": "What two timing errors were made?",
+     "a": "The shade was recorded right after bleaching, and after a long time under the rubber dam."
     },
     {
-     "q": "How does AI make shade matching objective?",
-     "a": "It uses instrumental measurements. Vita Classical shades are converted into CIELab values (L*, a*, b*), and neural networks adjust until the difference between predicted and desired shade is acceptable."
+     "q": "How does the AI system measure shade?",
+     "a": "Vita Classical shades are converted into CIELab values (L*, a*, b*), and neural networks reduce the difference between predicted and desired shade."
     },
     {
-     "q": "How accurate is it, and what is the reservation?",
-     "a": "Up to 90%. The number of studies is still limited, so more research is needed."
+     "q": "Can AI predict the color after bleaching?",
+     "a": "It has been explored for this, because such changes are difficult to estimate with traditional methods."
+    },
+    {
+     "q": "What will you do now?",
+     "a": "The crown cannot be bleached. Reassess the shade now that it is stable, and match a new restoration to it."
     }
    ],
    "memory": {
-    "hook": "Two people disagree on the shade? Send it to the LAB: CIELab.",
+    "hook": "A perfect measurement at the wrong time is still wrong.",
     "also": [
      [
-      "Shade turned into numbers",
-      "CIELab (L*, a*, b*)"
+      "Shade for a crown after bleaching",
+      "Wait about two weeks"
      ],
      [
-      "Problem with the human eye",
-      "Subjective, affected by lighting"
+      "Shade under a rubber dam",
+      "Too late, the tooth is dry"
      ],
      [
-      "Accuracy of computer-aided matching",
-      "Up to 90%"
+      "AI shade matching",
+      "Objective, CIELab"
      ],
      [
-      "Where color matching by computer came from",
-      "Painting and textiles"
+      "Crown or veneer does not match after bleaching",
+      "The teeth changed, not the ceramic"
      ]
     ]
    },
-   "answer": 2,
+   "answer": 3,
    "related": [
-    45,
-    49
+    52,
+    43
    ],
    "sources": [
     {
-     "image": "assets/img/sources/q50.webp",
-     "width": 1169,
-     "height": 608,
-     "quote": "composite shade recipes, including dentin, enamel, and body layers. In some models, tooth shades from the Vita Classical Shade Guide are converted into objective CIELab color values (L*, a*, b*) to enable accurate classification and prediction.",
-     "lecture": "Artificial Intelligence in Restorative Dentistry",
-     "page": "Page 9",
-     "lines": "Lines 9 to 12"
+     "image": "assets/img/sources/q60.webp",
+     "width": 1444,
+     "height": 626,
+     "quote": "Prefer delayed composite bonding, commonly about two weeks after bleaching, to allow recovery of bonding conditions and reassessment of shade. Residual peroxide can interfere with resin polymerization and bonding. If immediate bonding is unavoidable, a",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 13",
+     "lines": "Lines 5 to 7"
     },
     {
-     "image": "assets/img/sources/q50-2.webp",
+     "image": "assets/img/sources/q60-2.webp",
+     "width": 1444,
+     "height": 643,
+     "quote": "Select the shade before prolonged isolation or dehydration alters the appearance of the tooth. Use a suitable shade guide and consider the optical characteristics and layer thicknesses of the selected composite system.",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 21",
+     "lines": "Lines 8 to 10"
+    },
+    {
+     "image": "assets/img/sources/q60-3.webp",
      "width": 1169,
-     "height": 660,
-     "quote": "technicians in objective tooth shade selection. Several computer-based color-matching software programs have been developed to replace traditional visual shade matching, which is subjective and prone to error. These systems rely on instrumental measurements rather than human perception.",
+     "height": 549,
+     "quote": "some models, tooth shades from the Vita Classical Shade Guide are converted into objective CIELab color values (L*, a*, b*) to enable accurate classification and prediction.",
      "lecture": "Artificial Intelligence in Restorative Dentistry",
-     "page": "Page 8",
-     "lines": "Lines 10 to 14"
+     "page": "Page 9",
+     "lines": "Lines 10 to 12"
     }
    ]
   },
   {
-   "id": 51,
-   "lecture": "general",
-   "level": "medium",
-   "topic": "Classification of cavities",
-   "case": "A 30-year-old man has three carious lesions. The first is on the distal surface of an upper canine, and the incisal angle is intact. The second is on the mesial surface of an upper central incisor, and the incisal angle is lost. The third is in the gingival third of the buccal surface of a lower premolar.",
-   "ask": "What are Black’s classes of these three lesions, in order?",
+   "id": 61,
+   "lecture": "ai",
+   "level": "hard",
+   "topic": "AI in restoration design",
+   "case": "A 21-year-old woman with healthy, unworn teeth breaks one cusp of a molar. An AI program designs a ceramic onlay. Compared with an old scan of her intact tooth, the design deviates by 140 micrometers, and the ceramic over the cusp is 1.4 mm thick. The technician says: “The shape is useless. I am always more precise than a program.”",
+   "ask": "What do you decide?",
    "options": [
     {
-     "text": "Class III, Class III, Class V",
-     "why": "The second lesion has lost the incisal angle, so it is Class IV."
+     "text": "Reject the shape, and ask for a manual design with at least 2 mm of ceramic over the cusp",
+     "why": "The thickness must be corrected, but the shape is within the accepted deviation."
     },
     {
-     "text": "Class III, Class IV, Class V",
-     "why": "Proximal lesions of anterior teeth are Class III when the incisal angle is intact, and Class IV when it is involved. The gingival third of a buccal or lingual surface is Class V."
+     "text": "Accept the shape after your check, but ask for at least 2 mm of ceramic over the cusp",
+     "why": "About 150 micrometers of deviation is considered clinically acceptable. The thickness is the real problem, because thin ceramic leads to bulk fracture."
     },
     {
-     "text": "Class IV, Class III, Class I",
-     "why": "The first two are reversed, and Class I is for pits and fissures."
+     "text": "Accept the shape after your check, and accept the thickness, as the tooth is not worn",
+     "why": "The shape is acceptable, but 1.4 mm is below the minimum of 2 mm in areas of cuspal coverage."
     },
     {
-     "text": "Class II, Class IV, Class V",
-     "why": "Class II is for the proximal surfaces of premolars and molars. A canine is an anterior tooth."
+     "text": "Reject the shape and AI in general, because it is not reliable even for healthy teeth",
+     "why": "Healthy teeth are exactly what these systems were trained on. The doubt concerns worn or heavily restored teeth."
     }
    ],
    "parts": [
     {
-     "q": "Give the class of each lesion, with the reason.",
-     "a": "Canine: Class III, proximal surface of an anterior tooth with the incisal angle intact. Central incisor: Class IV, proximal surface with the incisal angle involved. Premolar: Class V, gingival third of the buccal surface."
+     "q": "Is the technician’s statement about precision correct?",
+     "a": "No. Fully automated designs were generally more precise than manual ones when the natural tooth was the reference."
     },
     {
-     "q": "What are Class I and Class II?",
-     "a": "Class I: pits and fissures. Class II: proximal surfaces of premolars and molars."
+     "q": "When would you trust the AI design less?",
+     "a": "In worn, damaged or heavily restored teeth, because most systems were trained with young, healthy teeth."
     },
     {
-     "q": "How does the class change the material in your lectures?",
-     "a": "High-viscosity glass ionomer can be permanent in Class I, III and V, but it is better considered temporary in Class II."
+     "q": "How does the program build the missing cusp?",
+     "a": "It analyzes the scan: the shape, size and position of the damaged tooth, the adjacent and opposing teeth, and the occlusion. It then generates a biogeneric reconstruction."
+    },
+    {
+     "q": "What else do you check in the preparation for this onlay?",
+     "a": "Rounded line angles, butt joints at all margins, and a good marginal fit."
     }
    ],
    "memory": {
-    "hook": "One is pits. Two is back sides. Three is front sides. Four takes the corner. Five is by the gum.",
+    "hook": "The shape can miss by 150 micrometers. The thickness cannot miss 2 millimeters.",
     "also": [
      [
-      "Pits and fissures",
-      "Class I"
+      "Deviation up to about 150 micrometers",
+      "Clinically acceptable"
      ],
      [
-      "Proximal, premolar or molar",
-      "Class II"
+      "Healthy, unworn teeth",
+      "Where AI design works best"
      ],
      [
-      "Proximal, incisor or canine, corner intact",
-      "Class III"
+      "Worn or heavily restored teeth",
+      "Uncertain"
      ],
      [
-      "Proximal, incisor or canine, corner lost",
-      "Class IV"
-     ],
-     [
-      "Gingival third, buccal or lingual",
-      "Class V"
+      "Ceramic over a cusp",
+      "At least 2 mm"
      ]
     ]
    },
    "answer": 1,
    "related": [
-    25,
-    8
+    19,
+    64
+   ],
+   "sources": [
+    {
+     "image": "assets/img/sources/q61.webp",
+     "width": 1169,
+     "height": 1642,
+     "quote": "Studies have shown that AI-generated biogeneric tooth restorations closely resemble the original natural tooth anatomy. The reported mean deviation between the AI-designed restoration and the original tooth surface is approximately 150 μm, which is considered clinically acceptable. Research comparing manually designed restorations with AI-generated restorations found that restorations created using fully automated AI- based software were generally more precise than those designed manually by dental technicians when the natural tooth morphology was used as a reference. However, it is important to note that most AI systems used for restoration design have been trained using data from young, healthy teeth. In clinical practice, restorative dentistry often involves worn, damaged, or heavily",
+     "lecture": "Artificial Intelligence in Restorative Dentistry",
+     "page": "Page 11",
+     "lines": "Lines 5 to 17"
+    },
+    {
+     "image": "assets/img/sources/q61-2.webp",
+     "width": 1169,
+     "height": 377,
+     "quote": "restored teeth. Therefore, the accuracy and reliability of current AI-based CAD software in designing restorations for worn dentition remain uncertain.",
+     "lecture": "Artificial Intelligence in Restorative Dentistry",
+     "page": "Page 12",
+     "lines": "Lines 1 to 3"
+    },
+    {
+     "image": "assets/img/sources/q61-3.webp",
+     "width": 1410,
+     "height": 592,
+     "quote": "Occurrence: •Usually in: Areas of cuspal coverage & Isthmus adjacent to marginal ridges. •Causes: • Inappropriate thickness of the restoration. •Insufficient support of the restoration by tooth structure. •Treatment: •Proper cavity designs such that all line angles are rounded; to and proper cusp reduction to allow for sufficient thickness of the material a minimum of 2 mm.",
+     "lecture": "Failure of Restorations, Part 2",
+     "page": "Page 7 of the PDF (printed as page 6)",
+     "lines": "Lines 22 to 29"
+    },
+    {
+     "image": "assets/img/sources/q61-4.webp",
+     "width": 1169,
+     "height": 627,
+     "quote": "AI models analyze scanned dental data to accurately reconstruct missing tooth structures. These systems evaluate the shape, size, and position of damaged teeth, as well as adjacent and opposing teeth, and occlusal relationships. To train these models, large datasets of healthy tooth",
+     "lecture": "Artificial Intelligence in Restorative Dentistry",
+     "page": "Page 10",
+     "lines": "Lines 18 to 21"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "lecture": "ai",
+   "level": "hard",
+   "topic": "AI limitations: new populations",
+   "case": "A clinic buys an AI program that was trained on patients from a city with a normal fluoride level. In the clinic’s own area, the water contains far too much fluoride. A 19-year-old man who grew up there has superficial brown spots on his front teeth. The program marks them as caries, and a new dentist prepares to drill. The surfaces are hard and intact.",
+   "ask": "Which limitation is this, and what should be done?",
+   "options": [
+    {
+     "text": "Limited generalizability: this looks like fluorosis, so consider microabrasion",
+     "why": "The program meets a population that differs from its training data. Mild fluorosis with superficial stains may be treated by microabrasion."
+    },
+    {
+     "text": "Limited generalizability: this is early caries, so open the lesions conservatively",
+     "why": "The limitation is right, but the history and the hard, intact surface point to fluorosis. Drilling is not justified."
+    },
+    {
+     "text": "Class imbalance in the data: this looks like fluorosis, so consider full crowns",
+     "why": "The problem is a different population, not one rare class, and crowns are far too invasive for a superficial stain."
+    },
+    {
+     "text": "Overfitting to the images: this is early caries, so seal the spots with resin",
+     "why": "The program failed because the population changed, and the findings point to fluorosis."
+    }
+   ],
+   "parts": [
+    {
+     "q": "Why does the program fail here?",
+     "a": "AI models perform well only in conditions similar to their training data. Poor generalizability limits their use across different populations."
+    },
+    {
+     "q": "Why is the period of exposure important?",
+     "a": "Fluoride must act while the enamel is developing. For most permanent teeth this is from birth to about eight years."
+    },
+    {
+     "q": "What if the stain were deep?",
+     "a": "Neither microabrasion nor macroabrasion should be used for deep discoloration. A veneer may be considered for selected cases."
+    },
+    {
+     "q": "What should the clinic do with the program?",
+     "a": "Use it only to support the dentist, and check its results carefully in this population."
+    }
+   ],
+   "memory": {
+    "hook": "New population, new mistakes. Check the patient, not only the screen.",
+    "also": [
+     [
+      "Works in one city, fails in another",
+      "Limited generalizability"
+     ],
+     [
+      "High fluoride in childhood, superficial brown stain",
+      "Mild fluorosis"
+     ],
+     [
+      "Hard, intact surface",
+      "Do not drill"
+     ],
+     [
+      "Misses one rare condition",
+      "Class imbalance"
+     ]
+    ]
+   },
+   "answer": 0,
+   "related": [
+    31,
+    63
+   ],
+   "sources": [
+    {
+     "image": "assets/img/sources/q62.webp",
+     "width": 1169,
+     "height": 542,
+     "quote": "III. Limited generalizability: Many AI models perform well only in conditions similar to their training data. Poor generalizability limits their application across different patient populations and clinical settings.",
+     "lecture": "Artificial Intelligence in Restorative Dentistry",
+     "page": "Page 12",
+     "lines": "Lines 21 to 24"
+    },
+    {
+     "image": "assets/img/sources/q62-2.webp",
+     "width": 1444,
+     "height": 643,
+     "quote": "Dental fluorosis results from excessive fluoride ingestion while enamel is developing. Disturbed enamel protein removal is associated with increased porosity and hypomineralization. Both dentitions may be affected, although changes are usually more evident in permanent teeth. Susceptibility depends on the developmental stage of each tooth. For most permanent teeth, the relevant period extends from birth to approximately eight years. Severity",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 3",
+     "lines": "Lines 21 to 26"
+    },
+    {
+     "image": "assets/img/sources/q62-3.webp",
+     "width": 1453,
+     "height": 871,
+     "quote": "Both approaches may be considered for selected superficial enamel discolorations, including mild fluorosis. Selection depends on defect depth, enamel thickness and the likely esthetic response. Neither should be used indiscriminately for deep discoloration. Microabrasion Microabrasion combines chemical and mechanical removal of a very superficial stained enamel layer. An acid-abrasive slurry is applied with a suitable rotary cup. Different",
+     "lecture": "Esthetic Considerations",
+     "page": "Page 15",
+     "lines": "Lines 11 to 16"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "lecture": "ai",
+   "level": "hard",
+   "topic": "AI limitations: accuracy and privacy",
+   "case": "A company offers you a caries program with “99% accuracy on the 20,000 images that we used to train it”. You test it on 50 new images from the same city and the same type of machine. It fails with every kind of lesion. To improve it, the company asks you for your patients’ files, with names and phone numbers.",
+   "ask": "Which limitation does your test show, and what is the problem with the request?",
+   "options": [
+    {
+     "text": "Overfitting, and a risk to data privacy and confidentiality",
+     "why": "The program learned its training images too closely, so it performs poorly on new cases. Patient files raise legal and ethical concerns."
+    },
+    {
+     "text": "Limited generalizability, and a risk to data privacy and confidentiality",
+     "why": "The second part is right. Limited generalizability appears in different populations or settings, but here they are the same."
+    },
+    {
+     "text": "Overfitting, and an unfair increase in the cost of maintenance",
+     "why": "The first part is right, but the serious problem with names and phone numbers is confidentiality."
+    },
+    {
+     "text": "Class imbalance, and a risk to data privacy and confidentiality",
+     "why": "The second part is right, but class imbalance affects mainly the rare conditions. This program fails with every lesion."
+    }
+   ],
+   "parts": [
+    {
+     "q": "What should you ask when you see “99% accuracy”?",
+     "a": "On which images? Performance must be measured on new, previously unseen cases."
+    },
+    {
+     "q": "How does the lecture describe good training data?",
+     "a": "Large volumes of high-quality, well-labeled data. Biased or incomplete data gives subjective or inaccurate results."
+    },
+    {
+     "q": "Which reported accuracy for caries detection is realistic?",
+     "a": "Systematic reviews reported 83.6% to 97.1%."
+    },
+    {
+     "q": "Who is responsible if the program is wrong?",
+     "a": "Legal responsibility is still an unsolved obstacle. AI assists dentists, it does not replace them."
+    }
+   ],
+   "memory": {
+    "hook": "Perfect at home, lost with strangers: overfitting.",
+    "also": [
+     [
+      "Fails on all new cases, same setting",
+      "Overfitting"
+     ],
+     [
+      "Fails in another population",
+      "Limited generalizability"
+     ],
+     [
+      "Fails on one rare condition",
+      "Class imbalance"
+     ],
+     [
+      "Patient names leave the clinic",
+      "Privacy, legal and ethical"
+     ]
+    ]
+   },
+   "answer": 0,
+   "related": [
+    62,
+    64
+   ],
+   "sources": [
+    {
+     "image": "assets/img/sources/q63.webp",
+     "width": 1169,
+     "height": 720,
+     "quote": "V. Overfitting of AI models: Complex deep learning models may overfit the training data, resulting in poor performance when applied to new or unseen cases. VI. Need for large datasets: AI systems depend on access to large volumes of high-quality, well- labeled data. Limited data availability can negatively affect model accuracy and decision-making.",
+     "lecture": "Artificial Intelligence in Restorative Dentistry",
+     "page": "Page 13",
+     "lines": "Lines 3 to 9"
+    },
+    {
+     "image": "assets/img/sources/q63-2.webp",
+     "width": 1169,
+     "height": 542,
+     "quote": "III. Limited generalizability: Many AI models perform well only in conditions similar to their training data. Poor generalizability limits their application across different patient populations and clinical settings. IV. Class imbalance in data: Unequal representation of different conditions within training datasets",
+     "lecture": "Artificial Intelligence in Restorative Dentistry",
+     "page": "Page 12",
+     "lines": "Lines 21 to 26"
+    },
+    {
+     "image": "assets/img/sources/q63-3.webp",
+     "width": 1169,
+     "height": 532,
+     "quote": "XIII. Legal and ethical challenges: Concerns related to data privacy, patient confidentiality, and legal responsibility remain major obstacles to widespread AI adoption.",
+     "lecture": "Artificial Intelligence in Restorative Dentistry",
+     "page": "Page 14",
+     "lines": "Lines 5 to 7"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "lecture": "ai",
+   "level": "medium",
+   "topic": "AI limitations: people and society",
+   "case": "After one year with AI, a clinic reports four problems. W: a frightened patient received a perfect explanation on the screen, but nothing calmed her. X: young dentists can no longer read a radiograph without the program. Y: a village clinic nearby cannot get the system, so its patients receive less. Z: after a wrong diagnosis, nobody knows who is legally responsible.",
+   "ask": "Which limitations do W, X, Y and Z show, in this order?",
+   "options": [
+    {
+     "text": "Reliability concerns; overdependence; social inequality; legal and ethical challenges",
+     "why": "W’s explanation was correct. What was missing was empathy, not reliability."
+    },
+    {
+     "text": "Lack of emotional intelligence; overdependence; social inequality; legal and ethical challenges",
+     "why": "AI cannot empathize, too much reliance reduces skills, unequal access increases disparities, and responsibility is unclear."
+    },
+    {
+     "text": "Lack of emotional intelligence; employment concerns; social inequality; legal and ethical challenges",
+     "why": "Employment concerns are about job displacement. The problem in X is the loss of clinical skills."
+    },
+    {
+     "text": "Lack of emotional intelligence; overdependence; legal and ethical challenges; social inequality",
+     "why": "W and X are right, but Y and Z are reversed."
+    }
+   ],
+   "parts": [
+    {
+     "q": "Why does emotional intelligence matter in dentistry?",
+     "a": "It is essential in managing the patient’s anxiety, fear and expectations."
+    },
+    {
+     "q": "What can overdependence reduce?",
+     "a": "Critical thinking and clinical skills."
+    },
+    {
+     "q": "Will AI replace dentists?",
+     "a": "It is more likely to change roles than to replace dentists completely."
+    },
+    {
+     "q": "Name three limitations that make a system hard to install.",
+     "a": "High computational requirements, system complexity and integration challenges, and the high cost of development and maintenance."
+    }
+   ],
+   "memory": {
+    "hook": "No heart, no skills, no access, no one responsible.",
+    "also": [
+     [
+      "Correct, but cold",
+      "Lack of emotional intelligence"
+     ],
+     [
+      "Dentists lose their skills",
+      "Overdependence"
+     ],
+     [
+      "Only rich clinics have it",
+      "Social inequality"
+     ],
+     [
+      "Who is responsible?",
+      "Legal and ethical"
+     ]
+    ]
+   },
+   "answer": 1,
+   "related": [
+    63,
+    62
+   ],
+   "sources": [
+    {
+     "image": "assets/img/sources/q64.webp",
+     "width": 1169,
+     "height": 601,
+     "quote": "X. Lack of emotional intelligence: AI systems cannot empathize or communicate emotionally with patients, which is essential in managing patient anxiety, fear, and expectations.",
+     "lecture": "Artificial Intelligence in Restorative Dentistry",
+     "page": "Page 13",
+     "lines": "Lines 22 to 25"
+    },
+    {
+     "image": "assets/img/sources/q64-2.webp",
+     "width": 1169,
+     "height": 997,
+     "quote": "XIII. Legal and ethical challenges: Concerns related to data privacy, patient confidentiality, and legal responsibility remain major obstacles to widespread AI adoption. XIV. Social inequality: Unequal access to advanced technologies may increase disparities in healthcare delivery and employment opportunities. XV. Risk of overdependence on technology: Excessive reliance on AI may reduce critical thinking and clinical skills among practitioners. XVI. Employment concerns: Automation raises concerns about job displacement, although AI is more likely to change roles rather than completely replace dentists.",
+     "lecture": "Artificial Intelligence in Restorative Dentistry",
+     "page": "Page 14",
+     "lines": "Lines 5 to 16"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "lecture": "general",
+   "level": "hard",
+   "topic": "Classification of cavities",
+   "case": "A patient with a high caries risk has four lesions. W is in the pit on the palatal surface of an upper lateral incisor. X is on the tip of a molar cusp. Y is on the mesial surface of an upper premolar. Z is on the distal surface of a lower canine, and the incisal angle is intact.",
+   "ask": "Use Black’s classes. In which lesions does your lecture support high-viscosity glass ionomer as a permanent filling?",
+   "options": [
+    {
+     "text": "Y and Z",
+     "why": "Z is right, but Y is Class II."
+    },
+    {
+     "text": "W and Y",
+     "why": "W is right, but Y is the proximal surface of a premolar: Class II, where glass ionomer is considered temporary."
+    },
+    {
+     "text": "W and Z",
+     "why": "W is Class I, because pits belong to Class I on front teeth too. Z is Class III. The lecture supports Class I, III and V."
+    },
+    {
+     "text": "Only Z",
+     "why": "The palatal pit of a lateral incisor is Class I, not Class III, and Class I is also supported."
+    }
+   ],
+   "parts": [
+    {
+     "q": "Give the class of each lesion.",
+     "a": "W: Class I. X: Class VI. Y: Class II. Z: Class III."
+    },
+    {
+     "q": "When does a proximal lesion of a front tooth become Class IV?",
+     "a": "When it involves the incisal angle."
+    },
+    {
+     "q": "Why is Class II a problem for glass ionomer?",
+     "a": "The material is brittle with low flexural strength, so it is prone to fracture and chipping there."
+    },
+    {
+     "q": "Which class is a lesion in the gingival third of the buccal surface?",
+     "a": "Class V. A buccal pit of a molar is still Class I."
+    }
+   ],
+   "memory": {
+    "hook": "A pit is always Class I, wherever it hides.",
+    "also": [
+     [
+      "Pit on any tooth",
+      "Class I"
+     ],
+     [
+      "Proximal, back tooth",
+      "Class II"
+     ],
+     [
+      "Proximal, front tooth, corner intact",
+      "Class III"
+     ],
+     [
+      "Cusp tip or incisal edge",
+      "Class VI"
+     ]
+    ]
+   },
+   "answer": 2,
+   "related": [
+    20,
+    67
    ],
    "sources": [],
    "general": {
@@ -4292,53 +6560,53 @@ window.EXAM = {
    }
   },
   {
-   "id": 52,
+   "id": 66,
    "lecture": "general",
    "level": "medium",
-   "topic": "Diagnosis of the pulp",
-   "case": "A 38-year-old woman has deep caries in a lower molar. For three days the tooth has hurt by itself, and it wakes her at night. On the cold test, the pain stays for about a minute after the cold is removed. The tooth is not tender to percussion, and the radiograph shows no change around the roots.",
-   "ask": "What is the pulpal diagnosis, and is pulp capping suitable?",
+   "topic": "Diagnosis of the pulp and apical tissues",
+   "case": "A 50-year-old man had strong pain with cold in a lower molar for several weeks. Then the pain stopped, and he was happy. Today the tooth does not respond to cold, but it hurts when he bites and when you tap it. There is no swelling and no sinus tract. He asks for a simple filling, “because the nerve has calmed down”.",
+   "ask": "What is the diagnosis, and what is the treatment?",
    "options": [
     {
-     "text": "Pulp necrosis: pulp capping is not suitable, and the tooth is dead",
-     "why": "A necrotic pulp does not respond to the cold test. This tooth responds strongly."
+     "text": "Irreversible pulpitis with normal apical tissues: root canal treatment",
+     "why": "The treatment is right, but in irreversible pulpitis the tooth responds to cold with lingering pain, and here percussion hurts."
     },
     {
-     "text": "Symptomatic irreversible pulpitis: pulp capping is not suitable",
-     "why": "Spontaneous pain, and cold pain that lingers for 30 seconds or more, mean that the inflamed pulp is not expected to heal. The pulp itself needs treatment."
+     "text": "Reversible pulpitis with normal apical tissues: remove the caries and fill",
+     "why": "In reversible pulpitis, the pulp still responds to cold, and percussion is normal."
     },
     {
-     "text": "Normal pulp: only the caries and the cavity need to be treated",
-     "why": "A normal pulp gives a mild response to cold that lasts no more than one or two seconds."
+     "text": "Pulp necrosis with chronic apical abscess: root canal treatment and drainage",
+     "why": "The pulp diagnosis is right, but a chronic apical abscess drains through a sinus tract."
     },
     {
-     "text": "Reversible pulpitis: pulp capping is suitable after caries removal",
-     "why": "In reversible pulpitis the pain needs a stimulus and goes away within a couple of seconds. Her pain is spontaneous and lingers."
+     "text": "Pulp necrosis with symptomatic apical periodontitis: root canal treatment",
+     "why": "No response to cold suggests a necrotic pulp. Pain on biting and percussion shows that the tissue around the root is inflamed."
     }
    ],
    "parts": [
     {
-     "q": "What is the diagnosis, and which findings support it?",
-     "a": "Symptomatic irreversible pulpitis. The pain is spontaneous, it wakes her at night, and it lingers long after the cold is removed."
+     "q": "Why did the cold pain stop?",
+     "a": "The inflamed pulp died, so it can no longer respond."
     },
     {
-     "q": "The tooth is not tender to percussion. Does this exclude the diagnosis?",
-     "a": "No. The inflammation may not have reached the tissues around the root yet, so percussion can be normal."
+     "q": "Would pulp capping be possible?",
+     "a": "No. Your lecture allows it only if the pulp shows no sign of pulpitis or degeneration."
     },
     {
-     "q": "What is the treatment, and why not pulp capping?",
-     "a": "Root canal treatment is indicated, because the inflamed pulp is not expected to heal. Your lecture also limits pulp capping to pulps with no clinical sign of pulpitis or degeneration."
+     "q": "Which two tests give you the two halves of the diagnosis?",
+     "a": "A pulp test, such as cold, for the pulp. Percussion, palpation and biting for the tissue around the root."
+    },
+    {
+     "q": "How would the tooth respond to cold in reversible pulpitis?",
+     "a": "With a short pain that stops within a few seconds."
     }
    ],
    "memory": {
-    "hook": "Pain that leaves with the cold: the pulp can heal. Pain that stays, or comes alone: it cannot.",
+    "hook": "Silence after a storm is not healing: cold tests the pulp, tapping tests the root.",
     "also": [
      [
-      "Short pain, only with a stimulus",
-      "Reversible pulpitis"
-     ],
-     [
-      "Spontaneous, wakes the patient, lingers",
+      "Lingering or spontaneous pain",
       "Irreversible pulpitis"
      ],
      [
@@ -4346,15 +6614,19 @@ window.EXAM = {
       "Suspect necrosis"
      ],
      [
-      "Mild response, one or two seconds",
-      "Normal pulp"
+      "Pain on tapping or biting",
+      "Apical tissues inflamed"
+     ],
+     [
+      "Sinus tract",
+      "Chronic apical abscess"
      ]
     ]
    },
-   "answer": 1,
+   "answer": 3,
    "related": [
-    7,
-    16
+    16,
+    67
    ],
    "sources": [],
    "general": {
@@ -4364,145 +6636,149 @@ window.EXAM = {
    }
   },
   {
-   "id": 53,
+   "id": 67,
    "lecture": "general",
    "level": "hard",
-   "topic": "Pain on biting",
-   "case": "A 45-year-old man has sharp pain when he bites on hard food, and sometimes when he releases the bite. Cold also hurts. He cannot say which lower molar it is. One molar has a large old amalgam. The radiograph is normal, and articulating paper shows no high spot. Biting on a cotton roll over one cusp of that molar brings the same sharp pain.",
-   "ask": "What is the most likely diagnosis, and what is the right permanent treatment?",
+   "topic": "Types of tooth cracks",
+   "case": "You remove a large old amalgam from a lower molar. A crack runs from mesial to distal, through both marginal ridges. When you wedge gently, the two halves move separately, and the fracture continues far below the gum on the root. The patient asks for an onlay “to hold the tooth together”.",
+   "ask": "What is the diagnosis, and what do you tell him?",
    "options": [
     {
-     "text": "Galvanic pain: replacement of the old amalgam with a composite",
-     "why": "Galvanic pain needs contact between two different metals. His pain comes from hard food and a cotton roll."
+     "text": "Fractured cusp: only one cusp is affected, so remove it and place an onlay",
+     "why": "A fractured cusp usually involves one marginal ridge and one groove, and only the cusp breaks off."
     },
     {
-     "text": "Premature contact: adjustment of the bite and a review in a month",
-     "why": "Articulating paper shows no high spot, and pressure on a single cusp reproduces the pain."
+     "text": "Split tooth: the crack is complete, so the tooth cannot be saved intact",
+     "why": "Separate movement of the segments shows a complete fracture. A fracture that goes far down the root usually means extraction."
     },
     {
-     "text": "Cracked tooth syndrome: a new amalgam with the same cavity design",
-     "why": "The diagnosis is right, but the same design leaves the cusps unprotected, so the crack keeps opening under load."
+     "text": "Cracked tooth: the crack is incomplete, so an onlay can protect the cusps",
+     "why": "In a cracked tooth, the segments do not move when you wedge."
     },
     {
-     "text": "Cracked tooth syndrome: a restoration that protects the cusps",
-     "why": "Pain on biting that can be repeated on one cusp is typical of a crack. The permanent restoration must protect the cusps, for example an onlay or a crown."
+     "text": "Craze line: only the enamel is affected, so polish it and review in a year",
+     "why": "A craze line is limited to enamel and gives no separate movement."
     }
    ],
    "parts": [
     {
-     "q": "What is the diagnosis, and which clues point to it?",
-     "a": "Cracked tooth syndrome. Sharp pain on biting hard food, sometimes on release, sensitivity to cold, a large old restoration, and pain when one cusp is loaded."
+     "q": "How does transillumination separate a craze line from a crack?",
+     "a": "With a craze line, the whole crown lights up. A crack in the dentin blocks the light, so only one segment lights up."
     },
     {
-     "q": "Why is the radiograph normal?",
-     "a": "Cracks tend to run in a mesiodistal direction, so they often do not show on a radiograph."
+     "q": "Which device in your lecture uses the same principle?",
+     "a": "DIFOTI, digital imaging fiber optic transillumination, which also detects fractures."
     },
     {
-     "q": "How do you treat it?",
-     "a": "Stabilize the tooth and adjust the occlusion first. Then place a permanent restoration that protects the cusps. If irreversible pulpitis develops, endodontic treatment is needed."
+     "q": "What would you do for a tooth that is cracked, but not split?",
+     "a": "Assess the pulp and protect the cusps with an onlay or crown. The prognosis stays uncertain."
+    },
+    {
+     "q": "Why are such cracks common beside old amalgams?",
+     "a": "Amalgam lacks the tensile strength to support weak cusps, and tooth fracture is more prominent with amalgam than with composite."
     }
    ],
    "memory": {
-    "hook": "Hurts when he bites, normal on the X-ray: test each cusp and think crack.",
+    "hook": "Wedge it: if the halves dance alone, the tooth is gone.",
     "also": [
      [
-      "Sharp pain on biting, one cusp",
-      "Cracked tooth"
+      "Halves move separately",
+      "Split tooth"
      ],
      [
-      "Shock when two different metals touch",
-      "Galvanic"
+      "Crack, but no movement",
+      "Cracked tooth, cover the cusps"
      ],
      [
-      "Pain on closing, high spot on the paper",
-      "Premature contact"
+      "One cusp breaks off",
+      "Fractured cusp"
      ],
      [
-      "Permanent treatment of a cracked tooth",
-      "Protect the cusps"
+      "Whole crown lights up",
+      "Craze line"
      ]
     ]
    },
-   "answer": 3,
+   "answer": 1,
    "related": [
-    14,
-    15
+    35,
+    23
    ],
    "sources": [],
    "general": {
-    "mention": "Your lectures name cracked-tooth syndrome as a common failure with amalgam (Failure of Restorations, Part 1, pages 6 and 9 of the PDF), but they do not describe its symptoms or tests.",
-    "reference": "Lynch and McConnell, The Cracked Tooth Syndrome, Journal of the Canadian Dental Association (2002)",
-    "url": "https://cda-adc.ca/JCDA/vol-68/issue-8/470.pdf"
+    "mention": "Your lectures mention cracked-tooth syndrome and superficial craze lines (Failure of Restorations, Part 1, page 9 of the PDF, and Esthetic Considerations, page 11), but they do not describe the types of cracks.",
+    "reference": "American Association of Endodontists, Cracking the Cracked Tooth Code (2008)",
+    "url": "https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/07/ecfesum08.pdf"
    }
   },
   {
-   "id": 54,
+   "id": 68,
    "lecture": "general",
-   "level": "hard",
-   "topic": "Loss of tooth surface without caries",
-   "case": "A 42-year-old man has had acid reflux for years. The palatal surfaces of his upper front teeth are smooth and thin. On his lower molars, the amalgam restorations stand higher than the tooth surface around them. He does not grind his teeth, and he brushes gently with a soft brush.",
-   "ask": "What is the main cause, and what comes first in the treatment?",
+   "level": "medium",
+   "topic": "Types of tooth wear",
+   "case": "Patient Y drinks lemon water slowly all day. The cusp tips of his lower molars are cupped, and the upper front teeth look smooth, glossy and flat on the facial side. The palatal surfaces are normal. Patient Z has flat, sharp-edged facets on the upper and lower canines, and the facets fit together exactly.",
+   "ask": "What is the cause in each patient, and what is the first step?",
    "options": [
     {
-     "text": "Erosion: restore the thin teeth first, and then look for the cause",
-     "why": "The diagnosis is right, but the order is wrong. The acid would continue to dissolve the tooth around the new restorations."
+     "text": "Y: grinding, manage the occlusal load. Z: acid from the diet, reduce the contact.",
+     "why": "This is reversed. Attrition gives flat matching facets, and acid gives rounded, cupped surfaces."
     },
     {
-     "text": "Attrition: make a night guard first, and then restore the teeth",
-     "why": "Attrition is tooth-to-tooth wear, so it is found where the teeth meet. He does not grind his teeth."
+     "text": "Y: hard toothbrushing, change the brush. Z: grinding, manage the occlusal load.",
+     "why": "Z is right. Abrasion often gives wedge-shaped lesions at the neck of the tooth, not cupped cusps."
     },
     {
-     "text": "Abrasion: correct the brushing first, and then restore the teeth",
-     "why": "Abrasion comes from foreign objects that rub the tooth, such as a hard brush. He brushes gently with a soft one."
+     "text": "Y: acid from the stomach, refer him first. Z: grinding, manage the occlusal load.",
+     "why": "Z is right. Stomach acid affects mainly the palatal surfaces of the upper teeth, and these are normal in Y."
     },
     {
-     "text": "Erosion: identify and control the acid before restoring the teeth",
-     "why": "Stomach acid mainly affects the palatal surfaces of the upper teeth. It dissolves tooth but not amalgam, so restorations stand proud. The cause is controlled first."
+     "text": "Y: acid from the diet, reduce the contact. Z: grinding, manage the occlusal load.",
+     "why": "Cupped cusps and smooth facial surfaces suggest dietary acid. Flat facets that match suggest attrition."
     }
    ],
    "parts": [
     {
-     "q": "What is the diagnosis, and which findings support it?",
-     "a": "Dental erosion from stomach acid. The clues are acid reflux, smooth loss on the palatal surfaces of the upper front teeth, and restorations that stand higher than the tooth."
+     "q": "Give Y practical advice about his lemon water.",
+     "a": "Drink it less often, with meals and not in small sips, and choose plain water between meals. Wait a while before brushing."
     },
     {
-     "q": "How do attrition and abrasion differ from erosion?",
-     "a": "Attrition is wear from tooth-to-tooth contact. Abrasion is wear from a foreign object moving over the tooth. Erosion is loss by acid that does not come from bacteria."
+     "q": "How does abrasion look?",
+     "a": "Often wedge-shaped, near the gum, with sharp edges."
     },
     {
-     "q": "What is your plan?",
-     "a": "Identify and control the cause first, with a medical referral for the reflux and preventive care. Restore the teeth after that, or together with prevention."
+     "q": "Z asks for veneers. What does your lecture say?",
+     "a": "Bruxism and excessive incisal wear increase the risk of complications. Manage the load first."
+    },
+    {
+     "q": "Which causes of lost tooth substance does your Esthetic lecture list?",
+     "a": "Traumatic fracture, erosion, attrition and abrasion."
     }
    ],
    "memory": {
-    "hook": "aTTrition is Tooth to Tooth. aBrasion is the Brush. Erosion is acid Eating the tooth.",
+    "hook": "Acid makes cups. Teeth make mirrors. Brushes make wedges.",
     "also": [
      [
-      "Palatal surfaces of upper front teeth, reflux",
-      "Erosion from stomach acid"
-     ],
-     [
-      "Restorations stand higher than the tooth",
+      "Cupped, smooth, glossy",
       "Erosion"
      ],
      [
-      "Flat wear where the teeth meet",
+      "Upper palatal surfaces",
+      "Think of stomach acid"
+     ],
+     [
+      "Flat matching facets",
       "Attrition"
      ],
      [
-      "Hard brushing",
+      "Wedge at the neck",
       "Abrasion"
-     ],
-     [
-      "First step in erosion",
-      "Control the acid, then restore"
      ]
     ]
    },
    "answer": 3,
    "related": [
-    42,
-    53
+    55,
+    47
    ],
    "sources": [],
    "general": {
@@ -4512,75 +6788,79 @@ window.EXAM = {
    }
   },
   {
-   "id": 55,
+   "id": 69,
    "lecture": "general",
    "level": "hard",
-   "topic": "Deep gingival margins",
-   "case": "A 36-year-old woman breaks the palatal cusp of an upper premolar. The tooth can be restored, but the fracture line ends below the gum, only 1 mm above the alveolar bone. The dentist wants to place the margin of the new crown on the fracture line.",
-   "ask": "What is the main problem, and what is the best solution?",
+   "topic": "Cavity shape and shrinkage stress",
+   "case": "A dentist fills three similar-sized cavities with the same composite, adhesive and technique. X is a box-shaped Class I in a molar. Y is a Class II with one proximal box. Z is an incisal corner (Class IV). Only one tooth becomes sensitive to cold, although all the margins look good.",
+   "ask": "Which tooth is it most likely to be, and why?",
    "options": [
     {
-     "text": "The margin invades the biological width: lengthen the crown or extrude the tooth",
-     "why": "The attachment needs about 2 mm above the bone. Surgical crown lengthening or orthodontic extrusion increases the distance between the margin and the bone."
+     "text": "X: it has the most bonded walls and only one free surface, so the stress is highest",
+     "why": "The configuration factor is the bonded area divided by the free area. In X it is about five to one, and shrinkage stress rises with this ratio."
     },
     {
-     "text": "There is no real problem: a distance of 1 mm is enough for a healthy attachment",
-     "why": "The biological width averages about 2 mm, so 1 mm is not enough."
+     "text": "Y: it has the largest number of free surfaces, so the composite shrinks the most",
+     "why": "Free surfaces let the composite flow and relieve stress. More free surface means less stress."
     },
     {
-     "text": "The margin is only hard to reach: place it there with a better matrix and wedge",
-     "why": "Access is a real difficulty, but the main problem is biological. A perfect margin this close to the bone still causes inflammation."
+     "text": "All the same: the shape does not matter if the composite and technique are identical",
+     "why": "The material and technique are the same, but the ratio of bonded to free surfaces is different."
     },
     {
-     "text": "The margin invades the biological width: place it there and improve her brushing",
-     "why": "The problem is right, but good brushing does not give the attachment the space it needs. The gum would stay inflamed."
+     "text": "Z: it has only one or two bonded walls, so the bond has to carry the whole stress",
+     "why": "A cavity with few bonded walls has a low ratio and low shrinkage stress."
     }
    ],
    "parts": [
     {
-     "q": "What is the biological width, and how wide is it?",
-     "a": "The epithelial and connective tissue attachment above the alveolar bone. It averages about 2 mm (2.04 mm)."
+     "q": "How do you calculate the ratio for X and Y?",
+     "a": "X: four walls and the floor are bonded, and one surface is free, so 5 to 1. Y: one wall is missing, so about 4 to 2, or 2 to 1."
     },
     {
-     "q": "What happens if the margin invades it?",
-     "a": "Chronic gingival inflammation and bleeding, and there may be recession, pockets and loss of alveolar bone."
+     "q": "What can shrinkage stress do, according to your lecture?",
+     "a": "It causes marginal leakage, cusp deflection and post-operative sensitivity, especially in deep cavities."
     },
     {
-     "q": "How far should the margin be from the bone, and how can you create the space?",
-     "a": "About 3 mm is commonly used, and at least 2.5 mm. Create it by surgical crown lengthening or by orthodontic extrusion."
+     "q": "Which of your cavities has a special risk of cusp deflection?",
+     "a": "An MOD cavity in an upper premolar."
+    },
+    {
+     "q": "Is the C-factor enough to predict every failure?",
+     "a": "No. It is a simple guide. The material, depth, bonding and technique also matter."
     }
    ],
    "memory": {
-    "hook": "Two millimeters to attach, three to be safe.",
+    "hook": "More walls to pull on, more pain. Free surfaces let composite relax.",
     "also": [
      [
-      "Average biological width",
-      "About 2 mm (2.04 mm)"
+      "Class I box",
+      "Highest ratio, about 5 to 1"
      ],
      [
-      "Safe distance from margin to bone",
-      "About 3 mm"
+      "Class IV corner",
+      "Low ratio"
      ],
      [
-      "Margin too close, gum always inflamed",
-      "Biological width invaded"
+      "Formula",
+      "Bonded divided by free surfaces"
      ],
      [
-      "How to gain space",
-      "Crown lengthening or orthodontic extrusion"
+      "High ratio",
+      "More shrinkage stress"
      ]
     ]
    },
    "answer": 0,
    "related": [
-    18,
-    11
+    15,
+    14
    ],
    "sources": [],
    "general": {
-    "mention": "Your lectures warn about deep margins that encroach on the biological width (Failure of Restorations, Part 1, page 11 of the PDF), but they do not define it or give its size.",
-    "reference": "Nugala and others, Biologic width and its importance in periodontal and restorative dentistry, Journal of Conservative Dentistry (2012)",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3284004"
+    "mention": "Your lectures explain that shrinkage stress causes sensitivity and cusp deflection, and they name cavity configuration as a cause of failure (Failure of Restorations, Part 2, pages 2 and 3 of the PDF), but they do not explain the configuration factor (C-factor).",
+    "reference": "Antonucci and others, Polymerization Stress Development in Dental Composites: Effect of Cavity Design Factor, Materials (2009)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4583149"
    }
   }
  ]

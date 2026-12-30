@@ -5,151 +5,408 @@
   "printedPageOffset": 0,
   "questions": [
     {
-      "id": 26,
-      "topic": "Repair or replace",
+      "id": 21,
+      "topic": "Repair or replace: patient factors",
       "level": "medium",
-      "case": "A 39-year-old man attends every six months and has a low caries risk. One of his posterior amalgams has a 0.25 mm marginal defect. There is no caries and no pain. He read online that old amalgams must always be changed.",
-      "ask": "What is the most appropriate management?",
+      "case": "Two patients have large amalgams that lost the same small piece, without caries. Y is 76, has a complex medical history and advanced restorative work, and comes every six months. Z is 30 and healthy, but he comes once every four or five years and has poor hygiene. A colleague says: \"Give the old patient a new, strong filling, and just repair the young one.\"",
+      "ask": "What do you answer?",
       "options": [
-        { "text": "Monitor the restoration at his regular visits", "why": "A very minor flaw in a low caries risk patient needs only scheduled assessment. This is the lecture's own example." },
-        { "text": "Replace the amalgam with a composite restoration", "why": "Replacement is the last option. It removes more tooth structure and costs at least as much as the first restoration." },
-        { "text": "Cut out the margin and repair it with new amalgam", "why": "Repair is for a defective or fractured part. This defect is too small to need cutting." },
-        { "text": "Replace the amalgam with a new amalgam restoration", "why": "The restoration is still working. Replacing it would only make the cavity larger." }
+        {
+          "text": "Do the opposite: repair Y's, and replace Z's",
+          "why": "A regular attender, a complex medical history and advanced work in an elderly patient favor repair. An irregular attender favors replacement."
+        },
+        {
+          "text": "Do as he says: replace Y's, and repair Z's",
+          "why": "This reverses the patient criteria. Repair needs regular visits and good hygiene."
+        },
+        {
+          "text": "Repair both, because the defects are the same",
+          "why": "The defect is the same, but the decision also depends on the patient."
+        },
+        {
+          "text": "Replace both, because amalgam cannot be repaired",
+          "why": "Old amalgam can be repaired with new amalgam, using the old one as a wall."
+        }
       ],
       "parts": [
-        { "q": "How would you manage this restoration, and why?", "a": "Monitoring. The flaw is very minor, there is no caries, his risk is low, and he attends regularly." },
-        { "q": "List the five treatment options for a failed restoration, from least to most invasive.", "a": "Monitoring, refurbishment, sealing, repair, replacement." },
-        { "q": "What do you tell him about changing old amalgams?", "a": "Replacement weakens the tooth, may irritate the pulp and gum, and costs at least as much as the first restoration. It is done only when there is a reason." }
+        {
+          "q": "Who are the best candidates for repair?",
+          "a": "Patients with good oral hygiene, a low to moderate caries risk and regular attendance."
+        },
+        {
+          "q": "Which four groups of factors guide the decision?",
+          "a": "Patient, restorative material, tooth, and the defect: size, site and, most importantly, etiology."
+        },
+        {
+          "q": "What are the advantages of repair for Y?",
+          "a": "It conserves tooth structure, increases longevity at low cost, saves time and effort, and is simple."
+        },
+        {
+          "q": "Which three groups of factors decide how long any restoration lasts?",
+          "a": "Factors related to the patient, to the operator, and to the restorative material."
+        },
+        {
+          "q": "What are the consequences of replacing a large filling?",
+          "a": "Irritation of the pulp and gingiva, further weakening of the tooth, more display, and more time and cost."
+        }
       ],
       "memory": {
-        "hook": "\"My Restoration Should Really Remain\": Monitor, Refurbish, Seal, Repair, Replace.",
+        "hook": "Repair needs a patient who comes back.",
         "also": [
-          ["Tiny defect, low risk, regular visits", "Monitor"],
-          ["Rough edge or lost shine", "Refurbish"],
-          ["Small gap without caries", "Seal with resin"],
-          ["One defective part, the rest is sound", "Repair"],
-          ["Last resort", "Replace"]
+          [
+            "Regular, complex medical history",
+            "Repair or refurbish"
+          ],
+          [
+            "Elderly with advanced work",
+            "Repair or refurbish"
+          ],
+          [
+            "Irregular attender",
+            "Replace"
+          ],
+          [
+            "Same defect, different patient",
+            "Different plan"
+          ]
         ]
       },
-      "sources": [ { "page": 3, "lines": [[18, 20]] } ],
-      "related": [27, 12]
+      "sources": [
+        {
+          "page": 6,
+          "figure": "Figure 7",
+          "crop": [
+            48,
+            44,
+            440,
+            175
+          ],
+          "mark": [
+            80,
+            86,
+            354,
+            173
+          ],
+          "lecture": "repair-2"
+        },
+        {
+          "page": 4,
+          "lines": [
+            [
+              2,
+              5
+            ],
+            [
+              11,
+              13
+            ]
+          ]
+        },
+        {
+          "page": 3,
+          "lines": [
+            [
+              12,
+              16
+            ]
+          ],
+          "lecture": "failure-1"
+        }
+      ],
+      "related": [
+        22,
+        1
+      ]
     },
     {
-      "id": 27,
-      "topic": "Repair or replace",
+      "id": 22,
+      "topic": "Contour, contact and margin defects",
       "level": "hard",
-      "case": "A 32-year-old woman has good oral hygiene, a low caries risk and regular visits. Her four-year-old occlusal composite has localized secondary caries at one margin. It is shallow and easy to reach. The rest of the restoration is sound, and the tooth has no symptoms.",
-      "ask": "What is the best management?",
+      "case": "Four restorations have the wrong shape or margin, without caries. W is an over-contoured amalgam. X is an under-contoured amalgam. Y is an under-contoured composite. Z is a composite with a large submargin.",
+      "ask": "Which treatments are right for W, X, Y and Z, in this order?",
       "options": [
-        { "text": "Remove the caries completely, and repair that part only", "why": "Localized occlusal secondary caries has easy access, so it is repaired after complete caries removal. The patient also fits the criteria for repair." },
-        { "text": "Replace the whole restoration, because the caries came back", "why": "Recurrent caries is on the list for replacement, but accessible caries without deep undermining is an indication for repair." },
-        { "text": "Seal the margin with a resin sealant, and monitor the tooth", "why": "Sealing is only for small non-carious gaps. Here there is caries." },
-        { "text": "Refurbish the margin by finishing and polishing it well", "why": "Polishing improves a surface defect. It does not remove caries." }
+        {
+          "text": "Reduce and polish; replace; add composite; replace",
+          "why": "Too much is reduced. Too little is replaced, except in composite, which accepts addition. A large submargin is replaced."
+        },
+        {
+          "text": "Reduce and polish; add amalgam; add composite; replace",
+          "why": "Composite is the only exception that can accept addition. An under-contoured amalgam is replaced."
+        },
+        {
+          "text": "Replace; replace; add composite; smooth and polish",
+          "why": "An over-contoured restoration only needs reduction. Smoothing is for a small submargin."
+        },
+        {
+          "text": "Reduce and polish; replace; replace; add composite",
+          "why": "Y can accept addition, so it is not replaced. A large submargin is replaced."
+        }
       ],
       "parts": [
-        { "q": "Repair or replace? Justify your decision from the tooth.", "a": "Repair. The caries is localized, occlusal and easy to access, it does not undermine deeply, the rest of the restoration is sound, and there are no symptoms." },
-        { "q": "Justify it from the patient.", "a": "She has good oral hygiene, a low caries risk and attends regularly. These are the patients recommended for repair." },
-        { "q": "What are the advantages of repair over replacement?", "a": "It conserves tooth structure, increases the life of the restoration at low cost, saves time, money and effort, and the technique is simple." }
+        {
+          "q": "What do you do with a small and a moderate submargin?",
+          "a": "Small: smooth and polish. Moderate: repair."
+        },
+        {
+          "q": "What do you do with overhangs?",
+          "a": "Minimal: smooth and polish. Gross gingival overhang: replace."
+        },
+        {
+          "q": "Y is five years old. How do you prepare it for the addition?",
+          "a": "Roughen, rinse and dry; etch for 15 to 30 seconds, wash and dry; silane; bonding agent and cure; then composite in increments."
+        },
+        {
+          "q": "Which wrong shape cannot wait at all?",
+          "a": "An open contact. It is an immediate cause of failure, with food accumulation and periodontal pain."
+        }
       ],
       "memory": {
-        "hook": "Easy to reach, shallow, and the rest is sound: patch it, do not scrap it.",
+        "hook": "Too much: cut it down. Too little: replace it, unless it is composite.",
         "also": [
-          ["Localized, accessible caries", "Remove the caries and repair"],
-          ["Deep undermining or no access", "Replace"],
-          ["Gap without caries", "Seal"],
-          ["Symptoms or lost retention", "Replace"]
+          [
+            "Over-contoured",
+            "Reduce, finish, polish"
+          ],
+          [
+            "Under-contoured amalgam",
+            "Replace"
+          ],
+          [
+            "Under-contoured composite",
+            "Add"
+          ],
+          [
+            "Submargin: small, moderate, large",
+            "Polish, repair, replace"
+          ]
         ]
       },
-      "sources": [ { "page": 5, "lines": [[8, 8]] }, { "page": 4, "lines": [[6, 13]] } ],
-      "related": [28, 26]
+      "sources": [
+        {
+          "page": 5,
+          "lines": [
+            [
+              20,
+              26
+            ]
+          ]
+        },
+        {
+          "page": 6,
+          "lines": [
+            [
+              4,
+              7
+            ]
+          ]
+        },
+        {
+          "page": 3,
+          "lines": [
+            [
+              2,
+              13
+            ]
+          ],
+          "lecture": "repair-2",
+          "columnTop": 72,
+          "column": "right"
+        }
+      ],
+      "related": [
+        25,
+        57
+      ]
     },
     {
-      "id": 28,
-      "topic": "Repair or replace",
-      "level": "hard",
-      "case": "A 45-year-old man has secondary caries in two teeth. In an upper lateral incisor there is a small lesion at the proximal margin of a composite, and you can reach it from the palatal side. In a lower molar there is cervical caries under the proximal part of a restoration, and you cannot reach it without removing the restoration.",
-      "ask": "What is the best plan?",
-      "options": [
-        { "text": "Repair the incisor from the palatal side, and replace the molar restoration", "why": "Access decides. Anterior teeth can be reached from the buccal or palatal side, but cervical caries in posterior teeth has difficult proximal access." },
-        { "text": "Replace both restorations, because both of them have secondary caries", "why": "The incisor lesion is small and accessible. Replacement is needed there only if the caries is extensive." },
-        { "text": "Repair both restorations, because repair always conserves the most tooth structure", "why": "The molar caries cannot be reached or fully removed through a repair, so disease would be left behind." },
-        { "text": "Replace the incisor restoration, and repair the molar restoration", "why": "This is reversed. The incisor has easy access, and the molar does not." }
-      ],
-      "parts": [
-        { "q": "What will you do for the incisor, and when would you change your mind?", "a": "Repair it through the palatal access after removing the caries. Replace it if the caries is extensive." },
-        { "q": "What will you do for the molar, and why?", "a": "Replace the restoration. Cervical caries in molars and premolars has difficult access to the proximal area." },
-        { "q": "How would you manage localized occlusal secondary caries?", "a": "Repair after complete caries removal, because access is easy." }
-      ],
-      "memory": {
-        "hook": "Can you reach it? Repair. Cannot reach it? Replace.",
-        "also": [
-          ["Cervical proximal caries, molar or premolar", "Replace"],
-          ["Proximal caries, anterior tooth, small", "Repair from the buccal or palatal side"],
-          ["Proximal caries, anterior tooth, extensive", "Replace"],
-          ["Localized occlusal caries", "Repair"],
-          ["Most common reason for replacement", "Secondary caries"]
-        ]
-      },
-      "sources": [ { "page": 5, "lines": [[4, 8]] } ],
-      "related": [27, 29]
-    },
-    {
-      "id": 29,
-      "topic": "Contact and contour defects",
+      "id": 23,
+      "topic": "Fracture of the tooth beside a restoration",
       "level": "medium",
-      "case": "One week after a Class II composite, a 26-year-old woman complains that food collects beside the tooth and the gum hurts. You find that the contact with the neighboring tooth is open. The margins and the occlusion are good.",
-      "ask": "What should you do?",
+      "case": "In three patients the tooth has broken beside a sound amalgam. In X, a small enamel edge has chipped. In Y, a medium part of the wall is missing. In Z, a whole cusp has gone, beside a filling that is wider than two thirds of the intercuspal distance.",
+      "ask": "What is the right treatment for X, Y and Z?",
       "options": [
-        { "text": "Repair it now: cut a cavity in the composite, use a matrix and wedge, and rebuild", "why": "An open contact is an immediate cause of failure. It is repaired immediately, with mechanical retention, a matrix and a wedge." },
-        { "text": "Polish the proximal surface, and teach her how to clean the area with floss", "why": "Finishing and polishing is for over-contoured restorations. It does not close an open contact." },
-        { "text": "Monitor it for six months, because both the margins and the occlusion are clinically good", "why": "She already has food impaction and pain. Monitoring is only for very minor flaws." },
-        { "text": "Add composite to the proximal surface by hand, without a matrix or wedge", "why": "The repair needs mechanical retention, with matricing and wedging. This plan has none of them." }
+        {
+          "text": "X: polish or reseal. Y: bonded composite with mechanical retention. Z: complex bonded or indirect restoration.",
+          "why": "The size of the fracture decides: small, medium, or a whole cusp."
+        },
+        {
+          "text": "X: polish or reseal. Y: polish or reseal. Z: complex bonded or indirect restoration.",
+          "why": "X and Z are right, but Y has lost a medium part of the wall. It must be rebuilt."
+        },
+        {
+          "text": "X: polish or reseal. Y: bonded composite with mechanical retention. Z: the same treatment as Y.",
+          "why": "X and Y are right, but a lost cusp needs a complex bonded or indirect restoration."
+        },
+        {
+          "text": "X: replace the sound amalgam. Y: bonded composite with mechanical retention. Z: complex bonded or indirect restoration.",
+          "why": "Y and Z are right, but a small enamel chip does not justify the replacement of a sound restoration."
+        }
       ],
       "parts": [
-        { "q": "What is the problem, and which signs show it?", "a": "A defective open contact. The patient complains of food accumulation and periodontal pain." },
-        { "q": "When and how do you treat it?", "a": "Immediately. Make a cavity within the restoration with mechanical retention, place a matrix and wedge, and restore with the same type of material." },
-        { "q": "What would you do for an over-contoured or an under-contoured restoration?", "a": "Over-contoured: reduce, finish and polish. Under-contoured: replace, except composite, which can accept additions." }
+        {
+          "q": "Why did Z lose a cusp?",
+          "a": "The cavity was wider than two thirds of the intercuspal distance without cusp capping. Amalgam cannot support weak tooth structure."
+        },
+        {
+          "q": "How is such a fracture prevented?",
+          "a": "Remove undermined enamel and weak cusps during preparation, round the line angles, and reinforce weak cusps with inlays or onlays."
+        },
+        {
+          "q": "What does the decision tree say about a fracture of the adjacent tooth?",
+          "a": "If it is small, repair. If it is not small, replace."
+        },
+        {
+          "q": "If Z receives a ceramic onlay, what is the minimum thickness over the cusps?",
+          "a": "2 mm, with rounded line angles."
+        }
       ],
       "memory": {
-        "hook": "Open door, food walks in. Close it now.",
+        "hook": "Chip: polish. Wall: bond. Cusp: cover.",
         "also": [
-          ["Food packing and periodontal pain", "Open contact, repair immediately"],
-          ["Over-contoured", "Reduce and polish"],
-          ["Under-contoured", "Replace (composite can be added to)"],
-          ["Submargin: small, moderate, large", "Polish, repair, replace"]
+          [
+            "Small enamel chip",
+            "Polish or reseal with composite"
+          ],
+          [
+            "Medium fracture",
+            "Bonded composite plus mechanical retention"
+          ],
+          [
+            "Whole cusp",
+            "Complex bonded or indirect"
+          ],
+          [
+            "Wider than 2/3 between the cusps",
+            "Risk of cusp fracture"
+          ]
         ]
       },
-      "sources": [ { "page": 5, "lines": [[20, 26]] } ],
-      "related": [18, 32]
+      "sources": [
+        {
+          "page": 5,
+          "lines": [
+            [
+              16,
+              19
+            ]
+          ]
+        },
+        {
+          "page": 9,
+          "lines": [
+            [
+              7,
+              15
+            ],
+            [
+              18,
+              22
+            ]
+          ],
+          "lecture": "failure-1"
+        }
+      ],
+      "related": [
+        67,
+        48
+      ]
     },
     {
-      "id": 30,
-      "topic": "Esthetic complaints with old restorations",
-      "level": "hard",
-      "case": "A 35-year-old teacher dislikes the grey-blue shadow on the buccal side of her upper premolar. The tooth has an old amalgam. The buccal enamel is thin and undermined. The amalgam surface is smooth, the margins are good, and there is no caries.",
-      "ask": "What is the diagnosis, and what is the best management?",
+      "id": 24,
+      "topic": "Pits, wear and surface defects",
+      "level": "medium",
+      "case": "Three old restorations have surface defects, without caries. X is an amalgam with a few small pits. Y is a composite with pits. Z is a large composite with good margins, but its surface has worn down.",
+      "ask": "Which treatments are right?",
       "options": [
-        { "text": "Amalgam blues: replace the restoration", "why": "The dark amalgam shows through thin, undermined enamel. In an esthetic area such as a premolar, replacement improves the look and prevents fracture of the undermined enamel." },
-        { "text": "Amalgam blues: leave it, as it is harmless", "why": "The diagnosis is right, but this is an esthetic area, and the undermined enamel may fracture." },
-        { "text": "Tarnish: repolish the amalgam surface", "why": "Tarnish is on the amalgam surface. Here the surface is smooth, and the shadow is seen through the enamel." },
-        { "text": "Amalgam tattoo: no treatment is needed", "why": "A tattoo is a dark spot in the oral mucosa, not in a tooth." }
+        {
+          "text": "X: polish. Y: enlarge the pits, then add composite. Z: veneer the surface with composite.",
+          "why": "Small pits in metal are polished. Pits in composite are enlarged first and then repaired. Worn composite receives a new composite surface."
+        },
+        {
+          "text": "X: polish. Y: polish. Z: veneer the surface with composite.",
+          "why": "X and Z are right, but a pitted composite is repaired with new composite after the pit is enlarged."
+        },
+        {
+          "text": "X: enlarge the pits, then add amalgam. Y: enlarge the pits, then add composite. Z: polish.",
+          "why": "Y is right. Small pits in metal are only polished, and polishing cannot give Z its height back."
+        },
+        {
+          "text": "X: polish. Y: enlarge the pits, then add composite. Z: polish.",
+          "why": "X and Y are right, but Z has lost material, and polishing would remove even more."
+        }
       ],
       "parts": [
-        { "q": "What is the diagnosis, and why does the tooth look blue?", "a": "Amalgam blues. The dark amalgam discoloration underneath is seen through thin or undermined enamel." },
-        { "q": "Why is replacement justified, although there is no caries?", "a": "The tooth is in an esthetic area and she is unhappy with it. Replacement also prevents fracture of the undermined enamel." },
-        { "q": "How would tarnish and amalgam tattoo look different?", "a": "Tarnish is a dull, dark grey surface of the amalgam itself, treated by repolishing. An amalgam tattoo is a dark grey or blue macule in the oral mucosa beside a restored tooth." }
+        {
+          "q": "How do you bond the new layer to Z?",
+          "a": "Roughen, best with air abrasion, rinse and dry; etch for 15 to 30 seconds; silane; bonding agent and cure; then composite in increments."
+        },
+        {
+          "q": "X's surface is also dull and dark. What is that, and is it dangerous?",
+          "a": "Tarnish. It is not destructive and is treated by repolishing."
+        },
+        {
+          "q": "What do you check in Z before you add a new surface?",
+          "a": "The occlusion and habits, because excessive forces would wear or break the new layer too."
+        },
+        {
+          "q": "What is refurbishment?",
+          "a": "Improving an existing restoration with a minor surface defect by polishing and recontouring."
+        }
       ],
       "memory": {
-        "hook": "Blue shining through the enamel, in the smile: replace it.",
+        "hook": "Metal pit: polish. Composite pit: open and fill. Worn face: new face.",
         "also": [
-          ["Shadow through thin enamel, old amalgam", "Amalgam blues"],
-          ["Two reasons to replace", "Esthetics, and risk of enamel fracture"],
-          ["Dark spot in the mucosa", "Amalgam tattoo"],
-          ["Deep discoloration of a composite", "Replacement gives better esthetics"]
+          [
+            "Small pits in metal",
+            "Finish and polish"
+          ],
+          [
+            "Pits in composite",
+            "Enlarge, then repair"
+          ],
+          [
+            "Worn composite",
+            "Veneer the surface"
+          ],
+          [
+            "Large voids or ditching",
+            "Replace"
+          ]
         ]
       },
-      "sources": [ { "page": 6, "lines": [[14, 15]] }, { "lecture": "failure-1", "page": 12, "lines": [[5, 6]] } ],
-      "related": [17, 26]
+      "sources": [
+        {
+          "page": 6,
+          "lines": [
+            [
+              21,
+              23
+            ]
+          ]
+        },
+        {
+          "page": 7,
+          "lines": [
+            [
+              1,
+              2
+            ]
+          ]
+        },
+        {
+          "page": 3,
+          "lines": [
+            [
+              21,
+              23
+            ]
+          ]
+        }
+      ],
+      "related": [
+        9,
+        25
+      ]
     }
   ]
 }

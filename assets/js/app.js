@@ -9,7 +9,8 @@
   "use strict";
 
   var EXAM = window.EXAM;
-  var STORE_KEY = "operative-dentistry-review-v2";
+  var STORE_KEY = "operative-dentistry-review-v3";   // new name when the case numbers change meaning
+  var HOME_NOTE_CASE = 46;       // the memory note shown on the home page
   var LETTERS = ["A", "B", "C", "D"];
   var LEVEL_LABEL = { medium: "Medium", hard: "Hard" };
 
@@ -36,7 +37,7 @@
     seed: 1,
     largeText: false,
     dark: false,
-    set: { type: "all" },       // { type: "all" | "lecture" | "missed", lecture, ids }
+    set: { type: "all" },       // { type: "all" | "lecture" | "combined" | "missed", lecture, ids }
     answers: {}                 // id: { choice: 0-3 or null, ok: true, false or null }
   };
   var state = load();
@@ -73,6 +74,8 @@
     var questions = EXAM.questions;
     if (state.set.type === "lecture") {
       questions = questions.filter(function (q) { return q.lecture === state.set.lecture; });
+    } else if (state.set.type === "combined") {
+      questions = questions.filter(isCombined);
     } else if (state.set.type === "missed") {
       questions = questions.filter(function (q) { return state.set.ids.indexOf(q.id) !== -1; });
     }
@@ -85,6 +88,15 @@
     var ids = questions.map(function (q) { return q.id; });
     return state.mix ? shuffled(ids, state.seed) : ids;
   }
+
+  /** How many different lectures a case needs. General cases have no lecture sources. */
+  function lecturesUsed(q) {
+    var titles = {};
+    q.sources.forEach(function (s) { titles[s.lecture] = true; });
+    return Object.keys(titles).length;
+  }
+
+  function isCombined(q) { return lecturesUsed(q) > 1; }
 
   function isDone(id) { return Boolean(state.answers[id]); }
 
@@ -135,15 +147,20 @@
       status = "You have answered " + done + " of " + all.length + ". You will continue where you stopped.";
     }
 
-    var rows = EXAM.lectures.map(function (l) {
-      var ids = all.filter(function (id) { return byId[id].lecture === l.id; });
+    function row(title, ids, action) {
       var d = ids.filter(isDone).length;
-      return '<li><button type="button" class="lecture" data-action="start-lecture" data-lecture="' + l.id + '">' +
-        '<span class="lecture-title">' + esc(l.title) + "</span>" +
+      return '<li><button type="button" class="lecture" ' + action + ">" +
+        '<span class="lecture-title">' + esc(title) + "</span>" +
         '<span class="lecture-count">' + (d ? d + " of " + ids.length + " done" : plural(ids.length, "case")) + "</span>" +
         '<span class="meter" aria-hidden="true"><i style="width:' + (100 * d / ids.length) + '%"></i></span>' +
         "</button></li>";
-    }).join("");
+    }
+    var rows = row("Cases that combine several lectures", EXAM.questions.filter(isCombined).map(function (q) { return q.id; }),
+      'data-action="start-combined"') +
+      EXAM.lectures.map(function (l) {
+        return row(l.title, all.filter(function (id) { return byId[id].lecture === l.id; }),
+          'data-action="start-lecture" data-lecture="' + l.id + '"');
+      }).join("");
 
     return '<section class="hero"><div class="hero-inner">' +
       "<h1>Operative Dentistry Exam Review</h1>" +
@@ -157,8 +174,8 @@
       "</div></section>" +
 
       '<div class="page">' +
-      '<section><h2>Or study one lecture</h2><ul class="lectures">' + rows + "</ul></section>" +
-      '<section class="notes-invite"><p class="hook">' + esc(byId[40].memory.hook) + "</p>" +
+      '<section><h2>Or choose a part</h2><ul class="lectures">' + rows + "</ul></section>" +
+      '<section class="notes-invite"><p class="hook">' + esc(byId[HOME_NOTE_CASE].memory.hook) + "</p>" +
       "<p>Every case comes with a memory note like this one. Read them all on one page the night before the exam.</p>" +
       '<a class="btn btn-ink" href="#notes">Read the memory notes</a></section>' +
       "</div>";
@@ -184,6 +201,7 @@
     var answer = state.answers[q.id];
     var oral = state.mode === "oral";
     var setName = state.set.type === "lecture" ? lectureById[state.set.lecture].title
+      : state.set.type === "combined" ? "Cases that combine several lectures"
       : state.set.type === "missed" ? "Cases you missed" : "All cases";
 
     return '<div class="band"><div class="band-inner">' +
@@ -194,7 +212,8 @@
       "</div></div>" +
 
       '<article class="sheet">' +
-      '<div class="sheet-head"><span class="number">Case ' + q.id + '</span><span class="level level-' + q.level + '">' + LEVEL_LABEL[q.level] + "</span></div>" +
+      '<div class="sheet-head"><span class="number">Case ' + q.id + '</span><span class="level level-' + q.level + '">' + LEVEL_LABEL[q.level] +
+      (isCombined(q) ? ", uses " + lecturesUsed(q) + " lectures" : "") + "</span></div>" +
       topicLine(q) +
       '<div class="switch" role="group" aria-label="How to answer">' +
       switchButton("choices", "Choose from 4 answers") + switchButton("oral", "In your own words") + "</div>" +
@@ -461,6 +480,7 @@
   var actions = {
     "start-all": function (el) { state.mode = el.dataset.mode; start({ type: "all" }); },
     "start-lecture": function (el) { start({ type: "lecture", lecture: el.dataset.lecture }); },
+    "start-combined": function () { start({ type: "combined" }); },
     "continue": function () { start(state.set); },
     "all-results": function () { state.set = { type: "all" }; save(); go("results"); },
     "practice-missed": function () {

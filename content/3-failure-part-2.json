@@ -5,207 +5,746 @@
   "printedPageOffset": -1,
   "questions": [
     {
-      "id": 19,
-      "topic": "Failure of direct composite",
+      "id": 14,
+      "topic": "Bulk fracture of composite",
       "level": "hard",
-      "case": "A 31-year-old man returns with a Class II composite in his hand. It fell out in one piece five days after placement. The cavity is clean, with no caries and no tooth fracture. The notes say: no rubber dam, heavy saliva, and adhesive cured for less than the recommended time.",
-      "ask": "What is the cause, and what is the right treatment?",
+      "case": "Two large posterior composites break in bulk. In Y, the inside is soft and full of small voids. The bite is even, and the patient does not grind. In Z, the composite is dense and hard, and articulating paper shows a heavy premature contact on it.",
+      "ask": "What is the main cause in each tooth, and what do you correct?",
       "options": [
-        { "text": "Faulty bonding: replace it fully, with better isolation and retention", "why": "Moisture and poor adhesive curing cause early dislodgement. The treatment is total replacement, with improved retention and checked occlusion." },
-        { "text": "Slow breakdown of the adhesive: replace it fully, with better retention", "why": "Hydrolytic breakdown of the adhesive is gradual. It cannot explain a loss after five days." },
-        { "text": "Secondary caries under the filling: remove the caries and repair it", "why": "The cavity is clean. Secondary caries is a main reason for failure over time, not within days." },
-        { "text": "Low filler content in the composite: repair it with a stronger composite", "why": "Low filler content causes bulk fracture. This restoration came out in one piece." }
+        {
+          "text": "Y: weak material, correct the placement and curing. Z: excessive stress, correct the contact.",
+          "why": "Voids and inadequate curing lower the flexure strength. A premature contact causes excessive flexure stress."
+        },
+        {
+          "text": "Y: excessive stress, correct the contact. Z: weak material, correct the placement and curing.",
+          "why": "This is reversed. Y has an even bite, and Z's composite is dense and hard."
+        },
+        {
+          "text": "Y: weak material, correct the placement and curing. Z: weak material, use amalgam next time.",
+          "why": "Y is right. Z's material is sound, so any restoration would suffer under the same contact."
+        },
+        {
+          "text": "Y: wear with age, correct nothing. Z: excessive stress, correct the contact.",
+          "why": "Z is right. Soft composite with voids points to a problem during placement, not to age."
+        }
       ],
       "parts": [
-        { "q": "What type of failure is this, and why did it happen so early?", "a": "Dislodgement, a mechanical failure. Moisture contamination and improper curing of the adhesive are procedural errors, and these cause loss within a short time." },
-        { "q": "How will you treat it?", "a": "Total replacement: reassess the cavity, improve retention, isolate with a rubber dam, apply and cure the adhesive correctly, and readjust the occlusion." },
-        { "q": "If the composite had failed after eight years, what would you expect instead?", "a": "Secondary caries or restoration fracture. These are the main reasons for failure of direct composite over time." }
+        {
+          "q": "Which factors lower the flexure strength of composite?",
+          "a": "Inadequate conversion from improper curing, moisture contamination, internal voids and low filler content."
+        },
+        {
+          "q": "Which factors increase the stress?",
+          "a": "Inadequate retention, premature contact, structural or surface discontinuities, and excessive functional forces."
+        },
+        {
+          "q": "How do you treat a bulk fracture?",
+          "a": "Find and correct the cause first. Repair a small fracture, and replace the restoration if the fracture is extensive."
+        },
+        {
+          "q": "What can strengthen a composite in a high-stress area?",
+          "a": "Fiber reinforcement."
+        },
+        {
+          "q": "In another tooth, only a small piece chips off a beveled occlusal margin. What are the causes, and what do you do?",
+          "a": "A bevel in a stress area, thin flashes, inadequate finishing or curing, contamination, or a one-step self-etch system. Repair it whenever possible."
+        }
       ],
       "memory": {
-        "hook": "Falls out early, blame the bond. Fails late, blame caries or fracture.",
+        "hook": "Look inside the piece, then look at the bite: weak material or strong force.",
         "also": [
-          ["Lost within days, clean cavity", "Moisture or adhesive error, replace"],
-          ["Fails after years", "Secondary caries or fracture"],
-          ["Broken in pieces, voids, poor curing", "Bulk fracture"],
-          ["Small chip at a beveled edge", "Marginal chipping, repair if possible"]
+          [
+            "Soft, full of voids",
+            "Low flexure strength"
+          ],
+          [
+            "Dense, but a high contact",
+            "Excessive stress"
+          ],
+          [
+            "Small fracture",
+            "Repair"
+          ],
+          [
+            "High-stress area",
+            "Fiber reinforcement"
+          ]
         ]
       },
-      "sources": [ { "page": 3, "lines": [[4, 11]] }, { "page": 2, "lines": [[10, 11]] } ],
-      "related": [20, 32]
+      "sources": [
+        {
+          "page": 2,
+          "lines": [
+            [
+              19,
+              25
+            ]
+          ]
+        },
+        {
+          "page": 2,
+          "lines": [
+            [
+              30,
+              30
+            ]
+          ]
+        },
+        {
+          "page": 3,
+          "lines": [
+            [
+              1,
+              3
+            ]
+          ]
+        },
+        {
+          "page": 5,
+          "lines": [
+            [
+              13,
+              15
+            ]
+          ],
+          "lecture": "repair-1"
+        }
+      ],
+      "related": [
+        57,
+        12
+      ]
+    },
+    {
+      "id": 15,
+      "topic": "Sensitivity after composite",
+      "level": "hard",
+      "case": "A dentist places two occlusal composites in one patient on the same day, with the same etch-and-rinse adhesive and the same careful technique. The tooth with the shallow cavity is comfortable. The tooth with the very deep cavity is sensitive to cold. The bite is correct in both. He decides to change to a self-etch adhesive.",
+      "ask": "What does the comparison show?",
+      "options": [
+        {
+          "text": "The depth is the difference: thin remaining dentin and more shrinkage stress",
+          "why": "The adhesive and technique were the same. Deep cavities have more shrinkage stress and a thinner dentin bridge, with more permeable tubules."
+        },
+        {
+          "text": "The adhesive is the difference: etch-and-rinse causes more sensitivity",
+          "why": "Both teeth had the same adhesive, and the strategy does not influence sensitivity when it is applied accurately."
+        },
+        {
+          "text": "The patient is the difference: some patients are sensitive to every composite",
+          "why": "It is the same patient, and the other tooth is comfortable."
+        },
+        {
+          "text": "The bite is the difference: deep fillings always end in premature contacts",
+          "why": "The bite is correct in both teeth."
+        }
+      ],
+      "parts": [
+        {
+          "q": "What happens to dentin when you cut deeper?",
+          "a": "The number of tubules and the permeability increase near the pulp. Removing only 1 micrometer of dentin exposes 30,000 to 70,000 tubules."
+        },
+        {
+          "q": "Which step of the procedure can also irritate a deep tooth?",
+          "a": "Light curing. The device generates heat, which matters especially in deep cavities."
+        },
+        {
+          "q": "If the pain continues, how do you treat it?",
+          "a": "Find the cause accurately, remove any interferences, then replace the filling with proper bonding to enamel and dentin."
+        },
+        {
+          "q": "Name two other causes that you must exclude.",
+          "a": "Marginal leakage from improper bonding, and cusp deflection."
+        }
+      ],
+      "memory": {
+        "hook": "Do not blame the bottle. Measure the depth.",
+        "also": [
+          [
+            "Deep cavity, sensitive",
+            "Thin dentin, more stress"
+          ],
+          [
+            "Etch-and-rinse or self-etch",
+            "No difference if accurate"
+          ],
+          [
+            "Heat in a deep cavity",
+            "The curing light"
+          ],
+          [
+            "First step of treatment",
+            "Find the cause"
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "page": 3,
+          "lines": [
+            [
+              24,
+              28
+            ]
+          ]
+        },
+        {
+          "page": 4,
+          "lines": [
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              8,
+              10
+            ]
+          ]
+        },
+        {
+          "page": 5,
+          "lines": [
+            [
+              5,
+              8
+            ]
+          ],
+          "lecture": "conservative"
+        }
+      ],
+      "related": [
+        8,
+        16
+      ]
+    },
+    {
+      "id": 16,
+      "topic": "Pulp reaction under deep composite",
+      "level": "hard",
+      "case": "A 47-year-old woman had very deep caries in an upper molar, with a healthy pulp. The dentist kept the affected dentin on the floor, because it did not hold the caries dye, and placed composite directly on it. The field was dry, the margins are sealed, and the bite is correct. Two weeks later the tooth shows signs of pulp inflammation.",
+      "ask": "Which explanation and treatment fit best?",
+      "options": [
+        {
+          "text": "Free monomers irritated the pulp: remove the composite and replace it",
+          "why": "Residual Bis-GMA and HEMA can cause a cytotoxic pulp reaction, especially in very deep cavities. The treatment is removal and replacement."
+        },
+        {
+          "text": "Infected dentin was left behind: open the tooth and remove the whole floor",
+          "why": "Dentin that does not hold the dye is affected, not infected. Keeping it was right."
+        },
+        {
+          "text": "The adhesive type was wrong: repeat the filling with a different strategy",
+          "why": "Etch-and-rinse or self-etch does not influence sensitivity if it is applied accurately."
+        },
+        {
+          "text": "Leakage has reached the pulp: seal the margins again and review after a month",
+          "why": "The margins are already sealed. In a very deep cavity, think of the material on the floor."
+        }
+      ],
+      "parts": [
+        {
+          "q": "How do free monomers harm the pulp?",
+          "a": "They induce inflammation. Together with cytokines and cellular mediators, they can cause cytotoxicity."
+        },
+        {
+          "q": "What other source of irritating substances exists over time?",
+          "a": "Leachable substances from mechanical or chemical degradation of the composite."
+        },
+        {
+          "q": "Why is depth so important?",
+          "a": "The remaining dentin is thin, and the number and permeability of the tubules increase."
+        },
+        {
+          "q": "Would you cap the pulp now?",
+          "a": "Pulp capping requires a pulp without any sign of pulpitis or degeneration. This tooth now has signs of inflammation."
+        }
+      ],
+      "memory": {
+        "hook": "Very deep composite, angry pulp: think of free monomers.",
+        "also": [
+          [
+            "Pulp symptoms after a very deep composite",
+            "Cytotoxic reaction"
+          ],
+          [
+            "The two monomers",
+            "Bis-GMA and HEMA"
+          ],
+          [
+            "Treatment",
+            "Remove and replace"
+          ],
+          [
+            "Dentin that does not hold the dye",
+            "Affected, can stay"
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "page": 5,
+          "lines": [
+            [
+              18,
+              24
+            ]
+          ]
+        },
+        {
+          "page": 16,
+          "lines": [
+            [
+              15,
+              17
+            ],
+            [
+              23,
+              26
+            ]
+          ],
+          "lecture": "conservative"
+        },
+        {
+          "page": 4,
+          "lines": [
+            [
+              4,
+              6
+            ]
+          ]
+        }
+      ],
+      "related": [
+        15,
+        66
+      ]
+    },
+    {
+      "id": 17,
+      "topic": "Discoloration of composite",
+      "level": "hard",
+      "case": "Two front composites have a brown line at the margin, without caries. You refinish and polish both. In tooth Y the line disappears completely. In tooth Z the stain continues deep along the margin and stays. The patient dislikes it very much.",
+      "ask": "What is the next step for each tooth?",
+      "options": [
+        {
+          "text": "Y: monitor it. Z: replace it.",
+          "why": "Polishing was successful in Y, so it is monitored. A deep, penetrating discoloration is replaced for better esthetics."
+        },
+        {
+          "text": "Y: replace it. Z: replace it.",
+          "why": "Z is right. In Y, the stain was superficial and has gone, and there is no caries."
+        },
+        {
+          "text": "Y: monitor it. Z: polish it again.",
+          "why": "Y is right. In Z, polishing has already failed, because the stain is deep."
+        },
+        {
+          "text": "Y: seal it. Z: bleach it.",
+          "why": "Y needs nothing more now. Bleaching does not change a composite or remove a deep stain at its margin."
+        }
+      ],
+      "parts": [
+        {
+          "q": "What causes marginal discoloration?",
+          "a": "Leakage from poor bonding or moisture contamination, margins that are too thin, and softening of the composite by hydrolysis."
+        },
+        {
+          "q": "How would you treat Z if the stain were not so deep?",
+          "a": "Repair through margin sealing, or repair with the same shade."
+        },
+        {
+          "q": "How is this different from surface discoloration?",
+          "a": "A surface stain comes from roughness, porosity or soft spots, and is treated by finishing and polishing or resurfacing."
+        },
+        {
+          "q": "Another composite shows a white line right after polishing. What is it?",
+          "a": "Thin enamel cracks that trapped polishing debris. They will break and turn brown with time, so finish the margin properly with discs or seal it."
+        },
+        {
+          "q": "And if a composite is dark through its whole thickness?",
+          "a": "Bulk discoloration: replace it."
+        }
+      ],
+      "memory": {
+        "hook": "Polish first. If it goes, watch it. If it is deep, change it.",
+        "also": [
+          [
+            "Stain disappears after polishing",
+            "Monitor"
+          ],
+          [
+            "Deep, penetrating stain",
+            "Replace"
+          ],
+          [
+            "Brown line at the margin",
+            "Leakage or thin margin"
+          ],
+          [
+            "Stain all over the surface",
+            "Rough or porous surface"
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "page": 6,
+          "lines": [
+            [
+              6,
+              12
+            ],
+            [
+              14,
+              23
+            ]
+          ]
+        },
+        {
+          "page": 6,
+          "lines": [
+            [
+              9,
+              13
+            ],
+            [
+              16,
+              17
+            ]
+          ],
+          "lecture": "repair-1"
+        },
+        {
+          "page": 6,
+          "figure": "Figure 7",
+          "crop": [
+            48,
+            460,
+            485,
+            535
+          ],
+          "mark": [
+            76,
+            466,
+            468,
+            512
+          ],
+          "lecture": "repair-2"
+        }
+      ],
+      "related": [
+        24,
+        54
+      ]
+    },
+    {
+      "id": 18,
+      "topic": "Recurrent caries around composite",
+      "level": "hard",
+      "case": "A man with a high caries risk needs a new posterior composite, because caries came back at the margin of the old one. A dentist chooses a bioactive composite with calcium and phosphate ions and an antimicrobial agent. He says: \"With this material I can skip the diet advice, the rubber dam and the reviews.\"",
+      "ask": "What is the best reply?",
+      "options": [
+        {
+          "text": "The material is a good choice, but keep the diet advice, the rubber dam and the reviews",
+          "why": "Bioactive composites can support remineralization and act on the biofilm. They are only one strategy, beside education, isolation, bonding and monitoring."
+        },
+        {
+          "text": "The material is a good choice, and only the rubber dam is still needed for the bonding",
+          "why": "Isolation is necessary, but the cause of the disease is the patient's caries risk. It must be controlled and monitored."
+        },
+        {
+          "text": "The material is a poor choice, because no composite can have an effect on the bacteria",
+          "why": "New bioactive composites show antimicrobial activity and remineralization capabilities."
+        },
+        {
+          "text": "The material is a poor choice, but any other composite can replace all three measures",
+          "why": "No restorative material replaces the control of the disease."
+        }
+      ],
+      "parts": [
+        {
+          "q": "Why is ordinary composite more susceptible to recurrent caries than amalgam?",
+          "a": "Shrinkage and microleakage, more plaque accumulation, release of compounds that stimulate bacterial growth, and no antibacterial or buffering effect."
+        },
+        {
+          "q": "Which agents can be added to a composite?",
+          "a": "Remineralizing agents such as calcium and phosphate ions, and antimicrobial agents such as chlorhexidine or silver nanoparticles."
+        },
+        {
+          "q": "Next time, caries appears only at a small occlusal margin that is easy to reach. What do you do?",
+          "a": "Remove the caries completely and repair that part. If it were cervical proximal caries in a molar, access is difficult, so you would replace the restoration."
+        },
+        {
+          "q": "Which factors make plaque stay around a restoration?",
+          "a": "A surface without proper polishing, more viscous or reduced saliva, poor hygiene, and crowding or abnormal occlusal relationships."
+        },
+        {
+          "q": "Which causes of recurrent caries belong to the operator?",
+          "a": "Marginal gaps, a faulty outline form and incomplete caries removal."
+        }
+      ],
+      "memory": {
+        "hook": "A smart filling cannot treat a mouth that is still sick.",
+        "also": [
+          [
+            "Bioactive composite",
+            "A help, not a replacement for prevention"
+          ],
+          [
+            "Calcium, phosphate",
+            "Remineralize"
+          ],
+          [
+            "Chlorhexidine, silver nanoparticles",
+            "Antimicrobial"
+          ],
+          [
+            "Most detrimental factor in recurrence",
+            "The patient's caries risk"
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "page": 4,
+          "lines": [
+            [
+              12,
+              29
+            ]
+          ]
+        },
+        {
+          "page": 5,
+          "lines": [
+            [
+              4,
+              8
+            ]
+          ],
+          "lecture": "repair-1"
+        },
+        {
+          "page": 4,
+          "lines": [
+            [
+              3,
+              9
+            ]
+          ],
+          "lecture": "failure-1"
+        },
+        {
+          "page": 14,
+          "lines": [
+            [
+              2,
+              11
+            ]
+          ],
+          "lecture": "conservative"
+        }
+      ],
+      "related": [
+        1,
+        24
+      ]
+    },
+    {
+      "id": 19,
+      "topic": "Failure of indirect esthetic restorations",
+      "level": "hard",
+      "case": "Y's ceramic onlay came off in one piece, without a fracture. Z's indirect composite onlay has secondary caries, and a cusp that it did not cover has broken. A student says: \"Y's case is strange, because ceramics always fail by fracture. Z was unlucky, because indirect composite lasts longer than direct.\"",
+      "ask": "Which comment on the student's two statements is right?",
+      "options": [
+        {
+          "text": "Both are wrong: loss of retention is typical of Y, and indirect composite does not last longer",
+          "why": "Partial ceramic restorations fail mainly by loss of retention. There is no difference in longevity between direct and indirect composite."
+        },
+        {
+          "text": "Only the first is wrong: loss of retention is typical of Y, but indirect composite does last longer",
+          "why": "The first part is right, but the lecture finds no difference in longevity, whatever the material or tooth."
+        },
+        {
+          "text": "Only the second is wrong: loss of retention is unusual in Y, and indirect composite does not last longer",
+          "why": "The second part is right, but loss of retention is the predominant risk of partial ceramic restorations."
+        },
+        {
+          "text": "Both are right: loss of retention is unusual in Y, and indirect composite does last longer than direct",
+          "why": "Both statements contradict the lecture."
+        }
+      ],
+      "parts": [
+        {
+          "q": "What are the most frequent reasons for failure of indirect partial composite restorations?",
+          "a": "Secondary caries, and fractures of the restorative material and of the non-covered cusps."
+        },
+        {
+          "q": "How do you prevent marginal breakdown of an indirect restoration?",
+          "a": "Good marginal fit, butt joints at all margins and proper cementation. Beveled margins and wear of the resin cement lead to breakdown."
+        },
+        {
+          "q": "How should Z's broken cusp influence the next design?",
+          "a": "Weak cusps are reduced and covered, with rounded line angles and enough thickness: at least 2 mm."
+        },
+        {
+          "q": "What is the weak link of a cast metal onlay?",
+          "a": "The cement seal."
+        }
+      ],
+      "memory": {
+        "hook": "Ceramic comes off, composite decays or breaks beside.",
+        "also": [
+          [
+            "Ceramic onlay lost in one piece",
+            "Its typical failure"
+          ],
+          [
+            "Indirect composite",
+            "Caries, fracture, non-covered cusps"
+          ],
+          [
+            "Indirect against direct composite",
+            "Same longevity"
+          ],
+          [
+            "Cast metal",
+            "Cement seal"
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "page": 7,
+          "lines": [
+            [
+              6,
+              11
+            ],
+            [
+              15,
+              20
+            ],
+            [
+              28,
+              29
+            ]
+          ]
+        },
+        {
+          "page": 5,
+          "lines": [
+            [
+              3,
+              3
+            ]
+          ],
+          "lecture": "repair-2"
+        }
+      ],
+      "related": [
+        14,
+        26
+      ]
     },
     {
       "id": 20,
-      "topic": "Pain after a composite restoration",
-      "level": "hard",
-      "case": "A 27-year-old woman has had sharp, brief pain on chewing since an MOD composite was placed in an upper second premolar. A rubber dam was used, and a self-etch adhesive was applied accurately. The margins are sealed, and there is no premature contact.",
-      "ask": "What is the most likely cause?",
-      "options": [
-        { "text": "Cusp deflection from polymerization shrinkage stress", "why": "Excessive polymerization shrinkage stress deflects the cusps. This is described especially in MOD cavities in upper premolars." },
-        { "text": "The use of self-etch instead of etch-and-rinse adhesive", "why": "The adhesive strategy does not influence hypersensitivity if each type is applied accurately, as it was here." },
-        { "text": "Marginal leakage caused by moisture during bonding", "why": "Leakage is a real cause in other cases, but a rubber dam was used and the margins are sealed." },
-        { "text": "Occlusal interference from a restoration that is too high", "why": "This is also a real cause, but the case says there is no premature contact." }
-      ],
-      "parts": [
-        { "q": "What is the cause, and which details point to it?", "a": "Cusp deflection from excessive polymerization shrinkage stress. The clue is an MOD cavity in an upper premolar, with every other cause excluded." },
-        { "q": "A colleague blames the self-etch adhesive. What do you say?", "a": "Etch-and-rinse or self-etch does not influence post-operative hypersensitivity in posterior composites, if each is applied accurately." },
-        { "q": "What other causes would you check in a similar case?", "a": "Marginal leakage from improper bonding, thin remaining dentin in deep cavities, premature contacts, and heat from the light-curing device." }
-      ],
-      "memory": {
-        "hook": "MOD in an upper premolar: the composite shrinks, and the cusps bend.",
-        "also": [
-          ["Self-etch or etch-and-rinse", "No difference if applied accurately"],
-          ["Pain after a high filling", "Adjust the occlusion"],
-          ["Deep cavity", "Thin dentin, shrinkage stress, curing heat"],
-          ["Very deep cavity, free monomers (HEMA, Bis-GMA)", "Cytotoxic pulp reaction, remove and replace"]
-        ]
-      },
-      "sources": [ { "page": 3, "lines": [[24, 30]] }, { "page": 4, "lines": [[1, 6]] } ],
-      "related": [15, 19]
-    },
-    {
-      "id": 21,
-      "topic": "Recurrent caries",
-      "level": "hard",
-      "case": "A 50-year-old man with poor oral hygiene has recurrent caries around a Class II composite for the second time. Both composites were placed with good isolation. An amalgam of the same age in the next molar has no caries. He asks you why.",
-      "ask": "Which explanation is correct?",
-      "options": [
-        { "text": "Composite shrinks and cannot fight bacteria, while amalgam seals its own margin", "why": "Composite shrinks, collects more plaque and has no antibacterial or buffering effect. Corrosion products close the gap around amalgam over time." },
-        { "text": "Composite corrodes along its margin, while amalgam bonds to the tooth", "why": "This is reversed. Corrosion belongs to amalgam, and amalgam does not bond to the tooth." },
-        { "text": "Composite collects less plaque, while amalgam releases calcium and phosphate", "why": "Composite collects more plaque. Calcium and phosphate are added to new bioactive composites, not to amalgam." },
-        { "text": "Composite conducts heat to the pulp, while amalgam buffers the acid of plaque", "why": "Heat conduction is described for metallic restorations, and amalgam is not described as an acid buffer." }
-      ],
-      "parts": [
-        { "q": "Give the material-related reasons for recurrent caries around composite.", "a": "Polymerization shrinkage with microleakage, higher plaque accumulation, release of compounds that stimulate bacterial growth, and lack of antibacterial and acid-buffering effects." },
-        { "q": "Why is the amalgam protected?", "a": "Its corrosion products fill the microscopic gaps at the interface, which reduces microleakage and recurrent caries." },
-        { "q": "What will you do for this patient, apart from the restoration?", "a": "Control his caries risk, which is the most detrimental factor: oral hygiene and diet education, proper isolation and bonding, consider a bioactive composite, and monitor him regularly." }
-      ],
-      "memory": {
-        "hook": "Amalgam rusts its gap shut. Composite shrinks its gap open.",
-        "also": [
-          ["High caries risk, composite or amalgam?", "Composite has more recurrent caries"],
-          ["Most detrimental factor in recurrence", "The patient's caries risk"],
-          ["Bioactive composite contains", "Calcium, phosphate, chlorhexidine or silver nanoparticles"],
-          ["Gap closes with time", "Amalgam, by corrosion products"]
-        ]
-      },
-      "sources": [ { "page": 4, "lines": [[12, 18]] }, { "lecture": "failure-1", "page": 10, "lines": [[5, 8]] } ],
-      "related": [2, 27]
-    },
-    {
-      "id": 22,
-      "topic": "Discoloration of composite",
-      "level": "hard",
-      "case": "While you polish a Class I composite, the disc becomes very hot. A white line appears along the margin. The patient returns a year later, and the same line is now brown. There is no caries and no sensitivity.",
-      "ask": "What explains the change, and what is the treatment?",
-      "options": [
-        { "text": "Enamel cracks trapped polishing debris, then broke and stained: seal the margin", "why": "Excessive polishing heat causes thin enamel cracks. They trap debris and look white, then break and turn brown. The margin can be sealed." },
-        { "text": "The bond leaked from the first day, and stain entered: replace the restoration", "why": "Leakage gives a brown or orange margin, but it does not start as a white line right after finishing." },
-        { "text": "The surface stayed soft from air-inhibited curing: finish and polish the whole surface", "why": "Soft spots cause surface discoloration. This stain is a line at the margin." },
-        { "text": "The resin changed color under long UV exposure: replace the restoration", "why": "This is bulk discoloration, which affects the whole restoration and not only the margin." }
-      ],
-      "parts": [
-        { "q": "What was the white line?", "a": "Thin enamel cracks at the margin that trapped polishing debris." },
-        { "q": "What caused it here, and what else can cause it?", "a": "Excessive heat from polishing. Other causes are polymerization shrinkage stress and very thin margins." },
-        { "q": "Why did it turn brown, and how do you manage it?", "a": "The cracks eventually break and take up stain. Prevention comes first, and the margin can be sealed." }
-      ],
-      "memory": {
-        "hook": "White first, then brown: a crack. Brown from the start: a leak.",
-        "also": [
-          ["White line right after finishing", "Enamel cracks, from heat, shrinkage or thin margins"],
-          ["Brown or orange margin", "Marginal leakage, seal or replace"],
-          ["Stain on the surface only", "Polish or resurface"],
-          ["Color changed all through", "Bulk discoloration, replace"]
-        ]
-      },
-      "sources": [ { "page": 6, "lines": [[14, 23]] } ],
-      "related": [23, 20]
-    },
-    {
-      "id": 23,
-      "topic": "Discoloration of composite",
+      "topic": "Failure of glass ionomer",
       "level": "medium",
-      "case": "A 60-year-old woman has an old composite (peroxide-amine-cured resin) on an upper incisor, placed many years ago. It is now dark yellow through its whole thickness. Finishing and polishing made no difference. The margins are sound, and there is no caries.",
-      "ask": "What is the diagnosis, and what is the treatment?",
+      "case": "Two glass ionomer fillings are checked after two weeks. Y is in a Class V cavity of an upper canine. It is firm and sealed, but it looks more opaque than the tooth. Z is in a Class I cavity, and its surface is cracked. The notes for Z say: \"The patient rinsed his mouth directly after placement.\"",
+      "ask": "What explains Y and Z, and what would you do differently next time?",
       "options": [
-        { "text": "Bulk discoloration: replace the restoration", "why": "The color changed through the whole thickness, and polishing did not help. Bulk discoloration is treated by replacement." },
-        { "text": "Surface discoloration: polish it with finer discs", "why": "Surface stains improve with polishing. This one did not, so it is not on the surface." },
-        { "text": "Marginal discoloration: seal the margins with resin", "why": "The margins are sound, and the stain is not limited to them." },
-        { "text": "Shade mismatch: add a surface layer of composite", "why": "A mismatch is present from the first day. Here the color changed over many years." }
+        {
+          "text": "Y: opacity of the material, choose a more esthetic type. Z: early moisture, protect it.",
+          "why": "Some glass ionomers are opaque, and products with enhanced esthetics exist. Moisture changes during initial setting affect the stability."
+        },
+        {
+          "text": "Y: early moisture, protect it. Z: opacity of the material, choose a more esthetic type.",
+          "why": "This is reversed. Y is firm and sealed, and Z was exposed to water directly after placement."
+        },
+        {
+          "text": "Y: opacity of the material, choose a more esthetic type. Z: high caries risk, use composite.",
+          "why": "Y is right. A crack after rinsing points to moisture, and a high caries risk is a reason to choose glass ionomer."
+        },
+        {
+          "text": "Y: discoloration with age, polish it. Z: early moisture, protect it.",
+          "why": "Z is right. After two weeks, the color of Y comes from the material, not from age."
+        }
       ],
       "parts": [
-        { "q": "What is the diagnosis, and why is it not a surface stain?", "a": "Bulk discoloration. The whole thickness is dark, and finishing and polishing made no difference." },
-        { "q": "What caused it?", "a": "A chemical shift in peroxide-amine-cured resin with long exposure to UV light. Porosity and trapped air voids can also cause bulk discoloration." },
-        { "q": "What is the treatment for each type of discoloration?", "a": "Surface: finishing and polishing, or resurfacing. Marginal: margin sealing or replacement, depending on severity. Bulk: replacement." }
+        {
+          "q": "Which more esthetic products does the lecture mention?",
+          "a": "Equa Fill, and resin-modified glass ionomer such as Fuji II LC."
+        },
+        {
+          "q": "What is the main reason for failure of glass ionomer in posterior teeth?",
+          "a": "Bulk and marginal fractures."
+        },
+        {
+          "q": "What do poor anatomic form and secondary caries around glass ionomer depend on?",
+          "a": "Poor form is related to the patient's functional forces, and secondary caries to the caries risk."
+        },
+        {
+          "q": "Where else can glass ionomer be used as a repair material?",
+          "a": "For small marginal defects of amalgam, and the resin-modified type for small, accessible margins of cast metal restorations."
+        }
       ],
       "memory": {
-        "hook": "Polishing cleans the skin only. Dark all the way through means replace.",
+        "hook": "Glass ionomer fears water on day one, and mirrors from then on.",
         "also": [
-          ["Whole thickness, old peroxide-amine-cured resin", "Bulk discoloration, replace"],
-          ["Rough surface, soft spots", "Surface discoloration, polish"],
-          ["Line along the margin", "Marginal discoloration, seal"],
-          ["Wrong color from the first day", "Shade mismatch, resurface with another shade"]
+          [
+            "Too opaque",
+            "Choose an esthetic type"
+          ],
+          [
+            "Cracked after early rinsing",
+            "Moisture during setting"
+          ],
+          [
+            "Loss of form",
+            "Functional forces"
+          ],
+          [
+            "Secondary caries",
+            "The patient's risk"
+          ]
         ]
       },
-      "sources": [ { "page": 6, "lines": [[29, 30]] }, { "page": 7, "lines": [[1, 4]] } ],
-      "related": [22, 45]
-    },
-    {
-      "id": 24,
-      "topic": "Failure of indirect restorations",
-      "level": "hard",
-      "case": "A ceramic onlay on a lower molar fractures through the covered cusp after six months. The onlay was only 1 mm thick there. The preparation has sharp internal line angles and a beveled occlusal margin. There is no caries, and the tooth can be restored.",
-      "ask": "Which changes are needed in the new preparation?",
-      "options": [
-        { "text": "Rounded line angles, at least 2 mm thickness, and butt joint margins", "why": "All three errors are corrected. Rounding and thickness prevent bulk fracture, and butt joints prevent marginal chipping." },
-        { "text": "Rounded line angles, at least 2 mm thickness, and beveled margins", "why": "The first two are right, but beveled margins cause marginal breakdown in indirect restorations." },
-        { "text": "Sharp line angles, 1.5 mm thickness, and butt joint margins", "why": "All line angles should be rounded, and 1.5 mm is still below the minimum of 2 mm." },
-        { "text": "The same preparation and thickness, with a stronger resin cement for support", "why": "A stronger cement does not correct the thin ceramic or the sharp angles, which are the causes." }
+      "sources": [
+        {
+          "page": 8,
+          "lines": [
+            [
+              2,
+              3
+            ],
+            [
+              9,
+              15
+            ]
+          ]
+        },
+        {
+          "page": 2,
+          "lines": [
+            [
+              9,
+              11
+            ]
+          ],
+          "lecture": "repair-2",
+          "columnTop": 105,
+          "column": "right"
+        }
       ],
-      "parts": [
-        { "q": "Why did the onlay fracture?", "a": "Its thickness was inappropriate, and the line angles were not rounded. Bulk fracture usually occurs in areas of cuspal coverage, and at the isthmus near the marginal ridge." },
-        { "q": "How will you correct the preparation?", "a": "Round all the line angles, reduce the cusp to allow at least 2 mm of material, and make butt joint margins." },
-        { "q": "Fracture is not the main way partial ceramic restorations fail. What is?", "a": "Loss of retention. Indirect resin composite, in contrast, fails mainly by secondary caries and fracture." }
-      ],
-      "memory": {
-        "hook": "Ceramic likes it thick, round and square-edged: 2 mm, round angles, butt joint.",
-        "also": [
-          ["Ceramic onlay came off in one piece", "Loss of retention, its main way to fail"],
-          ["Broken over a cusp or at the isthmus", "Bulk fracture, too thin or sharp angles"],
-          ["Beveled margin", "Marginal breakdown"],
-          ["Indirect composite", "Secondary caries and fracture"]
-        ]
-      },
-      "sources": [ { "page": 7, "lines": [[15, 19], [23, 29]] } ],
-      "related": [14, 33]
-    },
-    {
-      "id": 25,
-      "topic": "Glass ionomer restorations",
-      "level": "hard",
-      "case": "A 72-year-old man with a dry mouth and a high caries risk needs two Class V root restorations and one Class II restoration in a molar. The dentist plans high-viscosity glass ionomer for all three teeth, as permanent restorations.",
-      "ask": "How would you judge this plan?",
-      "options": [
-        { "text": "Good for the Class V lesions, but only temporary for the Class II", "why": "High-viscosity glass ionomer performs well in Class I, III and V, especially with high caries risk. In Class II it is better considered temporary." },
-        { "text": "Good for all three teeth, because he has a high caries risk", "why": "High caries risk supports glass ionomer, but it does not remove the risk of fracture in a Class II." },
-        { "text": "Wrong for all three teeth, because glass ionomer is brittle", "why": "It is brittle, but the high-viscosity type performs well as a permanent restoration in Class I, III and V." },
-        { "text": "Good for the Class II, but only temporary for the Class V lesions", "why": "This is reversed. The Class II is where it fractures and chips." }
-      ],
-      "parts": [
-        { "q": "Why is glass ionomer a good choice for his root lesions?", "a": "High-viscosity glass ionomer performs well as a permanent restoration in Class I, III and V, especially for patients with high caries risk." },
-        { "q": "Why is it a problem in the Class II cavity?", "a": "It is relatively brittle with low flexural strength, so it is prone to fracture and chipping. In Class II it often needs repair or replacement over time." },
-        { "q": "What precaution is needed during placement?", "a": "Protect it from moisture changes during the initial setting phase, because it is highly sensitive to them." }
-      ],
-      "memory": {
-        "hook": "It is called GLASS ionomer, and glass breaks in Class II.",
-        "also": [
-          ["High caries risk, Class I, III or V", "High-viscosity glass ionomer can be permanent"],
-          ["Class II", "Temporary"],
-          ["Main reason for failure in posterior teeth", "Bulk and marginal fracture"],
-          ["Early setting phase", "Very sensitive to moisture"]
-        ]
-      },
-      "sources": [ { "page": 8, "lines": [[4, 10]] } ],
-      "related": [9, 21]
+      "related": [
+        27,
+        65
+      ]
     }
   ]
 }
