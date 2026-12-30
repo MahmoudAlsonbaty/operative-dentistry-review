@@ -1,6 +1,6 @@
 # Operative Dentistry Exam Review
 
-50 clinical case studies (12 medium, 38 hard). The patients are invented, but every case is solved only with information from the 7 lecture files. Plain HTML, CSS and JavaScript, with no build step, no accounts and no tracking. Answers are saved only in the student's own browser.
+55 clinical case studies (14 medium, 41 hard). The patients are invented. 50 cases are solved only with information from the 7 lecture files. The last 5 are general dental knowledge, and their answers say so. Plain HTML, CSS and JavaScript, with no build step, no accounts and no tracking. Answers are saved only in the student's own browser.
 
 To preview it, open `index.html` in any browser.
 
@@ -33,7 +33,7 @@ Edit the lecture file in `content/`. Each case has:
 - `memory`: a short `hook`, and `also` rows that pair a clue with its answer
 - `sources`: one or two places in the PDFs. Add `"lecture": "failure-1"` if the page is in another lecture
 
-Use only facts that are in the lectures.
+Use only facts that are in the lectures. The exception is `content/8-general-knowledge.json`: at most 5 cases, each with a `general` block (where the lectures mention the topic, plus an outside reference) instead of `sources`.
 
 ```bash
 pip install pymupdf pillow

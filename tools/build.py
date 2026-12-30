@@ -30,6 +30,7 @@ OUTPUT = ROOT / "assets" / "js" / "questions.js"
 
 LEVELS = ("medium", "hard")
 HARD_SHARE = 0.75       # three quarters of the cases are hard
+MAX_GENERAL = 5         # cases that are not from the lecture PDFs
 CONTEXT_LINES = 3      # lines shown above and below the answer
 ZOOM = 2.6             # render scale, 72 dpi * 2.6
 GUTTER = 30            # width of the line-number margin, in PDF points
@@ -53,7 +54,7 @@ def validate(lectures):
         errors.append("Question ids must run 1, 2, 3... in file order with no gaps.")
     for q in questions:
         where = f"Question {q.get('id')}"
-        for field in ("topic", "level", "case", "ask", "options", "parts", "memory", "sources", "related"):
+        for field in ("topic", "level", "case", "ask", "options", "parts", "memory", "related"):
             if not q.get(field):
                 errors.append(f"{where}: missing '{field}'.")
         if q["level"] not in LEVELS:
@@ -66,7 +67,11 @@ def validate(lectures):
             errors.append(f"{where}: two options have the same text.")
         if len(q["parts"]) < 2 or any(not p.get("q") or not p.get("a") for p in q["parts"]):
             errors.append(f"{where}: needs at least 2 parts, each with 'q' and 'a'.")
-        if any(s.get("lecture", lectures[0]["id"]) not in {l["id"] for l in lectures} for s in q["sources"]):
+        if bool(q.get("sources")) == bool(q.get("general")):
+            errors.append(f"{where}: needs either 'sources' (from the PDFs) or 'general' (not from the PDFs).")
+        if "general" in q and not all(q["general"].get(k) for k in ("mention", "reference", "url")):
+            errors.append(f"{where}: 'general' needs 'mention', 'reference' and 'url'.")
+        if any(s.get("lecture", lectures[0]["id"]) not in {l["id"] for l in lectures} for s in q.get("sources", [])):
             errors.append(f"{where}: a source names a lecture that does not exist.")
         if not q["memory"].get("hook") or len(q["memory"].get("also", [])) < 3:
             errors.append(f"{where}: memory needs a 'hook' and at least 3 'also' rows.")
@@ -75,6 +80,9 @@ def validate(lectures):
                 errors.append(f"{where}: related question {r} is not valid.")
         if "\u2014" in json.dumps(q, ensure_ascii=False):
             errors.append(f"{where}: contains an em dash.")
+    general = sum("general" in q for q in questions)
+    if general > MAX_GENERAL:
+        errors.append(f"{general} general knowledge cases, the maximum is {MAX_GENERAL}.")
     hard = sum(q["level"] == "hard" for q in questions) / len(questions)
     if abs(hard - HARD_SHARE) > 0.02:
         errors.append(f"{hard:.0%} of the cases are hard, the target is {HARD_SHARE:.0%}.")
@@ -234,11 +242,11 @@ def image_name(q, n):
 def build_images(lectures, pdf_folder):
     import pymupdf
     IMAGES.mkdir(parents=True, exist_ok=True)
-    pdfs = {lec["id"]: pymupdf.open(pdf_folder / lec["pdf"]) for lec in lectures}
+    pdfs = {lec["id"]: pymupdf.open(pdf_folder / lec["pdf"]) for lec in lectures if "pdf" in lec}
     kept = set()
     for lec in lectures:
         for q in lec["questions"]:
-            for n, src in enumerate(q["sources"]):
+            for n, src in enumerate(q.get("sources", [])):
                 page = pdfs[src.get("lecture", lec["id"])][src["page"] - 1]
                 image, quote = (cut_figure if "figure" in src else cut_text)(page, src)
                 name = image_name(q, n)
@@ -300,7 +308,7 @@ def write_output(lectures):
     for lec in lectures:
         for q in lec["questions"]:
             sources = []
-            for n, src in enumerate(q["sources"]):
+            for n, src in enumerate(q.get("sources", [])):
                 before = old.get(q["id"], [])
                 image = src.get("_image") or (before[n] if n < len(before) else None)
                 if not image:
@@ -315,6 +323,7 @@ def write_output(lectures):
             out["questions"].append({
                 "id": q["id"], "lecture": lec["id"], "level": q["level"], **words,
                 "answer": q["answer"], "related": q["related"], "sources": sources,
+                **({"general": typographic(q["general"])} if "general" in q else {}),
             })
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(

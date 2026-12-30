@@ -31,6 +31,7 @@
     mode: "choices",            // "choices" or "oral"
     showTopic: true,
     mediumOnly: false,
+    lecturesOnly: false,
     mix: false,
     seed: 1,
     largeText: false,
@@ -78,6 +79,9 @@
     if (state.mediumOnly && state.set.type !== "missed") {
       questions = questions.filter(function (q) { return q.level === "medium"; });
     }
+    if (state.lecturesOnly && state.set.type === "all") {
+      questions = questions.filter(function (q) { return !q.general; });
+    }
     var ids = questions.map(function (q) { return q.id; });
     return state.mix ? shuffled(ids, state.seed) : ids;
   }
@@ -122,10 +126,11 @@
 
   function homeView() {
     var all = EXAM.questions.map(function (q) { return q.id; });
+    var general = EXAM.questions.filter(function (q) { return q.general; }).length;
     var done = all.filter(isDone).length;
     var status = "";
     if (done === all.length) {
-      status = 'You have answered all 50 cases. <button type="button" class="link-light" data-action="all-results">See your result</button>';
+      status = 'You have answered all ' + all.length + ' cases. <button type="button" class="link-light" data-action="all-results">See your result</button>';
     } else if (done > 0) {
       status = "You have answered " + done + " of " + all.length + ". You will continue where you stopped.";
     }
@@ -142,7 +147,7 @@
 
     return '<section class="hero"><div class="hero-inner">' +
       "<h1>Operative Dentistry Exam Review</h1>" +
-      "<p>50 clinical cases, all solved from your 7 lecture files. After each answer you get the reason, a memory note, and pictures of the lecture pages it came from.</p>" +
+      "<p>" + (all.length - general) + " clinical cases solved from your 7 lecture files, and " + general + " from general dental knowledge. After each answer you get the reason, a memory note, and pictures of the lecture pages.</p>" +
       '<h2 class="hero-ask">How do you want to practice?</h2>' +
       '<div class="modes">' +
       modeButton("choices", "Choose from 4 answers", "Like an MCQ exam") +
@@ -154,7 +159,7 @@
       '<div class="page">' +
       '<section><h2>Or study one lecture</h2><ul class="lectures">' + rows + "</ul></section>" +
       '<section class="notes-invite"><p class="hook">' + esc(byId[40].memory.hook) + "</p>" +
-      "<p>Every case comes with a memory note like this one. Read all 50 on one page the night before the exam.</p>" +
+      "<p>Every case comes with a memory note like this one. Read them all on one page the night before the exam.</p>" +
       '<a class="btn btn-ink" href="#notes">Read the memory notes</a></section>' +
       "</div>";
   }
@@ -171,6 +176,7 @@
     if (order.indexOf(q.id) === -1) {          // opened from a link outside the current set
       state.set = { type: "all" };
       if (q.level === "hard") state.mediumOnly = false;
+      if (q.general) state.lecturesOnly = false;
       save();
       order = currentOrder();
     }
@@ -178,7 +184,7 @@
     var answer = state.answers[q.id];
     var oral = state.mode === "oral";
     var setName = state.set.type === "lecture" ? lectureById[state.set.lecture].title
-      : state.set.type === "missed" ? "Cases you missed" : "All lectures";
+      : state.set.type === "missed" ? "Cases you missed" : "All cases";
 
     return '<div class="band"><div class="band-inner">' +
       '<p class="band-set">' + esc(setName) + "</p>" +
@@ -257,6 +263,9 @@
         "<p>" + esc(right.why) + "</p></section>";
     }
 
+    if (q.general) {
+      html += '<p class="general-flag"><b>General dental knowledge</b> This case is not from your lecture PDFs.</p>';
+    }
     html += memoryNote(q, "h2");
 
     var others = q.options.map(function (o, i) { return { o: o, i: i }; })
@@ -268,14 +277,7 @@
         return "<li><b>" + (oral ? "" : LETTERS[x.i] + ". ") + esc(x.o.text) + "</b><span>" + esc(x.o.why) + "</span></li>";
       }).join("") + "</ul></section>";
 
-    html += '<section class="source"><h2>Where this is in your lectures</h2>' + q.sources.map(function (s, i) {
-      return '<p class="where"><b>' + esc(s.lecture) + "</b><span>" + esc(s.page) + "</span><span>" + esc(s.lines) + "</span></p>" +
-        '<button type="button" class="shot" data-action="open-photo" data-id="' + q.id + '" data-index="' + i + '">' +
-        '<img src="' + s.image + '" width="' + s.width + '" height="' + s.height + '" alt="' + esc("Picture of the lecture page. Highlighted text: " + s.quote) + '">' +
-        "<span>Tap the picture to make it bigger</span></button>";
-    }).join("") + '<p class="hint">Lines are counted from the top of the page, including headings.' +
-      (q.sources.some(function (s) { return s.lines.indexOf("table") !== -1; }) ? " In a table, they are counted from the top of the table." : "") +
-      "</p></section>";
+    html += q.general ? generalSource(q.general) : lectureSources(q);
 
     html += '<section class="related"><h2>Similar cases to try</h2><ul>' + q.related.map(function (id) {
       return '<li><a href="#q-' + id + '"><b>Case ' + id + ": " + esc(byId[id].topic) + "</b><span>" + esc(byId[id].case) + "</span></a></li>";
@@ -283,6 +285,25 @@
 
     html += '<button type="button" class="link" data-action="retry">Clear my answer and try this case again</button>';
     return html + "</div>";
+  }
+
+  /** Pictures of the lecture lines that hold the answer. */
+  function lectureSources(q) {
+    return '<section class="source"><h2>Where this is in your lectures</h2>' + q.sources.map(function (s, i) {
+      return '<p class="where"><b>' + esc(s.lecture) + "</b><span>" + esc(s.page) + "</span><span>" + esc(s.lines) + "</span></p>" +
+        '<button type="button" class="shot" data-action="open-photo" data-id="' + q.id + '" data-index="' + i + '">' +
+        '<img src="' + s.image + '" width="' + s.width + '" height="' + s.height + '" alt="' + esc("Picture of the lecture page. Highlighted text: " + s.quote) + '">' +
+        "<span>Tap the picture to make it bigger</span></button>";
+    }).join("") + '<p class="hint">Lines are counted from the top of the page, including headings.' +
+      (q.sources.some(function (s) { return s.lines.indexOf("table") !== -1; }) ? " In a table, they are counted from the top of the table." : "") +
+      "</p></section>";
+  }
+
+  /** For the few cases that are not in the lecture PDFs: say so, and give the outside reference. */
+  function generalSource(general) {
+    return '<section class="source"><h2>Not in your lectures</h2>' +
+      "<p>" + esc(general.mention) + "</p>" +
+      '<p class="reference">Reference: <a href="' + esc(general.url) + '" target="_blank" rel="noopener">' + esc(general.reference) + "</a></p></section>";
   }
 
   function selfButton(ok, label, answer) {
@@ -308,8 +329,10 @@
       }).join("") + "</nav>" +
       '<button type="button" class="btn btn-quiet print-button" data-action="print">Print these notes</button>' +
       EXAM.lectures.map(function (l) {
+        var cases = EXAM.questions.filter(function (q) { return q.lecture === l.id; });
         return '<section class="notes-lecture" id="notes-' + l.id + '"><h2>' + esc(l.title) + "</h2>" +
-          EXAM.questions.filter(function (q) { return q.lecture === l.id; }).map(function (q) {
+          (cases[0].general ? "<p>These cases are not from your lecture PDFs.</p>" : "") +
+          cases.map(function (q) {
             return '<article class="note"><h3>' + esc(q.topic) + "</h3>" +
               '<p class="hook">' + esc(q.memory.hook) + "</p>" +
               '<dl class="clues">' + q.memory.also.map(function (row) {
@@ -371,7 +394,9 @@
       '<fieldset class="setting-mode"><legend>How to answer</legend><div class="switch">' +
       switchButton("choices", "Choose from 4 answers") + switchButton("oral", "In your own words") + "</div></fieldset>" +
       toggle("showTopic", "Show topic", "See what each case is about") +
-      toggle("mediumOnly", "Medium cases only", "A good first round. There are 12 of them") +
+      toggle("mediumOnly", "Medium cases only", "A good first round. There are " +
+        EXAM.questions.filter(function (q) { return q.level === "medium"; }).length + " of them") +
+      toggle("lecturesOnly", "Lecture cases only", "Leave out the general dental knowledge cases") +
       toggle("mix", "Mix the order", "Cases from all lectures in random order") +
       toggle("largeText", "Larger text") +
       toggle("dark", "Dark screen", "Easier on the eyes at night") +
